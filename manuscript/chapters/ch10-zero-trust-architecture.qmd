@@ -182,6 +182,475 @@ Choose the trust algorithm for a class of resources.
 | Contextual, with behaviour history | High-value data and administration | Detects misuse earlier; more data, more false refusals |
 :::
 
+## 10.2 Maturity Models {#sec-zt-maturity-models}
+
+Zero trust cannot be switched on. It is reached through many small changes across identities,
+devices, networks, applications and data, and maturity models give those changes an order and a
+measure. The security architect uses them to set targets per pillar, to sequence the logical
+components of Section 10.1 and to show progress in terms that executives and auditors recognize.
+
+### 10.2.1 The CISA Zero Trust Maturity Model
+
+**Definition.** The Zero Trust Maturity Model of the Cybersecurity and Infrastructure Security
+Agency (CISA), Version 2.0 of 2023, describes zero trust across five pillars — identity, devices,
+networks, applications and workloads, and data — and three cross-cutting capabilities — visibility
+and analytics, automation and orchestration, and governance — each at one of four stages:
+traditional, initial, advanced and optimal.
+
+**Purpose.** It gives a common scale for assessing where each pillar stands and for agreeing what
+the next stage means in concrete functions.
+
+**What it includes.** For each pillar, functions such as authentication, risk assessment, access
+management or data encryption, with a description of each stage. A cross-cutting row that asks how
+the pillar is monitored, automated and governed. Guidance that pillars progress at different
+speeds and that the optimal stage is a direction rather than a fixed end state.
+
+**Why it is needed.** Without a shared scale, one team reports "zero trust done" when every user has
+multi-factor authentication, while another sees no progress because workloads still trust the
+network. The model separates the pillars and makes the gaps visible.
+
+### 10.2.2 Other Models and Reference Architectures
+
+**Definition.** Other maturity models and reference architectures structure the same journey with
+different pillars, activities or levels of detail, such as the Department of Defense Zero Trust
+Strategy and Reference Architecture, the practice builds of NIST SP 1800-35 and the published
+adoption frameworks of cloud providers.
+
+**Purpose.** They supply detail that the CISA model leaves open: lists of activities, example
+builds with real products and sequencing advice.
+
+**What it includes.** The Department of Defense strategy of 2022, with seven pillars and a defined
+"target" and "advanced" level of activities. The NIST practice builds, which implement the
+logical model of Section 10.1 with commercial products and report what worked. Provider frameworks,
+useful as labelled examples of how one technology stack maps to the pillars.
+
+**Why it is needed.** A maturity model says where to go; a reference architecture shows one way to
+get there. Using the second without the first leads to copying a build that fits another
+organization's estate.
+
+### 10.2.3 Assessing the Current State
+
+**Definition.** A zero trust assessment rates each pillar and cross-cutting capability against the
+chosen model, using evidence rather than opinion.
+
+**Purpose.** It establishes the baseline against which targets and progress are measured.
+
+**What it includes.** Evidence per function: identity provider reports, device-management coverage,
+network flow data, application inventories with their access methods, data classification
+coverage. A rating per pillar with the evidence attached. A list of blocking dependencies, such as
+"device posture cannot be used until 90% of laptops are managed". A short narrative for executives.
+
+**Why it is needed.** Self-assessment without evidence overstates maturity. An evidenced baseline
+also exposes dependencies between pillars that a roadmap must respect.
+
+### 10.2.4 Setting Targets per Pillar
+
+**Definition.** Target setting chooses, for each pillar and resource class, the maturity stage to
+reach by a date, based on risk and on the dependencies found in the assessment.
+
+**Purpose.** It concentrates investment where risk is highest and avoids chasing the optimal stage
+everywhere.
+
+**What it includes.** Targets linked to the important business services and crown jewels of
+Chapter 4. Different targets for different resource classes: optimal for privileged administration,
+advanced for customer data, initial for low-risk internal tools. Dates aligned with the security
+roadmap of Chapter 23. Measures that show when a target is met.
+
+**Why it is needed.** A uniform target wastes money on low-risk systems and leaves high-risk ones
+behind. Risk-based targets make zero trust a series of decisions rather than a slogan.
+
+### 10.2.5 Governing the Zero Trust Programme
+
+**Definition.** Zero trust programme governance assigns owners to pillars and to the shared logical
+components, and decides how targets, exceptions and priorities change over the years the programme
+runs.
+
+**Purpose.** It keeps a long programme coherent across identity, network, endpoint, application and
+data teams that report to different managers.
+
+**What it includes.** An owner per pillar and a single owner of the policy decision service and the
+signal catalogue. A design authority, usually the security design authority of Chapter 2, that
+approves new enforcement points and product choices against the logical model. A quarterly review
+of pillar ratings and measures. An exception register for resources that cannot meet their target,
+with dates (Chapter 22).
+
+**Why it is needed.** Zero trust crosses organizational lines. Without an owner for the shared
+components, each team optimizes its own pillar and the decisions drift apart again.
+
+**Example.** The reference retailer's assessment rated identity at initial, devices at traditional
+for shared devices and initial for laptops, networks at traditional in stores and initial in the
+cloud, applications at initial and data at traditional. It set three two-year targets: advanced for
+identity and privileged access, advanced for store networks and shared devices, and initial for data,
+which depended on the classification work of Chapter 14.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+The maturity model as the goal. Teams optimize the score — enabling features that move a pillar to
+"advanced" — without checking that the attack paths of Chapter 4 are closed. Tie every target to a
+risk it reduces and measure that reduction, not only the stage.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the reference model for the zero trust programme.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| CISA Zero Trust Maturity Model | Most organizations; executive reporting | Simple and widely known; leaves activities open |
+| Detailed activity model (for example the Department of Defense strategy) | Large, regulated or defence-related estates | Precise and auditable; heavy for a mid-size organization |
+| Provider adoption framework | Estate concentrated on one cloud provider | Concrete steps; ties the plan to one stack |
+:::
+
+## 10.3 Device Trust and Posture {#sec-zt-device-trust}
+
+In a zero trust architecture the device is a subject of its own. A valid user on a compromised
+laptop is still a compromised session. This section covers how devices obtain an identity, how their
+health is measured and attested, and how devices that cannot run an agent — shared handhelds,
+partner laptops, payment terminals and sensors — are brought into the same decisions.
+
+### 10.3.1 Device Identity
+
+**Definition.** Device identity is a credential bound to a specific device, ideally to a key stored
+in hardware such as a Trusted Platform Module or a secure enclave, that the device presents when it
+requests access.
+
+**Purpose.** It lets the policy engine know which device a request comes from, independently of the
+user who signs in on it.
+
+**What it includes.** Enrolment that issues a device certificate or registers a hardware-bound key.
+An inventory that links each device identity to its owner, type and location. Renewal and
+revocation, including revocation when a device is reported lost. A mapping of device identity to
+the workforce identity of Chapter 6, so that decisions can use both.
+
+**Why it is needed.** Without device identity, "managed device" is a claim the device makes about
+itself. A stolen session cookie replayed from an attacker's machine then looks the same as the
+original user.
+
+### 10.3.2 Posture Signals and Attestation
+
+**Definition.** Device posture is the set of health attributes the policy engine evaluates, and
+attestation is the cryptographic evidence that those attributes were measured by trustworthy
+components rather than reported by software an attacker could modify.
+
+**Purpose.** Posture turns "is this device healthy enough for this resource?" into a decision based
+on measured facts.
+
+**What it includes.** Attributes such as operating-system version and patch level, disk encryption,
+screen lock, endpoint detection and response running and reporting, and absence of known
+compromise indicators. Freshness targets per attribute. Hardware-backed attestation where the
+platform supports it, such as measured boot. Thresholds per resource class: stricter for
+administration and payment, looser for low-risk tools.
+
+**Why it is needed.** A device that was compliant at enrolment can be months out of date. Posture
+that is not fresh, or not attested, gives a false sense of control, as the worked example in
+Section 10.6 shows.
+
+### 10.3.3 Unmanaged and Personal Devices
+
+**Definition.** Unmanaged devices are those the organization does not control, such as personal
+phones, contractors' laptops and partners' equipment, which still need access to some resources.
+
+**Purpose.** A zero trust design defines what such devices may reach and under which controls,
+instead of either banning them or trusting them.
+
+**What it includes.** Access through a resource portal or browser isolation, with no data stored on
+the device. Application protection policies for mobile apps that separate work data without full
+device management. Narrower entitlements and shorter sessions. Stronger authentication to compensate
+for the missing posture signal.
+
+**Why it is needed.** Contractors and partners are often the weakest point in an access design.
+Treating every unmanaged device the same — fully trusted or fully blocked — pushes users to unsafe
+workarounds such as forwarding data to personal accounts.
+
+### 10.3.4 Shared and Headless Devices
+
+**Definition.** Shared devices are used by many people in turn, such as store handhelds and
+back-office PCs; headless devices have no user at all, such as payment terminals, printers, cameras
+and sensors.
+
+**Purpose.** The design gives them an identity and a policy even though they cannot always run an
+agent or carry a user session.
+
+**What it includes.** Device certificates and kiosk or shared-device modes for shared devices, with a
+short user session on top. Network-based identity for headless devices, through port-based network
+access control (IEEE 802.1X) where supported and device profiling where not. Segmentation that
+limits headless devices to the few destinations they need (Chapter 11 and Chapter 18). Separate
+policies for each device class.
+
+**Why it is needed.** Stores and warehouses have more shared and headless devices than users. A zero
+trust design that covers only laptops leaves most of the operational estate on implicit trust.
+
+### 10.3.5 Remediation and Graceful Refusal
+
+**Definition.** Remediation is the path a subject follows after a refusal caused by posture, such as
+installing an update or re-enrolling a device, and graceful refusal is a refusal that tells the user
+what to do instead of only blocking.
+
+**Purpose.** It keeps posture-based policies enforceable without flooding the service desk.
+
+**What it includes.** Refusal messages that name the failed condition and the fix. Self-service
+remediation where safe, such as triggering an update. A grace period for low-risk resources with a
+warning before enforcement. Escalation paths for operations that cannot wait, such as a store
+opening, with a time-limited exception logged for review. Measures of refusals by cause.
+
+**Why it is needed.** A posture policy that produces unexplained refusals is switched off by the
+business within weeks. Explained refusals with a quick path back keep the control in place.
+
+**Example.** The reference retailer counted about 2,600 laptops, 1,900 shared handhelds, 900 store
+back-office PCs and several thousand headless devices, including about 1,600 payment terminals. It
+issued hardware-bound certificates to laptops and handhelds, put back-office PCs into shared-device
+mode, and placed headless devices on profiled network segments with fixed destinations.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Posture that nobody checks for freshness. Policies demand a "compliant" device, but the compliance
+flag is updated once a day and is not attested, so it lags reality and can be forged. Set a
+freshness target per signal, prefer attested posture, and test what happens when the signal is
+stale.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to admit devices that cannot be fully managed.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Browser isolation or resource portal | Contractors and partners on their own devices | No data at rest on the device; limited to web applications |
+| Application protection without device management | Personal phones for email and collaboration | Protects work data; less device signal |
+| Full management required | Privileged or payment access | Strongest signal; excludes some users |
+:::
+
+## 10.4 Zero Trust Network Access, SSE and SASE {#sec-zt-network-access}
+
+Most organizations meet zero trust first through the way users reach applications. Zero trust
+network access replaces network-level remote access with per-application access decided by the
+policy engine; security service edge and secure access service edge bundle it with web, cloud and
+network security services delivered from the provider's points of presence. These are product
+categories, so this section describes them by the logical roles of Section 10.1 they fill.
+
+### 10.4.1 Zero Trust Network Access
+
+**Definition.** Zero trust network access (ZTNA) gives an authenticated subject access to a specific
+application, not to a network, after a policy decision that uses identity, device and context.
+
+**Purpose.** It removes the broad network reachability that a virtual private network grants and
+hides applications from anyone who has not been authorized.
+
+**What it includes.** A connector next to each application that opens outbound connections only, so
+that the application has no inbound exposure. A broker that plays the policy enforcement role and
+asks the policy engine for each session. An agent on managed devices and an agentless browser mode
+for others. Continuous evaluation that can end a session when posture or risk changes.
+
+**Why it is needed.** A user on a virtual private network can usually reach far more than the
+applications they need, and so can malware on their device. Per-application access shrinks the
+implicit trust zone to one application.
+
+### 10.4.2 Security Service Edge
+
+**Definition.** Security service edge (SSE) is a set of security services delivered from a
+provider's cloud: zero trust network access, a secure web gateway, a cloud access security broker
+and, often, data loss prevention and firewall as a service.
+
+**Purpose.** It applies one policy to users' access to private applications, the internet and
+software-as-a-service applications, wherever the user is.
+
+**What it includes.** Traffic steering from devices and sites to the nearest point of presence.
+Web filtering and malware inspection. Visibility and control of software-as-a-service use, including
+shadow applications. Data protection policies applied in line. Logs forwarded to security
+operations.
+
+**Why it is needed.** Users work from stores, homes and offices and use many cloud applications.
+Backhauling their traffic to a data centre for inspection adds latency and a single point of
+failure.
+
+### 10.4.3 Secure Access Service Edge
+
+**Definition.** Secure access service edge (SASE) combines security service edge with software-
+defined wide-area networking, so that site connectivity and security are designed and operated as
+one service.
+
+**Purpose.** It simplifies the network of organizations with many sites, such as retailers, by
+replacing dedicated circuits and branch firewalls with internet links managed from a central policy.
+
+**What it includes.** Software-defined edge devices in each site that choose the best link per
+application. Security services applied in the provider's cloud or on the edge device. One policy
+console for network and security. Options to buy both from one provider or from two integrated
+providers.
+
+**Why it is needed.** A retailer with 180 stores cannot afford a full security stack in each one,
+and backhauling store traffic to a data centre makes stores depend on that data centre.
+
+### 10.4.4 Integration with the Policy Decision Service
+
+**Definition.** Integration means connecting the access products of this section to the logical
+policy decision service and signals of Section 10.1, rather than letting each product keep its own
+policy.
+
+**Purpose.** It preserves one source of policy while products change.
+
+**What it includes.** Identity and device signals consumed from the identity provider and device
+management through standard protocols. Policies authored in the shared repository where the product
+allows, or synchronized from it. Decision logs exported in a common schema. An exit plan that lists
+which policies and signals live in the product.
+
+**Why it is needed.** Each product category arrives with its own policy engine. Without deliberate
+integration, the organization ends up with the several decision points the Common Pitfall of
+Section 10.1 warns against, and with a lock-in it did not decide.
+
+### 10.4.5 Continuous Evaluation and Session Revocation
+
+**Definition.** Continuous evaluation is the re-assessment of an established session when its inputs
+change, and session revocation is the ability to end that session at every enforcement point and
+application within a stated time.
+
+**Purpose.** It closes the gap between the moment access was granted and the moment the conditions
+that justified it stopped holding, such as a disabled account, a lost device or a detected
+compromise.
+
+**What it includes.** Event sharing between the identity provider, the access products and the
+applications, for example through the OpenID Shared Signals Framework and its continuous access
+evaluation profile. Short-lived access tokens with refresh checks (Chapter 6). A revocation target
+per resource class, such as 5 minutes for administration and payment and 60 minutes for low-risk
+tools. Tests that measure how long a revoked session actually survives.
+
+**Why it is needed.** Many breaches use valid sessions after the account or device should no longer
+have been trusted. An architecture that decides only at sign-in leaves those sessions running for
+hours.
+
+**Example.** The reference retailer replaced its virtual private network for office staff with
+zero trust network access in year one and connected 64 internal web applications through outbound
+connectors. In year two it moved the 180 stores to a secure access service edge design with two
+internet links per store, keeping the enclave gateways of Section 10.6 for local enforcement.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Virtual private network semantics in a new product. The access broker is configured to give each user
+group access to whole network ranges, because that was faster to migrate. The product changed but
+the implicit trust zone did not. Migrate application by application and refuse network-range rules
+except as a dated exception.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to source network access and edge security.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Single-provider SASE | Many sites; small network team | One console and contract; strong lock-in |
+| Separate SSE and SD-WAN providers | Existing SD-WAN investment; need best-of-breed security | Choice per layer; integration effort |
+| ZTNA only, existing network kept | Few sites; main need is remote access | Fast to adopt; web and SaaS controls remain separate |
+:::
+
+## 10.5 Migrating from Perimeter Models {#sec-zt-migration}
+
+No organization starts zero trust on a blank page. It starts from flat networks, a virtual private
+network, firewall rules nobody dares to remove and applications that assume the network is safe.
+Migration is where most zero trust programmes stall, so it needs its own design: what to protect
+first, how old and new access coexist, how legacy applications are handled and how the old perimeter
+is finally switched off.
+
+### 10.5.1 Protect Surfaces and Transaction Flows
+
+**Definition.** A protect surface is a small set of critical data, applications, assets and services
+that is protected as a unit, and transaction flows are the legitimate paths by which subjects and
+systems reach it.
+
+**Purpose.** Starting from protect surfaces turns zero trust from a programme about the whole
+network into a series of bounded projects.
+
+**What it includes.** Selection of protect surfaces from the crown jewels and important business
+services of Chapter 4. Mapping of the flows to each, from network flow logs and application
+dependency data. An enforcement point placed as close to the protect surface as its deployment
+allows. Policies written for the observed legitimate flows, then tightened.
+
+**Why it is needed.** Attempting to describe every flow in the organization before enforcing any
+policy takes years. Protecting one surface at a time shows value and builds the flow knowledge
+progressively.
+
+### 10.5.2 Coexistence and Phasing
+
+**Definition.** Coexistence is the period in which perimeter-based access and zero trust access run in
+parallel, and phasing is the order in which user groups, sites and applications move.
+
+**Purpose.** It lets the organization move without a big-bang cut-over that could stop operations.
+
+**What it includes.** Phases by user group (office staff first, then stores, then partners) and by
+application risk. Audit-mode policies that log decisions before enforcing them. Clear rules for
+which access path is authoritative during coexistence. A dated plan for removing each old rule or
+access path.
+
+**Why it is needed.** Coexistence without an end date becomes permanent: both access paths remain,
+and the old one is the one attackers use.
+
+### 10.5.3 Legacy Applications
+
+**Definition.** Legacy applications are those that cannot take part in modern authentication or
+authorization, such as applications with local accounts, protocols without encryption or
+hard-coded network trust.
+
+**Purpose.** The design brings them under zero trust decisions without rewriting them.
+
+**What it includes.** An identity-aware proxy or application gateway in front of the application that
+performs modern authentication and passes a trusted header or a translated credential. Isolation of
+the application in its own segment, reachable only through that gateway. Privileged access
+management for administrative protocols (Chapter 7). A modernization or retirement date from the
+application portfolio.
+
+**Why it is needed.** Legacy applications are often the most sensitive — the ERP, the warehouse
+system — and the least able to defend themselves. Leaving them outside the design because they are
+hard keeps the largest risks in place.
+
+### 10.5.4 Measuring Progress and Switching Off the Perimeter
+
+**Definition.** Progress measures show how much of the estate is protected by zero trust decisions,
+and switch-off criteria state when an old access path or network rule can be removed.
+
+**Purpose.** They make the migration finish.
+
+**What it includes.** Measures such as the share of applications behind identity-aware access, the
+share of access decisions taken with device posture, the number of broad network rules remaining
+and the number of users still on the virtual private network. Switch-off criteria per access path:
+no legitimate use in 30 days, an alternative in place, owner sign-off. Exercises that test lateral
+movement before and after.
+
+**Why it is needed.** The value of zero trust comes from removing implicit trust, not from adding new
+access paths. A programme that adds without removing increases the attack surface.
+
+### 10.5.5 Workloads and East-West Traffic
+
+**Definition.** East-west traffic is the traffic between workloads inside a data centre or cloud
+environment, as opposed to north-south traffic between users and applications.
+
+**Purpose.** Extending zero trust to it limits how far an attacker who compromises one workload can
+move.
+
+**What it includes.** Workload identities issued by the platform (Chapter 9) and mutual TLS between
+services, often through a service mesh. Authorization policies per service pair, starting in audit
+mode from observed traffic. Microsegmentation for workloads that cannot carry an identity (Chapter
+11). A sequence that starts with the services around the protect surfaces of Section 10.5.1.
+
+**Why it is needed.** Programmes that stop at user access leave the internal network of the cloud
+estate flat. Ransomware and data theft then spread between workloads as they used to spread between
+desktops.
+
+**Example.** The reference retailer chose four protect surfaces for its first year: payment and
+refunds, privileged administration, the customer data product and the ERP. The ERP, which supported
+only local accounts and an unencrypted administrative protocol, was placed behind an application
+gateway with modern authentication and in its own segment, reachable only through privileged access
+management. The office virtual private network was switched off after 14 months, when it had carried
+no legitimate traffic for 30 days.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Coexistence without an end. New zero trust access is added for every application, but the virtual
+private network and the broad firewall rules stay "for emergencies". Give every old access path a
+switch-off date and criteria, report the paths still open, and treat each extension as a risk
+acceptance.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the first wave of the migration.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Remote access for office staff | Large remote workforce on a virtual private network | Quick, visible win; little effect on lateral movement inside sites |
+| Protect surfaces for crown jewels | High-value systems on flat networks | Largest risk reduction; harder flow mapping |
+| Operational sites first | Sites are the main entry point in incidents | Covers the largest attack surface; depends on device identity |
+:::
+
 ## 10.6 Worked Example — Zero Trust Access for Store and Warehouse Staff {#sec-zt-worked-example}
 
 **Context and constraints.** The reference retailer's store and warehouse staff used shared handheld
@@ -210,6 +679,14 @@ functions using the cache, and refused order refunds and price changes, which we
 closed. Every decision, live or cached, was logged locally and forwarded when the link returned.
 Policies were written as code in the shared repository and tested against 140 access scenarios
 before each release.
+
+**Costs and measures.** The design added one enclave gateway pair per site (two for resilience) and
+a cache service in each distribution centre. After the rollout, every staff session in stores was
+tied to a named person and a known device, broad store-network rules fell from 46 to 9, and the
+share of store access decisions taken with device posture rose from none to 97%. Shift sign-in took
+about 6 seconds, within the 10 seconds store operations had set as the limit. In the next purple-team
+exercise, a simulated compromised back-office PC could reach only the store system's sign-in page,
+where the previous design had let it reach the stock application and the order back office.
 
 **Failure scenario.** In the first pilot region, a policy change that required a fresh posture signal
 for stock functions was released on a Saturday. The device-management service updated handheld
