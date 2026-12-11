@@ -21,6 +21,7 @@ chapters:
   - chapters/ch18-ot-stores-and-iot.qmd
   - chapters/ch19-third-party-and-ecosystem-security.qmd
   - chapters/ch20-security-architecture-for-ai-systems.qmd
+  - chapters/ch21-cyber-resilience-architecture.qmd
 back: []
 appendices: []
 references: []

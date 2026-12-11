@@ -92,6 +92,11 @@
       "title": "15.5 Control Frameworks and Compliance Mapping",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-control-frameworks"
     },
+    "EA:15.6": {
+      "number": "15.6",
+      "title": "15.6 Operational Resilience and Continuity",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-operational-resilience"
+    },
     "EA:16": {
       "number": "16",
       "title": "16. Gap Analysis, Roadmaps and Transition Architectures",
@@ -136,6 +141,11 @@
       "number": "12.3",
       "title": "12.3 Container and Runtime Platforms",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_3"
+    },
+    "SA:12.4": {
+      "number": "12.4",
+      "title": "12.4 Availability, Recovery and Continuity",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_4"
     },
     "SA:12.6": {
       "number": "12.6",
