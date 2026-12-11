@@ -52,6 +52,11 @@
       "title": "15.2 Enterprise Risk Management and Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-enterprise-risk-management"
     },
+    "EA:15.4": {
+      "number": "15.4",
+      "title": "15.4 Identity as an Enterprise Capability",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-identity-capability"
+    },
     "EA:15.5": {
       "number": "15.5",
       "title": "15.5 Control Frameworks and Compliance Mapping",
@@ -92,6 +97,11 @@
       "title": "13.1.2 Security Requirements and Control Frameworks",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_1_2"
     },
+    "SA:13.2": {
+      "number": "13.2",
+      "title": "13.2 Identity and Authentication",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_2"
+    },
     "SA:13.4.1": {
       "number": "13.4.1",
       "title": "13.4.1 Zero Trust and Segmentation",
@@ -101,6 +111,11 @@
       "number": "18",
       "title": "18. Secure Software Design",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-secure-software-design"
+    },
+    "SW:18.4": {
+      "number": "18.4",
+      "title": "18.4 Authentication and Authorization in the Application",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-authn-authz"
     }
   }
 }
