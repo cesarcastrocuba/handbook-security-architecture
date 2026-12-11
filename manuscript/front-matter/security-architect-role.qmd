@@ -1,0 +1,83 @@
+# The Security Architect Role {.unnumbered}
+
+The security architect is accountable for the coherence of the organization's security design: that the controls it relies on treat the risks the business has decided to manage, that they sit in the right places and depend on one another knowingly, that the design produces the evidence needed to show it works, and that it can recover when part of it fails. The role works between two communities that often misunderstand each other. Security specialists know threats, controls and incidents but rarely see the architecture they protect as a whole. Architects know the architecture but often treat security as a review at the end. The security architect speaks to both and turns risk into design decisions that teams can implement. The rest of this handbook describes the knowledge the role applies; this section describes how the role works.
+
+## Responsibilities and Accountabilities
+
+::: {.rc2-list-group}
+1. **Direction.** Translate business risk, threats and obligations into security principles, a target security architecture and a small set of shared security services (Chapters 1, 2 and 3).
+2. **Risk engineering.** Model threats and attack paths across systems, quantify the risks that drive investment, and show which design option reduces them most for the money (Chapter 4).
+3. **Requirements and controls.** Turn risks into requirement baselines, control catalogues, patterns and paved roads that teams inherit instead of reinventing (Chapter 5).
+4. **Identity and trust.** Design how people, customers, partners, workloads and agents authenticate and what they may do, and the zero trust decisions that connect them (Chapters 6–10).
+5. **Protection.** Design the controls for networks, clouds, platforms, data, keys, personal data, applications, stores, suppliers and AI systems (Chapters 11–20).
+6. **Resilience.** Design containment and recovery so that important business services stay within their impact tolerances when prevention fails (Chapter 21).
+7. **Governance and evidence.** Keep controls mapped to obligations, exceptions decided and expiring, and evidence collected automatically wherever possible (Chapter 22).
+8. **Measurement and evolution.** Measure the security architecture, report it honestly to executives and the board, and keep a roadmap that responds to the measures (Chapter 23).
+:::
+
+The security architect is accountable for the quality of the security design, not for the organization's risk. Risk belongs to business owners, who accept it, fund its treatment or change the activity that causes it. The architect's job is to make sure that they decide knowingly: with the risk stated in terms they understand, the options compared, and the consequences of each option recorded.
+
+## Working with the CISO, Risk and Audit
+
+The security architect usually reports into the architecture function with a dotted line to the CISO, or into the CISO organization with a seat in the architecture design authority. Either works if both sides agree who decides what. The CISO owns the security strategy, the security operations that run controls, the security budget and the relationship with the board on cyber risk. The security architect owns the design: the target, the standards, the patterns and the review of designs against them. Security operations — covered in the *Detection and Incident Response Handbook* — tell the architect which controls fail in practice; the architect gives security operations designs that produce the telemetry and containment points they need.
+
+Risk and compliance functions own the risk framework, the register and the mapping to regulation. The security architect supplies the technical analysis behind each security risk and the control design that treats it, and uses the same risk scales rather than a separate security vocabulary. Internal audit gives independent assurance. The architect helps audit by designing controls that can be tested from evidence rather than interviews, and by stating clearly which population each control covers: an audit that tests a control on the wrong population, as Chapter 22 shows, gives false assurance to everyone.
+
+## Working with Enterprise, Solutions and Software Architects
+
+Security is an aspect of every architecture, not a separate one. The security architect provides security context and depth; the enterprise, solutions and software architects own the designs in which security is realized. The following allocation is consistent with the allocations in the *Enterprise Architecture Handbook*'s description of the enterprise architect role and the *Solutions Architecture Handbook*'s governance chapter (R responsible, A accountable, C consulted, I informed).
+
+| Activity | Chief security architect | Security architect | Enterprise or domain architect | Solutions architect | CISO and risk owners |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Security principles and standards | A | R | C | C | C |
+| Target security architecture and shared security services | A | R | C | I | C |
+| Security in the enterprise target and roadmaps | C | R | A | I | C |
+| Threat models and attack-path analysis of important services | C | A/R | C | R | I |
+| Security architecture of one solution | I | C | I | A/R | I |
+| Tier 1 security reviews | A | R | C | R | I |
+| Security exceptions and risk acceptance | C | R | C | R | A |
+| Control mapping to regulation and evidence design | C | R | I | C | A |
+| Recovery architecture of important business services | C | R | A | R | C |
+| Security scorecard and roadmap | A | R | C | I | C |
+
+: Typical allocation of security architecture activities
+
+The chief security architect owns the security architecture practice and the target security architecture, and represents it in the design authority. Security architects own standards, patterns and reviews within a domain such as identity, cloud and platform, or stores and operational technology. Enterprise and domain architects own the target and roadmap in which security changes are scheduled and funded. Solutions architects own each solution's security design and bring evidence back from delivery. The CISO and the business risk owners accept risk and own the operation of controls. The software architect, described in the *Software Architecture Handbook*, applies the same security patterns inside one system and is consulted wherever a control is implemented in code.
+
+## Security in the Organization's Decision Cycles
+
+The security architect has most influence inside existing decision cycles rather than in separate security activities:
+
+- **Strategy and portfolio cycles.** Bringing security risks and opportunities into the enterprise target and the investment portfolio, so that security work is funded with the change it protects (Chapters 2 and 23).
+- **Initiative start.** Classifying each initiative into a review tier and issuing a security brief that states the applicable baseline, patterns and threat-modelling depth (Chapters 2 and 5).
+- **Design authority.** Reviewing high-risk designs as part of the architecture design authority rather than in a separate security board (Chapter 2).
+- **Procurement and onboarding.** Setting security clauses, tiered assessments and access paths for suppliers and SaaS (Chapter 19).
+- **Change in the platforms.** Building controls into landing zones, service templates and paved roads, so that the secure option is the default one (Chapters 12, 13 and 17).
+- **Exercises and incidents.** Taking part in recovery exercises and post-incident reviews and turning their findings into design changes (Chapter 21).
+- **Regulatory change.** Assessing new obligations once, against the control framework, instead of project by project (Chapter 22).
+
+## Competencies and Career Paths
+
+The security architect combines architecture skills with security depth. Chapter 2 describes the competencies and development paths in detail. In practice, the following distinguish effective security architects:
+
+- **Attacker's thinking.** Seeing how a design can be abused, not only how it is meant to be used, and following an attack path across system boundaries.
+- **Architectural judgement.** Knowing which controls belong in a shared platform, which in a pattern and which in one solution, and how much assurance each decision needs.
+- **Risk fluency.** Expressing security risk in terms of business impact and likelihood, and comparing options by the risk they remove for their cost.
+- **Breadth with one depth.** Working across identity, networks, cloud, data, applications and operational technology, with depth in at least one of them.
+- **Influence without authority.** Persuading through evidence, options and good defaults rather than through veto rights.
+- **Honesty about residual risk.** Saying plainly what a design does not protect against, and who has accepted that.
+
+Security architects come from several directions: from security engineering and operations, bringing knowledge of attacks and controls; from solution or software architecture, bringing design skills; and from risk and audit, bringing control frameworks. Each path has a gap to close, and a practice should plan the development of each architect accordingly. The role leads naturally to chief security architect, to enterprise architect with a security focus, or to CISO.
+
+## Anti-Patterns
+
+Common anti-patterns are recognizable:
+
+- **The gatekeeper.** Measuring the role by the number of designs stopped rather than by the risk removed, until teams route around the review.
+- **The product architect.** Answering every risk with a product and every product with an integration project, without a design that says which risks the products treat.
+- **The checklist auditor.** Reviewing designs against a list of controls without asking which threats matter for this system and whether the controls stop them.
+- **The ivory tower.** Writing standards and target architectures that no platform implements and no team can follow.
+- **The perfectionist.** Refusing any residual risk, so that business owners stop asking and start accepting risks without the architect.
+- **The firefighter.** Spending all available time on incidents and urgent reviews, so that the design never improves and the same incidents return.
+
+The role is demanding because its successes are invisible: attacks that did not succeed, recoveries that took hours instead of weeks, audits that took days instead of months. It is worthwhile because no other role is placed to make an organization's security a design rather than an accumulation.

@@ -1,0 +1,148 @@
+# Introduction {.unnumbered}
+
+## Purpose
+
+This handbook is a practitioner reference for designing security as a coherent architecture: traced from the business risks an organization must manage, through the security services and controls that treat them, to the evidence that shows the controls work. It explains what each security architecture concept means, why it matters, which options and trade-offs exist, and how to recognize whether a security design is sound. It is written to be consulted while setting up a security architecture practice, reviewing a design, choosing between control options, preparing for an audit or planning a security roadmap, rather than read once from cover to cover.
+
+Most organizations do not lack security products. They lack a design that says which risks those products treat, where each control sits, how controls depend on one another and what happens when one of them fails. Without that design, security grows one audit finding, one incident and one purchase at a time, and nobody can answer simple questions: which controls protect online ordering, what an attacker who compromises a supplier laptop can reach, or how long it would take to restore the stores after a ransomware attack. This handbook gives the security architect the methods to answer those questions and to change the answers when they are wrong.
+
+## Objectives
+
+The handbook aims to help a security architect, chief security architect or architect responsible for the security of a design:
+
+::: {.rc2-list-group}
+1. Set up and run a security architecture practice inside the architecture function, with services, reviews and a managed security debt.
+2. Apply and tailor security frameworks such as SABSA, NIST CSF 2.0, ISO/IEC 27001 and the CIS Controls, and quantify cyber risk to choose between designs.
+3. Design identity, authorization, workload identity and zero trust architectures.
+4. Design network, cloud, platform, data, cryptographic and privacy controls, including the migration to post-quantum cryptography.
+5. Secure applications, APIs, stores and operational technology, third parties and AI systems.
+6. Design for cyber resilience and recovery, and govern, measure and evolve the security architecture against current regulation.
+:::
+
+## Scope
+
+**In scope.** The security architecture practice: its mandate, services, roles, reviews and debt. Security frameworks and reference architectures, including SABSA, NIST CSF 2.0, ISO/IEC 27001 and 27002, the CIS Controls and NIST SP 800-207. Security risk engineering: ISO/IEC 27005, quantitative risk analysis, threat modelling at system-of-systems scale, attack paths and residual risk. Security requirements, control design, control catalogues and patterns. Identity architecture, authentication assurance, federation, sessions and tokens, authorization models and policy engines, identity governance, privileged access, customer and partner identity, workload and machine identity, and identity for AI agents. Zero trust architecture. Network, cloud, platform, workload and end-user device security. Data security, encryption, tokenization, key management, public key infrastructure, cryptographic agility and post-quantum migration. Privacy engineering. Application, API, browser and messaging security; operational technology, stores and connected devices; third-party, SaaS and acquisition security; security architecture for AI systems. Cyber resilience and recovery architecture, security governance, compliance as code, regulation, metrics, maturity and roadmaps.
+
+**Out of scope.** Secure coding, security testing, the software supply chain, CI/CD and infrastructure-as-code security and product vulnerability management, which the *Secure Software Delivery Handbook* covers. Security operations, detection engineering, threat hunting, incident response, forensics, crisis management and regulatory incident notification, which the *Detection and Incident Response Handbook* covers. Enterprise risk, capability and portfolio management in general, the design documents of one solution and the internal structure of one system, which the architecture trilogy covers. Product-specific configuration, certification syllabi, and legal or audit advice: regulations are described so that architects can recognize their consequences, not interpret them.
+
+## Security Architecture and the Two Trilogies
+
+This handbook is the first book of a security trilogy that follows an architecture trilogy. The *Enterprise Architecture Handbook* decides which capabilities, information, applications and technologies the organization needs and in which order to change them. The *Solutions Architecture Handbook* designs one solution across several systems. The *Software Architecture Handbook* gives one system its internal structure. Each gives security one chapter — {EA:15}, {SA:13} and {SW:18} — which is enough to place security at each level of architecture but not to design it. This handbook designs it.
+
+The two sibling security books take over where this one stops. The *Secure Software Delivery Handbook* builds and ships software that implements the controls designed here. The *Detection and Incident Response Handbook* operates them under attack: it detects what the controls did not prevent and responds when they fail. This book designs the interfaces with both — the telemetry a design must produce, the delivery controls a design assumes, the containment actions a design must allow — and links to them rather than repeating them.
+
+|  | Security architecture (this book) | Secure software delivery | Detection and incident response |
+| :--- | :--- | :--- | :--- |
+| Question | Which controls are needed, where do they sit and why? | How is software built and shipped so that it implements them? | How is an attack detected, contained and recovered from? |
+| Time horizon | Months to years | Commits, releases and iterations | Minutes to weeks |
+| Typical artifacts | Trust boundary models, control mappings, security architecture documents, exceptions, roadmaps | Threat models per change, pipeline policies, test results, software bills of materials | Detection rules, playbooks, incident records, post-incident reviews |
+| Primary readers | Security, enterprise and solutions architects | Engineers, AppSec and platform teams | Security operations and incident responders |
+
+: The three books of the security trilogy
+
+Where a topic appears in the architecture trilogy, this handbook treats it in more depth, from the security architect's perspective first, and then points to the section of the companion book that covers it at enterprise, solution or system level. Where a topic belongs to a sibling security book, this handbook describes what the architecture must provide and names the sibling book that continues. A cross-reference never stands in for an explanation.
+
+## Audience and Prerequisites
+
+The primary readers are security architects, chief security architects and domain security architects. Enterprise, solutions and software architects use the handbook to own the security of their designs. CISOs and security managers use it to sponsor and govern security architecture; cloud, platform and identity engineers to implement security designs; and risk, compliance and audit professionals to assess them.
+
+| Profile | What they use the handbook for | Start with |
+| :--- | :--- | :--- |
+| Chief security architect | Setting up, positioning and measuring the practice | The Security Architect Role; Chapters 1, 2, 22 and 23 |
+| Security architect | Frameworks, risk, requirements and control design | Part I, then the parts that match the domain |
+| Enterprise architect | Security in the target, the roadmap and governance | Chapters 1, 3, 21 and 22 |
+| Solutions architect | Security of one solution's design and its review | Chapters 4, 5, 6, 7 and 17; Appendix D |
+| Software architect | Identity, authorization and application security in one system | Chapters 6, 7, 9 and 17 |
+| Identity architect or engineer | Workforce, customer, partner and machine identity | Part II |
+| Cloud and platform architect | Landing zones, workloads, networks and secrets | Chapters 9 and 11–13 |
+| Data and privacy architect | Data protection, keys and privacy by design | Chapters 14–16 |
+| OT and store technology lead | Stores, distribution centres and connected devices | Chapter 18 |
+| CISO or security manager | Risk, resilience, governance and reporting | Chapters 4, 21, 22 and 23 |
+| Risk, compliance or audit professional | Frameworks, controls, evidence and regulation | Chapters 3, 5 and 22; Appendices D and G |
+
+: The handbook as a reference for each role and reader
+
+Readers are assumed to know the basics of networks, cloud and software delivery and to have read, or to be able to consult, the security chapters of the architecture trilogy. No specific vendor, cloud provider or industry is assumed; where a framework or product is named, it is a labelled example. Specialized concepts are explained where they first appear and listed in the glossary (Appendix H).
+
+## Structure of the Handbook
+
+The chapters are grouped in five parts, each answering one question.
+
+| Part | Chapters | Question |
+| :--- | :--- | :--- |
+| I — Foundations and practice | 1–5 | What is security architecture, how is it practised, and how do risks become controls? |
+| II — Identity and trust | 6–10 | Who and what may act, with which assurance, and how is trust decided? |
+| III — Protecting infrastructure and data | 11–16 | How are networks, clouds, platforms, data, keys and personal data protected? |
+| IV — Applications, ecosystems and emerging domains | 17–20 | How are applications, stores, suppliers and AI systems secured? |
+| V — Resilience, governance and assurance | 21–23 | How does the organization recover, comply, measure and improve? |
+
+: Parts of the handbook
+
+- **The Security Architect Role** describes how the role works and how it relates to the CISO, risk and audit, and the enterprise, solutions and software architects.
+- **Part I (Chapters 1–5)** covers security architecture foundations, the security architecture practice, security frameworks and reference architectures, security risk engineering, and security requirements and control design.
+- **Part II (Chapters 6–10)** covers identity architecture, authorization and access governance, customer and partner identity, workload and machine identity, and zero trust architecture in depth.
+- **Part III (Chapters 11–16)** covers network, cloud, and platform and workload security, data security, cryptography and key management, and privacy engineering.
+- **Part IV (Chapters 17–20)** covers application and API security, operational technology, stores and IoT, third-party and ecosystem security, and security architecture for AI systems.
+- **Part V (Chapters 21–23)** covers cyber resilience architecture, security governance, compliance and regulation, and measuring and evolving security architecture.
+- **Conclusions** draw the cross-cutting principles together. **Appendices** provide the worked security cases and the canonical facts of the reference scenario, artifact schemas, reference models and viewpoints, a security architecture review checklist with the coverage of the *Solutions Architecture Handbook*'s security requirements baseline, a catalog of patterns and anti-patterns, a decision catalog, the standards, frameworks and regulations cited, and the glossary. **References** list the sources cited and recommended for further reading.
+
+Every chapter follows the same anatomy: when to use it, a key takeaway, sections made of units that answer what a concept is, what it is for, what it includes and why it is needed, an example from the reference scenario for each section, a common pitfall, a decision and trade-off table, a worked example with its alternatives, costs and a failure scenario, a review checklist and further reading. Each concept is explained in one primary location and referenced elsewhere.
+
+## How to Use This Handbook
+
+Rows are ordered by the handbook's reading sequence.
+
+| If you need to… | Start with |
+| :--- | :--- |
+| Explain what security architecture is for | Chapter 1 |
+| Set up or reshape a security architecture practice | Chapter 2 |
+| Choose and tailor a security framework | Chapter 3 |
+| Quantify cyber risk or model attack paths | Chapter 4 |
+| Turn risks into requirements and controls | Chapter 5 |
+| Design authentication, federation, sessions and tokens | Chapter 6 |
+| Choose an authorization model or govern access | Chapter 7 |
+| Design customer or partner sign-in | Chapter 8 |
+| Give services, pipelines and devices an identity | Chapter 9 |
+| Plan a zero trust programme | Chapter 10 |
+| Segment networks or protect the edge | Chapter 11 |
+| Design a secure landing zone and cloud guardrails | Chapter 12 |
+| Harden containers, hosts and end-user devices | Chapter 13 |
+| Classify and protect data | Chapter 14 |
+| Manage keys, certificates and the post-quantum migration | Chapter 15 |
+| Build privacy into systems and data flows | Chapter 16 |
+| Secure APIs, web front ends, events and business logic | Chapter 17 |
+| Secure stores, warehouses and connected devices | Chapter 18 |
+| Manage suppliers, SaaS or an acquisition | Chapter 19 |
+| Secure models, retrieval and AI agents | Chapter 20 |
+| Recover from ransomware or a destructive attack | Chapter 21 |
+| Map controls to regulation and automate evidence | Chapter 22 |
+| Report to the board and plan a security roadmap | Chapter 23 |
+| Review a design against a checklist | Appendix D |
+
+: Reading routes by need
+
+## Conventions
+
+**Normative language.** *Must* marks a condition without which the stated claim does not hold. *Should* marks a recommended default that may be overridden with a recorded reason. *May* marks an option.
+
+**Numbers, frameworks and products.** All numeric targets are illustrative and must be calibrated to each organization's size, sector, threats and constraints. Frameworks, standards and products are named as labelled examples; the handbook does not endorse any vendor.
+
+**Standards and regulation.** Standards are cited with the edition checked when the text was written. Regulations are cited to show their architectural consequences, with the version in force at that time. Readers should confirm current requirements with their legal and compliance functions.
+
+**Attack techniques.** Attacks are described at the level needed to design against them: the path an attacker takes, the control that breaks it and the evidence that shows it holds. The handbook contains no exploit instructions.
+
+**Cross-references.** References such as "Section 6.2" or "Table 6.1" point within this handbook and, in the digital editions, are links to that place. References to the architecture trilogy name the companion book and link to the exact section in its published edition. References to the sibling security books name the book and the topic it continues.
+
+**Sources.** Each chapter's further reading lists the sources it draws on, including public standards and frameworks beyond the author's own library.
+
+## Reference Scenario
+
+All the handbooks of both trilogies use the same organization, so that examples describe it at different levels and from different perspectives. This handbook uses the fictitious, mid-size omnichannel retailer of the architecture trilogy. Its assumptions are fixed:
+
+- The retailer sells through about 180 own stores, a web shop and a mobile app, with a contact centre and a marketplace channel. It has about 150 applications, a primary cloud provider and a remaining data centre that it is leaving, and four distribution centres.
+- Its online checkout, designed and built in the companion books, takes about 500 orders per second at peak and 1,500 in the annual sale. Card data is tokenized at the payment provider, which keeps most systems out of PCI DSS scope.
+- It has six important business services with impact tolerances under an operational resilience regulation: online ordering (4 hours), store sales and payment (2 hours, with tills that trade offline), click and collect, customer refunds, store replenishment and supplier payment.
+- During the period the book describes, it acquires a regional competitor with 40 stores, falls under the NIS2 Directive, introduces generative AI in customer service and suffers the attacks that its worked examples use to test the design.
+- Its security architecture practice sits in the architecture function and works with a CISO organization that runs security operations, governance and risk.
+
+The security facts the *Enterprise Architecture Handbook* published are inherited: the six important business services and their tolerances, the shared security services, the reduced PCI DSS scope and the consolidated workforce directory. Each chapter of this book adds facts of its own, such as the number of third parties, the recovery time of the minimum viable company or the cost of a programme. Numbers in examples illustrate the reasoning and are not benchmarks. Appendix A assembles the worked examples into one consistent case and lists the canonical facts of the scenario.
