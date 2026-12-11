@@ -767,7 +767,7 @@ weekly automated comparison of devices seen on terminal segments with the termin
 
 ## 11.7 Further Reading
 
-- Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson, 2020.
+- Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson, 2023.
 - PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing
   Procedures, Version 4.0.1*. PCI SSC, 2024.
 - Scarfone, K. and Hoffman, P. *Guidelines on Firewalls and Firewall Policy*. NIST Special Publication 800-41
