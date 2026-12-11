@@ -62,6 +62,11 @@
       "title": "15.4.4 Customer Identity",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec_15_4_4"
     },
+    "EA:15.4.5": {
+      "number": "15.4.5",
+      "title": "15.4.5 Machine and Workload Identity",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec_15_4_5"
+    },
     "EA:15.5": {
       "number": "15.5",
       "title": "15.5 Control Frameworks and Compliance Mapping",
@@ -107,6 +112,11 @@
       "title": "13.2 Identity and Authentication",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_2"
     },
+    "SA:13.2.5": {
+      "number": "13.2.5",
+      "title": "13.2.5 Workload and Machine Authentication",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_2_5"
+    },
     "SA:13.3": {
       "number": "13.3",
       "title": "13.3 Authorization and Privileged Access",
@@ -131,6 +141,11 @@
       "number": "18.4.2",
       "title": "18.4.2 Authorization Models and Enforcement Points",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec_18_4_2"
+    },
+    "SW:18.5.1": {
+      "number": "18.5.1",
+      "title": "18.5.1 Managing Secrets",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec_18_5_1"
     }
   }
 }
