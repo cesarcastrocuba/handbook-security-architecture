@@ -122,6 +122,11 @@
       "title": "2.4 Engagement Model and Architecture Services",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch02-enterprise-architecture-practice.html#sec-engagement-model"
     },
+    "EA:21": {
+      "number": "21",
+      "title": "21. Measuring Enterprise Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch21-measuring-enterprise-architecture.html#sec-measuring-ea"
+    },
     "EA:22.3": {
       "number": "22.3",
       "title": "22.3 AI Governance and Regulation",
@@ -291,6 +296,11 @@
       "number": "18.5.2",
       "title": "18.5.2 Using Cryptography Correctly",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec_18_5_2"
+    },
+    "SW:23": {
+      "number": "23",
+      "title": "23. Evolving Architecture and Technical Debt",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-evolving-architecture"
     },
     "SW:25": {
       "number": "25",

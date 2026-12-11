@@ -23,6 +23,7 @@ chapters:
   - chapters/ch20-security-architecture-for-ai-systems.qmd
   - chapters/ch21-cyber-resilience-architecture.qmd
   - chapters/ch22-security-governance-compliance-and-regulation.qmd
+  - chapters/ch23-measuring-and-evolving-security-architecture.qmd
 back: []
 appendices: []
 references: []
