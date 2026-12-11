@@ -182,6 +182,11 @@
       "title": "13.4.6 Physical Security and Media Handling",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_6"
     },
+    "SA:13.5": {
+      "number": "13.5",
+      "title": "13.5 Secure Development and Security Testing",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5"
+    },
     "SA:13.9": {
       "number": "13.9",
       "title": "13.9 Privacy Engineering",
@@ -196,6 +201,16 @@
       "number": "17.7",
       "title": "17.7 Guardrails and Compliance by Default",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_17_7"
+    },
+    "SW:12.6": {
+      "number": "12.6",
+      "title": "12.6 API Security Design",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch12-api-design.html#sec-api-security"
+    },
+    "SW:13": {
+      "number": "13",
+      "title": "13. Client and Front-End Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch13-front-end-architecture.html#sec-front-end-architecture"
     },
     "SW:18": {
       "number": "18",
