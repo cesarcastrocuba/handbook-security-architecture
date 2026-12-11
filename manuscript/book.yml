@@ -14,6 +14,7 @@ chapters:
   - chapters/ch11-network-security-architecture.qmd
   - chapters/ch12-cloud-security-architecture.qmd
   - chapters/ch13-platform-and-workload-security.qmd
+  - chapters/ch14-data-security-architecture.qmd
 back: []
 appendices: []
 references: []

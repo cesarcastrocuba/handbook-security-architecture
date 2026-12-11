@@ -17,6 +17,8 @@ skelton = "skelton"
 weill = "weill"
 aks = "aks"
 packt = "packt"
+# Publisher of DAMA-DMBOK.
+technics = "technics"
 
 [files]
 extend-exclude = ["*.lock", "*.svg", "*.json", "*.bundle", "*.dot"]

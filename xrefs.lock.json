@@ -37,6 +37,16 @@
       "title": "15.3 Zero Trust as an Enterprise Strategy",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-zero-trust"
     },
+    "EA:10.3": {
+      "number": "10.3",
+      "title": "10.3 Data Strategy and Data Products",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch10-enterprise-information-and-data-architecture.html#sec-data-strategy-products"
+    },
+    "EA:10.6": {
+      "number": "10.6",
+      "title": "10.6 Privacy and Data Ethics Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch10-enterprise-information-and-data-architecture.html#sec-privacy-data-ethics"
+    },
     "EA:14.2": {
       "number": "14.2",
       "title": "14.2 Adoption Frameworks and Landing Zones",
@@ -146,6 +156,16 @@
       "number": "13.4.1",
       "title": "13.4.1 Zero Trust and Segmentation",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_1"
+    },
+    "SA:13.4.2": {
+      "number": "13.4.2",
+      "title": "13.4.2 Cryptography, Keys and Secrets",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_2"
+    },
+    "SA:13.4.3": {
+      "number": "13.4.3",
+      "title": "13.4.3 Tenant and Environment Segregation",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_3"
     },
     "SA:13.4.4": {
       "number": "13.4.4",
