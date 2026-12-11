@@ -38,4 +38,5 @@ appendices:
   - appendices/appendix-f-decision-catalog.qmd
   - appendices/appendix-g-standards-frameworks-and-regulations.qmd
   - appendices/appendix-h-glossary.qmd
-references: []
+references:
+  - back-matter/references.qmd

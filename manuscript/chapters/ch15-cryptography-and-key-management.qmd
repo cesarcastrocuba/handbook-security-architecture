@@ -672,7 +672,7 @@ population with canary stores, and kept a classical-only listener for the remain
 
 ## 15.7 Further Reading
 
-- Stallings, W. *Cryptography and Network Security: Principles and Practice*. 8th edition. Pearson, 2022.
+- Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson, 2023.
 - Barker, E. *Recommendation for Key Management: Part 1 — General*. NIST Special Publication 800-57 Part 1 Revision 5, 2020.
 - National Institute of Standards and Technology. *Security Requirements for Cryptographic Modules*. FIPS 140-3, 2019.
 - National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation Mechanism Standard*. FIPS 203, 2024.
