@@ -1,0 +1,129 @@
+# Appendix H — Glossary of Terms and Acronyms
+
+The glossary is **Table H.1**. Terms are listed alphabetically; the last column points to the section that defines or discusses each term. Terms that belong to the enterprise, solution or system level, such as capability, value stream, solution building block or bounded context, are defined in the glossaries of the *Enterprise Architecture Handbook* (Appendix H), the *Solutions Architecture Handbook* (Appendix K) and the *Software Architecture Handbook*. Terms of secure delivery and security operations are defined in the sibling security books.
+
+Where a framework, standard or protocol is named, the definition gives its role in this book, not a full summary; the edition used is listed in Appendix G and the References.
+
+| Term | Meaning | Defined in |
+| :--- | :--- | :--- |
+| AAL | Authenticator assurance level: the NIST SP 800-63 measure of confidence that the person authenticating controls the authenticator, from AAL1 to AAL3. | 6.2.2 |
+| ABAC | Attribute-based access control: authorization decided by policies over attributes of the subject, resource, action and context. | 7.1.2 |
+| Abuse case | A description of how a feature can be misused for gain or harm, used to design limits and invariants. | 17.5.2 |
+| Account takeover (ATO) | The use of a customer's or employee's account by an attacker, usually after credential stuffing, phishing or recovery abuse. | 8.2.1 |
+| ACME | Automatic Certificate Management Environment: the protocol for automated issuance and renewal of certificates. | 9.4.3 |
+| Admission control | Policy evaluated when a workload is deployed to a cluster, rejecting images or configurations that break the standard. | 13.2.3 |
+| AI platform | A shared platform that provides a model gateway, approved models, evaluation and curated retrieval to teams building AI features. | 20.2.1 |
+| Assume breach | A design stance that asks what an attacker who controls a component can reach next, and limits it. | 21.1.1 |
+| Attack path | A sequence of identities, permissions, hosts and weaknesses that leads an attacker from an entry point to a crown jewel. | 4.4.2 |
+| Attack surface management | Continuous discovery and assessment of an organization's internet-facing assets and exposures. | 19.4.4 |
+| Attestation | Evidence, produced by hardware or a platform, that a workload or device is what it claims to be and runs in a known state. | 9.2.2, 13.4.2 |
+| Back end for front end (BFF) | A server-side component that holds tokens on behalf of a browser application, which keeps only a secure session cookie. | 6.4.5 |
+| Blast radius | The set of systems, data and identities affected when one component or credential is compromised. | 21.1.2 |
+| BOLA | Broken object-level authorization: an API returns or changes objects the caller is not entitled to, because it checks only the token's scope. | 17.2.3 |
+| Break-glass access | Emergency access used when normal privileged access fails, with sealed credentials, a two-person rule and alerting. | 7.4.5 |
+| Business attribute | A property the business needs from a service, such as available, accurate or auditable, used as a security objective in SABSA. | 1.3.5, 3.1.2 |
+| CASB | Cloud access security broker: a service that discovers and controls the use of cloud applications, now usually part of a security service edge. | 10.4.2 |
+| Cell | An independent partition of a system or estate, so that a failure or compromise affects only part of it. | 21.1.3 |
+| CIAM | Customer identity and access management: the platform for customer registration, sign-in, consent and account recovery. | 8.1 |
+| Clean room (data) | An environment in which parties analyse combined data under agreed rules without seeing each other's records. | 14.5.5 |
+| Clean room (recovery) | An isolated recovery environment in which systems are rebuilt and checked before they return to production. | 21.2.4 |
+| CNAPP | Cloud-native application protection platform: a combination of posture management, workload protection and entitlement analysis for cloud estates. | 12.4.4 |
+| Common control framework | One set of controls, held as data, mapped to every obligation the organization must meet. | 5.3.2 |
+| Compensating control | A control that reduces the risk of a requirement that cannot be met as written. | 5.2.5, 22.4.2 |
+| Conduit | In IEC 62443, the defined communication path between two zones, with its own security requirements. | 18.2.1 |
+| Confidential computing | Processing data inside hardware-based trusted execution environments that protect it from the host. | 13.4.1 |
+| Continuous control monitoring | Automated, frequent testing of controls against their full population, replacing periodic sampling where possible. | 5.4.3, 22.3.3 |
+| Control | A safeguard with a testable statement that treats one or more risks. | 1.4.4 |
+| Crown jewel | An asset whose compromise would cause the greatest harm to the organization. | 4.4.1 |
+| Crypto-agility | The ability to replace algorithms, parameters and keys without redesigning systems. | 15.1.4 |
+| Crypto-shredding | Making data unreadable by destroying the keys that encrypt it, used for deletion in streams and backups. | 16.4.2 |
+| Cryptographic inventory | The record of where algorithms, keys, certificates and libraries are used, with owners and expiry. | 15.1.1 |
+| CSP | Content security policy: a browser mechanism that restricts which scripts, frames and connections a page may use. | 17.3.2 |
+| CSPM | Cloud security posture management: continuous checking of cloud configurations against policies. | 12.4.1 |
+| Data loss prevention (DLP) | Controls that detect and block the movement of sensitive data to unapproved destinations. | 14.2.3 |
+| Data security posture management | Discovery and classification of data stores and their exposure across clouds and SaaS. | 14.1.3 |
+| Defence in depth | Independent layers of controls, so that the failure of one does not expose the asset. | 5.2.3 |
+| Differential privacy | A mathematical guarantee that limits what can be learned about any individual from published statistics. | 16.2.2 |
+| DPIA | Data protection impact assessment: the GDPR assessment required before processing likely to result in high risk. | 16.1.4 |
+| DPoP | Demonstrating proof of possession: an OAuth mechanism that binds tokens to a key held by the client. | 6.4.4 |
+| Enclave gateway | A policy enforcement point at a site, such as a store, that controls access to local systems and caches policy for offline operation. | 10.1.3, 10.6 |
+| Envelope encryption | Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key management service. | 14.3.2 |
+| Exception | An approved, time-limited departure from a standard or control, with compensating controls. | 22.4.1 |
+| FAIR | Factor Analysis of Information Risk: a model for quantifying risk as the frequency and magnitude of loss. | 4.2.2 |
+| FAPI 2.0 | A high-assurance security profile of OAuth and OpenID Connect, originally for financial APIs. | 6.3.5 |
+| Federation | Trust between identity providers and applications so that users authenticate once and present assertions or tokens elsewhere. | 6.3 |
+| Guardrail | A preventive or detective control built into a platform, such as an organization policy in a landing zone. | 12.2.2 |
+| Harvest now, decrypt later | Recording encrypted traffic today to decrypt it once quantum computers can break current public-key cryptography. | 15.4.1 |
+| HSM | Hardware security module: a tamper-resistant device that generates, stores and uses keys. | 15.2.2 |
+| Hybrid key exchange | A key exchange that combines a classical and a post-quantum algorithm, secure if either holds. | 15.4.3 |
+| IAL | Identity assurance level: the NIST SP 800-63 measure of confidence in identity proofing. | 6.2.2 |
+| Identity provider (IdP) | The service that authenticates users and issues assertions or tokens to applications. | 6.1.2 |
+| IGA | Identity governance and administration: joiner, mover and leaver processes, access requests, reviews and separation of duties. | 7.3 |
+| Immutable backup | A backup that cannot be changed or deleted before its retention ends, even by administrators. | 21.2.2 |
+| Impact tolerance | The maximum tolerable disruption to an important business service, expressed as time or volume. | 21.4.5 |
+| Important business service | A service whose disruption would cause intolerable harm to customers, the market or the organization. | 1.6, 21.4 |
+| Key risk indicator (KRI) | A measure that signals a change in the level of a risk, reported to executives and the board. | 23.1.2 |
+| Landing zone | The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed. | 12.2 |
+| Least privilege | Granting each identity only the permissions needed for its task, for only as long as needed. | 1.1.5, 12.3.2 |
+| LINDDUN | A privacy threat modelling method covering linking, identifying, non-repudiation, detecting, data disclosure, unawareness and non-compliance. | 16.1.2 |
+| Microsegmentation | Fine-grained segmentation that controls traffic between individual workloads rather than between networks. | 11.1.3 |
+| Minimum viable company (MVC) | The smallest set of services, data and people the organization needs to keep operating after a severe attack. | 21.4.1 |
+| ML-KEM, ML-DSA, SLH-DSA | The post-quantum key encapsulation and signature algorithms standardized in FIPS 203, 204 and 205. | 15.4.2 |
+| Model gateway | A component through which all calls to AI models pass, applying authentication, guardrails, logging and quotas. | 20.2.1 |
+| mTLS | Mutual TLS: TLS in which both client and server authenticate with certificates. | 9.4.4 |
+| NAC | Network access control: admission of devices to a network segment based on their identity and posture. | 11.6 |
+| Non-human identity (NHI) | An identity used by software rather than a person: service accounts, workload identities, API keys, certificates and agents. | 9.1.1 |
+| OSCAL | Open Security Controls Assessment Language: NIST formats for control catalogues, component definitions and assessment results. | 22.3.1 |
+| OT | Operational technology: systems that monitor and control physical processes, such as warehouse automation and building management. | 18.1.2 |
+| P2PE | Point-to-point encryption: card data encrypted in a validated terminal and decrypted only by the payment provider. | 18.3.2 |
+| PAM | Privileged access management: vaulting, brokering, just-in-time elevation and session control for privileged accounts. | 7.4.3 |
+| Passkey | A FIDO credential that replaces passwords with a key pair bound to a site, synced or bound to a device. | 6.2.3 |
+| Paved road | A supported, secure-by-default way to build or run something, offered as a platform or template. | 2.3.3, 5.5.4 |
+| PAW | Privileged access workstation: a dedicated, hardened device used only for administration. | 7.4.2 |
+| PDP and PEP | Policy decision point and policy enforcement point: the components that decide and enforce access. | 7.2.1, 10.1 |
+| Phishing-resistant authentication | Authentication that cannot be relayed by a fake site, such as passkeys or certificate-based methods. | 6.2.3 |
+| PKI | Public key infrastructure: the hierarchy of certificate authorities, policies and services that issue and revoke certificates. | 15.3 |
+| Policy as code | Policies expressed in a machine-readable language, versioned, tested and enforced automatically. | 10.1.5, 22.3.2 |
+| Post-quantum cryptography (PQC) | Public-key algorithms believed secure against quantum computers. | 15.4 |
+| Prompt injection | Instructions placed in input or retrieved content that cause an AI model to act against its intended use. | 20.1.2 |
+| Protect surface | In zero trust, a small set of critical data, applications, assets and services around which controls are designed first. | 10.5.1 |
+| Pseudonymization | Replacing identifiers with pseudonyms so that data cannot be attributed to a person without separately held information. | 14.4.3 |
+| Purple team | A joint exercise in which attackers and defenders work together to test and improve detection and controls. | 21.5.3 |
+| ReBAC | Relationship-based access control: authorization decided by relationships between subjects and objects. | 7.1.3 |
+| Recovery vault | An isolated environment, with its own identity, that holds immutable copies of the data and configuration needed for recovery. | 21.2.3 |
+| Reference security architecture | A reusable design for a recurring type of system, with threats, controls and patterns. | 3.5.1 |
+| Residual risk | The risk that remains after treatment, compared with appetite and accepted by an authorized owner. | 4.5.3 |
+| Retrieval-augmented generation (RAG) | Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary. | 20.2.4 |
+| Risk appetite | The amount and type of risk an organization is willing to take, expressed in terms that guide design. | 4.1.4 |
+| SABSA | A business-driven method for security architecture that derives controls from business attributes across layers. | 3.1 |
+| SASE | Secure access service edge: networking and security services delivered together from the cloud. | 10.4.3 |
+| SBOM | Software bill of materials: an inventory of the components in a software product. | 19.1.5 |
+| SCIM | System for Cross-domain Identity Management: the standard API for provisioning and deprovisioning accounts. | 7.3.5 |
+| Secrets manager | A service that stores, issues and rotates secrets, ideally as short-lived dynamic credentials. | 9.3.2 |
+| Security architecture | The design of the controls an organization relies on: which risks they treat, where they sit, how they depend on each other and how they are assured. | 1.1.1 |
+| Security champion | A member of a delivery team who spends part of their time on security and is the first point of contact for the practice. | 2.2.3 |
+| Security debt | Known gaps between the security architecture as built and the target, recorded with risk, interest and a repayment plan. | 2.5.1 |
+| Security level (SL) | In IEC 62443, the target strength of protection of a zone or conduit against attackers of increasing capability. | 18.2.2 |
+| Security service | A reusable security capability, such as identity and access or key management, provided to many systems. | 1.4.4 |
+| Separation of duties | Dividing tasks so that no single identity can complete a sensitive action alone. | 7.3.4 |
+| Service mesh | An infrastructure layer that handles service-to-service traffic, typically with mutual TLS and authorization. | 11.2.3 |
+| Shadow SaaS | SaaS adopted without review, often discovered through network or identity logs. | 19.2.1 |
+| Shared responsibility model | The division of security responsibilities between a cloud or SaaS provider and its customer. | 12.1.1 |
+| SPIFFE | Secure Production Identity Framework for Everyone: a standard for workload identities across platforms. | 9.2.4 |
+| SSE | Security service edge: cloud-delivered secure web gateway, CASB and zero trust network access. | 10.4.2 |
+| SSPM | SaaS security posture management: continuous checking of SaaS configurations and integrations. | 19.2.2 |
+| Statement of Applicability (SoA) | The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why. | 3.3.2 |
+| Step-up authentication | Requiring stronger or fresher authentication for a risky action. | 6.2.4 |
+| Threat model | A structured analysis of what can go wrong with a system and what the design does about it. | 4.3 |
+| Tiering (privilege) | Separating administrative identities and devices by the control planes they manage, so that lower tiers cannot reach higher ones. | 7.4.1 |
+| Token exchange | An OAuth flow in which a service exchanges a token for another restricted to a new audience or delegation. | 6.3.4 |
+| Tokenization | Replacing a sensitive value with a token that has no exploitable meaning, with a controlled service to recover the value. | 14.4.1 |
+| Tool gateway | A component that mediates an AI agent's use of tools, applying policy and delegated credentials. | 20.3.2 |
+| Trust boundary | A point at which data or control passes between parties or components with different levels of trust. | 4.3.1, 11.1 |
+| WAAP | Web application and API protection: edge services that combine web application firewall, API protection, bot management and DDoS protection. | 11.3.2 |
+| Workload identity | An identity issued by a platform to a running workload, used instead of static secrets. | 9.2.1 |
+| Zero trust architecture | An architecture in which no request is trusted because of its network location; each is decided on identity, device and context. | 10.1.1 |
+| Zone | A group of systems with similar risk, function and trust, separated from others by enforcement points. | 11.1.1, 18.2.1 |
+| ZTNA | Zero trust network access: access to individual applications based on identity and device, without network-level access. | 10.4.1 |
+
+: Glossary of terms and acronyms
