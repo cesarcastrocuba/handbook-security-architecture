@@ -1,0 +1,243 @@
+---
+title: "10. Zero Trust Architecture in Depth"
+profile: standard
+---
+
+# 10. Zero Trust Architecture in Depth {#sec-zero-trust-architecture}
+
+Zero trust is easy to state and hard to build. The principle — no implicit trust from network
+location or ownership, and an explicit decision for every access to a resource — fits on one line.
+The architecture behind it does not. Someone must decide which signals feed each decision, where the
+decision is taken, where it is enforced, what happens when a signal is missing or a decision point
+is unreachable, and how hundreds of access policies are written, tested and changed without locking
+out the business. This chapter treats zero trust as an architecture, not as a strategy or a product:
+its logical components and policy decisions, the maturity models used to plan it, device trust and
+posture, the network access models that implement it, and the migration from perimeter-based
+designs. It closes Part II, which has already established the identities, authorization models and
+workload identities on which every zero trust decision depends.
+
+::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
+- A zero trust programme has a strategy and a maturity target but no agreed logical architecture.
+- Different teams buy access gateways, device agents and identity-aware proxies that do not share
+  policies or signals.
+- Access policies live in many consoles, are not versioned and cannot be tested before a change.
+- Nobody can say what happens to store or warehouse operations when the policy service is
+  unreachable.
+- Auditors or regulators ask how access decisions are taken, logged and reviewed.
+:::
+
+::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
+Separate the decision from its enforcement: one logical policy decision service, fed by explicit
+signals and governed as code, and many enforcement points placed as close to each resource as its
+deployment allows. Decide in advance, per resource, whether a missing signal or an unreachable
+decision point fails open or closed, and log every decision so that detection and audit can use it.
+:::
+
+## 10.1 Logical Components and Policy Decisions {#sec-zt-logical-components}
+
+A zero trust architecture has a small number of logical roles: something decides, something enforces
+and many things inform the decision. Naming those roles, and keeping them separate even when one
+product plays several of them, is what turns a collection of access tools into an architecture that
+can be reasoned about, tested and audited.
+
+### 10.1.1 The Zero Trust Logical Model
+
+**Definition.** The zero trust logical model, as set out in NIST Special Publication 800-207, *Zero
+Trust Architecture*, divides access control into a control plane, where a policy decision point
+decides whether a subject may access a resource, and a data plane, where a policy enforcement point
+lets the session through or blocks it. The decision point has two parts: the policy engine, which
+takes the decision, and the policy administrator, which carries it out by setting up or tearing down
+the session.
+
+**Purpose.** The model gives architects a shared vocabulary that is independent of products, so that
+designs from different teams and vendors can be compared and combined.
+
+**What it includes.** The subject: a user, a device, a workload or an AI agent acting for one of them
+(Chapter 9). The resource: an application, an API, a data set or a device. The policy engine, the
+policy administrator and the policy enforcement point. The supporting systems that feed the engine
+with signals, described in Section 10.1.4. A trust boundary drawn around each enforcement point and
+the resource behind it, which NIST SP 800-207 calls an implicit trust zone and which the design
+keeps as small as possible.
+
+**Why it is needed.** Without the model, zero trust designs describe products rather than
+responsibilities. Two gateways that each decide and enforce with their own policies produce two
+inconsistent answers to the same access request, and nobody can say which one is authoritative.
+
+The security chapter of the *Solutions Architecture Handbook* introduces zero trust and segmentation
+for one solution in {SA:13.4.1}, and the *Enterprise Architecture Handbook* treats zero trust as a
+multi-year enterprise strategy in {EA:#sec-zero-trust}. This chapter goes one level deeper, into the
+components and decisions that both of them assume.
+
+### 10.1.2 The Policy Engine and the Trust Algorithm
+
+**Definition.** The policy engine is the component that evaluates an access request against policy
+and signals and returns a decision: grant, deny or grant with conditions such as step-up
+authentication or read-only access. The rules and logic it applies are its trust algorithm.
+
+**Purpose.** It concentrates the decision in one place, so that the same request receives the same
+answer wherever it arrives and every decision can be explained afterwards.
+
+**What it includes.** Inputs: the access request itself (subject, resource, action), subject
+attributes and entitlements, device identity and posture, resource sensitivity, behaviour and threat
+signals, and time and location. A choice between criteria-based evaluation, in which every listed
+condition must hold, and score-based evaluation, in which signals add up to a confidence value
+compared with a threshold for the resource. A choice between singular evaluation of each request in
+isolation and contextual evaluation, which considers the subject's recent history, such as an
+unusual number of requests in the last minutes. Decision outputs with obligations, such as "log the
+full request" or "re-evaluate in 15 minutes".
+
+**Why it is needed.** Score-based and contextual algorithms detect more misuse but are harder to
+explain to an auditor or a store manager who has been refused access. Criteria-based singular rules
+are transparent but miss slow or distributed attacks. The trust algorithm is an architecture choice
+with consequences for security, operations and accountability, not a product setting.
+
+### 10.1.3 Policy Enforcement Points and Deployment Models
+
+**Definition.** A policy enforcement point is the component in the data path that admits, monitors
+and ends a session according to the decision. Its deployment model describes where it sits relative
+to the subject and the resource.
+
+**Purpose.** Enforcement as close to the resource as possible keeps the implicit trust zone small,
+so that a subject who passes one enforcement point does not gain access to everything behind it.
+
+**What it includes.** The deployment models described in NIST SP 800-207: a device agent with a
+gateway in front of each resource; an enclave gateway in front of a group of resources, such as all
+systems of one store; a resource portal that subjects reach without an agent; and application
+sandboxing on the device. Enforcement in the application itself, through an authorization library or
+an authorization service call (Chapter 7). Enforcement in a service mesh sidecar or an API gateway
+for workloads (Chapter 11). Local enforcement with cached decisions for sites with intermittent
+connectivity.
+
+**Why it is needed.** No single deployment model fits every resource. Managed laptops can run agents;
+shared handhelds, payment terminals and partner devices often cannot. Choosing the model per resource
+class, rather than per product, is what lets one architecture cover offices, stores, clouds and
+partners.
+
+### 10.1.4 Policy Information Points: the Signals
+
+**Definition.** Policy information points are the systems that provide the signals the policy engine
+evaluates: identity and entitlement stores, device management and posture services, threat
+intelligence, activity and network logs, data classification and access policies, the public key
+infrastructure and the security analytics platform.
+
+**Purpose.** They make decisions depend on current facts rather than on assumptions fixed when an
+account or a firewall rule was created.
+
+**What it includes.** A signal catalogue that lists, for each signal, its source, its owner, its
+freshness (for example, device posture no older than one hour), its integrity protection and its
+behaviour when unavailable. Interfaces from the identity provider (Chapter 6), device management
+(Section 10.3), the workload identity service (Chapter 9) and data classification (Chapter 14). A
+feedback loop to security operations: every decision is a log event, and detections can lower the
+trust of a subject or device in near real time.
+
+**Why it is needed.** A policy that requires a "compliant device" is only as good as the posture
+signal behind it. A signal that is stale, forgeable or silently missing turns a strong policy into a
+weak one. Security operations depend on the same signals in the opposite direction: the *Detection
+and Incident Response Handbook* uses the decision log as one of its primary telemetry sources.
+
+### 10.1.5 Policy as Code and Decision Governance
+
+**Definition.** Policy as code means writing access policies in a declarative, version-controlled
+form that is reviewed, tested and released like software, and decision governance means the rules
+for who may change a policy and how decisions are logged and reviewed.
+
+**Purpose.** It makes access policy changes safe, reversible and auditable, and it lets the same
+policy be enforced at many enforcement points.
+
+**What it includes.** A policy repository with owners per resource class. Unit tests with access
+requests that must be granted and requests that must be refused. A staged rollout: evaluate in audit
+mode, compare decisions, then enforce. A declared failure mode for each resource class: fail closed
+for payment and privileged administration, fail with cached decisions for store operations, fail
+open only where the business has accepted the risk. Decision logs with the inputs used, retained for
+audit. A labelled example of a general-purpose policy engine is Open Policy Agent; Jimmy Ray's
+*Policy as Code* describes the practice in cloud-native settings.
+
+**Why it is needed.** Zero trust multiplies the number of access decisions and the cost of a wrong
+policy. A rule edited directly in a console can lock 180 stores out of their tills in seconds, and
+nobody can show afterwards why a given request was granted.
+
+**Example.** The reference retailer's zero trust design names one logical policy decision service
+for workforce access, fed by eight signals in its catalogue — workforce identity, group and role
+entitlements, managed-device posture, shared-device identity, store network zone, session risk from
+the identity provider, threat intelligence on known malicious addresses, and resource
+classification. Three enforcement models cover its estate: an identity-aware proxy for office and
+cloud applications, an enclave gateway in each store and distribution centre, and in-application
+authorization for the order and payment services. Policies live in one repository and are released
+weekly after tests.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Several decision points with no single source of policy. An access gateway, a cloud console and a
+device-management tool each hold their own copy of "who may reach the order back office", and the
+copies drift. Keep one logical decision service and one policy repository, even when several
+products enforce the decisions, and test that every enforcement point returns the same answer.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the trust algorithm for a class of resources.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Criteria-based, singular | Regulated or safety-relevant resources; decisions must be explained | Transparent and testable; misses slow or distributed misuse |
+| Score-based, singular | Large user populations with varied devices | Adapts to risk; thresholds need tuning and explanation |
+| Contextual, with behaviour history | High-value data and administration | Detects misuse earlier; more data, more false refusals |
+:::
+
+## 10.6 Worked Example — Zero Trust Access for Store and Warehouse Staff {#sec-zt-worked-example}
+
+**Context and constraints.** The reference retailer's store and warehouse staff used shared handheld
+scanners and store back-office PCs that trusted the store network: any device on the store network
+could reach the store system, the stock application and the order back office. The roadmap in
+{EA:#sec-zero-trust} had already segmented payment terminals from all other store systems. The next
+step was to apply zero trust to staff access in the 180 stores and the distribution centres without
+slowing a till queue or a picking wave. Store connectivity could fail for hours; store sales had an
+impact tolerance of 2 hours with offline tills. Most staff had no corporate mailbox and no personal
+corporate device, and handhelds were shared across shifts.
+
+**Alternatives considered.** Three designs were compared.
+
+| Option | How it works | Main drawback |
+| :--- | :--- | :--- |
+| Store network as the trust zone | Keep network trust; add MFA at the back-office login | Any compromised device on the store network still reaches every store system |
+| Central identity-aware proxy only | Every request goes to a cloud proxy that decides and enforces | Store operations stop when the connection fails |
+| Enclave gateway per site with central decisions and local cache | Central policy decision service; an enforcement gateway in each site caches decisions and device trust | More components to run; cached decisions must expire safely |
+
+**Outcome.** The retailer chose the enclave gateway design. Each shared handheld received a device
+certificate at enrolment, and staff signed in to it at the start of a shift with a badge tap and a
+PIN; the shift session lasted at most 10 hours. The site gateway asked the central policy decision
+service for each new session and cached the decision and the device's posture for 4 hours. When the
+connection failed, the gateway kept admitting known staff on known devices to store sales and stock
+functions using the cache, and refused order refunds and price changes, which were set to fail
+closed. Every decision, live or cached, was logged locally and forwarded when the link returned.
+Policies were written as code in the shared repository and tested against 140 access scenarios
+before each release.
+
+**Failure scenario.** In the first pilot region, a policy change that required a fresh posture signal
+for stock functions was released on a Saturday. The device-management service updated handheld
+posture only once a day, so by mid-morning every handheld in 30 stores was refused stock access. The
+cache did not help, because the new rule invalidated it. The rule was rolled back from the policy
+repository within 40 minutes. The review added a test that checks each rule against the freshness of
+the signals it uses, moved posture updates to hourly, and made policy releases on peak trading days
+require the store operations owner's approval.
+
+::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Zero Trust Architecture"}
+- [ ] Policy decision and policy enforcement are separate logical components, with one authoritative
+  source of policy.
+- [ ] The trust algorithm (criteria or score, singular or contextual) is chosen per resource class
+  and documented.
+- [ ] Every resource class has a chosen enforcement model and a small implicit trust zone.
+- [ ] Each signal has a source, an owner, a freshness target and a defined behaviour when missing.
+- [ ] Each resource class declares whether it fails open, fails closed or uses cached decisions.
+- [ ] Policies are versioned, tested against grant and deny scenarios and released in stages.
+- [ ] Every decision is logged with its inputs and forwarded to security operations.
+:::
+
+## 10.7 Further Reading
+
+- Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special
+  Publication 800-207, 2020.
+- National Cybersecurity Center of Excellence. *Implementing a Zero Trust Architecture*. NIST Special
+  Publication 1800-35.
+- Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0, 2023.
+- Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in
+  Untrusted Networks*, 2nd ed. O'Reilly, 2024.
+- Ray, J. *Policy as Code: Improving Cloud-Native Security*. O'Reilly, 2024.
