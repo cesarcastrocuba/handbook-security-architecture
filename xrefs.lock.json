@@ -102,6 +102,11 @@
       "title": "16. Gap Analysis, Roadmaps and Transition Architectures",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch16-gap-analysis-roadmaps-and-transition-architectures.html#sec-roadmaps-transitions"
     },
+    "EA:18": {
+      "number": "18",
+      "title": "18. Enterprise Architecture Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec-ea-governance"
+    },
     "EA:18.1": {
       "number": "18.1",
       "title": "18.1 Governance Structures: Board, Design Authority and Domain Councils",
@@ -121,6 +126,11 @@
       "number": "22.3",
       "title": "22.3 AI Governance and Regulation",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-ai-governance"
+    },
+    "EA:6": {
+      "number": "6",
+      "title": "6. Enterprise Principles, Policies and Standards",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-principles-policies-standards"
     },
     "EA:6.4": {
       "number": "6.4",
