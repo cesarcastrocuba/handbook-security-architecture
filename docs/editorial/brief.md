@@ -2,8 +2,8 @@
 
 | Field | Value |
 | --- | --- |
-| Status | **Proposed** — Gate 1 |
-| Approval evidence | Owner approval of the merge of PR #1 |
+| Status | **Approved** — Gate 1, 2026-12-11 |
+| Approval evidence | Owner approval of the merge of [PR #2](https://github.com/cesarcastrocuba/handbook-security-architecture/pull/2) |
 | Version | 0.1 |
 | Date | 2026-12-11 |
 | Repository | `handbook-security-architecture` |
@@ -14,9 +14,9 @@
 
 ## 1. Approval status
 
-Proposed for Gate 1. The owner approved the scope, the chapter structure (23 chapters in five
-parts, appendices A–H) and the writing order of the security trilogy in the project thread on
-2026-12-11. Merging PR #1 records approval of Gates 1 and 2. This approval does not cover the pilot
+Approved at Gate 1 on 2026-12-11, when the owner merged PR #2. The owner had approved the scope,
+the chapter structure (23 chapters in five parts, appendices A–H) and the writing order of the
+security trilogy in the project thread the same day. This approval does not cover the pilot
 (Gate 3) or any chapter text.
 
 ## 2. Purpose
@@ -157,3 +157,9 @@ security, zero trust, cryptography and policy as code, and from public standards
 CIS, OWASP, CISA, ENISA, IEC, PCI SSC, MITRE) and regulations; they are recorded per chapter in
 [`outline.md`](outline.md). Only current editions are cited, each edition is checked before
 citation, and every source requires a rights check before any quotation or figure is reused.
+
+## 9. Owner decisions
+
+| Date | Decision | Evidence |
+| --- | --- | --- |
+| 2026-12-11 | After Gate 3, each chapter, front-matter, back-matter and appendix pull request is squash-merged by the implementer once its CI is green, without a separate approval per pull request. The owner reviews the book on `main` and asks for changes. Gates, releases and catalog changes still need the owner's explicit approval. | Owner's answer in the project thread, 2026-12-11 ("Sí por favor que se fusionen"), the same rule as for the Software and Enterprise Architecture handbooks |
