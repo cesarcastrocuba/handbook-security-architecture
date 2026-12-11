@@ -13,6 +13,7 @@ chapters:
   - chapters/ch10-zero-trust-architecture.qmd
   - chapters/ch11-network-security-architecture.qmd
   - chapters/ch12-cloud-security-architecture.qmd
+  - chapters/ch13-platform-and-workload-security.qmd
 back: []
 appendices: []
 references: []
