@@ -15,19 +15,47 @@
       "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.1.2/book-source.zip",
       "source_sha256": "75042625c2a7aba2f6a08ad217b49409c1149b2202e8434aab415b5e989498bb",
       "tag": "v6.1.2"
+    },
+    "SW": {
+      "edition": "1.0.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
+      "slug": "software-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.0.2/book-source.zip",
+      "source_sha256": "d2d0572fb1dfb1007fcf23281362c14ed44e9351a6ef0d2a31d99d3560eeb541",
+      "tag": "v1.0.2"
     }
   },
   "schema_version": "1.0",
   "targets": {
+    "EA:#sec-sabsa": {
+      "number": "15.1",
+      "title": "15.1 Security Architecture Frameworks: SABSA",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-sabsa"
+    },
     "EA:#sec-zero-trust": {
       "number": "15.3",
       "title": "15.3 Zero Trust as an Enterprise Strategy",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-zero-trust"
     },
+    "EA:15": {
+      "number": "15",
+      "title": "15. Enterprise Security Architecture and Risk",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-enterprise-security-risk"
+    },
+    "SA:13": {
+      "number": "13",
+      "title": "13. Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_ch_13"
+    },
     "SA:13.4.1": {
       "number": "13.4.1",
       "title": "13.4.1 Zero Trust and Segmentation",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_1"
+    },
+    "SW:18": {
+      "number": "18",
+      "title": "18. Secure Software Design",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-secure-software-design"
     }
   }
 }

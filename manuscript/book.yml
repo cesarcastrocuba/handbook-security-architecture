@@ -1,6 +1,7 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
 front: []
 chapters:
+  - chapters/ch01-security-architecture-foundations.qmd
   - chapters/ch10-zero-trust-architecture.qmd
 back: []
 appendices: []
