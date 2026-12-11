@@ -182,6 +182,11 @@
       "title": "13.4.6 Physical Security and Media Handling",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_6"
     },
+    "SA:13.9": {
+      "number": "13.9",
+      "title": "13.9 Privacy Engineering",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_9"
+    },
     "SA:17.6": {
       "number": "17.6",
       "title": "17.6 Tenancy and Isolation on a Shared Platform",

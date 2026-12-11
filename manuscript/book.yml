@@ -16,6 +16,7 @@ chapters:
   - chapters/ch13-platform-and-workload-security.qmd
   - chapters/ch14-data-security-architecture.qmd
   - chapters/ch15-cryptography-and-key-management.qmd
+  - chapters/ch16-privacy-engineering-architecture.qmd
 back: []
 appendices: []
 references: []
