@@ -47,6 +47,11 @@
       "title": "15.1 Security Architecture Frameworks: SABSA",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-sabsa"
     },
+    "EA:15.2": {
+      "number": "15.2",
+      "title": "15.2 Enterprise Risk Management and Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-enterprise-risk-management"
+    },
     "EA:15.5": {
       "number": "15.5",
       "title": "15.5 Control Frameworks and Compliance Mapping",
@@ -76,6 +81,11 @@
       "number": "13",
       "title": "13. Security Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_ch_13"
+    },
+    "SA:13.1.1": {
+      "number": "13.1.1",
+      "title": "13.1.1 Threat Modeling",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_1_1"
     },
     "SA:13.1.2": {
       "number": "13.1.2",

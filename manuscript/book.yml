@@ -4,6 +4,7 @@ chapters:
   - chapters/ch01-security-architecture-foundations.qmd
   - chapters/ch02-security-architecture-practice.qmd
   - chapters/ch03-security-frameworks-and-reference-architectures.qmd
+  - chapters/ch04-security-risk-engineering.qmd
   - chapters/ch10-zero-trust-architecture.qmd
 back: []
 appendices: []
