@@ -42,6 +42,26 @@
       "title": "15. Enterprise Security Architecture and Risk",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-enterprise-security-risk"
     },
+    "EA:18.1": {
+      "number": "18.1",
+      "title": "18.1 Governance Structures: Board, Design Authority and Domain Councils",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec-governance-structures"
+    },
+    "EA:2.2": {
+      "number": "2.2",
+      "title": "2.2 Operating Models of the EA Function",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch02-enterprise-architecture-practice.html#sec-ea-operating-models"
+    },
+    "EA:2.4": {
+      "number": "2.4",
+      "title": "2.4 Engagement Model and Architecture Services",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch02-enterprise-architecture-practice.html#sec-engagement-model"
+    },
+    "EA:6.4": {
+      "number": "6.4",
+      "title": "6.4 Guardrails and Paved Roads",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-guardrails-paved-roads"
+    },
     "SA:13": {
       "number": "13",
       "title": "13. Security Architecture",
