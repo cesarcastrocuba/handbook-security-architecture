@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ mvc [class="focal", label="Minimum viable company"];
+ a [label="Store sales\ncards and cash"]; b [label="Online core range\nhome delivery"];
+ c [label="Replenishment\n2 largest DCs"]; d [label="Store refunds"]; e [label="Supplier and\nstaff pay"];
+ dep [label="Workforce identity,\nPKI, secrets manager"];
+ mvc -> a; mvc -> b; mvc -> c; mvc -> d; mvc -> e; dep -> mvc;
+}

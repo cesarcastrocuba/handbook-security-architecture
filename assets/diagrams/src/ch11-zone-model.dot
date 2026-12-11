@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ inet [label="Internet"];
+ edg [label="Edge\nCDN, WAF, DDoS"];
+ dmz [label="Exposed services"];
+ app [label="Application zones"];
+ data [label="Data zones"];
+ cde [class="focal", label="Cardholder data\nenvironment"];
+ mgmt [label="Management zone"];
+ inet -> edg -> dmz -> app -> data;
+ app -> cde [label=" tokenized only"]; mgmt -> app [style=dashed]; mgmt -> data [style=dashed];
+}

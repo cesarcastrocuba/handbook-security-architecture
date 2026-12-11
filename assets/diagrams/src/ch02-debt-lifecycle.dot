@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ found [label="Debt found\nreview, incident,\nassessment"];
+ reg [class="focal", label="Register\nowner, risk,\ninterest"];
+ decide [shape=diamond, label="Decision"];
+ fix [label="Fund and fix"];
+ accept [label="Accept with\nexpiry"];
+ retire [label="Retire with\nthe system"];
+ found -> reg -> decide;
+ decide -> fix; decide -> accept; decide -> retire;
+ accept -> reg [label=" review at expiry", style=dashed];
+}

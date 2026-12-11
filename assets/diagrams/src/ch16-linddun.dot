@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ dfd [label="Data flow diagram\n(same as STRIDE)"];
+ stride [label="STRIDE\nsecurity threats"];
+ lind [class="focal", label="LINDDUN\nprivacy threats"];
+ mit [label="Mitigations\nPETs, minimization"];
+ dfd -> stride; dfd -> lind; stride -> mit; lind -> mit;
+}

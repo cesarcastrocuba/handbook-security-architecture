@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ tmpl [label="Service templates\nauthn, authz, logging"];
+ asvs [label="ASVS requirements\nL2 / L3"];
+ ci [class="focal", label="Pipeline checks\nSAST, SCA, authz tests"];
+ gw [label="API gateway\nschema validation"];
+ run [label="Runtime protection\nand monitoring"];
+ asvs -> tmpl -> ci -> gw -> run;
+}

@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ ph [label="Phishing or\nsupplier laptop"];
+ ws [label="Store support\nworkstation"];
+ cred [label="Cached admin\ncredentials"];
+ ad [label="Directory\ndomain admin"];
+ hv [label="Hypervisor and\nbackup consoles"];
+ cj [class="focal", label="Crown jewels\ntills, order DB,\nbackups"];
+ ph -> ws -> cred -> ad -> hv -> cj;
+ ad -> cj [style=dashed, label=" direct"];
+}

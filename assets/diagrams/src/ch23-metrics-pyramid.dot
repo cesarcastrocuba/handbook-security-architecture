@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=TB;
+ kri [class="focal", label="Board KRIs\nrisk in business terms"];
+ kpi [label="Management KPIs\nprogramme performance"];
+ op [label="Operational metrics\ncontrol telemetry"];
+ op -> kpi -> kri;
+}

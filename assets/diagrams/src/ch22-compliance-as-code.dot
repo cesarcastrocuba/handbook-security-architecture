@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ cat [label="OSCAL catalogue\nmapped obligations"];
+ comp [label="Component definitions\nlanding zone, IdP"];
+ test [class="focal", label="Automated control tests"];
+ ev [label="Immutable evidence store\naudience views"];
+ cat -> comp -> test -> ev;
+}

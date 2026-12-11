@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ pw [label="Password only"];
+ otp [label="Password + OTP\nor push"];
+ fido [class="focal", label="Phishing-resistant\nFIDO2 / passkeys,\nsmart cards"];
+ pw -> otp [label=" phishable"];
+ otp -> fido [label=" resists relay\n and fatigue"];
+}

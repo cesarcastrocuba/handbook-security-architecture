@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ att [label="Credential stuffing\nand phishing"];
+ l1 [label="Edge bot management\nrate limits"];
+ l2 [label="Breached-password check\nrisk-based step-up"];
+ l3 [class="focal", label="Passkeys\nphishing-resistant sign-in"];
+ l4 [label="Change monitoring\nemail, address, payment"];
+ att -> l1 -> l2 -> l3 -> l4;
+}

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ base [label="Baseline\nP90 annual loss ~21 M EUR"];
+ a [label="Option A\nEDR + managed 24x7\n~14 M"];
+ b [label="Option B\nimmutable store backups,\ntested restore ~11 M"];
+ c [class="focal", label="Option C (approved)\nsupplier ZT gateway, server tiering,\nbackup identity domain + B\n~5 M, within 8 M tolerance"];
+ base -> a; base -> b; base -> c;
+}

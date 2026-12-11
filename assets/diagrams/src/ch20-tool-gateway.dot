@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ agent [label="Agent"];
+ tg [class="focal", label="Tool gateway\ndelegated token,\npolicy engine"];
+ read [label="Read tools\norders, status"];
+ write [label="Write tools\nreturns, goodwill\nvoucher only"];
+ agent -> tg; tg -> read; tg -> write [label=" limits and\n budget"];
+}

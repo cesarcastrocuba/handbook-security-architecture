@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ user [label="User"];
+ agent [label="AI agent\nown identity"];
+ tg [class="focal", label="Tool gateway\ndelegated token,\npolicy check"];
+ tool [label="Business tool\nAPI"];
+ user -> agent [label=" delegates"]; agent -> tg; tg -> tool [label=" on behalf of\n user"];
+}

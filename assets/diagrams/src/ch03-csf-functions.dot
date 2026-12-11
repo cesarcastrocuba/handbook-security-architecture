@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ gov [class="focal", label="Govern\nstrategy, roles,\npolicy, supply chain"];
+ id [label="Identify"]; pr [label="Protect"]; de [label="Detect"];
+ rs [label="Respond"]; rc [label="Recover"];
+ gov -> id; gov -> pr; gov -> de; gov -> rs; gov -> rc;
+ id -> pr -> de -> rs -> rc;
+}

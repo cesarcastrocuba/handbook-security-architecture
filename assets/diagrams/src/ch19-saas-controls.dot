@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ saas [class="focal", label="High-tier SaaS"];
+ sso [label="SSO and SCIM"]; sspm [label="Posture management\n(SSPM)"];
+ log [label="Logs to SOC"]; bkp [label="Independent backups"];
+ sso -> saas; sspm -> saas; saas -> log; saas -> bkp;
+}

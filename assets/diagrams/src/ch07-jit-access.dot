@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ admin [label="Store support\nengineer"];
+ req [label="Request with\nticket and reason"];
+ appr [shape=diamond, label="Policy or\napprover"];
+ pam [class="focal", label="Privileged access\ntime-bound grant,\nrecorded session"];
+ tgt [label="Store systems"];
+ exp [label="Grant expires\nno standing privilege"];
+ admin -> req -> appr -> pam -> tgt; pam -> exp [style=dashed];
+}

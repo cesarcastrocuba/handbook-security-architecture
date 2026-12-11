@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ disc [label="Discovery\nscanners, catalogue"];
+ cls [class="focal", label="Classification\npublic, internal,\nconfidential, restricted"];
+ label [label="Labels on data\nand stores"];
+ ctrl [label="Controls by label\nencryption, access, DLP"];
+ disc -> cls -> label -> ctrl;
+}

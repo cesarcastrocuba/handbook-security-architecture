@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ iac [label="Infrastructure as code\npolicy checks in CI"];
+ cspm [class="focal", label="Posture management\nruntime drift"];
+ ciem [label="Entitlement\nanalysis"];
+ cwp [label="Workload\nprotection"];
+ fix [label="Owner ticket or\nauto-remediation"];
+ iac -> cspm [label=" prevent"]; cspm -> fix; ciem -> fix; cwp -> fix;
+}

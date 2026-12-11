@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ edgec [label="Edge and WAAP"];
+ k8s [class="focal", label="Checkout cluster\nrestricted pods,\nsigned images"];
+ mesh [label="mTLS mesh"];
+ sec [label="Secrets via\nworkload identity"];
+ log [label="Runtime and audit\nlogs to SOC"];
+ edgec -> k8s; k8s -> mesh; sec -> k8s; k8s -> log;
+}

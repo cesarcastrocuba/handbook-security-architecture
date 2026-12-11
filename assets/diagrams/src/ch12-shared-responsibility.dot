@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ iaas [label="IaaS\ncustomer: OS, network config,\ndata, identity"];
+ paas [label="PaaS\ncustomer: app, config,\ndata, identity"];
+ saas [label="SaaS\ncustomer: data, identity,\nconfiguration"];
+ always [class="focal", label="Always the customer\ndata, identities,\naccess configuration"];
+ iaas -> always; paas -> always; saas -> always;
+}

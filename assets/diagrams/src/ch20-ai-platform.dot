@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ apps [label="AI applications"];
+ gw [class="focal", label="Model gateway\napproved models,\nguardrails, logging"];
+ ret [label="Curated retrieval\nindexes per audience"];
+ eval [label="Evaluation and\nred teaming"];
+ models [label="3 approved models"];
+ apps -> gw -> models; gw -> ret; eval -> gw [style=dashed];
+}

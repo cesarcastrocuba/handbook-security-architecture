@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ page [class="focal", label="Payment page\nnonce CSP, SRI"];
+ s1 [label="Checkout bundle"]; s2 [label="Provider hosted fields\nand 3DS"];
+ s3 [label="Fraud fingerprinting"]; s4 [label="Consent"];
+ mon [label="Synthetic browser\nand CSP reports to SOC"];
+ page -> s1; page -> s2; page -> s3; page -> s4; mon -> page [style=dashed];
+}

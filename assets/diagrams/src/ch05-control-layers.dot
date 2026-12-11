@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ gov [label="Governance controls\npolicy, roles, risk acceptance"];
+ pre [class="focal", label="Preventive\nidentity, segmentation, hardening"];
+ det [label="Detective\nlogging, monitoring, integrity checks"];
+ cor [label="Corrective and recovery\nresponse, restore, rebuild"];
+ gov -> pre -> det -> cor;
+}

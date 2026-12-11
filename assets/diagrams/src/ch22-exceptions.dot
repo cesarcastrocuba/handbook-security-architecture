@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ req [label="Exception request"];
+ comp [label="Compensating\ncontrol pattern"];
+ dec [shape=diamond, label="Above exec\nthreshold?"];
+ own [label="Risk owner accepts\nwith expiry"];
+ board [class="focal", label="Board committee\n6-monthly"];
+ req -> comp -> dec; dec -> own [label=" no"]; dec -> board [label=" yes"];
+}

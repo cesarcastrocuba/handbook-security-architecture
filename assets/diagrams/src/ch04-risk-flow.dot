@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ svc [label="Important\nbusiness service"];
+ scen [label="Loss scenarios\nthreat, asset,\neffect"];
+ quant [class="focal", label="Quantify\nfrequency and\nloss ranges"];
+ treat [label="Treatment options\ncost vs reduction"];
+ resid [label="Residual risk\nowner decision"];
+ svc -> scen -> quant -> treat -> resid;
+}

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ staff [label="Store and warehouse\nstaff"];
+ hh [label="Shared handhelds\ndevice certificate"];
+ idp [label="Workforce IdP\nbadge tap + PIN,\nshift session max 10 h"];
+ pol [class="focal", label="Access policy\nrole, store, shift,\ndevice posture"];
+ apps [label="Store apps"];
+ staff -> hh -> idp -> pol -> apps;
+}

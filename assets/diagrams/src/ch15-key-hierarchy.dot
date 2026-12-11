@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ hsm [class="focal", label="HSM root keys"];
+ kms [label="KMS customer-managed keys"];
+ dek [label="Data encryption keys\nenvelope encryption"];
+ data [label="Data"];
+ esc [label="Escrow and\nrecovery partition"];
+ hsm -> kms -> dek -> data; kms -> esc [style=dashed];
+}

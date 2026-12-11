@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ store [label="Store cell\noffline 4 h"];
+ onl [label="Online platform\n2 regional cells"];
+ sec [class="focal", label="Protected accounts\nlogging, security, backup"];
+ bkp [label="Backup admin\nseparate identity domain"];
+ sec -> bkp; store -> sec [style=dashed]; onl -> sec [style=dashed];
+}

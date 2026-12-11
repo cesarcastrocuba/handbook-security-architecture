@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ rbac [label="RBAC\nroles to permissions"];
+ abac [label="ABAC\nattributes and policy"];
+ rebac [label="ReBAC\nrelationships\n(owner, member)"];
+ pdp [class="focal", label="Policy decision\nper request"];
+ rbac -> pdp [label=" coarse"]; abac -> pdp [label=" context"]; rebac -> pdp [label=" fine-grained"];
+}

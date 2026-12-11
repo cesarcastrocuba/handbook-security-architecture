@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ src [label="Authoritative sources\nHR, supplier register,\ncustomer platform"];
+ idp [class="focal", label="Identity providers\nworkforce and customer"];
+ gov [label="Identity governance\njoiners, movers, leavers"];
+ pam [label="Privileged access"];
+ apps [label="Applications and APIs"];
+ sig [label="Signals and detection"];
+ src -> gov -> idp; idp -> apps; pam -> apps; idp -> sig; apps -> sig;
+}

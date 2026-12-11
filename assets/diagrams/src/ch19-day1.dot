@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ acq [label="Acquired chain"];
+ pre [label="Pre-close\nexposed services and\nleaked creds closed"];
+ edr [label="EDR 61% -> 99%\nin 3 weeks"];
+ zone [class="focal", label="Connection zone\n9 flows, one-way trust"];
+ apps [label="3 acquirer apps"];
+ acq -> pre -> edr -> zone -> apps;
+}

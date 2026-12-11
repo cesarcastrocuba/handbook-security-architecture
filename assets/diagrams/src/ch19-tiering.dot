@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ all [label="~2,400 active third parties"];
+ crit [class="focal", label="Critical (~60)\ncontracts, ASM, exercises"];
+ high [label="High (210)\nSSO, SCIM, assurance reports"];
+ mod [label="Moderate\nquestionnaires"];
+ low [label="Low\nstandard terms"];
+ all -> crit; all -> high; all -> mod; all -> low;
+}

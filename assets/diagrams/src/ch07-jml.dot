@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ hr [label="HR system\nauthoritative"];
+ iga [class="focal", label="Identity governance\nroles, approvals,\ncertifications"];
+ j [label="Joiner\nbirthright access"]; m [label="Mover\nremove old access"]; l [label="Leaver\nrevoke same day"];
+ apps [label="Applications\nSCIM provisioning"];
+ hr -> iga; iga -> j; iga -> m; iga -> l; j -> apps; m -> apps; l -> apps;
+}

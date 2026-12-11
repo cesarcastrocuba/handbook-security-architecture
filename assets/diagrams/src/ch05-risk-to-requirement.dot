@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ risk [label="Risk scenario"];
+ obj [label="Control objective"];
+ req [class="focal", label="Security requirement\ntestable, owned"];
+ ctrl [label="Control\nimplementation"];
+ test [label="Test and\nevidence"];
+ risk -> obj -> req -> ctrl -> test;
+ test -> req [label=" proves", style=dashed];
+}

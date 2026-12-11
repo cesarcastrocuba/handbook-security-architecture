@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ a [label="Retailer account"]; b [label="Acquired chain\naccount"];
+ match [shape=diamond, label="Verified match?\nsign-in to both"];
+ merge [class="focal", label="Merged account\nlinked identities,\none consent record"];
+ keep [label="Kept separate\noffer link later"];
+ a -> match; b -> match; match -> merge [label=" yes"]; match -> keep [label=" no"];
+}

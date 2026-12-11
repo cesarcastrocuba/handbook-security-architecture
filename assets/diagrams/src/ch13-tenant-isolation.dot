@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ shared [label="Shared everything\nrow-level tenant ID"];
+ pooled [class="focal", label="Pooled compute\nper-tenant keys\nand policies"];
+ silo [label="Silo per tenant\nown account"];
+ shared -> pooled [label=" more isolation"]; pooled -> silo [label=" more isolation,\n more cost"];
+}

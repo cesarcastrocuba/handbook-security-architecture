@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ a [label="Checkout service\n+ sidecar"]; b [label="Order service\n+ sidecar"];
+ ca [class="focal", label="Mesh CA\nworkload certificates"];
+ pol [label="Authorization policy\nservice to service"];
+ a -> b [label=" mTLS"]; ca -> a [style=dashed]; ca -> b [style=dashed]; pol -> b;
+}

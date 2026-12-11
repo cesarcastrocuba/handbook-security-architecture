@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ root [class="focal", label="Offline root CA"];
+ iss1 [label="Issuing CA\nworkforce and devices"];
+ iss2 [label="Issuing CA\nworkloads, short-lived"];
+ acme [label="Automated enrolment\nACME, SCEP"];
+ root -> iss1; root -> iss2; iss1 -> acme; iss2 -> acme;
+}

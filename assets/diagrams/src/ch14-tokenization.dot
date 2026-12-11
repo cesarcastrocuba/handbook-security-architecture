@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ card [label="Card data at\nterminal or page"];
+ prov [class="focal", label="Payment provider\nvault and tokens"];
+ shop [label="Retailer systems\ntokens only,\nout of PCI scope"];
+ card -> prov [label=" encrypted"]; prov -> shop [label=" token"]; shop -> prov [label=" charge by token"];
+}
