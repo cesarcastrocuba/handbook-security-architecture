@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ ev [label="Ransomware in\nDC IT systems"];
+ iso [label="OT isolated\nseparate management"];
+ man [class="focal", label="Manual picking\n~35% throughput"];
+ rest [label="WCS restore 6 h"];
+ ev -> iso -> man -> rest;
+}

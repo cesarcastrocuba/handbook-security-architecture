@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ user [label="Staff anywhere"];
+ sse [class="focal", label="SSE\nZTNA, secure web gateway,\nCASB"];
+ priv [label="Private apps\nconnector, no inbound"];
+ saas [label="SaaS"];
+ web [label="Internet"];
+ user -> sse; sse -> priv; sse -> saas; sse -> web;
+}

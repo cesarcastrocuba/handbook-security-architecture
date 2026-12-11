@@ -36,6 +36,8 @@ acquisitions as the largest third-party onboarding of all, with a Day-1 baseline
 Third-party risk management is often run as a procurement process. Third-party risk architecture adds the technical view: what each
 third party can reach, how it connects, what software it supplies, and how access ends when the relationship does.
 
+![Figure 19.1 — Third-party tiers and the controls each receives](../../assets/diagrams/rendered/ch19-tiering.png){#fig-19-1 width="100%"}
+
 ### 19.1.1 Third-Party Inventory and Tiering
 
 **Definition.** A third-party inventory records every external organization that provides services, software, data or access to the
@@ -155,6 +157,8 @@ Choose how a supplier's support staff access internal systems.
 SaaS services hold more of a retailer's data and processes every year: email and collaboration, HR and payroll, marketing, customer service, finance and parts of
 commerce. Each is operated by its provider, but configured, connected and populated by the organization, which remains responsible for what happens to its data.
 
+![Figure 19.2 — Controls around a high-tier SaaS application](../../assets/diagrams/rendered/ch19-saas-controls.png){#fig-19-2 width="100%"}
+
 ### 19.2.1 SaaS Discovery and Governance
 
 **Definition.** SaaS discovery finds the SaaS services in use, sanctioned or not, and SaaS governance decides which may be used, by whom and under what conditions.
@@ -261,6 +265,8 @@ Choose how new SaaS services are approved.
 
 Third parties have their own suppliers, and many organizations depend on the same few providers of cloud, identity, payments, content delivery and security tools. A failure
 at one of them can affect many services and many organizations at once.
+
+![Figure 19.3 — Concentration of important business services on few providers](../../assets/diagrams/rendered/ch19-concentration.png){#fig-19-3 width="100%"}
 
 ### 19.3.1 Concentration Risk
 
@@ -583,6 +589,8 @@ including 2 remote desktop services, and leaked credentials for 9 acquired accou
 endpoints and servers, privileged credentials were reset, multi-factor authentication was enforced on remote access and email, and logs flowed to the acquirer's security operations centre. The connection
 zone allowed nine flows: email routing, collaboration federation, finance reporting and six application integrations. A one-way trust let acquired users reach three acquirer applications. Within 30 days,
 the gap assessment against the 18 critical standards produced the 11 items and 3 bridging controls that fed the integration tranches.
+
+![Figure 19.4 — Day-1 security for the acquired chain](../../assets/diagrams/rendered/ch19-day1.png){#fig-19-4 width="100%"}
 
 **Costs and measures.** The Day-1 programme cost about 1.3 million euros over its first six months, including licences, the retainer and a temporary team of eight. Endpoint detection coverage of the
 acquired estate rose from 61% to 99% within three weeks. Internet-exposed services fell from 14 to none before closing. No security incident crossed between the estates during the first year, and the

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ inv [label="API inventory\npublic, partner, internal"];
+ gw [class="focal", label="Gateway\nauthn, schema, rate limits"];
+ svc [label="Service\nobject-level authorization"];
+ test [label="BOLA test suite\nwith test customers"];
+ inv -> gw -> svc; test -> svc [style=dashed];
+}

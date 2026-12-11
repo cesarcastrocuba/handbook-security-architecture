@@ -39,6 +39,8 @@ Segmentation divides a network into zones with controlled communication between 
 spread of compromise, reduces the scope of regulations and makes traffic patterns visible.
 Microsegmentation applies the same idea at the level of individual workloads.
 
+![Figure 11.1 — The zone model](../../assets/diagrams/rendered/ch11-zone-model.png){#fig-11-1 width="100%"}
+
 ### 11.1.1 Zones by Risk and Function
 
 **Definition.** A security zone is a group of systems with similar risk, function and trust requirements,
@@ -178,6 +180,8 @@ Connectivity links sites, data centres, clouds, partners and services. Every lin
 might use and a channel whose confidentiality and integrity must be protected. Secure connectivity
 authenticates and encrypts these links and limits what flows across them.
 
+![Figure 11.2 — Mutual TLS and service authorization in a service mesh](../../assets/diagrams/rendered/ch11-service-mesh.png){#fig-11-2 width="100%"}
+
 ### 11.2.1 Site and Cloud Connectivity
 
 **Definition.** Site and cloud connectivity is the set of links between the organization's locations,
@@ -314,6 +318,8 @@ Internet-facing applications and APIs are attacked constantly, by automated scan
 denial-of-service attacks. Edge protection filters malicious traffic before it reaches applications and
 absorbs volumes no application could handle. It complements, but never replaces, secure application design
 (Chapter 17).
+
+![Figure 11.3 — Layers of edge protection in front of the origin](../../assets/diagrams/rendered/ch11-edge-protection.png){#fig-11-3 width="100%"}
 
 ### 11.3.1 Web Application Firewalls
 
@@ -739,6 +745,8 @@ acquired stores were replaced with models in the provider's validated point-to-p
 used in the original stores, so that card data was encrypted at the terminal and unreadable to anything on the
 store network. Terminal management moved to the central terminal management segment. Allowed flows from the
 terminal segment were limited to the payment provider's endpoints and the management segment.
+
+![Figure 11.4 — Reducing the cardholder data environment with P2PE and tokenization](../../assets/diagrams/rendered/ch11-cde-segmentation.png){#fig-11-4 width="100%"}
 
 **Costs and measures.** The programme took seven months and cost about 1.1 million euros, mostly terminals and
 store network equipment. The number of devices in PCI DSS scope fell by about 2,300 to the terminals, the

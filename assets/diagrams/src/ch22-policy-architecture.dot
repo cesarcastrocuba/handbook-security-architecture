@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ pol [class="focal", label="Security policy\n6 pages, board risk committee"];
+ std [label="31 standards\ncontrol-framework repo"];
+ ctl [label="Controls and patterns"];
+ test [label="Automated tests\nand evidence"];
+ pol -> std -> ctl -> test;
+}

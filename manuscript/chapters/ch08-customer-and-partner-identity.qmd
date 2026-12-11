@@ -40,6 +40,8 @@ and session management for customers across every channel. It shares protocols w
 but differs in scale, user experience, privacy obligations and threat profile, and it usually deserves
 its own platform.
 
+![Figure 8.1 — Customer identity architecture](../../assets/diagrams/rendered/ch08-ciam-architecture.png){#fig-8-1 width="100%"}
+
 ### 8.1.1 How Customer Identity Differs from Workforce Identity
 
 **Definition.** Customer identity serves self-registered, anonymous-until-known individuals who own their
@@ -184,6 +186,8 @@ Account takeover is the dominant threat to customer identity. It is driven by au
 leaked credentials, bot frameworks that mimic browsers and services that solve challenges for a fee.
 Defence requires layers that raise the cost of automation at every stage while keeping legitimate
 customers moving.
+
+![Figure 8.2 — Layered defence against account takeover](../../assets/diagrams/rendered/ch08-ato-defence.png){#fig-8-2 width="100%"}
 
 ### 8.2.1 The Account Takeover Kill Chain
 
@@ -460,6 +464,8 @@ Partners interact with the organization through portals, APIs and shared process
 product data and invoices, carriers update deliveries, loyalty partners award and redeem points and, in
 marketplace models, third-party sellers list and fulfil orders. Their access combines the scale of
 customer identity with the authority of workforce identity.
+
+![Figure 8.3 — Partner and marketplace access through a gateway](../../assets/diagrams/rendered/ch08-partner-access.png){#fig-8-3 width="100%"}
 
 ### 8.4.1 Partners as Organizations
 
@@ -758,6 +764,8 @@ confirming a code sent to the email that was verified on the reference retailer'
 combined. Imported consent flags were treated as unversioned; customers were asked to confirm marketing
 preferences at first sign-in, and marketing was suspended for those who did not. Passkey enrolment was
 offered during the linking journey.
+
+![Figure 8.4 — Merging customer accounts only after proof of control](../../assets/diagrams/rendered/ch08-account-merge.png){#fig-8-4 width="100%"}
 
 **Costs and measures.** The programme took 11 months and about 1,400 days of effort, mostly journey design,
 testing and contact centre preparation. By the end of the contract, 71% of overlapping customers had

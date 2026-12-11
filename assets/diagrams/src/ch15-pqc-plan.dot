@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; inv hndl hyb}
+ {rank=same; sig done}
+ inv [label="Inventory"];
+ hndl [label="Harvest-now risk\nlong-lived data first"];
+ hyb [class="focal", label="Hybrid key exchange\nTLS, VPN"];
+ sig [label="PQC signatures\nPKI, firmware"];
+ done [label="Retire classical\nalgorithms"];
+ inv -> hndl -> hyb -> sig -> done;
+}

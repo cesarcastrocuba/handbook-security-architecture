@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=TB;
+ road [class="focal", label="3-year roadmap\n14 initiatives"];
+ r [label="Resilience"]; e [label="Exposure"]; c [label="Cryptography"];
+ n [label="Emerging domains"]; k [label="Consolidation"];
+ road -> r; road -> e; road -> c; road -> n; road -> k;
+}

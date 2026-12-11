@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ ctx [label="Contextual\nbusiness view: what and why"];
+ con [label="Conceptual\nattributes profile"];
+ log [class="focal", label="Logical\nsecurity services and policies"];
+ phy [label="Physical\nmechanisms and platforms"];
+ com [label="Component\nproducts and tools"];
+ svc [label="Service management\noperations across all layers"];
+ ctx -> con -> log -> phy -> com;
+ svc -> con [style=dashed]; svc -> log [style=dashed]; svc -> phy [style=dashed];
+}

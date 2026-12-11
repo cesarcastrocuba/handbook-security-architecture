@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ prod [label="Producer\nworkload identity"];
+ topic [class="focal", label="Topic\ndomain-owned grants"];
+ cons [label="Consumer\nthin event, fetch details"];
+ hook [label="Webhook receiver\nsignature + timestamp"];
+ prod -> topic -> cons; hook -> topic [style=dashed];
+}

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ kri [label="8 KRIs"];
+ card [class="focal", label="One-page scorecard"];
+ ex [label="Annual ransomware\nexercise"];
+ board [label="Board"];
+ kri -> card -> board; ex -> board;
+}

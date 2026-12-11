@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ base [label="Hardened base\nCIS benchmark"];
+ build [label="Image build\nscan and sign"];
+ reg [label="Registry\nsigned images only"];
+ deploy [class="focal", label="Deploy\nreplace, never patch\nin place"];
+ drift [label="Drift detection"];
+ base -> build -> reg -> deploy; drift -> deploy [label=" rebuild", style=dashed];
+}

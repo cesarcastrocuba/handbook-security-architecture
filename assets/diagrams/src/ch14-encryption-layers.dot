@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ app [class="focal", label="Application or field level\nprotects from admins"];
+ db [label="Database / TDE"];
+ vol [label="Volume and storage"];
+ transit [label="In transit\nTLS / mTLS"];
+ kms [label="Key management\nseparate duties"];
+ app -> db -> vol; kms -> app [style=dashed]; kms -> db [style=dashed]; kms -> vol [style=dashed];
+ transit -> app [style=invis];
+}

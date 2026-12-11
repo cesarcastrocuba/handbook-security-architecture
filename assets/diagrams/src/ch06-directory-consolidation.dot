@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ d1 [label="Retailer\non-premises directory"]; d2 [label="Acquired company\non-premises directory"]; d3 [label="Cloud directory\noffice SaaS"];
+ sync [label="11 trust and\nsynchronization\nrelationships"];
+ tgt [class="focal", label="One cloud identity provider\nHR-driven workforce identity"];
+ leg [label="One remaining on-premises\ndirectory for legacy apps"];
+ d1 -> sync; d2 -> sync; d3 -> sync; sync -> tgt; tgt -> leg [label=" bridged", style=dashed];
+}

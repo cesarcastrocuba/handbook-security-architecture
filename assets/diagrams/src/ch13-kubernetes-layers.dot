@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ cluster0 [label="Cluster\nprivate API, workload identity"];
+ adm [class="focal", label="Admission control\nsigned images, restricted pods"];
+ ns [label="Namespaces\nper team, network policy"];
+ pod [label="Pods\nnon-root, read-only FS"];
+ rt [label="Runtime detection"];
+ cluster0 -> adm -> ns -> pod; rt -> pod [style=dashed];
+}

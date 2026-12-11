@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; req ver graph0}
+ {rank=same; prs sys chk}
+ req [label="Customer request\nerase or access"];
+ ver [label="Verify identity\nsign-in or order"];
+ graph0 [label="Identity graph\nfrom data product"];
+ prs [class="focal", label="Privacy request service\nfan-out to systems"];
+ sys [label="Connectors, SaaS\nAPIs, manual tasks"];
+ chk [label="Verification\nsample deleted IDs"];
+ req -> ver -> graph0 -> prs -> sys -> chk;
+}

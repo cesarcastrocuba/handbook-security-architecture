@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ cur [label="Current profile\nassessed outcomes\nper service"];
+ tgt [label="Target profile\nrisk appetite and\nobligations"];
+ gap [class="focal", label="Gap analysis\nprioritized by\nscenario impact"];
+ road [label="Roadmap\ninitiatives and\nowners"];
+ cur -> gap; tgt -> gap; gap -> road;
+ road -> cur [label=" reassess", style=dashed];
+}

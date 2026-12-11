@@ -1,0 +1,18 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; actor threat risk}
+ {rank=same; control vuln asset}
+ actor [label="Threat actor\nmotivation and capability"];
+ threat [label="Threat\nwhat could happen"];
+ vuln [label="Vulnerability\nweakness that can be used"];
+ asset [class="focal", label="Asset\nvalue to the business"];
+ control [label="Control\nprevents, detects\nor recovers"];
+ risk [label="Risk\nlikelihood x impact"];
+ actor -> threat [label=" realises"];
+ threat -> vuln [label=" exploits"];
+ vuln -> asset [label=" exposes"];
+ control -> vuln [label=" reduces"];
+ control -> threat [label=" deters", style=dashed];
+ asset -> risk [label=" impact"];
+ threat -> risk [label=" likelihood"];
+}

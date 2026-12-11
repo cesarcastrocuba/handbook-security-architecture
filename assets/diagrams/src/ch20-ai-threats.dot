@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ sys [class="focal", label="AI system"];
+ pi [label="Prompt injection\ndirect and indirect"];
+ leak [label="Data leakage\nretrieval, prompts"];
+ tool [label="Excessive agency\ntool misuse"];
+ sc [label="Model supply chain"];
+ pi -> sys; leak -> sys; tool -> sys; sc -> sys;
+}

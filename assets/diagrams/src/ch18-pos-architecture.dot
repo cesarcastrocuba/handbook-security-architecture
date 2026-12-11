@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ term [label="PTS terminal\nP2PE"];
+ till [class="focal", label="Locked-down till image\nsemi-integrated"];
+ store [label="Store server\noffline up to 4 h"];
+ prov [label="Payment provider"];
+ term -> prov [label=" card data"]; till -> term [label=" amount"]; till -> store;
+}

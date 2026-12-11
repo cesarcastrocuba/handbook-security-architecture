@@ -34,6 +34,8 @@ retire legacy security deliberately; and keep the architecture adaptable so that
 Measurement turns security architecture from a set of opinions into a managed discipline. The challenge is choosing measures that reflect real
 risk, can be collected reliably and drive the right behaviour.
 
+![Figure 23.1 — Operational metrics, KPIs and board KRIs](../../assets/diagrams/rendered/ch23-metrics-pyramid.png){#fig-23-1 width="100%"}
+
 ### 23.1.1 Types of Security Measures
 
 **Definition.** Security measures are quantified observations about security; they include implementation measures, effectiveness measures,
@@ -144,6 +146,8 @@ Choose the primary basis for security measures.
 
 Maturity assessments describe how capable the organization is at security activities, from ad hoc to optimized. Used well, they find gaps and guide
 investment; used badly, they become scores to chase.
+
+![Figure 23.2 — The maturity assessment cycle](../../assets/diagrams/rendered/ch23-maturity.png){#fig-23-2 width="100%"}
 
 ### 23.2.1 Purposes of Maturity Assessment
 
@@ -351,6 +355,8 @@ Choose how security initiatives are funded.
 
 Every established organization carries legacy security: tools bought for threats that have changed, patterns designed for networks that no longer exist, and controls
 duplicated after acquisitions. Modernizing them is as important as adding new capabilities.
+
+![Figure 23.3 — Consolidating legacy security tools](../../assets/diagrams/rendered/ch23-legacy-modernization.png){#fig-23-3 width="100%"}
 
 ### 23.4.1 Security Debt
 
@@ -575,6 +581,8 @@ protocols with the data centre exit); cryptography (phase 2 of the post-quantum 
 other three distribution centres); and consolidation (security tools from 27 to 16, and a single detection platform). Each initiative named the key risk indicators it should move, its
 expected risk reduction range, its cost, its owner, what it would retire and its dependencies on the enterprise roadmap. Regulatory items, such as CRA readiness before December 2027, were
 scheduled by deadline. The roadmap was reviewed quarterly by the enterprise architecture board and re-planned yearly.
+
+![Figure 23.4 — The five themes of the three-year roadmap](../../assets/diagrams/rendered/ch23-roadmap-themes.png){#fig-23-4 width="100%"}
 
 **Costs and measures.** The roadmap was costed at about 11.5 million euros over three years, partly offset by about 1.1 million euros a year of tool consolidation savings once complete.
 The estimated reduction in the 90th-percentile loss of the top three scenarios was about 40%, with the store ransomware scenario expected to fall from about 6 million to about 4 million

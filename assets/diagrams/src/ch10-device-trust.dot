@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ dev [label="Device"];
+ mdm [label="Management\nenrolled, owned"];
+ edr [label="EDR health"];
+ patch [label="Patch level"];
+ post [class="focal", label="Posture decision\nfull, limited or no access"];
+ dev -> mdm; dev -> edr; dev -> patch; mdm -> post; edr -> post; patch -> post;
+}

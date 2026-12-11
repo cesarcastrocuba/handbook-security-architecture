@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ user [label="Employee"];
+ idp [class="focal", label="Workforce IdP\nsingle sign-on"];
+ saml [label="SaaS apps\nSAML / OIDC"];
+ int [label="Internal apps\nOIDC"];
+ legacy [label="Legacy apps\nheader proxy"];
+ user -> idp; idp -> saml; idp -> int; idp -> legacy;
+}

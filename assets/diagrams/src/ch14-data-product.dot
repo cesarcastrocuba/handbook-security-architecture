@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ src [label="Source systems"];
+ dp [class="focal", label="Customer data product\nlabels, pseudonymized\ncolumns"];
+ pol [label="Purpose-based\naccess policy"];
+ cons [label="Analysts and\nmodels"];
+ src -> dp; pol -> dp; dp -> cons [label=" masked\n by purpose"];
+}

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ need [label="Analytics or\nsharing need"];
+ agg [label="Aggregation"]; ps [label="Pseudonymization +\npurpose access"];
+ syn [label="Synthetic test data"]; dp [label="Differential privacy\nstatistics"];
+ cr [class="focal", label="Data clean room"];
+ need -> agg; need -> ps; need -> syn; need -> dp; need -> cr;
+}

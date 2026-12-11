@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ risk [class="focal", label="Risk\n(annualized loss exposure)"];
+ lef [label="Loss event frequency"]; lm [label="Loss magnitude"];
+ tef [label="Threat event frequency"]; vul [label="Vulnerability\n(susceptibility)"];
+ pl [label="Primary loss\nresponse, replacement,\nlost sales"];
+ sl [label="Secondary loss\nfines, reputation,\nclaims"];
+ risk -> lef; risk -> lm; lef -> tef; lef -> vul; lm -> pl; lm -> sl;
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ practice [class="focal", label="Security architecture\npractice"];
+ std [label="Standards and\nreference architectures"];
+ rev [label="Design reviews and\nthreat modelling"];
+ svc [label="Shared security\nservices roadmap"];
+ adv [label="Advisory and\nengagement"];
+ debt [label="Security architecture\ndebt register"];
+ practice -> std; practice -> rev; practice -> svc; practice -> adv; practice -> debt;
+}

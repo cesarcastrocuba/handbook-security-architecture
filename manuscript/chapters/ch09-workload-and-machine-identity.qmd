@@ -42,6 +42,8 @@ certificates, tokens and device identities that systems use to authenticate. The
 human identities many times over and are governed far less. An inventory is the starting point for every
 improvement.
 
+![Figure 9.1 — Kinds of non-human identity in the inventory](../../assets/diagrams/rendered/ch09-nhi-inventory.png){#fig-9-1 width="100%"}
+
 ### 9.1.1 Types of Non-Human Identity
 
 **Definition.** Non-human identities are identities used by software, devices or automated processes
@@ -180,6 +182,8 @@ Choose how to handle a non-human identity with no identifiable owner.
 Workload identity federation lets a workload prove who it is using a credential issued by the platform it
 runs on, and exchange that credential for access to other systems, without any stored secret. It is the
 machine equivalent of single sign-on and the core pattern of secretless architecture.
+
+![Figure 9.2 — Workload identity federation and token exchange](../../assets/diagrams/rendered/ch09-workload-federation.png){#fig-9-2 width="100%"}
 
 ### 9.2.1 Platform-Issued Workload Identity
 
@@ -320,6 +324,8 @@ Choose the workload identity system for a multi-platform estate.
 Even with federation, some secrets remain: legacy databases that only accept passwords, external APIs
 that only issue keys, devices that cannot run modern protocols. The goal is to make these few secrets
 dynamic, vaulted and short-lived, and to make leaks detectable and recoverable.
+
+![Figure 9.3 — Steps towards eliminating long-lived secrets](../../assets/diagrams/rendered/ch09-secret-elimination.png){#fig-9-3 width="100%"}
 
 ### 9.3.1 The Secret Elimination Hierarchy
 
@@ -597,6 +603,8 @@ on behalf of a user. They combine properties of workloads and of delegated users
 risks: they can be manipulated through their inputs, they may chain many actions quickly, and their
 behaviour is less predictable than conventional code. Chapter 20 covers AI system security more broadly;
 this section covers their identity.
+
+![Figure 9.4 — An AI agent acting on behalf of a user through a tool gateway](../../assets/diagrams/rendered/ch09-agent-identity.png){#fig-9-4 width="100%"}
 
 ### 9.5.1 What Makes Agent Identity Different
 

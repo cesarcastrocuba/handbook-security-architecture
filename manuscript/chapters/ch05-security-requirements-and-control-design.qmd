@@ -41,6 +41,8 @@ assets, written so that it can be designed, tested and traced. Good requirements
 sources — the business attribute profile, the risk scenarios and the obligations — and are expressed at
 a level that leaves design freedom while removing ambiguity.
 
+![Figure 5.1 — From risk scenario to tested security requirement](../../assets/diagrams/rendered/ch05-risk-to-requirement.png){#fig-5-1 width="100%"}
+
 ### 5.1.1 Sources of Security Requirements
 
 **Definition.** Sources of security requirements are the inputs from which requirements are derived:
@@ -185,6 +187,8 @@ Choose how security requirements reach delivery teams.
 A control is any measure that modifies risk. Controls differ in what they do, how they work and where
 they sit, and a sound architecture combines them so that the failure of one does not mean the failure of
 the defence. This section gives the vocabulary and the principles for designing that combination.
+
+![Figure 5.2 — Control types as layers](../../assets/diagrams/rendered/ch05-control-layers.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 Controls by Function
 
@@ -464,6 +468,8 @@ Choose how to store and manage the common control framework.
 A control that exists is not necessarily a control that works. Effectiveness asks whether a control,
 as designed and as operated, actually modifies the risk it was meant to modify. Assurance is the
 evidence that gives stakeholders justified confidence in that answer.
+
+![Figure 5.3 — From a designed control to an effective one](../../assets/diagrams/rendered/ch05-assurance.png){#fig-5-3 width="100%"}
 
 ### 5.4.1 Design and Operating Effectiveness
 
@@ -764,6 +770,8 @@ warning, supply chain security for critical suppliers, and the Article 20 obliga
 to approve and oversee the measures and to follow training. Nine controls were added and 21
 strengthened, bringing the framework to 180 controls. The PCI DSS team moved to the shared framework,
 and evidence lists for PCI DSS, NIS2 and ISO/IEC 27001 were generated from it, filtered by scope.
+
+![Figure 5.4 — One common control set mapped to several obligations](../../assets/diagrams/rendered/ch05-common-controls.png){#fig-5-4 width="100%"}
 
 **Costs and measures.** The mapping took about 90 days of analyst and architect effort; implementing the
 gaps took most of a year. Automated evidence rose from 68% to 74% of controls. The PCI DSS assessment,

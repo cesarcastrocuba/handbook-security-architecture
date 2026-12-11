@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ partner [label="Marketplace seller\nor partner"];
+ fed [label="Partner IdP\nfederation"];
+ gw [class="focal", label="Partner API gateway\nscoped tokens,\nquotas"];
+ api [label="Catalogue, orders,\nstock APIs"];
+ partner -> fed -> gw -> api;
+}

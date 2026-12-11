@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ sabsa [label="SABSA\nbusiness-driven design method"];
+ csf [label="NIST CSF 2.0\noutcomes and profiles"];
+ iso [label="ISO/IEC 27001 / 27002\nmanagement system and controls"];
+ cis [label="CIS Controls and Benchmarks\nprioritized safeguards, hardening"];
+ arch [class="focal", label="Security architecture\nof the retailer"];
+ sabsa -> arch [label=" method"]; csf -> arch [label=" target profile"];
+ iso -> arch [label=" certification scope"]; cis -> arch [label=" baselines"];
+}

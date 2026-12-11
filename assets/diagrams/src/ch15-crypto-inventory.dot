@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ scan [label="Discovery\ncode, certificates,\nprotocols, HSMs"];
+ cbom [class="focal", label="Cryptographic inventory\n(CBOM)"];
+ risk [label="Prioritize\ndata lifetime,\nexposure"];
+ agile [label="Crypto agility\nconfigurable algorithms"];
+ scan -> cbom -> risk -> agile;
+}

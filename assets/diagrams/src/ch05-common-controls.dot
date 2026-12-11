@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ pci [label="PCI DSS"]; nis [label="NIS2"]; iso [label="ISO/IEC 27001"];
+ ccf [class="focal", label="Common control set\none control, many mappings"];
+ test [label="Automated tests"]; ev [label="Evidence store"];
+ pci -> ccf; nis -> ccf; iso -> ccf;
+ ccf -> test -> ev;
+}

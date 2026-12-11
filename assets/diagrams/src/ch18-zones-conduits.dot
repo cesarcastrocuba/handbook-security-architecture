@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ it [label="Enterprise IT"];
+ dmz [class="focal", label="OT DMZ\nbrokered conduits"];
+ sup [label="Supervisory zone\nWCS, HMIs"];
+ ctl [label="Control zone\nPLCs, SL 3"];
+ saf [label="Safety zone\nisolated"];
+ vend [label="Supplier equipment\nzero trust gateway"];
+ it -> dmz -> sup -> ctl; ctl -> saf [style=dashed, label=" monitor only"]; vend -> dmz;
+}

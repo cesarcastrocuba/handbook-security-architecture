@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ ent [class="focal", label="Enterprise security architecture\nprinciples, shared services,\nzone model, target profile"];
+ sol [label="Solution security architecture\nthreat model, control allocation,\ntrust boundaries per solution"];
+ sw [label="Software security architecture\nauthentication, authorization,\nsecrets and input handling in code"];
+ ent -> sol [label=" standards and\n reusable services"];
+ sol -> sw [label=" security requirements\n and patterns"];
+ sw -> sol [label=" design feedback", style=dashed];
+ sol -> ent [label=" exceptions and debt", style=dashed];
+}

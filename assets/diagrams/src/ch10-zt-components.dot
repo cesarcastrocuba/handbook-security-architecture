@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ subj [label="Subject\nuser, device, workload"];
+ pep [label="Policy enforcement\npoint"];
+ pe [class="focal", label="Policy engine\nand administrator"];
+ sig [label="Signals\nidentity, posture,\nthreat intel"];
+ res [label="Enterprise\nresource"];
+ subj -> pep -> res; pep -> pe [label=" decide"]; sig -> pe;
+}

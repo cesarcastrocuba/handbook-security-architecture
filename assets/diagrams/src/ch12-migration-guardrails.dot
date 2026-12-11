@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ app [label="Wave-1 application"];
+ pre [label="Preventive guardrails\norg policies"];
+ det [label="Detective guardrails\nposture rules"];
+ lz [class="focal", label="Landing zone\naccount"];
+ go [shape=diamond, label="Go-live\ncheck"];
+ app -> pre -> lz; det -> lz; lz -> go;
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ intake [label="Change intake\nshort security brief"];
+ triage [shape=diamond, label="Risk tier?"];
+ t1 [class="focal", label="Tier 1\nfull threat model,\ndesign authority review"];
+ t2 [label="Tier 2\nreview,\ntemplate threat model"];
+ t3 [label="Tier 3\nself-service checklist"];
+ intake -> triage;
+ triage -> t1 [label=" high"]; triage -> t2 [label=" medium"]; triage -> t3 [label=" low"];
+}

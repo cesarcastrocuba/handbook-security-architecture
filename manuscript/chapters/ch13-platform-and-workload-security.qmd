@@ -39,6 +39,8 @@ Hardening reduces the attack surface of systems by removing what is not needed a
 securely. Immutable infrastructure keeps systems in their hardened state by replacing them rather than
 changing them in place.
 
+![Figure 13.1 — Immutable infrastructure from hardened base to deployment](../../assets/diagrams/rendered/ch13-immutable-pipeline.png){#fig-13-1 width="100%"}
+
 ### 13.1.1 Secure Baselines
 
 **Definition.** A secure baseline is a documented, testable configuration standard for a class of system, such
@@ -167,6 +169,8 @@ Containers and Kubernetes have become the standard runtime for many applications
 consistency and isolation, but default configurations are permissive, and the orchestrator itself is a powerful
 control plane. NIST SP 800-190, *Application Container Security Guide*, organizes the risks into images,
 registries, orchestrators, containers and host operating systems; this section follows the same layers.
+
+![Figure 13.2 — Layers of Kubernetes security](../../assets/diagrams/rendered/ch13-kubernetes-layers.png){#fig-13-2 width="100%"}
 
 ### 13.2.1 Image and Registry Security
 
@@ -304,6 +308,8 @@ Serverless functions and managed services shift much of the platform's security 
 new concerns: fine-grained permissions per function, event sources as inputs, and the isolation of tenants in
 services shared by many customers. Multi-tenant software built by the organization itself raises the same
 isolation questions from the other side.
+
+![Figure 13.3 — Tenant isolation models](../../assets/diagrams/rendered/ch13-tenant-isolation.png){#fig-13-3 width="100%"}
 
 ### 13.3.1 Serverless Security Model
 
@@ -720,6 +726,8 @@ Default-deny network policies were introduced with allow rules generated from ob
 container-optimized operating system replaced every 14 days, SSH was removed, and break-glass node access went through the
 privileged access path. Secrets moved from Kubernetes secrets to the secrets manager through a storage driver, and runtime
 detection was deployed on all nodes.
+
+![Figure 13.4 — The hardened runtime for the checkout platform](../../assets/diagrams/rendered/ch13-checkout-runtime.png){#fig-13-4 width="100%"}
 
 **Costs and measures.** The programme took one quarter and about 160 days of effort from the platform team and the four
 service teams. Critical vulnerabilities in running images fell from 312 to 9, all with exceptions and dates. All application

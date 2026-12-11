@@ -37,6 +37,8 @@ attacks catalogued by OWASP and MITRE ATLAS.
 AI systems inherit every threat to ordinary software and add new ones that come from how models learn and how they process language. Understanding
 those new threats is the basis for proportionate controls.
 
+![Figure 20.1 — The main threats to an AI system](../../assets/diagrams/rendered/ch20-ai-threats.png){#fig-20-1 width="100%"}
+
 ### 20.1.1 What Makes AI Systems Different
 
 **Definition.** AI systems differ from conventional software in that their behaviour is learned from data rather than specified, is
@@ -155,6 +157,8 @@ Choose how an AI system accesses data on behalf of users.
 Models, the data they learn from and the content they retrieve are the assets at the heart of AI systems. A shared platform that governs how they
 are obtained, stored and used gives the organization consistent control.
 
+![Figure 20.2 — The AI platform: model gateway, curated retrieval and evaluation](../../assets/diagrams/rendered/ch20-ai-platform.png){#fig-20-2 width="100%"}
+
 ### 20.2.1 AI Platform and Model Gateway
 
 **Definition.** An AI platform provides shared services for building and running AI systems; a model gateway is the single path through which
@@ -272,6 +276,8 @@ Choose how models are sourced for an AI system.
 
 Assistants that only answer questions can mislead or disclose. Agents that use tools can act. The architecture around agents decides how much harm a
 manipulated or mistaken agent can do.
+
+![Figure 20.3 — Agent tool use through a gateway with delegated tokens](../../assets/diagrams/rendered/ch20-tool-gateway.png){#fig-20-3 width="100%"}
 
 ### 20.3.1 Guardrail Layers
 
@@ -625,6 +631,8 @@ whose structured output was passed to the assistant. Guardrails at the gateway s
 content. Retrieval used a customer-facing index built from the policy set. Rate limits per customer and per session, and a daily budget, applied at the gateway, with bot
 signals from the edge (Chapter 17). Conversations were logged with sources and tool calls for 90 days. A red team ran about 1,200 attack prompts from ATLAS-based scenarios
 before launch and monthly afterwards.
+
+![Figure 20.4 — The customer service assistant](../../assets/diagrams/rendered/ch20-customer-assistant.png){#fig-20-4 width="100%"}
 
 **Costs and measures.** The work took about five months and cost about 450,000 euros, including red teaming and contact centre integration. In pre-launch testing, the
 guardrails blocked about 88% of injection attempts; none of the remainder caused an unauthorized action or disclosure, because tools and data access were enforced outside

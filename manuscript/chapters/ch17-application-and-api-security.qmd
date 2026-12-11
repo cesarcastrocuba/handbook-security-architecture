@@ -36,6 +36,8 @@ technical attacks.
 An application security reference architecture describes how secure applications are built in the organization: which requirements apply,
 which shared components provide security functions, and which classes of weakness each layer must prevent.
 
+![Figure 17.1 — The application security reference architecture](../../assets/diagrams/rendered/ch17-appsec-reference.png){#fig-17-1 width="100%"}
+
 ### 17.1.1 Layers of Application Security
 
 **Definition.** The layers of application security are the places in an application's architecture where security functions are applied:
@@ -157,6 +159,8 @@ Choose how application security requirements are met.
 
 APIs expose business functions directly, without the constraints a user interface imposes. They are the main interface for mobile apps,
 partners and services, and the main target of automated attacks.
+
+![Figure 17.2 — API security from inventory to object-level authorization](../../assets/diagrams/rendered/ch17-api-security.png){#fig-17-2 width="100%"}
 
 ### 17.2.1 API Inventory and Exposure Classes
 
@@ -389,6 +393,8 @@ Choose where browser applications keep tokens.
 
 Event-driven systems pass messages through brokers and webhooks rather than direct calls. The security questions are the same as for APIs — who sent
 this, may they send it, has it been altered, who can read it — but the answers are often neglected because no user is directly involved.
+
+![Figure 17.3 — Securing events, topics and webhooks](../../assets/diagrams/rendered/ch17-event-security.png){#fig-17-3 width="100%"}
 
 ### 17.4.1 Broker Security Architecture
 
@@ -626,6 +632,8 @@ for four weeks and was then enforced. First-party bundles used Subresource Integ
 allowed it. A script inventory recorded each script's owner, purpose and approval, and adding one required a change through the design authority. Change detection
 combined CSP violation reports with a synthetic browser that loaded the payment page every 15 minutes, compared scripts and headers with the approved baseline and
 alerted the security operations centre.
+
+![Figure 17.4 — The scripts allowed on the payment page](../../assets/diagrams/rendered/ch17-payment-page.png){#fig-17-4 width="100%"}
 
 **Costs and measures.** The work took about three months and cost about 180,000 euros, mostly in checkout changes and testing. Scripts on the payment page fell from
 47 to 9. Conversion on the payment step did not change measurably. In its first six months, the same pattern applied to the other checkout pages detected two unauthorized script changes made

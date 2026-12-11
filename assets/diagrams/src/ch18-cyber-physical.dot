@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=TB;
+ subgraph cluster_store { label="Store"; pos [label="Tills and terminals"]; bld [label="Building and\nrefrigeration"]; cam [label="Cameras and IoT"]; }
+ subgraph cluster_dc { label="Distribution centre"; wcs [label="Warehouse control"]; plc [label="Sorter, AS/RS,\nAMRs, PLCs"]; }
+ owners [class="focal", label="Owners\nstore ops, facilities,\nlogistics"];
+ owners -> pos; owners -> bld; owners -> cam; owners -> wcs; wcs -> plc;
+}

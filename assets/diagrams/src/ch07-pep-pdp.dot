@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ user [label="Caller\nuser or workload"];
+ pep [label="Policy enforcement point\ngateway, service, sidecar"];
+ pdp [class="focal", label="Policy decision point\npolicy engine"];
+ pip [label="Policy information\nattributes, relationships"];
+ pap [label="Policy administration\npolicy as code, review"];
+ res [label="Resource"];
+ user -> pep -> res;
+ pep -> pdp [label=" decision?"]; pdp -> pip; pap -> pdp;
+}

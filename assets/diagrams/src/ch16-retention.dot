@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ order [label="Order data"];
+ fin [label="Finance retention\nperiod"];
+ anon [class="focal", label="Anonymize"];
+ mkt [label="Marketing profile"];
+ del [label="Delete 24 months\nafter last activity"];
+ bkp [label="Backups 35 days\nreapply deletion log"];
+ order -> fin -> anon; mkt -> del; del -> bkp [style=dashed];
+}

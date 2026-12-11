@@ -37,6 +37,8 @@ regular, realistic exercises.
 Assume breach is a design stance: every component is designed on the assumption that its neighbours, its network or its administrators
 may be compromised. Blast radius is the measure of how much damage a single compromise can cause.
 
+![Figure 21.1 — Cells and protected accounts that limit blast radius](../../assets/diagrams/rendered/ch21-blast-radius.png){#fig-21-1 width="100%"}
+
 ### 21.1.1 Assume-Breach Design
 
 **Definition.** Assume-breach design builds systems so that the compromise of any single component, identity or network segment has
@@ -155,6 +157,8 @@ Choose how to limit blast radius in a large platform.
 
 Cyber recovery is the ability to restore services after an attack that has compromised production, its administrators and possibly its backups. It needs copies
 the attacker cannot change, environments the attacker cannot reach, and a sequence that rebuilds trust before restoring data.
+
+![Figure 21.2 — Recovery from a cyber recovery vault through a clean room](../../assets/diagrams/rendered/ch21-recovery-vault.png){#fig-21-2 width="100%"}
 
 ### 21.2.1 From Disaster Recovery to Cyber Recovery
 
@@ -373,6 +377,8 @@ Choose how stores are handled when ransomware is detected centrally.
 
 When everything is down, the organization must decide what it needs first to keep operating. The minimum viable company is that smallest set of services, data, people and
 infrastructure, defined in advance with the business.
+
+![Figure 21.3 — The minimum viable company and what it depends on](../../assets/diagrams/rendered/ch21-mvc.png){#fig-21-3 width="100%"}
 
 ### 21.4.1 Defining the Minimum Viable Company
 
@@ -598,6 +604,8 @@ infrastructure code, golden images, the directory and identity provider configur
 HSM partition. Copies were scanned for malware and compared with expected volumes before being marked clean. A clean room template could be deployed inside the vault organization in
 about two hours. The recovery sequence was automated where possible: identity, DNS, PKI and secrets, logging, platforms, data, then the order platform, payment integration and supplier
 payment.
+
+![Figure 21.4 — The recovery sequence measured in the second exercise](../../assets/diagrams/rendered/ch21-recovery-sequence.png){#fig-21-4 width="100%"}
 
 **Costs and measures.** The vault took about ten months to build and cost about 1.9 million euros, with running costs of about 420,000 euros a year. In the second full exercise, the
 team restored the minimum viable company's central systems in about 22 hours using only vault assets: identity in 6 hours, PKI and secrets in 3, platforms and data in 7 and applications

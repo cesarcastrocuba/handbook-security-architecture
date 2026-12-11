@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ cust [label="Signed-in customer"];
+ asst [class="focal", label="Customer assistant\n4 tools"];
+ sum [label="Tool-less summarizer\nfor emails and notes"];
+ idx [label="Customer index\nlabelled content only"];
+ tg [label="Tool gateway\ncustomer-delegated token"];
+ cust -> asst -> tg; asst -> idx; sum -> asst [label=" summaries"];
+}

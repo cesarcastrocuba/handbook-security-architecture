@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; wl plat}
+ {rank=same; sts res}
+ wl [label="Workload\n(order service)"];
+ plat [label="Platform identity\nsigned token"];
+ sts [class="focal", label="Token exchange\ntrust policy"];
+ res [label="Cloud resource\nor partner API"];
+ wl -> plat [label=" attested"]; plat -> sts; sts -> res [label=" short-lived\n credential"];
+}

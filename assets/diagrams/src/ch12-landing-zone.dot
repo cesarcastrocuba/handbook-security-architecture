@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ org [class="focal", label="Cloud organization\npolicies and guardrails"];
+ sec [label="Security accounts\nlogging, tooling"];
+ net [label="Network hub"];
+ shared [label="Shared services"];
+ wl [label="Workload accounts\nper product and stage"];
+ org -> sec; org -> net; org -> shared; org -> wl; wl -> net; wl -> sec [label=" logs", style=dashed];
+}

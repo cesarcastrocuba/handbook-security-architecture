@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ idp [class="focal", label="Workforce IdP\nall 6 services"];
+ cloud [label="Primary cloud\n4 of 6 services"];
+ net [label="Managed network provider\n3 of 6 services"];
+ mft [label="One MFT product\n11 critical suppliers"];
+ svc [label="Important business services"];
+ idp -> svc; cloud -> svc; net -> svc; mft -> svc;
+}

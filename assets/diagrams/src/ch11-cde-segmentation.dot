@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ subgraph cluster_store { label="Store"; term [label="Payment terminals\nP2PE"]; till [label="Tills"]; staff [label="Staff and guest"]; }
+ prov [class="focal", label="Payment provider\ntokenization"];
+ core [label="Central services\ntokens only"];
+ term -> prov [label=" encrypted card data"];
+ till -> core; core -> prov [label=" tokens"];
+ staff -> till [style=invis];
+}

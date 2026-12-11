@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ tools [label="27 security tools"];
+ cons [class="focal", label="Consolidate on\nplatform services"];
+ res [label="16 tools\n~1.1 M EUR/yr saved"];
+ tools -> cons -> res;
+}

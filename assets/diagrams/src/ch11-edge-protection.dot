@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; client cdn waap}
+ {rank=same; gw origin}
+ client [label="Clients and bots"];
+ cdn [label="CDN and\nDDoS scrubbing"];
+ waap [class="focal", label="WAAP\nWAF, bot, API\nprotection"];
+ gw [label="API gateway"];
+ origin [label="Origin services\nonly accept edge"];
+ client -> cdn -> waap -> gw -> origin;
+}

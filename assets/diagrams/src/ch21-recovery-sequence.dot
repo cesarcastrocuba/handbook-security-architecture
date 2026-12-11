@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ id [label="Identity\n6 h"]; pki [label="PKI and\nsecrets 3 h"];
+ plat [label="Platforms\nand data 7 h"]; apps [label="Applications\n6 h"];
+ mvc [class="focal", label="MVC in ~22 h"];
+ id -> pki -> plat -> apps -> mvc;
+}
