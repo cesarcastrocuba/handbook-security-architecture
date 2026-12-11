@@ -112,6 +112,11 @@
       "title": "2.4 Engagement Model and Architecture Services",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch02-enterprise-architecture-practice.html#sec-engagement-model"
     },
+    "EA:22.3": {
+      "number": "22.3",
+      "title": "22.3 AI Governance and Regulation",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-ai-governance"
+    },
     "EA:6.4": {
       "number": "6.4",
       "title": "6.4 Guardrails and Paved Roads",
@@ -222,6 +227,16 @@
       "title": "17.7 Guardrails and Compliance by Default",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_17_7"
     },
+    "SA:19.5": {
+      "number": "19.5",
+      "title": "19.5 AI Security, Privacy and Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_5"
+    },
+    "SA:19.8": {
+      "number": "19.8",
+      "title": "19.8 Agentic AI Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_8"
+    },
     "SW:12.6": {
       "number": "12.6",
       "title": "12.6 API Security Design",
@@ -256,6 +271,11 @@
       "number": "18.5.2",
       "title": "18.5.2 Using Cryptography Correctly",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec_18_5_2"
+    },
+    "SW:25": {
+      "number": "25",
+      "title": "25. AI in Software Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-ai-software-architecture"
     }
   }
 }
