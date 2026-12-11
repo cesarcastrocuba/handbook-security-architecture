@@ -8,7 +8,7 @@
 | Date | 2026-12-11 |
 | Depends on | [Editorial brief](brief.md) approval (Gate 1) |
 | Profile | `standard` `1.1.0` |
-| Pilot | Section 10.1 Logical Components and Policy Decisions — Gate 3 pending (PR #3) |
+| Pilot | Section 10.1 Logical Components and Policy Decisions — Gate 3 approved 2026-12-11 ([PR #3](https://github.com/cesarcastrocuba/handbook-security-architecture/pull/3)) |
 
 Every chapter opens with *When to Use This Chapter* and *Key Takeaway* and ends with a *Worked
 Example* (with its *Review Checklist*) and *Further Reading*; those elements are not repeated below.
