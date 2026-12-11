@@ -1,0 +1,151 @@
+# Appendix A — Worked Security Cases on the Reference Scenario
+
+The chapters develop the reference retailer's security architecture one concern at a time, in the examples of each section and the worked example at the end of each chapter. This appendix assembles those steps into cases that cross chapters. A.1 describes the reference organization and its security architecture as they stand at the end of the book; A.2 follows one risk, store ransomware, from the board's appetite to the controls and the recovery test; A.3 to A.5 show the architecture at work in an acquisition, in the protection of the online checkout and in a change of regulation; A.6 collects the canonical security facts that the chapters share; and A.7 indexes the worked examples and their failure scenarios. Figures, measures and dates are illustrative: they come from the narrative of the chapters and are not benchmarks.
+
+## A.1 The Reference Organization
+
+**Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the architecture trilogy. It sells through about 180 own stores, 40 more after the acquisition of a regional competitor, a web shop, a mobile app, a contact centre and a marketplace channel. It runs about 150 applications, four distribution centres, a primary cloud provider and a remaining data centre that it is leaving. Its online checkout, designed in the *Solutions Architecture Handbook* and built in the *Software Architecture Handbook*, takes about 500 orders per second at peak. Six important business services carry impact tolerances under an operational resilience regulation: online ordering (4 hours), store sales and payment (2 hours, with tills that trade offline), click and collect, customer refunds, store replenishment and supplier payment. As a food distributor it is an important entity under NIS2 (Section 5.6).
+
+**Starting point.** At the start of the book the retailer owned 27 security products and no catalogue of security services. In one year it suffered a card-skimming script on a marketing page, credential stuffing against customer accounts and a failed audit of privileged access (Section 1.6). Its security team of 14 people worked mostly in operations.
+
+**Practice.** A chief security architect and three domain security architects — identity and access, cloud and platform, and stores and operational technology — sit in the architecture practice with a dotted line to the CISO. They run eight security architecture services, with 22 security champions in delivery teams, and review designs in the weekly architecture design authority by risk tier (Sections 2.2 and 2.6). The mandate, from the CIO and the CISO, covers standards, tier 1 and tier 2 designs and all exceptions.
+
+**Architecture.** Nine security principles and eight shared security services organize the design (Section 1.6). SABSA attribute profiles describe the six important services, NIST CSF 2.0 profiles report to the board and ISO/IEC 27001 certifies online ordering and the shared platforms (Section 3.6). A common control framework of 180 controls, held as data, maps to PCI DSS v4.0.1, NIS2, ISO/IEC 27001, GDPR, the Cyber Resilience Act, the AI Act and contractual requirements (Sections 5.6 and 22.2). Identity is the primary boundary: one workforce identity provider, phishing-resistant sign-in, externalized authorization, just-in-time privilege, one customer identity and owned workload identities (Part II). Platforms carry most controls: a site template for stores and distribution centres, a landing zone with preventive guardrails, hardened images and admission policies, and service templates for applications (Parts III and IV). A cyber recovery vault and a tested minimum viable company protect the important services when prevention fails (Section 21.6).
+
+**Governance and measures.** A six-page security policy approved by the board risk committee, 31 standards, an exception process with expiry and compensating controls, and a one-page board scorecard of eight key risk indicators govern the architecture (Sections 22.1, 22.4 and 23.1). A three-year roadmap of 14 initiatives in five themes evolves it (Section 23.6).
+
+## A.2 Following One Risk from the Board to the Recovery Test
+
+**The risk.** Ransomware that stops the stores is the retailer's largest quantified cyber risk. The risk analysis of Section 4.6 estimated a 90th-percentile annual loss of about 21 million euros against a tolerance of 8 million. The attack path was clear: a supplier's remote-access tool with a shared local administrator account reached store servers, store servers shared credentials with central systems, and the same administrators could change the backups.
+
+**The design decision.** Of the options compared, the retailer chose a combination: supplier access through a zero trust gateway, tiered administration of store servers, a separate identity domain for backup administration and immutable backups. It cost about 2.3 million euros and reduced the estimated 90th-percentile loss to about 5 million (Section 4.6). The design rule that no credential may reach more than one important service became one of six risk-derived design rules.
+
+**The controls in each domain.**
+
+| Step | Control | Chapter |
+| :--- | :--- | :--- |
+| Remove standing privilege | Just-in-time, ticket-linked elevation for store support staff, up to four hours; standing assignments 1,180 → 64 | 7.6 |
+| Govern supplier access | 31 suppliers moved from VPN to the zero trust gateway; later, revocation of a managed service provider tested in 9 minutes | 7.5, 19.3 |
+| Contain the store | Store and distribution-centre site template with segmented zones; refunds and price changes fail closed offline | 10.6, 11.6 |
+| Harden endpoints | Endpoint detection on store systems as a condition of the CFO's risk acceptance for store payments | 1.6 |
+| Separate recovery | Backup administration in its own identity domain with hardware keys; compliance-mode retention of 35 days | 21.2 |
+| Recover cleanly | Cyber recovery vault in a separate cloud organization, isolated recovery environment, escrowed keys | 21.6 |
+
+: Controls that treat the store ransomware risk
+
+**The test.** The first recovery exercise was blocked for about nine hours because the order database's customer-managed key had not been escrowed to the vault; key escrow became automatic at key creation, with a daily check. The second exercise restored the minimum viable company in about 22 hours, against about five days before the vault (Section 21.6). Store restoration from the vault takes about 1 hour 40 minutes (Section 4.6).
+
+**The measure.** Measured recovery time of the minimum viable company is one of the eight board indicators. In the roadmap of Section 23.6 the estimated 90th-percentile loss from store ransomware falls from about 6 million to about 4 million euros. The same chapter shows why the indicators matter: a privileged access initiative reported all milestones green while identities with a path to domain administration grew from 37 to 58, because cloud roles created during the data-centre exit carried directory synchronization rights. Since then a roadmap item is green only if its indicators are in range.
+
+## A.3 Securing an Acquisition End to End
+
+**Context.** The retailer acquired a regional competitor with 40 stores, about 46 applications and a security team of three; integration was planned over 24 months in three tranches (Section 2.6).
+
+**Before close.** Security due diligence started four months before signing. Exposed services (14, two of them remote desktop) and nine leaked credentials were closed before close as a condition of the deal. Endpoint detection coverage on the acquired estate went from 61% to 99% within three weeks of close (Section 19.6).
+
+**Day 1.** A connection zone with nine permitted flows and a one-way trust to three acquirer applications connected the two estates. The acquired estate was measured against 18 critical standards in 30 days, giving 11 remediation items and three bridging controls (Sections 2.6 and 19.6). A privileged password reset hit an undiscovered service account of the price and promotion distribution service, and 40 acquired stores showed old prices for about four hours; service-account discovery now precedes any mass reset.
+
+**Integration.** Three workforce directories and 11 trust and synchronization relationships became one identity provider; the acquired directory was switched off in month 19 and leaver processing fell from three days to 22 minutes (Section 6.6). Of 1.4 million acquired customer accounts, 380,000 overlapped with the retailer's 6.2 million; wrapped password hashes avoided forced resets and 71% of the overlaps were linked, with 27 fraudulent link attempts found and reversed (Section 8.6). The flat networks of the acquired stores were rebuilt on the site template with network access control and validated point-to-point encryption, removing about 2,300 devices from PCI DSS scope (Section 11.6).
+
+**Cost.** The first six months of security integration cost about 1.3 million euros with a temporary team of eight (Section 19.6).
+
+## A.4 Protecting the Online Checkout
+
+The checkout is the system that both the architecture trilogy and this book follow most closely. Its protection crosses almost every chapter:
+
+- **Identity.** Customers sign in through the customer identity platform, with passkeys used in 46% of sign-ins; account takeover fell by 87% (Section 8.6 and Chapter 8). The web checkout uses a back end for front end; tokens for payment and administration live five minutes; the mobile app uses DPoP (Chapter 6).
+- **Authorization.** Order, refund and pricing decisions are externalized to policy decision points, with refunds above 250 euros requiring a second approval and refunds never exceeding the original payment (Chapters 7 and 17).
+- **Workload identity.** The order service replaced 23 static secrets with workload identity and short-lived certificates (Section 9.6).
+- **Runtime.** The checkout platform moved from 41 container images with 312 critical vulnerabilities to six hardened images, admission control and nodes replaced every 14 days (Section 13.6).
+- **Data.** The order database and the customer data product use customer-managed keys; card data is tokenized at the payment provider, with detokenization for refunds rate-limited (Chapters 12 and 14).
+- **Payment page.** Scripts on the payment page fell from 47 to 9, under a nonce-based content security policy, subresource integrity and a synthetic browser that checks the page every 15 minutes (Section 17.6).
+- **Edge.** A web application and API protection service with always-on DDoS protection absorbed a layer 7 attack of 1.2 million requests per minute on search (Chapter 11). External TLS is 63% hybrid post-quantum after the first year of the migration plan (Section 15.6).
+- **Recovery.** Online ordering has its own regional cells and staged deployments; its core range for home delivery is part of the minimum viable company (Chapter 21).
+
+## A.5 Responding to a Change in Regulation
+
+**Context.** In the same period, the retailer became an important entity under NIS2, prepared for the Cyber Resilience Act as a producer of 23 own-brand products with digital elements, and deployed two high-risk AI systems in human resources under the AI Act (Sections 5.6, 20.4 and 22.2).
+
+**One control set.** Instead of a project per regulation, each new obligation was mapped to the common control framework (Section 5.6). The framework moved to an OSCAL catalogue with component definitions for the landing zone, the identity provider and the service templates; 112 of 180 controls are tested automatically, and evidence is stored once in an immutable evidence store with views for each audience (Section 22.3). One reporting decision tree, shared by the security operations centre and the data protection officer, decides which incident goes to which authority (Section 22.2).
+
+**Effect.** Automated evidence rose from 74% to 86%, preparation for the PCI DSS assessment fell from nine to four weeks, and a NIS2 supervisory questionnaire that had taken six weeks was answered in eight working days (Section 22.6). The failure scenario of the same section is a warning about populations: the multi-factor authentication test covered only federated applications and missed 11 administrator accounts in a legacy finance application that still used passwords alone. Tests now compare their population with the full inventory.
+
+## A.6 Canonical Security Facts
+
+The chapters share the facts in Table A.1. New examples that use the reference retailer should remain consistent with them. Facts inherited from the *Enterprise Architecture Handbook* are marked EA.
+
+| Area | Fact | Value | Section |
+| :--- | :--- | :--- | :--- |
+| Organization | Stores and sites | ~180 own stores + 40 acquired; 4 distribution centres | 1.6, 18.2 |
+| Organization | Applications | ~150; 23 support important business services | EA |
+| Organization | Important business services | 6; tolerances online ordering 4 h, store sales 2 h with offline tills | EA, 1.6 |
+| Practice | Security architects | Chief + 3 domain architects; 22 champions at 10% of their time | 2.6 |
+| Practice | Review lead time | Tier 1 from 4 weeks to 6 days; 88% reviewed before implementation | 2.4, 2.6 |
+| Practice | Security debt | 63 items from 9 root causes → 29 after 18 months | 2.5 |
+| Frameworks | Controls | 142 (61% automated evidence) → 171 → 180; 112 tested automatically | 3.6, 5.6, 22.3 |
+| Frameworks | ISO/IEC 27001 | Online ordering + platforms; certified in month 14 | 3.6 |
+| Risk | Store ransomware | P90 loss 21 M EUR → 5 M after option C (cost 2.3 M); tolerance 8 M | 4.6 |
+| Risk | Domain-admin paths | 2,140 identities → 37 in 9 months; 58 after the data-centre exit, then corrected | 4.4, 23.6 |
+| Identity | Workforce | ~16,500 identities, ~13,800 people; 108 applications federated | 6.6 |
+| Identity | Phishing-resistant sign-in | 93% of sign-ins after 18 months | 6.2 |
+| Identity | Roles | 1,370 application roles → 214 business roles + 96 rules | 7.1 |
+| Identity | Privilege | 42 privileged access workstations; 1,900 credentials vaulted | 7.4 |
+| Identity | Customers | ~7.2 M customers; passkeys 34% of active customers, 46% of sign-ins | 8.6, 14.6 |
+| Identity | Non-human identities | ~9,400 (31% unowned, 2,300 removed); workload certificates 24 h | 9.1, 9.6 |
+| Zero trust | Devices | ~2,600 laptops, 1,900 handhelds, 900 back-office PCs, ~1,600 payment terminals | 10.3 |
+| Zero trust | Store access | Badge + PIN per shift; gateway cache 4 h; 140 test scenarios | 10.6 |
+| Network | Firewall rules | 7,400 rules; 2,800 unused removed, 340 broad rules narrowed | 11.1 |
+| Network | Cardholder data environment | 2,300 devices out of scope; 7 months; ~1.1 M EUR | 11.6 |
+| Cloud | Guardrails | 21 preventive policies; 52 detective rules (18 auto-remediating) | 12.6 |
+| Platform | Images | Server 17 → 4, container 41 → 6; critical internet-facing fix 41 → 6 days | 13.1 |
+| Data | Customer data copies | 37 → 6; direct-identifier readers ~140 → 12; ~0.8 M EUR | 14.6 |
+| Cryptography | Inventory | ~38,000 certificates; 1,260 cloud keys | 15.1 |
+| Cryptography | Post-quantum plan | 3 phases to 2031; ~1.4 M EUR over 6 years; 63% external TLS hybrid in year 1 | 15.6 |
+| Privacy | Data subject requests | ~1,900 erasure + 700 access per month; median 41 → 6 days | 16.6 |
+| Applications | APIs | ~1,100 (96 public, 140 partner) | 17.2 |
+| Applications | Payment page | Scripts 47 → 9; ~3 months; ~180 k EUR | 17.6 |
+| OT | Largest distribution centre | 60 AMRs; 27 direct IT-to-PLC paths → 0; ~1.6 M EUR | 18.6 |
+| Third parties | Suppliers | ~2,400 active; ~60 critical, 210 high | 19.1 |
+| Third parties | Acquisition Day 1 | EDR 61% → 99% in 3 weeks; ~1.3 M EUR in 6 months | 19.6 |
+| AI | AI systems | 47 inventoried; 3 approved models; AI platform as fifth shared platform | 20.1, 20.2 |
+| AI | Customer assistant | 4 tools; ~450 k EUR; resolves ~34% of order contacts | 20.6 |
+| Resilience | Recovery vault | MVC in ~22 h vs ~5 days; ~1.9 M EUR + ~420 k EUR per year | 21.6 |
+| Governance | Evidence | Automated 74% → 86%; NIS2 questionnaire 6 weeks → 8 working days | 22.6 |
+| Governance | Exceptions | ~140 open after year 1; 61% closed by pattern compensating controls | 22.4 |
+| Measures | Board scorecard | 8 key risk indicators; independent CSF assessment every second year | 23.1, 23.2 |
+| Measures | Tools | 27 → 16 over 3 years; ~1.1 M EUR per year saved | 23.4 |
+| Roadmap | Three-year plan | 14 initiatives, 5 themes, ~11.5 M EUR | 23.6 |
+
+: Canonical security facts of the reference retailer
+
+## A.7 Case Index
+
+Each chapter ends with a worked example that applies its content to the retailer and records what went wrong. Table A.2 lists them with their failure scenarios, so that a reader can find a case by the decision it illustrates or by the kind of failure it teaches.
+
+| Section | Worked example | Failure scenario and lesson |
+| :--- | :--- | :--- |
+| 1.6 | Scoping security architecture | Customer-service store tools left out of scope; data sensitivity added as a scoping criterion |
+| 2.6 | Standing up the practice after the acquisition | A champion-approved API exposed without the gateway; departures named explicitly and champion approvals sampled monthly |
+| 3.6 | A target profile for important services | Tier 4 targets everywhere gave a roadmap three times the budget; targets above Tier 3 need an attribute-based rationale |
+| 4.6 | Quantifying store ransomware risk | A supplier monitoring tool used one shared local administrator account; local accounts added to path analysis |
+| 5.6 | One control set for PCI DSS, NIS2 and ISO 27001 | Log collection missed the payment terminal management segment; coverage tested against the inventory |
+| 6.6 | Consolidating three workforce directories | A merchandising SaaS kept 30-day sessions after leavers were disabled; automated leaver tests and SCIM or shared-signals revocation |
+| 7.6 | Removing standing privilege from store systems | The privileged access platform's certificate expired on a sales Saturday; 50 minutes without elevation; regional break-glass |
+| 8.6 | Merging customer accounts | 27 fraudulent account links through unverified emails; proof of email control at linking |
+| 9.6 | Secretless access from the order service | An agent upgrade stopped certificate renewal; ~35 minutes of failed orders; alerts at the first missed renewal |
+| 10.6 | Zero trust access for store staff | A Saturday policy release cut stock access in 30 stores for 40 minutes; rules tested against signal freshness |
+| 11.6 | Segmenting the cardholder data environment | A signage player on a terminal port; access control on all ports, weekly terminal inventory comparison |
+| 12.6 | Guardrails for the first migration wave | Auto-remediation made product images private for 25 minutes; notify mode for new rules |
+| 13.6 | A hardened runtime for checkout | A root debug image passed the pipeline in warn mode and was rejected at admission on a peak day |
+| 14.6 | Protecting the customer data product | A legacy service account let ~18,000 customers without consent be emailed; consent filter in views |
+| 15.6 | A post-quantum migration plan | Hybrid key exchange broke ~300 older handhelds in 40 stores; device lab and canary stores |
+| 16.6 | Deletion across 150 applications | Shared household emails deleted 23 other customers' loyalty data; verified account identifiers and a soft-delete hold |
+| 17.6 | Controlling payment-page scripts | A content security policy directive blocked one issuer's 3DS challenge; report-only for new directives |
+| 18.6 | Securing warehouse automation | An IT endpoint policy rebooted HMIs and stopped the sorter for ~50 minutes; OT excluded from IT tooling |
+| 19.6 | Day-1 security for the acquired chain | A privileged reset broke price distribution to 40 stores; service-account discovery before resets |
+| 20.6 | Securing the customer service assistant | An unlabelled staff guide leaked goodwill codes (~38 k EUR); mandatory audience labels |
+| 21.6 | A cyber recovery vault | An unescrowed database key blocked recovery for ~9 hours; escrow at key creation |
+| 22.6 | One evidence model | The MFA test population missed 11 password-only administrator accounts; populations compared with the inventory |
+| 23.6 | A three-year roadmap | A green initiative while domain-admin paths grew from 37 to 58; green only if indicators are in range |
+
+: Worked examples and failure scenarios
