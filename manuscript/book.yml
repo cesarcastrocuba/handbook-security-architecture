@@ -34,4 +34,6 @@ appendices:
   - appendices/appendix-b-artifact-schemas.qmd
   - appendices/appendix-c-reference-models-and-viewpoints.qmd
   - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
 references: []
