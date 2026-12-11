@@ -122,6 +122,11 @@
       "title": "12.3 Container and Runtime Platforms",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_3"
     },
+    "SA:12.6": {
+      "number": "12.6",
+      "title": "12.6 Edge and IoT Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_6"
+    },
     "SA:13": {
       "number": "13",
       "title": "13. Security Architecture",
