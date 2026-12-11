@@ -17,6 +17,7 @@ chapters:
   - chapters/ch14-data-security-architecture.qmd
   - chapters/ch15-cryptography-and-key-management.qmd
   - chapters/ch16-privacy-engineering-architecture.qmd
+  - chapters/ch17-application-and-api-security.qmd
 back: []
 appendices: []
 references: []
