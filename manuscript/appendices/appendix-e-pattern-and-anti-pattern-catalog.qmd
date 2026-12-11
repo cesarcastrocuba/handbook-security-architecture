@@ -1,0 +1,202 @@
+# Appendix E — Security Pattern and Anti-Pattern Catalog
+
+This catalogue collects the security patterns and anti-patterns that the chapters describe. A pattern is a proven solution to a recurring security problem in a context, with known consequences; an anti-pattern is a solution that looks reasonable but repeatedly leads to failure (Sections 5.5.1 and 5.5.3). E.1 lists the core patterns the reference retailer turned into paved roads. E.2 to E.6 list, part by part, the anti-patterns named in each section's Common Pitfall, with what goes wrong; the section cited gives the remedy. E.7 explains how to use and maintain the catalogue.
+
+**Using the catalogue.** Start from the problem, not from the pattern name: find the patterns that address the threat or requirement in front of you, read the section cited for the conditions and consequences, and prefer the pattern that a platform already implements as a paved road (Section 5.5.4). When a review finds an anti-pattern, name it with the term used here, so that the finding links to its remedy and the practice can count recurrences. Broader solution-level catalogues are in the *Solutions Architecture Handbook*'s Appendices H and I; the *Enterprise Architecture Handbook*'s Appendix E lists enterprise patterns.
+
+## E.1 Core Security Patterns
+
+| Pattern | Problem it solves | Solution in brief | Section |
+| :--- | :--- | :--- | :--- |
+| Central authenticator | Each application authenticates users its own way | One identity provider issues assertions and tokens; applications federate | 6.1.2, 6.3 |
+| Phishing-resistant sign-in | Passwords and one-time codes are phished and replayed | Passkeys or security keys bound to the origin, by role and assurance level | 6.2.3 |
+| Back end for front end | Tokens stored in the browser can be stolen by scripts | A server-side component holds tokens; the browser holds only a secure session cookie | 6.4.5 |
+| Token exchange per hop | A user token is replayed by any service in a chain | Each hop exchanges the token for one restricted to the next audience | 6.3.4 |
+| Externalized authorization | Authorization logic is scattered and inconsistent | Policy decision points evaluate versioned policies; services enforce decisions | 7.2 |
+| Just-in-time privilege | Standing administrator rights are stolen and abused | Eligible roles activated for a limited time against a ticket or approval | 7.4.4 |
+| Privileged access workstation | Administrators work from devices exposed to phishing | Dedicated, hardened devices for each privilege tier | 7.4.2 |
+| Break-glass access | Emergency access fails when the normal path is down | Sealed credentials with a two-person rule, alerting and regular exercises | 7.4.5 |
+| Supplier access through a zero trust gateway | VPNs give suppliers broad network reach | Named accounts, per-application access, approval and session recording | 7.5.3 |
+| Step-up authentication | One authentication strength for all actions | Stronger or fresher authentication for risky actions | 6.2.4, 8.2.4 |
+| Platform-issued workload identity | Services authenticate with long-lived secrets | Identities attested by the platform and federated to clouds and services | 9.2 |
+| Secrets broker with short-lived credentials | Static secrets leak and are never rotated | Credentials issued on demand with short lifetimes and automatic rotation | 9.3.2 |
+| Delegated agent credentials | AI agents act with broad service rights | Agents act on behalf of a user with scoped, short-lived tokens through a tool gateway | 9.5.2, 20.3.2 |
+| Policy decision and enforcement points | Trust decided once at the network edge | Per-request decisions on identity, device and context signals | 10.1 |
+| Enclave gateway for sites | Stores depend on the central network to trade | A local enforcement point per site with cached policy for offline operation | 10.6, 18.3.5 |
+| Zones and allowed flows | A flat network lets a compromise spread | Zones by risk and function with default-deny flows between them | 11.1 |
+| Secure API gateway | APIs exposed without consistent controls | All external and partner APIs pass a gateway that authenticates, validates and limits | 17.2.2 |
+| Egress proxy | Compromised workloads reach any destination | Default-deny egress with named destinations per workload | 11.5 |
+| Landing zone guardrails | Cloud teams can create insecure resources | Preventive organization policies and default security services in every account | 12.2 |
+| Immutable infrastructure | Servers drift and are patched in place | Rebuild from hardened images and redeploy instead of changing running systems | 13.1.3 |
+| Admission control | Non-compliant workloads reach production | Policies evaluated at deployment block images and configurations that break the standard | 13.2.3 |
+| Tokenization | Sensitive values spread to many systems | Values replaced by tokens; a controlled vault detokenizes | 14.4 |
+| Envelope encryption | Data encrypted with keys that cannot be rotated or controlled | Data keys encrypted by key-encryption keys held in a key management service | 14.3.2 |
+| Pseudonymization per domain | Analytics joins identities across purposes | Keyed pseudonyms per domain with a controlled re-identification interface | 14.4.3, 14.6 |
+| Crypto-agile configuration | Algorithms hard-coded and impossible to replace | Algorithms and profiles set by configuration, with an inventory | 15.1.4 |
+| Content security policy with nonces | Injected or third-party scripts run on sensitive pages | Only scripts with a per-response nonce or approved hash execute | 17.3.2 |
+| Business invariants server-side | Business rules enforced only in the client | Limits and invariants checked by the service that owns the transaction | 17.5.4 |
+| Isolated backup domain | Attackers who own production also delete the backups | Backups administered from a separate identity domain with immutable retention | 21.2.2, 21.3.2 |
+| Cyber recovery vault | Recovery depends on systems the attacker destroyed | Pulled, immutable copies of critical data and configuration in a separate organization | 21.2.3 |
+| Controls as data | Mappings to obligations kept in spreadsheets | Controls, mappings and component definitions in a machine-readable catalogue with automated tests | 22.3.1 |
+
+: Core security patterns
+
+## E.2 Anti-Patterns in Part I — Foundations and Practice
+
+| Anti-pattern | What goes wrong | Section |
+| :--- | :--- | :--- |
+| The product diagram | The "security architecture" is a picture of the firewalls, gateways and agents the organization owns. | 1.1 |
+| Security architecture at one level only | An enterprise security team writes standards that no solution reads, or solution architects design controls that the code never implements. | 1.2 |
+| High, high, high | Every system is rated high for confidentiality, integrity and availability, so the ratings drive no decision. | 1.3 |
+| Vulnerability lists mistaken for risk assessments | A scan with thousands of findings is presented as the organization's risk. | 1.4 |
+| The lifecycle that stops at design | Security architects approve designs and never see what was built or how it behaved in production. | 1.5 |
+| A mandate of activities rather than decisions | The charter lists everything the practice does — reviews, advice, workshops — but not what it decides. | 2.1 |
+| Champions in name only | Teams nominate a champion, but the role has no time allocation, no training and no recognition, so it lapses within months. | 2.2 |
+| The review at the end | Security architecture is engaged only when the design document is finished, so every finding is a late change or an exception. | 2.3 |
+| A design authority that only says no | Rejections without alternatives push teams to hide designs or to go to executives for exceptions. | 2.4 |
+| Exceptions without expiry | Exceptions are granted "until the replacement system arrives", and the replacement is cancelled. | 2.5 |
+| Filling the matrix instead of using it | Teams complete every cell for every system, the documents are approved and filed, and controls are still chosen from vendor catalogues. | 3.1 |
+| Treating CSF scores as a maturity league table | Programmes average tier numbers into a single score and push every area towards Tier 4. | 3.2 |
+| A parallel ISMS | The certification team keeps its own asset register, risk register and policy set, updated once a year for the audit. | 3.3 |
+| Declaring a safeguard implemented when it is deployed somewhere | Status reports show green because the tool is licensed and installed on most assets. | 3.4 |
+| Adopting a vendor diagram as the reference architecture | The design embeds one vendor's products and tiers, ignores the organization's security services and silently becomes a purchasing decision. | 3.5 |
+| Registers of causes | Entries such as "legacy systems", "lack of awareness" or "unpatched servers" cannot be compared or traced to services. | 4.1 |
+| False precision | Quantitative results are presented as single figures to the euro, and executives treat them as forecasts. | 4.2 |
+| Islands of threat models | Each team models its own service carefully, assumes its neighbours are trustworthy and never checks. | 4.3 |
+| Leaving control planes off the crown jewels list | The list contains business systems and data, while the directory, the backup system and the pipelines that can reach all of them are treated as infrastructure. | 4.4 |
+| Acceptance by the wrong person | Residual risks are accepted by a security or IT manager who does not own the business objective at risk and cannot weigh it against other business concerns. | 4.5 |
+| Copying a standard into a project | A team pastes hundreds of controls from a framework into its requirements document, cannot tell which apply, and implements none with conviction. | 5.1 |
+| Counting layers that share a dependency | A design lists five layers of protection, all administered by the same identity and all trusting the same tokens. | 5.2 |
+| Optimistic mappings | A control is marked as satisfying a requirement because the topics are similar, without checking scope, strength or evidence. | 5.3 |
+| Average coverage | A dashboard reports 97% coverage for endpoint protection, while the recently acquired stores sit at 40%. | 5.4 |
+| Patterns without consequences | A pattern describes its solution but not the new risks it introduces, such as a token vault becoming a crown jewel or a gateway becoming a single point of failure. | 5.5 |
+
+: Anti-patterns from Chapters 1–5
+
+## E.3 Anti-Patterns in Part II — Identity and Trust
+
+| Anti-pattern | What goes wrong | Section |
+| :--- | :--- | :--- |
+| Email address as the identifier | Applications key accounts on email addresses, which change and are reassigned, so a new employee inherits a former employee's data or access. | 6.1 |
+| A strong front door with a weak back door | Administrators authenticate with security keys, but account recovery falls back to SMS or a help-desk call that only checks the employee number. | 6.2 |
+| ID tokens sent to APIs | Clients forward the OIDC ID token as a bearer credential, and APIs accept it, ignoring that its audience is the client and its claims describe authentication. | 6.3 |
+| Validation written by every team | Each service parses JWTs with its own code, some skipping audience checks or accepting any algorithm the header names. | 6.4 |
+| Identity systems administered like ordinary servers | Domain controllers and identity provider consoles are managed from everyday workstations by accounts that also browse the web. | 6.5 |
+| Stopping at the scope | APIs check that the token carries the right scope and return any object the caller asks for, exposing other users' data. | 7.1 |
+| Externalizing policy without its data | Policies move to a central engine, but attributes reach it through nightly synchronization, so revoked roles stay effective for hours. | 7.2 |
+| Reviewing everything, every time | Campaigns present thousands of unreadable entitlements to managers, who approve them all to meet the deadline. | 7.3 |
+| Vaulting what you know | The vault holds the domain administrator and cloud root credentials, while hundreds of local administrator accounts, embedded service credentials and supplier accounts remain unknown. | 7.4 |
+| Shared supplier accounts | A support supplier uses one account for all its technicians, so no action can be attributed to a person and the password survives staff turnover at the supplier. | 7.5 |
+| Unverified contact details used for recovery | An email address typed at registration and never confirmed becomes the recovery channel, so anyone who registers with a victim's address can later take the account. | 8.1 |
+| Defending sign-in only | Controls concentrate on the login page while attackers who get through add their own email and passkey and redeem points unnoticed. | 8.2 |
+| Consent stored per channel | The app, the website and the marketing platform each keep their own consent flags, so a withdrawal in one channel is ignored in others. | 8.3 |
+| Isolation tested on the main screens only | Portals check the organization attribute on primary pages, while exports, search and reports query shared data without filters. | 8.4 |
+| Passkeys with a password still behind them | Customers enrol passkeys but keep a password, and attackers stuff the password as before. | 8.5 |
+| Counting identities but not credentials | The inventory lists service accounts and their permissions but not how they authenticate, so a federated identity and one with a three-year-old static secret look the same. | 9.1 |
+| Loose federation trust policies | A cloud role trusts every token from the continuous integration issuer, so any project, branch or fork can assume production access. | 9.2 |
+| Moving static secrets into a vault and stopping there | Secrets are now stored centrally but never rotate, and workloads authenticate to the vault with another static token. | 9.3 |
+| Trusting any certificate from the internal authority | Services validate the chain but not the identity in the certificate, so every workload in the estate can call every service. | 9.4 |
+| Agents running on a shared, privileged service account | An assistant is given the order service's own credentials so it "can do anything it needs", and a single prompt injection can issue refunds or export customer data. | 9.5 |
+| Several decision points with no single source of policy | An access gateway, a cloud console and a device-management tool each hold their own copy of "who may reach the order back office", and the copies drift. | 10.1 |
+| The maturity model as the goal | Teams optimize the score — enabling features that move a pillar to "advanced" — without checking that the attack paths of Chapter 4 are closed. | 10.2 |
+| Posture that nobody checks for freshness | Policies demand a "compliant" device, but the compliance flag is updated once a day and is not attested, so it lags reality and can be forged. | 10.3 |
+| Virtual private network semantics in a new product | The access broker is configured to give each user group access to whole network ranges, because that was faster to migrate. | 10.4 |
+| Coexistence without an end | New zero trust access is added for every application, but the virtual private network and the broad firewall rules stay "for emergencies". | 10.5 |
+
+: Anti-patterns from Chapters 6–10
+
+## E.4 Anti-Patterns in Part III — Infrastructure and Data
+
+| Anti-pattern | What goes wrong | Section |
+| :--- | :--- | :--- |
+| Segmentation on paper | Diagrams show separate zones, but broad rules, management interfaces reachable from user networks or a forgotten "any to any" rule connect them. | 11.1 |
+| Trusting private circuits | Links rented from carriers are left unencrypted because they are "private", although traffic crosses provider infrastructure the organization does not control. | 11.2 |
+| Reachable origins | Applications sit behind the edge service, but their origin addresses are discoverable and accept traffic from anywhere, so attackers bypass every edge control. | 11.3 |
+| DMARC stuck at monitoring | A `p=none` policy is published and never progressed, so spoofed mail is still delivered while the organization believes it is protected. | 11.4 |
+| Servers with unrestricted internet access | Internal servers and cloud workloads can reach any external destination, so attackers download tools and upload data freely. | 11.5 |
+| Assuming the provider secures the configuration | Teams rely on the provider's certifications while leaving storage public, logging disabled or keys unmanaged on their side of the model. | 12.1 |
+| Logs in the same account as the workload | Audit logs are stored where the workload's administrators can delete them, so an attacker with those rights erases the trail. | 12.2 |
+| Ignoring resource policies | Identity permissions are reviewed carefully, while bucket and key policies grant access to external accounts or to any authenticated user of the provider. | 12.3 |
+| A central queue of thousands of findings | Posture tools report everything to the security team, which cannot fix anything itself, and the queue grows. | 12.4 |
+| Treating residency as sovereignty | Data is pinned to an EU region, and the organization assumes no foreign party can access it, while the provider holds the keys and its global support staff can reach the data. | 12.5 |
+| Too many base images | Every team builds its own images from different sources, and nobody can rebuild them all when a critical vulnerability appears. | 13.1 |
+| Overlooking indirect privileges in Kubernetes | A role that can create pods looks harmless, but lets its holder mount any secret or service account in the namespace. | 13.2 |
+| Trusting internal events | Functions validate HTTP requests but process queue messages, file names and database records without checks, assuming internal sources are safe. | 13.3 |
+| Confidential computing without attestation | Workloads run in confidential virtual machines, but keys and data are delivered without verifying what is running, so the protection is unproven. | 13.4 |
+| Forgetting disposal | Devices are encrypted and managed throughout their life, then handed to a recycler without sanitization records, sometimes with old unencrypted disks inside. | 13.5 |
+| Classification without consequences | Users are asked to label every document and data owners to classify every table, but no control reads the labels. | 14.1 |
+| Treating DLP as the data security programme | A DLP product is bought, thousands of alerts appear, and nobody has time to review them, while the underlying problem — too many people with access to too much data — remains. | 14.2 |
+| "Encrypted at rest" as the answer to every data question | A database is reported as protected because its volumes are encrypted, while hundreds of accounts can query it in clear text. | 14.3 |
+| Tokenizing data while leaving detokenization open | Card numbers or identifiers are replaced with tokens everywhere, but every service account and support role can call the token service. | 14.4 |
+| Giving data scientists raw data because masking "breaks the models" | The raw zone becomes the default workspace, and customer contact details are copied into notebooks and personal storage. | 14.5 |
+| An inventory built once for an audit | A consultant produces a spreadsheet of algorithms and certificates, it is filed with the evidence, and it is out of date within months. | 15.1 |
+| Key administrators who can also use the keys | The same cloud administrators who manage key policies can grant themselves decrypt permission and read any data. | 15.2 |
+| Assuming revocation will save you | A device certificate is reported stolen, it is revoked, and the gateway that should reject it never checks revocation. | 15.3 |
+| Waiting for the dates to approach | The migration is treated as a problem for the 2030s, while devices with fixed algorithms and non-updatable roots continue to be bought. | 15.4 |
+| Cryptographic decisions without an owner | Each team picks its own libraries, key storage and certificate sources, and nobody notices that four different approaches exist until an audit or an incident. | 15.5 |
+| Privacy review as a legal sign-off at the end | The DPIA is written after the design is built, by someone who was not involved, and its findings cannot be applied without rework. | 16.1 |
+| Calling pseudonymized data "anonymous" | Names and customer numbers are removed, the dataset is labelled anonymous, and it is shared with a partner or kept indefinitely. | 16.2 |
+| Matching requesters to records by email address alone | Household members share addresses, and an erasure request deletes the wrong person's loyalty history, or an access response discloses someone else's orders. | 16.3 |
+| Soft deletion reported as deletion | Applications set a "deleted" flag, the data remains in tables and every downstream copy, and reports show deletion requests as completed. | 16.4 |
+| Treating residency as storage location only | Data is stored in an EU region, the residency box is ticked, and support engineers, monitoring tools and disaster recovery copies outside the region are ignored. | 16.5 |
+
+: Anti-patterns from Chapters 11–16
+
+## E.5 Anti-Patterns in Part IV — Applications, Ecosystems and Emerging Domains
+
+| Anti-pattern | What goes wrong | Section |
+| :--- | :--- | :--- |
+| Relying on the web application firewall | The firewall blocks common injection patterns, and the team assumes the application is protected, while any customer can read another customer's orders by changing an identifier. | 17.1 |
+| Authorizing the endpoint but not the object | The gateway checks that the caller has a valid customer token for the "get order" endpoint, and the service returns whichever order identifier is requested. | 17.2 |
+| A content security policy with wildcards | A policy is deployed to satisfy an audit, but it allows inline scripts and broad domains such as an entire content delivery network, so it blocks almost nothing. | 17.3 |
+| Trusting webhooks because they arrive at a secret URL | The endpoint is not advertised, so nobody verifies signatures, until the URL appears in a log, a browser history or a repository and anyone can post a forged notification. | 17.4 |
+| Trusting values from the client | The basket total, discount or price is sent from the browser or app and accepted by the server, and attackers change it. | 17.5 |
+| Scanning OT like IT | An active vulnerability scan is pointed at a warehouse control network, a PLC crashes, the sorter stops, and logistics bans security from the site. | 18.1 |
+| A DMZ in name only | An OT DMZ is built, but firewall rules allow the warehouse management servers to reach the controllers directly "temporarily" for a project, and the rules remain. | 18.2 |
+| Assuming P2PE removes all store obligations | Terminals are replaced, the P2PE listing is cited, and nobody follows the instruction manual: terminals are not inventoried, inspections lapse and repaired devices return without checks. | 18.3 |
+| Buying devices on features and price alone | A new camera, signage or refrigeration system is chosen by facilities without security requirements, and arrives with default passwords, no update mechanism and a cloud connector to the supplier. | 18.4 |
+| Applying IT incident response unchanged to OT | Responders isolate a distribution centre network during an incident without consulting operations, robots stop mid-aisle, and safety procedures are bypassed to clear them. | 18.5 |
+| One questionnaire for every supplier | A long questionnaire is sent to thousands of suppliers, the answers are filed unread, and the critical managed service provider with administrative access receives no more scrutiny than a catering contractor. | 19.1 |
+| Assuming the provider protects the data | A SaaS service is sanctioned because the provider holds a certification, while external sharing is open, former employees keep local accounts and a forgotten integration reads every record. | 19.2 |
+| Diversifying for its own sake | A second cloud provider is added for resilience, but security tooling, skills and controls lag on the second platform, and the organization ends up with two weaker estates. | 19.3 |
+| Filing assurance reports unread | A supplier's SOC 2 report is collected, checked for existence and filed, while its scope excludes the service in use and its complementary controls are not operated. | 19.4 |
+| Connecting first and securing later | Under pressure to show synergies, the networks are joined and a two-way trust is created on Day 1, before anyone knows whether the acquired estate is compromised. | 19.5 |
+| Security by system prompt | An assistant is told in its instructions never to reveal other customers' data or exceed refund limits, and those instructions are treated as controls. | 20.1 |
+| Indexing everything with a privileged account | A knowledge assistant is built by indexing the whole document store under a service account, and any employee can now ask it about salaries, acquisitions and investigations. | 20.2 |
+| Giving an agent the administrator's API | An agent is connected to an existing back-office API so that it "can do anything it needs", and a prompt injection in a customer message changes delivery addresses or issues refunds. | 20.3 |
+| Treating AI regulation as a legal project only | Legal classifies systems under the AI Act, while the logging, oversight and cybersecurity the Act requires are left for later, and the first high-risk deployment lacks the evidence it needs. | 20.4 |
+| Letting AI security tools act unchecked | A security assistant is allowed to disable accounts or isolate hosts automatically, and an attacker plants text in log data that persuades it to lock out administrators during an incident. | 20.5 |
+
+: Anti-patterns from Chapters 17–20
+
+## E.6 Anti-Patterns in Part V — Resilience, Governance and Assurance
+
+| Anti-pattern | What goes wrong | Section |
+| :--- | :--- | :--- |
+| Backups administered from the production directory | Backups are immutable on paper, but the backup console uses the same domain accounts as everything else, and an attacker with domain administration shortens retention or deletes the vault before deploying ransomware. | 21.1 |
+| Treating replication as backup | The disaster recovery region receives every write within seconds, so it also receives the ransomware's encryption within seconds. | 21.2 |
+| Planning for encryption but not theft | Immutable backups are in place, and the organization believes it is ransomware-proof, until the attacker publishes stolen customer data instead. | 21.3 |
+| Defining the minimum viable company in IT alone | Architects list the systems they consider critical, and the first real exercise shows that stores cannot open without a label printing service or a price file job nobody listed. | 21.4 |
+| Restore tests that use production | Backups are restored into an environment that can still reach the production directory, key service and secrets manager, so the test passes. | 21.5 |
+| Policies written for auditors | A long policy document restates every framework requirement, is approved once, and is never read by the engineers who must follow it. | 22.1 |
+| A separate compliance programme for each regulation | NIS2, PCI DSS and the GDPR each get a project, a spreadsheet and an evidence request, and engineering teams answer the same questions three times. | 22.2 |
+| Trusting green dashboards | Automated tests report all controls passing, but some tests check only a subset of systems, and others have stopped receiving data. | 22.3 |
+| Exceptions without end dates | An exception is approved "until the system is replaced", the replacement slips for years, and the register fills with permanent deviations nobody reviews. | 22.4 |
+| Reporting activity instead of risk | The board receives counts of blocked emails, training completions and patched servers, and cannot tell whether the organization is more or less exposed than last year. | 22.5 |
+| Measuring what is easy | The dashboard shows emails blocked, scans run and training completed, because the tools report them, while the factors that drive top risk scenarios go unmeasured. | 23.1 |
+| Maturity as the goal | The security programme commits to "reach level 4 across all domains", investment goes into documenting processes to pass the assessment, and risk indicators do not move. | 23.2 |
+| A roadmap of products | The security roadmap lists tools to buy each year, driven by vendor cycles and analyst reports, with no link to risk scenarios or enterprise programmes. | 23.3 |
+| Adding without removing | A new zero trust proxy, secrets manager or detection platform is introduced, and the old VPN, password vault and log tool keep running for years. | 23.4 |
+| Chasing every trend | Each new technology or threat triggers a project, a product purchase or a strategy rewrite, and the roadmap loses coherence. | 23.5 |
+
+: Anti-patterns from Chapters 21–23
+
+## E.7 Using the Catalogue in Practice
+
+**Grow it from evidence.** The reference retailer started with 22 patterns, 9 paved roads and 8 anti-patterns chosen from its own review history and incidents (Section 5.5). A problem solved the same way three times in the design authority is a candidate pattern; a pattern that is rarely used or often departed from is a candidate for revision. Anti-patterns that recur in reviews or exceptions point to a missing pattern or paved road (Section 22.4.5).
+
+**Pair every anti-pattern with its replacement.** Forbidding an anti-pattern without a workable alternative produces non-compliance or a worse workaround. Each entry in E.2 to E.6 points to a section that describes the replacement, and the standard that forbids an anti-pattern should name the pattern that replaces it and how to migrate (Section 5.5.3).
+
+**Make the pattern the default.** A pattern delivers most value when a platform implements it, so that teams inherit it instead of building it: the landing zone implements guardrails, the service templates implement authentication and authorization, the site template implements zones and the enclave gateway (Sections 5.5.4, 12.2 and 17.1.3). The review then checks that the paved road is used, not how the pattern was built.
+
+**Keep it short and owned.** A catalogue of hundreds of patterns is as unusable as none. Each pattern needs an owner, a version and a review date, and the catalogue is reviewed at least once a year together with the reference architectures that use it (Sections 3.5.5 and 5.5.5).

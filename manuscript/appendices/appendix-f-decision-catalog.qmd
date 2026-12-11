@@ -1,0 +1,282 @@
+# Appendix F — Decision Catalog
+
+This catalogue lists the recurring security architecture decisions from the Decision & Trade-off callouts of each chapter, with the options the chapter compares. It is meant as a starting point for a decision record: find the decision, read the options and the conditions in the section listed, and record the choice with its context, consequences and review date. The section each entry points to gives the conditions for choosing each option and its consequences.
+
+**Using the catalogue.** Most security architecture decisions recur: where to place the practice, which authentication method to require for a population, how to deploy a policy engine, which key model to use for a data store, how far to isolate a recovery environment. Treating them as recurring decisions with known options shortens debates and makes the choice explicit. Where the organization has already decided, record the decision once, with its scope and review date, and cite it in security briefs instead of reopening it (Section 2.4.4). The worked example of each chapter (Table A.2) shows one of these decisions taken for the reference retailer, with the alternatives considered and what went wrong. Enterprise-level decisions are catalogued in the *Enterprise Architecture Handbook*'s Appendix F and solution-level decisions in the *Solutions Architecture Handbook*'s Appendix J.
+
+## F.1 Chapter 1: Security Architecture Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where to place the security architecture function. | Inside the architecture practice; Inside the security function; Dual reporting | 1.1 |
+| Choose how to staff security architecture across levels. | Central security architects for all levels; Enterprise security architects plus security champions in teams; Security architects embedded per domain | 1.2 |
+| Choose how to express security objectives for a service. | CIA ratings per system; Business attributes profile per service; Requirements from a verification standard | 1.3 |
+| Choose the starting point of security analysis. | Asset-driven; Threat-driven; Control-driven (gap against a framework) | 1.4 |
+| Choose how security architecture engages with delivery. | Stage gates with formal reviews; Continuous engagement with guardrails; Risk-tiered mix | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: The Security Architecture Practice
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to fund the security architecture practice. | Central budget; Allocation to portfolios or value streams; Central core plus funded embedded architects | 2.1 |
+| Choose the federation model for security architecture. | Central team; Domain architects plus champions; Embedded in product organizations | 2.2 |
+| Choose the default engagement for a mid-risk initiative. | Full review by an architect; Threat model plus asynchronous decision review; Paved-road checklist only | 2.3 |
+| Choose how security design decisions are governed. | Separate security design authority; Combined architecture and security authority; Delegated decisions with sampling | 2.4 |
+| Choose how to fund security debt reduction. | Reserved capacity in every team; Dedicated remediation programme; Paydown inside modernization projects | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: Security Frameworks and Reference Architectures
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how widely to apply SABSA traceability. | Full traceability for the whole estate; Full for important services, standards for the rest; Attribute profiles only, no traces | 3.1 |
+| Choose the scope of CSF profiles. | One enterprise-wide profile; Profile per business unit; Profile per important business service plus a shared profile | 3.2 |
+| Choose the initial ISMS scope. | Whole organization; Customer-facing services and their platforms; One site or data centre | 3.3 |
+| Choose the hardening baseline approach. | Adopt public benchmarks with a deviation register; Write internal hardening standards; Use vendor defaults with selected hardening | 3.4 |
+| Choose the depth of internal reference architectures. | Logical reference only; Logical reference plus paved-road templates; Adopt public or vendor references as-is | 3.5 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: Security Risk Engineering
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the primary risk identification approach. | Asset-based; Event-based (scenarios); Scenarios supported by asset-based analysis on the path | 4.1 |
+| Choose where to apply quantitative risk analysis. | Qualitative everywhere; Quantitative for top scenarios and large decisions; Quantitative everywhere | 4.2 |
+| Choose who owns estate-level threat modelling. | Central security architecture; Teams own service models, practice owns composition; Red team or offensive security | 4.3 |
+| Choose how to analyse attack paths. | Manual analysis in workshops; Automated graph analysis of identities and exposure; Testing only (red and purple teams) | 4.4 |
+| Choose how to handle a high residual risk whose structural fix takes years. | Accept until the fix is delivered; Interim compensating controls plus structural fix; Avoid by suspending the activity | 4.5 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Security Requirements and Control Design
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how security requirements reach delivery teams. | Requirements document per project; Baseline plus backlog items and pipeline checks; Platform-inherited only | 5.1 |
+| Choose where to place a control that many systems need. | In each application; In a shared platform or gateway; Both, platform plus application check | 5.2 |
+| Choose how to store and manage the common control framework. | Spreadsheets; Governance, risk and compliance platform; Structured data in a repository (framework as code) | 5.3 |
+| Choose how to assure a critical shared control. | Owner self-assessment with evidence; Continuous monitoring plus periodic independent testing; External certification or attestation | 5.4 |
+| Choose the form in which to provide a security pattern. | Documented pattern only; Paved road implementation; Mandatory platform control | 5.5 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Identity Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the target workforce identity topology. | One cloud identity provider, legacy directory contained; On-premises directory as primary, federated to the cloud; Broker over several providers | 6.1 |
+| Choose the passkey type for a population. | Synced passkeys; Device-bound passkeys on managed devices or security keys; Mixed by role | 6.2 |
+| Choose how user identity travels across a chain of services. | Pass the original token through; Token exchange per hop with audience restriction; Service identity only, user context as a claim | 6.3 |
+| Choose the access token format for an API tier. | Opaque tokens with introspection; Self-contained JWTs with short lifetimes; Opaque at the edge, internal JWTs behind the gateway | 6.4 |
+| Choose how a critical site authenticates during an identity provider outage. | No offline authentication; Cached authentication with limited scope and duration; Local break-glass accounts | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: Authorization and Access Governance
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the primary authorization model for a domain. | RBAC; ABAC; ReBAC | 7.1 |
+| Choose where policy decision points run. | Central PDP service; Sidecar PDPs with central policy distribution; Embedded library | 7.2 |
+| Choose how to handle an application that does not support automated provisioning. | Build a custom connector; Federate with just-in-time provisioning and periodic reconciliation; Manual tickets with service levels | 7.3 |
+| Choose how administrators obtain privilege for routine work. | Standing privileged accounts; JIT activation with justification; JIT with approval and session recording | 7.4 |
+| Choose how a partner's users authenticate. | Federation from the partner's provider; Guest accounts in the organization's provider; Local accounts in the application | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Customer and Partner Identity
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the platform for customer identity. | Commercial CIAM service; Open-source identity server operated in-house; Extend the workforce provider | 8.1 |
+| Choose the response to a suspicious customer sign-in. | Block; Step up with a strong method; Allow but restrict sensitive actions | 8.2 |
+| Choose how downstream systems learn about consent changes. | Query the consent service at processing time; Subscribe to consent change events; Nightly synchronization | 8.3 |
+| Choose how partner users are administered. | Central administration by the organization; Delegated administration within ceilings; Federation with partner-managed lifecycle | 8.4 |
+| Choose the recovery path for a customer account with high value. | Verified email or phone only; Verified channel plus waiting period and notifications; Identity verification through a trusted provider | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: Workload and Machine Identity
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to handle a non-human identity with no identifiable owner. | Disable immediately; Restrict permissions and monitor, then disable after notice; Assign provisional ownership to the platform team | 9.1 |
+| Choose the workload identity system for a multi-platform estate. | Native identity per platform; SPIFFE-based identity across platforms; Service mesh identity only | 9.2 |
+| Choose how services access a legacy database that accepts only passwords. | Vaulted static password per service with automated rotation; Dynamic credentials from the secrets manager; Broker service holding one rotated credential | 9.3 |
+| Choose the lifetime of internal workload certificates. | Hours; Days; Months to a year | 9.4 |
+| Choose the authority under which an AI agent acts. | User's full session; Narrow delegation from the user via token exchange; Agent's own workload identity with fixed permissions | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: Zero Trust Architecture in Depth
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the trust algorithm for a class of resources. | Criteria-based, singular; Score-based, singular; Contextual, with behaviour history | 10.1 |
+| Choose the reference model for the zero trust programme. | CISA Zero Trust Maturity Model; Detailed activity model (for example the Department of Defense strategy); Provider adoption framework | 10.2 |
+| Choose how to admit devices that cannot be fully managed. | Browser isolation or resource portal; Application protection without device management; Full management required | 10.3 |
+| Choose how to source network access and edge security. | Single-provider SASE; Separate SSE and SD-WAN providers; ZTNA only, existing network kept | 10.4 |
+| Choose the first wave of the migration. | Remote access for office staff; Protect surfaces for crown jewels; Operational sites first | 10.5 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: Network Security Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the segmentation granularity for a zone of internal servers. | Zone boundaries only; Microsegmentation for crown jewels; Microsegmentation for every workload | 11.1 |
+| Choose how a partner integrates with internal systems. | API integration with partner credentials; Dedicated network connection zone; Site-to-site VPN into internal networks | 11.2 |
+| Choose the DDoS mitigation model for a customer-facing service. | Always-on edge mitigation; On-demand scrubbing; Own capacity only | 11.3 |
+| Choose the DMARC policy for a domain. | `p=none` (monitor); `p=quarantine`; `p=reject` | 11.4 |
+| Choose the scope of TLS inspection for user traffic. | No inspection; rely on endpoints and DNS; Selective inspection of high-risk and unknown categories; Inspect everything except legal exemptions | 11.5 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: Cloud Security Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose who carries customer-side responsibilities for a cloud service. | Platform team, offered as a managed internal service; Product teams, within guardrails; Shared, with an explicit matrix | 12.1 |
+| Choose how to enforce a cloud security rule. | Preventive organization policy; Detective rule with auto-remediation; Detective rule with ticket to owner | 12.2 |
+| Choose how engineers change production cloud resources. | Direct console and command-line access; Pipelines only, with read-only human access and just-in-time elevation; Pipelines only, no human write access at all | 12.3 |
+| Choose the posture and protection tooling approach. | Provider-native tools only; Consolidated CNAPP; Best-of-breed tools per layer | 12.4 |
+| Choose the key control model for a sensitive data class in cloud. | Provider-managed keys; Customer-managed keys in the provider's key service; External key management | 12.5 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: Platform and Workload Security
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how a class of servers receives patches. | In-place patching; Rebuild and redeploy from updated images; Managed service where the provider patches | 13.1 |
+| Choose the isolation for a sensitive containerized workload. | Namespace in a shared cluster; Dedicated node pool in a shared cluster; Dedicated cluster in a dedicated account | 13.2 |
+| Choose the tenant isolation model for a multi-tenant service. | Silo; Pool with data-layer enforcement; Bridge | 13.3 |
+| Choose how to protect highly sensitive data during processing in cloud. | Standard instances with strong access controls; Confidential virtual machines with attestation; Process-level enclaves | 13.4 |
+| Choose how employees use personal phones for work. | Not allowed; corporate devices only; Application-level protection on personal devices; Full management of personal devices | 13.5 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: Data Security Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how data is classified. | Manual classification by owners; Automated discovery and labelling; Defaults by system and domain, refined by discovery | 14.1 |
+| Choose where fine-grained data access is enforced. | In each application; In the data platform with tag-based policies; In a data access proxy or gateway | 14.2 |
+| Choose who controls the keys for cloud and SaaS data. | Provider-managed keys; Customer-managed or BYOK keys; External key management or client-side encryption | 14.3 |
+| Choose a tokenization model for a data category. | Provider or network tokens; Internal vaulted tokenization; Vaultless, format-preserving or keyed tokens | 14.4 |
+| Choose how analysts get access to sensitive data. | Role-based access to curated datasets; Purpose-based access with masked and pseudonymized views; Isolated workspaces or clean rooms per project | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Cryptography and Key Management
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how teams consume cryptography. | Approved libraries used directly; Wrappers and paved-road components; Central cryptographic services through APIs | 15.1 |
+| Choose where a class of keys is held. | Cloud provider key service; Dedicated or single-tenant HSM; External key manager | 15.2 |
+| Choose how a private certificate authority is operated. | Cloud provider private CA service; Self-operated CA with dedicated HSMs; Managed PKI from a specialist provider | 15.3 |
+| Choose how to adopt post-quantum key exchange on a channel. | Wait for default support in products; Hybrid key exchange; Post-quantum only | 15.4 |
+| Choose how cryptographic compliance is enforced. | Design review against standards; Automated posture checks and scans; Paved-road components and templates | 15.5 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Privacy Engineering Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how privacy threat modelling is integrated. | Separate privacy review by the privacy team; Combined security and privacy threat modelling; Self-service screening with escalation | 16.1 |
+| Choose a privacy-enhancing technology for sharing results with a partner. | Aggregated reports with minimum group sizes; Clean room with private set intersection; Differentially private outputs | 16.2 |
+| Choose how systems participate in data subject requests. | Manual tasks per system; Orchestrator calling system APIs; Event-driven, systems subscribe to request events | 16.3 |
+| Choose how a category of personal data is deleted. | Hard deletion; Anonymization in place; Crypto-shredding | 16.4 |
+| Choose the residency and sovereignty level for a data category. | Global processing with transfer mechanisms; Regional residency with customer-managed keys; Sovereign offerings or external key management | 16.5 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: Application and API Security Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how application security requirements are met. | Each team implements the baseline; Shared components and service templates; Platform enforcement at gateways and meshes | 17.1 |
+| Choose where API request validation is enforced. | In each service; At the gateway against specifications; Both, with business rules in services | 17.2 |
+| Choose where browser applications keep tokens. | Tokens in browser storage; Tokens in memory with refresh via secure cookie; Backend-for-frontend with HttpOnly session cookie | 17.3 |
+| Choose how much data an event carries. | Thin events with references; Fat events with full state; Fat events with encrypted sensitive fields | 17.4 |
+| Choose how to protect a high-demand product release. | First come, first served with bot detection; Virtual queue with purchase limits; Lottery or draw with verified accounts | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Operational Technology, Stores and IoT
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how OT assets are discovered. | Supplier and site records; Passive network discovery; Selective active queries in maintenance windows | 18.1 |
+| Choose how a critical OT zone exchanges data with IT. | Brokered two-way flows through the OT DMZ; One-way gateway for data out of OT; Manual transfer with controlled media | 18.2 |
+| Choose how card payments are integrated with the till. | Fully integrated, till handles card data; Semi-integrated with validated P2PE; Software-based acceptance on commercial devices | 18.3 |
+| Choose how a vulnerable device that cannot be patched is handled. | Accept with compensating controls; Isolate in a restricted zone; Replace early | 18.4 |
+| Choose how an OT site responds when IT is compromised. | Keep OT connected and monitor; Isolate OT at the DMZ and run on local systems; Stop operations and switch to manual procedures | 18.5 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: Third-Party and Ecosystem Security
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how a supplier's support staff access internal systems. | Site-to-site VPN to the supplier; Zero trust supplier gateway with named accounts; Supplier-managed service with no inbound access | 19.1 |
+| Choose how new SaaS services are approved. | Full security review for every service; Tiered approval by data and integration; Allow by default, monitor and restrict | 19.2 |
+| Choose how to respond to concentration on a critical provider. | Accept with fallbacks and exit plan; Second provider for the specific service; Bring the function in-house | 19.3 |
+| Choose the main source of assurance for a critical supplier. | Independent reports and certifications; Direct assessment and audit; Continuous monitoring of access and exposure | 19.4 |
+| Choose how identities are connected after an acquisition. | Two-way directory trust; Federation or one-way trust for selected applications; Immediate migration into the acquirer's directory | 19.5 |
+
+: Decisions from Chapter 19
+
+## F.20 Chapter 20: Security Architecture for AI Systems
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how an AI system accesses data on behalf of users. | Service account with broad access; User-delegated access with the user's permissions; Pre-filtered, purpose-built data views | 20.1 |
+| Choose how models are sourced for an AI system. | Provider-hosted model through the gateway; Open model self-hosted on the AI platform; Fine-tuned model on curated data | 20.2 |
+| Choose the autonomy of an agent that takes business actions. | Propose only; humans execute; Act within policy limits; humans approve above; Fully autonomous within a sandbox | 20.3 |
+| Choose how AI governance is structured. | Separate AI governance with its own processes; AI management system built on the existing ISMS; AI risks handled within project reviews only | 20.4 |
+| Choose the role of AI in security architecture reviews. | No AI assistance; AI drafts, architects review and decide; AI self-service checks for teams, escalation to architects | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Cyber Resilience Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to limit blast radius in a large platform. | Segmentation and least privilege within one platform; Cells with independent infrastructure; Separate platforms per domain or business unit | 21.1 |
+| Choose the cyber recovery capability for an important service. | Immutable backups in the production environment; Cyber recovery vault with separate identity; Recovery-as-a-service from a specialist provider | 21.2 |
+| Choose how stores are handled when ransomware is detected centrally. | Keep stores connected and monitor; Isolate stores and trade offline; Close affected stores | 21.3 |
+| Choose how to cover the gap between severe-scenario recovery time and business tolerance. | Invest to shorten recovery; Degraded and manual operations; Accept the gap with insurance and board decision | 21.4 |
+| Choose the depth of resilience testing for an important service. | Component restore tests; Full service recovery in an isolated environment; Combined technical and executive exercise | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: Security Governance, Compliance and Regulation
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where security standards are published and maintained. | Document management system; Repository with versioned text and checks; Governance, risk and compliance platform | 22.1 |
+| Choose how new regulation is absorbed. | Dedicated programme per regulation; Mapping into the common control framework; Wait for guidance and supervisory practice | 22.2 |
+| Choose how a control's operation is evidenced. | Periodic manual evidence; Automated tests with stored results; Attestation by control owners with sampling | 22.3 |
+| Choose who accepts a residual security risk. | Security team; Business owner with security advice; Executive committee or board | 22.4 |
+| Choose how security risk is presented to the board. | Qualitative heat maps; Key risk indicators with targets and trends; Quantified scenarios with financial ranges | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Measuring and Evolving Security Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the primary basis for security measures. | Control implementation and coverage; Key risk indicators tied to scenarios; Quantified exposure and losses | 23.1 |
+| Choose how maturity is assessed. | Internal self-assessment; Evidence-based internal assessment; Independent external assessment | 23.2 |
+| Choose how security initiatives are funded. | Central security budget; Embedded in product and platform budgets; Project funding for programmes | 23.3 |
+| Choose how to retire a legacy security control. | Hard cut-over on a date; Gradual migration with usage monitoring; Keep for exceptions behind compensating controls | 23.4 |
+| Choose how to respond to an emerging security direction. | Watch and record; Adopt design principles that ease future adoption; Launch an initiative | 23.5 |
+
+: Decisions from Chapter 23
+
