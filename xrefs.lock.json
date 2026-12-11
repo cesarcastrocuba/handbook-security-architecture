@@ -92,6 +92,11 @@
       "title": "6.4 Guardrails and Paved Roads",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-guardrails-paved-roads"
     },
+    "SA:12.2": {
+      "number": "12.2",
+      "title": "12.2 Network and Connectivity Decisions",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_2"
+    },
     "SA:13": {
       "number": "13",
       "title": "13. Security Architecture",

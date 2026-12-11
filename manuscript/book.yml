@@ -11,6 +11,7 @@ chapters:
   - chapters/ch08-customer-and-partner-identity.qmd
   - chapters/ch09-workload-and-machine-identity.qmd
   - chapters/ch10-zero-trust-architecture.qmd
+  - chapters/ch11-network-security-architecture.qmd
 back: []
 appendices: []
 references: []
