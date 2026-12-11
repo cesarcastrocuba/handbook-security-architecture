@@ -107,6 +107,11 @@
       "title": "12.2 Network and Connectivity Decisions",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_2"
     },
+    "SA:12.3": {
+      "number": "12.3",
+      "title": "12.3 Container and Runtime Platforms",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_3"
+    },
     "SA:13": {
       "number": "13",
       "title": "13. Security Architecture",
@@ -141,6 +146,16 @@
       "number": "13.4.1",
       "title": "13.4.1 Zero Trust and Segmentation",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_1"
+    },
+    "SA:13.4.4": {
+      "number": "13.4.4",
+      "title": "13.4.4 Remote Access and Endpoint Controls",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_4"
+    },
+    "SA:13.4.6": {
+      "number": "13.4.6",
+      "title": "13.4.6 Physical Security and Media Handling",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_6"
     },
     "SA:17.6": {
       "number": "17.6",
