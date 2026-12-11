@@ -172,6 +172,11 @@
       "title": "13.4.4 Remote Access and Endpoint Controls",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_4"
     },
+    "SA:13.4.5": {
+      "number": "13.4.5",
+      "title": "13.4.5 Key Management Lifecycle",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_5"
+    },
     "SA:13.4.6": {
       "number": "13.4.6",
       "title": "13.4.6 Physical Security and Media Handling",
@@ -206,6 +211,11 @@
       "number": "18.5.1",
       "title": "18.5.1 Managing Secrets",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec_18_5_1"
+    },
+    "SW:18.5.2": {
+      "number": "18.5.2",
+      "title": "18.5.2 Using Cryptography Correctly",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec_18_5_2"
     }
   }
 }
