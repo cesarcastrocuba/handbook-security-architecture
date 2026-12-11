@@ -19,6 +19,8 @@ aks = "aks"
 packt = "packt"
 # Publisher of DAMA-DMBOK.
 technics = "technics"
+# Operational technology.
+ot = "ot"
 
 [files]
 extend-exclude = ["*.lock", "*.svg", "*.json", "*.bundle", "*.dot"]
