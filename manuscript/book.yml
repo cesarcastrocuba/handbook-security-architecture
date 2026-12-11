@@ -7,6 +7,7 @@ chapters:
   - chapters/ch04-security-risk-engineering.qmd
   - chapters/ch05-security-requirements-and-control-design.qmd
   - chapters/ch06-identity-architecture.qmd
+  - chapters/ch07-authorization-and-access-governance.qmd
   - chapters/ch10-zero-trust-architecture.qmd
 back: []
 appendices: []
