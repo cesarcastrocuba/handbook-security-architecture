@@ -29,5 +29,6 @@ chapters:
   - chapters/ch23-measuring-and-evolving-security-architecture.qmd
 back:
   - back-matter/conclusions.qmd
-appendices: []
+appendices:
+  - appendices/appendix-a-worked-security-cases.qmd
 references: []
