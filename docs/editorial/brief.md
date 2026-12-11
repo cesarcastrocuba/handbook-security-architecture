@@ -157,3 +157,9 @@ security, zero trust, cryptography and policy as code, and from public standards
 CIS, OWASP, CISA, ENISA, IEC, PCI SSC, MITRE) and regulations; they are recorded per chapter in
 [`outline.md`](outline.md). Only current editions are cited, each edition is checked before
 citation, and every source requires a rights check before any quotation or figure is reused.
+
+## 9. Owner decisions
+
+| Date | Decision | Evidence |
+| --- | --- | --- |
+| 2026-12-11 | After Gate 3, each chapter, front-matter, back-matter and appendix pull request is squash-merged by the implementer once its CI is green, without a separate approval per pull request. The owner reviews the book on `main` and asks for changes. Gates, releases and catalog changes still need the owner's explicit approval. | Owner's answer in the project thread, 2026-12-11 ("Sí por favor que se fusionen"), the same rule as for the Software and Enterprise Architecture handbooks |
