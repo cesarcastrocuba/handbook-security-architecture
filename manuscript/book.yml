@@ -22,6 +22,7 @@ chapters:
   - chapters/ch19-third-party-and-ecosystem-security.qmd
   - chapters/ch20-security-architecture-for-ai-systems.qmd
   - chapters/ch21-cyber-resilience-architecture.qmd
+  - chapters/ch22-security-governance-compliance-and-regulation.qmd
 back: []
 appendices: []
 references: []
