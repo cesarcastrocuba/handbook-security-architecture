@@ -19,6 +19,7 @@ chapters:
   - chapters/ch16-privacy-engineering-architecture.qmd
   - chapters/ch17-application-and-api-security.qmd
   - chapters/ch18-ot-stores-and-iot.qmd
+  - chapters/ch19-third-party-and-ecosystem-security.qmd
 back: []
 appendices: []
 references: []

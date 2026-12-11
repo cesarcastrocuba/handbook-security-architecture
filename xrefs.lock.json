@@ -67,6 +67,11 @@
       "title": "15.2 Enterprise Risk Management and Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-enterprise-risk-management"
     },
+    "EA:15.2.5": {
+      "number": "15.2.5",
+      "title": "15.2.5 Third-Party and Supply Chain Risk",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec_15_2_5"
+    },
     "EA:15.4": {
       "number": "15.4",
       "title": "15.4 Identity as an Enterprise Capability",
@@ -86,6 +91,11 @@
       "number": "15.5",
       "title": "15.5 Control Frameworks and Compliance Mapping",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-control-frameworks"
+    },
+    "EA:16": {
+      "number": "16",
+      "title": "16. Gap Analysis, Roadmaps and Transition Architectures",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch16-gap-analysis-roadmaps-and-transition-architectures.html#sec-roadmaps-transitions"
     },
     "EA:18.1": {
       "number": "18.1",
@@ -191,6 +201,11 @@
       "number": "13.5",
       "title": "13.5 Secure Development and Security Testing",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5"
+    },
+    "SA:13.8": {
+      "number": "13.8",
+      "title": "13.8 Third-Party and Supplier Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_8"
     },
     "SA:13.9": {
       "number": "13.9",
