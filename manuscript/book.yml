@@ -15,6 +15,7 @@ chapters:
   - chapters/ch12-cloud-security-architecture.qmd
   - chapters/ch13-platform-and-workload-security.qmd
   - chapters/ch14-data-security-architecture.qmd
+  - chapters/ch15-cryptography-and-key-management.qmd
 back: []
 appendices: []
 references: []
