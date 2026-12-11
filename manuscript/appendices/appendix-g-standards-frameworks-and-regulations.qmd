@@ -1,0 +1,172 @@
+# Appendix G — Standards, Frameworks and Regulations
+
+This appendix brings together, in one place, the security frameworks, standards, specifications and regulations used in the book. Each entry gives the issuer and the edition the book relies on, what the reference is for in security architecture work, and the chapters where it is discussed. The chapters explain how to apply each reference; this appendix is the index to them. Full bibliographic details are in the References.
+
+**How to read the catalogue.** The entries are grouped by architecture topic, in the order of the parts of the book. *Frameworks* give a method or a structure for organizing work; *standards* are formal documents from a standards body or an industry council, usually with requirements an organization can conform to; *specifications* define protocols and formats that products implement; *knowledge bases* describe threats and techniques; *regulations* are binding law in the jurisdictions they cover. Products and vendor frameworks appear only as labelled examples.
+
+**Editions.** Editions are those current in December 2026, when this edition of the handbook was written. Security standards are revised often, specifications are superseded and regulations are amended; check the current edition before relying on a specific clause, and record the edition used in the control framework, as the Document Control review cycle requires.
+
+## G.1 Security Architecture Frameworks and Management Systems
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| SABSA | The SABSA Institute; method described by Sherwood, Clark and Lynas (2005) | Deriving security from business attributes; two-way traceability from attributes to mechanisms | 1, 3 |
+| NIST Cybersecurity Framework | NIST, CSF 2.0 (2024) | Outcomes, profiles and tiers for reporting and target setting | 1, 3, 23 |
+| ISO/IEC 27001 | ISO/IEC, 2022 edition | Certifiable information security management system | 3, 22 |
+| ISO/IEC 27002 | ISO/IEC, 2022 edition | Control guidance and attributes for the control framework | 3, 5, 7, 13 |
+| CIS Critical Security Controls | Center for Internet Security, version 8.1 (2024) | Prioritized safeguards by implementation group | 3 |
+| NIST SP 800-53 and 800-53B | NIST, Revision 5 and control baselines (2020) | Control catalogue and baselines for requirement derivation | 5 |
+| NIST SP 800-160 Volume 1 | NIST, Revision 1 (2022) | Systems security engineering and trustworthy secure design | 1 |
+| OSCAL | NIST, current version | Controls, component definitions and assessment results as data | 22 |
+
+: Security architecture frameworks and management systems
+
+## G.2 Risk and Threat Knowledge
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| ISO/IEC 27005 | ISO/IEC, 2022 edition | Information security risk management process | 4 |
+| NIST SP 800-30 | NIST, Revision 1 (2012) | Conducting risk assessments | 4 |
+| FAIR | FAIR Institute; model described by Freund and Jones (2014) | Quantitative risk analysis in loss and frequency ranges | 4, 23 |
+| MITRE ATT&CK | MITRE, current version | Adversary techniques for threat models, attack paths and coverage | 4, 21 |
+| STRIDE and attack trees | Good practices described by Shostack (2014) | Threat elicitation at system and service scale | 4 |
+
+: Risk and threat knowledge
+
+## G.3 Identity and Access
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| NIST SP 800-63-4 | NIST, Digital Identity Guidelines (2025) | Identity, authenticator and federation assurance levels | 6, 8 |
+| WebAuthn and FIDO2 | W3C Web Authentication Level 2 (2021); FIDO Alliance specifications | Phishing-resistant authentication and passkeys | 6, 8 |
+| SAML 2.0 | OASIS | Federation with legacy and enterprise applications | 6 |
+| OpenID Connect and OAuth 2.0 | OpenID Foundation; IETF | Federation, delegated authorization and token flows | 6, 8 |
+| OAuth 2.0 Security Best Current Practice | IETF RFC 9700 (2025) | Secure use of OAuth flows | 6 |
+| JWT Profile for OAuth 2.0 Access Tokens | IETF RFC 9068 (2021) | Structured access tokens and their validation | 6 |
+| DPoP and mutual-TLS bound tokens | IETF RFC 9449 and RFC 8705 | Proof-of-possession for tokens | 6, 9 |
+| OAuth 2.0 Token Exchange | IETF RFC 8693 (2020) | Delegation and per-hop tokens in service chains | 6, 9 |
+| FAPI 2.0 | OpenID Foundation | High-assurance API security profile for payment and partner APIs | 6 |
+| SCIM | IETF RFC 7643 and RFC 7644 | Automated provisioning and deprovisioning | 7 |
+| ABAC guidance | NIST SP 800-162 | Attribute-based access control design | 7 |
+| SPIFFE | Cloud Native Computing Foundation, current specification | Workload identity across platforms | 9 |
+| ACME | IETF RFC 8555 (2019) | Automated certificate issuance and renewal | 9, 15 |
+
+: Identity and access references
+
+## G.4 Zero Trust and Networks
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| NIST SP 800-207 | NIST, Zero Trust Architecture (2020) | Logical components and deployment models of zero trust | 10 |
+| NIST SP 1800-35 | NIST National Cybersecurity Center of Excellence | Example zero trust implementations | 10 |
+| Zero Trust Maturity Model | CISA, version 2.0 (2023) | Pillars and maturity stages for zero trust programmes | 10 |
+| NIST SP 800-41 | NIST, Revision 1 (2009) | Firewall policy design | 11 |
+| DMARC and MTA-STS | IETF RFC 7489 and RFC 8461 | Email authentication and transport security | 11 |
+| OWASP Core Rule Set | OWASP, current version | Web application firewall rules | 11 |
+
+: Zero trust and network references
+
+## G.5 Cloud and Platforms
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| Cloud Controls Matrix | Cloud Security Alliance, version 4 (2021) | Cloud control framework and provider assessment | 5, 12 |
+| CSA Security Guidance | Cloud Security Alliance, version 5 (2024) | Cloud security domains | 12 |
+| ISO/IEC 27017 and 27018 | ISO/IEC, 2015 and 2019 editions | Cloud security controls and protection of personal data in public clouds | 12 |
+| CIS Benchmarks | Center for Internet Security, current versions | Secure configuration of operating systems, clouds and platforms | 3, 13 |
+| Kubernetes Hardening Guide | NSA and CISA, version 1.2 | Cluster hardening | 13 |
+| NIST SP 800-190 | NIST, Application Container Security Guide (2017) | Container and orchestrator security | 13 |
+
+: Cloud and platform references
+
+## G.6 Data, Cryptography and Privacy
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| FIPS 140-3 | NIST (2019) | Validated cryptographic modules | 15 |
+| FIPS 203, 204 and 205 | NIST (2024) | Post-quantum key encapsulation and signatures: ML-KEM, ML-DSA, SLH-DSA | 15 |
+| NIST IR 8547 | NIST, final (2026) | Timeline for deprecating and disallowing quantum-vulnerable algorithms | 15 |
+| NIST SP 800-57 Part 1 | NIST, Revision 5 (2020) | Key management, key types and cryptoperiods | 15 |
+| NIST SP 800-131A | NIST, Revision 2 (2019) | Transitions of algorithms and key lengths | 15 |
+| NIST SP 800-38G | NIST | Format-preserving encryption | 14 |
+| CA/Browser Forum Baseline Requirements | CA/Browser Forum, current version | Public TLS certificates and their shrinking lifetimes | 9, 15 |
+| NIST SP 800-88 | NIST, Revision 2 (2025) | Media sanitization | 13, 16 |
+| ISO/IEC 27701 | ISO/IEC, 2025 edition | Privacy information management system | 16 |
+| ISO/IEC 31700-1 | ISO/IEC, 2023 edition | Privacy by design for consumer goods and services | 16 |
+| NIST Privacy Framework | NIST | Privacy risk management outcomes | 16 |
+| LINDDUN | DistriNet, KU Leuven, current version | Privacy threat modelling | 16 |
+| ENISA pseudonymisation guidance | ENISA (2019) | Pseudonymization techniques | 14 |
+
+: Data, cryptography and privacy references
+
+## G.7 Applications and APIs
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| OWASP ASVS | OWASP, version 5.0 (2025) | Verification levels and application security requirements | 5, 17 |
+| OWASP Top 10 | OWASP, 2025 edition | Most critical web application risks | 17 |
+| OWASP API Security Top 10 | OWASP, 2023 edition | API-specific risks such as broken object-level authorization | 17 |
+| OWASP Automated Threats to Web Applications | OWASP, current version | Bot and abuse taxonomy | 8, 17 |
+
+: Application and API references
+
+## G.8 Operational Technology, Stores and Payments
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| IEC 62443 | IEC, series, current parts | Zones, conduits and security levels for industrial automation | 18 |
+| NIST SP 800-82 | NIST, Revision 3 (2023) | Operational technology security | 18 |
+| ETSI EN 303 645 | ETSI | Baseline security for consumer IoT devices, used in procurement | 18 |
+| PCI DSS | PCI SSC, version 4.0.1 (2024) | Cardholder data protection and scope | 5, 11, 14, 17, 18 |
+| PCI P2PE | PCI SSC, current version | Point-to-point encryption for store payments | 18 |
+| PCI PTS POI | PCI SSC, current version | Security requirements for payment terminals | 18 |
+| PCI MPoC | PCI SSC, current version | Payments on commercial off-the-shelf mobile devices | 18 |
+| PCI DSS Tokenization Guidelines | PCI SSC (2011) | Tokenization and scope reduction | 14 |
+
+: Operational technology, store and payment references
+
+## G.9 Third Parties and AI
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| NIST SP 800-161 | NIST, Revision 1 | Cybersecurity supply chain risk management | 19 |
+| ISO/IEC 27036 | ISO/IEC, series | Information security in supplier relationships | 19 |
+| AICPA Trust Services Criteria | AICPA, 2017 with revised points of focus | Basis of SOC 2 reports used as supplier assurance | 19 |
+| ISO/IEC 42001 | ISO/IEC, 2023 edition | AI management system | 20 |
+| NIST AI RMF | NIST AI 100-1 (2023) and Generative AI Profile | AI risk management | 20 |
+| NIST AI 100-2 | NIST, E2025 edition | Taxonomy of adversarial machine learning attacks | 20 |
+| OWASP Top 10 for LLM Applications | OWASP, 2025 edition | Risks of applications built on large language models | 20 |
+| MITRE ATLAS | MITRE, current version | Adversary techniques against AI systems | 20 |
+
+: Third-party and AI references
+
+## G.10 Resilience and Measurement
+
+| Reference | Issuer and edition | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| ISO 22301 | ISO, 2019 edition | Business continuity management | 21 |
+| NIST SP 800-184 | NIST (2016) | Cybersecurity event recovery | 21 |
+| NIST SP 800-160 Volume 2 | NIST, Revision 1 (2021) | Cyber-resilient systems engineering | 21 |
+| NIST SP 800-55 | NIST, Volumes 1 and 2 | Selecting measures and building a measurement programme | 23 |
+| ISO/IEC 27004 | ISO/IEC, 2016 edition | Monitoring, measurement, analysis and evaluation of the ISMS | 23 |
+
+: Resilience and measurement references
+
+## G.11 Regulations
+
+| Regulation | Reference | Use in security architecture | See |
+| :--- | :--- | :--- | :--- |
+| General Data Protection Regulation | Regulation (EU) 2016/679 | Lawful processing, data subject rights, transfers and security of processing | 8, 16, 22 |
+| NIS2 Directive | Directive (EU) 2022/2555 | Cybersecurity risk management and incident reporting for essential and important entities | 5, 19, 22 |
+| Digital Operational Resilience Act | Regulation (EU) 2022/2554 | ICT risk and third-party register practices, used as a model outside finance | 19, 22 |
+| Cyber Resilience Act | Regulation (EU) 2024/2847 | Security requirements for products with digital elements; reporting from September 2026, full application from December 2027 | 19, 22 |
+| Artificial Intelligence Act | Regulation (EU) 2024/1689, as amended in 2026 | Obligations for high-risk AI systems and transparency; Annex III obligations from 2 December 2027 | 20, 22 |
+| Data Act | Regulation (EU) 2023/2854 | Switching between cloud providers and data access | 12 |
+
+: Regulations
+
+## G.12 Keeping the Catalogue Current
+
+An organization should maintain its own version of this catalogue in the common control framework, with one entry per reference that its controls, standards or contracts rely on. Record for each entry the edition adopted, the owner who watches for new editions, the controls and standards that depend on it, and the date of the last review (Section 5.3.5). When a new edition or an amendment is published, the owner assesses the impact once against the control framework and raises changes to the dependent standards and mappings, rather than letting each project discover it (Section 22.2). Retire an entry when no control or contract depends on it any longer.
+
+Security references for one solution are listed in the *Solutions Architecture Handbook*'s Appendix G, and software-level standards and guidelines in the *Software Architecture Handbook*'s Appendix G. The enterprise frameworks with which security works, such as TOGAF and COBIT, are catalogued in the *Enterprise Architecture Handbook*'s Appendix G.
