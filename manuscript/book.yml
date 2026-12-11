@@ -6,6 +6,7 @@ chapters:
   - chapters/ch03-security-frameworks-and-reference-architectures.qmd
   - chapters/ch04-security-risk-engineering.qmd
   - chapters/ch05-security-requirements-and-control-design.qmd
+  - chapters/ch06-identity-architecture.qmd
   - chapters/ch10-zero-trust-architecture.qmd
 back: []
 appendices: []
