@@ -42,6 +42,16 @@
       "title": "15. Enterprise Security Architecture and Risk",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-enterprise-security-risk"
     },
+    "EA:15.1": {
+      "number": "15.1",
+      "title": "15.1 Security Architecture Frameworks: SABSA",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-sabsa"
+    },
+    "EA:15.5": {
+      "number": "15.5",
+      "title": "15.5 Control Frameworks and Compliance Mapping",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-control-frameworks"
+    },
     "EA:18.1": {
       "number": "18.1",
       "title": "18.1 Governance Structures: Board, Design Authority and Domain Councils",
@@ -66,6 +76,11 @@
       "number": "13",
       "title": "13. Security Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_ch_13"
+    },
+    "SA:13.1.2": {
+      "number": "13.1.2",
+      "title": "13.1.2 Security Requirements and Control Frameworks",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_1_2"
     },
     "SA:13.4.1": {
       "number": "13.4.1",
