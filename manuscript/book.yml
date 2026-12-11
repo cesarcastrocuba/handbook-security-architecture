@@ -12,6 +12,7 @@ chapters:
   - chapters/ch09-workload-and-machine-identity.qmd
   - chapters/ch10-zero-trust-architecture.qmd
   - chapters/ch11-network-security-architecture.qmd
+  - chapters/ch12-cloud-security-architecture.qmd
 back: []
 appendices: []
 references: []

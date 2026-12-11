@@ -37,6 +37,11 @@
       "title": "15.3 Zero Trust as an Enterprise Strategy",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-zero-trust"
     },
+    "EA:14.2": {
+      "number": "14.2",
+      "title": "14.2 Adoption Frameworks and Landing Zones",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch14-cloud-and-platform-strategy.html#sec-landing-zones"
+    },
     "EA:15": {
       "number": "15",
       "title": "15. Enterprise Security Architecture and Risk",
@@ -92,6 +97,11 @@
       "title": "6.4 Guardrails and Paved Roads",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-guardrails-paved-roads"
     },
+    "SA:12.1": {
+      "number": "12.1",
+      "title": "12.1 Cloud Foundations and Workload Placement",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_1"
+    },
     "SA:12.2": {
       "number": "12.2",
       "title": "12.2 Network and Connectivity Decisions",
@@ -131,6 +141,16 @@
       "number": "13.4.1",
       "title": "13.4.1 Zero Trust and Segmentation",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_4_1"
+    },
+    "SA:17.6": {
+      "number": "17.6",
+      "title": "17.6 Tenancy and Isolation on a Shared Platform",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_17_6"
+    },
+    "SA:17.7": {
+      "number": "17.7",
+      "title": "17.7 Guardrails and Compliance by Default",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_17_7"
     },
     "SW:18": {
       "number": "18",
