@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; actor threat risk}
+ {rank=same; control vuln asset}
  actor [label="Threat actor\nmotivation and capability"];
  threat [label="Threat\nwhat could happen"];
  vuln [label="Vulnerability\nweakness that can be used"];

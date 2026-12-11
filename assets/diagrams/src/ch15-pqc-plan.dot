@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; inv hndl hyb}
+ {rank=same; sig done}
  inv [label="Inventory"];
  hndl [label="Harvest-now risk\nlong-lived data first"];
  hyb [class="focal", label="Hybrid key exchange\nTLS, VPN"];

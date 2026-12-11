@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; risk obj req}
+ {rank=same; ctrl test}
  risk [label="Risk scenario"];
  obj [label="Control objective"];
  req [class="focal", label="Security requirement\ntestable, owned"];

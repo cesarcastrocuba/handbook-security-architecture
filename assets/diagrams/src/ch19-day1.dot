@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; acq pre edr}
+ {rank=same; zone apps}
  acq [label="Acquired chain"];
  pre [label="Pre-close\nexposed services and\nleaked creds closed"];
  edr [label="EDR 61% -> 99%\nin 3 weeks"];

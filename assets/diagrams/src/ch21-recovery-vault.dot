@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; prod vault scan}
+ {rank=same; clean mvc}
  prod [label="Production"];
  vault [class="focal", label="Cyber recovery vault\nseparate org and IdP,\npulled daily copies"];
  scan [label="Malware scan and\nvolume check"];

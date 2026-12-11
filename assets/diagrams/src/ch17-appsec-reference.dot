@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; asvs tmpl ci}
+ {rank=same; gw run}
  tmpl [label="Service templates\nauthn, authz, logging"];
  asvs [label="ASVS requirements\nL2 / L3"];
  ci [class="focal", label="Pipeline checks\nSAST, SCA, authz tests"];

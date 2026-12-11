@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; wl plat}
+ {rank=same; sts res}
  wl [label="Workload\n(order service)"];
  plat [label="Platform identity\nsigned token"];
  sts [class="focal", label="Token exchange\ntrust policy"];

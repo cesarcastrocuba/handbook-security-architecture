@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; ph ws cred}
+ {rank=same; ad hv cj}
  ph [label="Phishing or\nsupplier laptop"];
  ws [label="Store support\nworkstation"];
  cred [label="Cached admin\ncredentials"];

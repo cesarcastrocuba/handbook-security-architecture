@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; ctx risk design}
+ {rank=same; build assure operate}
  ctx [label="Understand context\nbusiness services,\nobligations, threats"];
  risk [label="Assess risk\nscenarios and\nappetite"];
  design [class="focal", label="Design controls\nrequirements, patterns,\nshared services"];

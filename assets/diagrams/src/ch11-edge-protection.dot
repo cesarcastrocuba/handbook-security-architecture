@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; client cdn waap}
+ {rank=same; gw origin}
  client [label="Clients and bots"];
  cdn [label="CDN and\nDDoS scrubbing"];
  waap [class="focal", label="WAAP\nWAF, bot, API\nprotection"];
