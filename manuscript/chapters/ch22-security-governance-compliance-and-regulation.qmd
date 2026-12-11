@@ -36,6 +36,8 @@ activity.
 Policies state what the organization requires; standards say how; procedures say who does what. Personnel security applies those rules to the
 people who hold access, from hiring to departure.
 
+![Figure 22.1 — From policy to tested controls](../../assets/diagrams/rendered/ch22-policy-architecture.png){#fig-22-1 width="100%"}
+
 ### 22.1.1 The Policy Hierarchy
 
 **Definition.** The policy hierarchy is the structure of governing documents — policies, standards, procedures and guidelines — each with a
@@ -265,6 +267,8 @@ Choose how new regulation is absorbed.
 Compliance traditionally means periodic audits, sampling and manual evidence. Compliance as code expresses controls and policies in machine-readable form, checks
 them continuously and collects evidence automatically, so that the organization knows its compliance state at any time.
 
+![Figure 22.2 — Compliance as code from catalogue to evidence](../../assets/diagrams/rendered/ch22-compliance-as-code.png){#fig-22-2 width="100%"}
+
 ### 22.3.1 Controls as Data with OSCAL
 
 **Definition.** The Open Security Controls Assessment Language (OSCAL), developed by NIST, is a set of machine-readable formats for control catalogues,
@@ -373,6 +377,8 @@ Choose how a control's operation is evidenced.
 No organization meets every standard everywhere. Exceptions acknowledge that reality; risk acceptance makes it a deliberate decision by someone with the authority
 to take the risk.
 
+![Figure 22.3 — The exception and risk acceptance path](../../assets/diagrams/rendered/ch22-exceptions.png){#fig-22-3 width="100%"}
+
 ### 22.4.1 The Exception Process
 
 **Definition.** The exception process handles requests to deviate from a standard, assessing the risk, deciding on approval and tracking the exception until it
@@ -476,6 +482,8 @@ Choose who accepts a residual security risk.
 
 The board is accountable for the organization's cybersecurity risk, and under NIS2 its members can be held personally responsible. Board reporting must help directors
 understand risk, make decisions and oversee management, in the limited time they have.
+
+![Figure 22.4 — Reporting security risk to the board](../../assets/diagrams/rendered/ch22-board-reporting.png){#fig-22-4 width="100%"}
 
 ### 22.5.1 Board Responsibilities
 

@@ -39,6 +39,8 @@ Every cloud service divides security responsibilities between the provider and t
 differs by service model and by service, and most cloud incidents arise on the customer's side of it. A
 shared responsibility model is useful only when it is translated into concrete duties for named teams.
 
+![Figure 12.1 — What always stays with the customer across service models](../../assets/diagrams/rendered/ch12-shared-responsibility.png){#fig-12-1 width="100%"}
+
 ### 12.1.1 The Model by Service Type
 
 **Definition.** The shared responsibility model describes which security responsibilities the cloud provider
@@ -179,6 +181,8 @@ Choose who carries customer-side responsibilities for a cloud service.
 A landing zone is the governed foundation into which every cloud workload is deployed: account structure,
 identity, network, logging, security services and policies. Security that is built into the landing zone
 applies to every workload automatically; security left to each workload is applied inconsistently.
+
+![Figure 12.2 — A secure landing zone](../../assets/diagrams/rendered/ch12-landing-zone.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Account and Resource Hierarchy
 
@@ -452,6 +456,8 @@ Cloud environments change continuously. Posture management compares their actual
 intended state and with security baselines; cloud-native protection secures the workloads running in them.
 Together they form the detective and protective layer that complements the preventive guardrails of the
 landing zone.
+
+![Figure 12.3 — Posture management from code to runtime](../../assets/diagrams/rendered/ch12-posture.png){#fig-12-3 width="100%"}
 
 ### 12.4.1 Cloud Security Posture Management
 
@@ -748,6 +754,8 @@ behind the application gateway, replatformed web application on the container pl
 managed service with private endpoints — came with infrastructure-as-code templates. Applications that fitted a
 pattern needed no individual review; the pricing engine and the two personal-data applications received full threat
 models.
+
+![Figure 12.4 — Guardrails for the first migration wave](../../assets/diagrams/rendered/ch12-migration-guardrails.png){#fig-12-4 width="100%"}
 
 **Costs and measures.** Designing and testing the guardrails and patterns took about 120 days of effort from
 security and platform engineers. All 31 applications migrated on schedule; 27 fitted a pattern and four needed

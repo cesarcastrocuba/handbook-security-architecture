@@ -37,6 +37,8 @@ A practice without a mandate negotiates its authority in every project. A charte
 practice decides, advises on and is informed about, and a service catalogue tells delivery teams what
 they can ask for. Together they make the practice predictable for the rest of the organization.
 
+![Figure 2.1 — The services of a security architecture practice](../../assets/diagrams/rendered/ch02-practice-services.png){#fig-2-1 width="100%"}
+
 ### 2.1.1 The Security Architecture Mandate
 
 **Definition.** The mandate is the formal statement, approved by executive management, of the
@@ -172,6 +174,8 @@ a central core sets direction and owns shared services, domain security architec
 portfolios, and security champions inside delivery teams apply the patterns daily. This section
 describes these roles and how they work together.
 
+![Figure 2.2 — A federated security architecture practice](../../assets/diagrams/rendered/ch02-federation.png){#fig-2-2 width="100%"}
+
 ### 2.2.1 The Chief Security Architect
 
 **Definition.** The chief security architect leads the practice and owns the enterprise security
@@ -293,6 +297,8 @@ Choose the federation model for security architecture.
 How the practice engages with delivery teams decides whether security shapes designs or only
 inspects them. Early, proportionate and self-service engagement changes designs at low cost; late,
 uniform and manual engagement finds problems when they are expensive to fix.
+
+![Figure 2.3 — Risk tiering of engagements with delivery teams](../../assets/diagrams/rendered/ch02-engagement-tiers.png){#fig-2-3 width="100%"}
 
 ### 2.3.1 Risk Tiering of Initiatives
 
@@ -527,6 +533,8 @@ Choose how security design decisions are governed.
 Every design compromise, deferred control and accepted exception leaves something behind that will
 cost effort later. Security architecture debt is that accumulated cost. Like technical debt, it is not
 always bad; unlike most technical debt, it can turn into an incident without warning.
+
+![Figure 2.4 — The lifecycle of a security architecture debt item](../../assets/diagrams/rendered/ch02-debt-lifecycle.png){#fig-2-4 width="100%"}
 
 ### 2.5.1 What Security Architecture Debt Is
 

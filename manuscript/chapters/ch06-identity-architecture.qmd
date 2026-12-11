@@ -43,6 +43,8 @@ together establish, authenticate and describe every identity the organization de
 deliberately, rather than letting it grow one application at a time, is the foundation of every other
 identity decision.
 
+![Figure 6.1 — The identity fabric](../../assets/diagrams/rendered/ch06-identity-fabric.png){#fig-6-1 width="100%"}
+
 ### 6.1.1 Identity Populations and Sources of Truth
 
 **Definition.** Identity populations are the distinct groups of identities the organization manages —
@@ -189,6 +191,8 @@ Authentication establishes that the person or system presenting an identifier is
 How strongly it must do so depends on the risk of the transaction. Attackers have adapted to traditional
 multi-factor authentication with real-time phishing proxies and push-fatigue attacks; phishing-resistant
 methods close that gap.
+
+![Figure 6.2 — Authentication methods by resistance to phishing](../../assets/diagrams/rendered/ch06-assurance-levels.png){#fig-6-2 width="100%"}
 
 ### 6.2.1 Factors, Authenticators and Their Weaknesses
 
@@ -340,6 +344,8 @@ Federation lets one system rely on another's authentication. It is what makes si
 access and API delegation possible, and it is also where many identity vulnerabilities live. The
 protocols are mature; the risks come from choosing the wrong flow, configuring it loosely or trusting
 assertions without validating them.
+
+![Figure 6.3 — Workforce federation to SaaS, internal and legacy applications](../../assets/diagrams/rendered/ch06-federation.png){#fig-6-3 width="100%"}
 
 ### 6.3.1 SAML 2.0
 
@@ -793,6 +799,8 @@ the cloud provider through OIDC or SAML, 24 legacy applications remained bound t
 directory, now synchronized from the cloud identity, and 18 were retired. The acquired company's directory
 was decommissioned in month 19 after 30 days without authentication traffic. Both two-way trusts were
 removed by month 9; the remaining synchronization ran one way from the authoritative source.
+
+![Figure 6.4 — Consolidating three workforce directories](../../assets/diagrams/rendered/ch06-directory-consolidation.png){#fig-6-4 width="100%"}
 
 **Costs and measures.** The programme took 20 months and about 9,000 days of effort across identity,
 application and store teams, much of it application testing. Workforce identities fell from about 16,500

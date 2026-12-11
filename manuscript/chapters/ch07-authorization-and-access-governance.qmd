@@ -38,6 +38,8 @@ An authorization model is the way permissions are expressed and evaluated: by ro
 relationship or by scope. Each fits a different kind of problem, and most estates need more than one.
 The architect's job is to match model to problem and to keep the combination understandable.
 
+![Figure 7.1 — Authorization models feeding a per-request decision](../../assets/diagrams/rendered/ch07-authz-models.png){#fig-7-1 width="100%"}
+
 ### 7.1.1 Role-Based Access Control
 
 **Definition.** Role-based access control (RBAC) grants permissions to roles and assigns roles to
@@ -182,6 +184,8 @@ releases and nobody can review the whole. Externalized authorization moves decis
 decision service, leaving applications to enforce them. It is the authorization counterpart of the
 identity platform in Chapter 6 and a core element of the zero trust architecture in Chapter 10.
 
+![Figure 7.2 — Externalized authorization: enforcement, decision, information and administration points](../../assets/diagrams/rendered/ch07-pep-pdp.png){#fig-7-2 width="100%"}
+
 ### 7.2.1 Decision, Enforcement and Information Points
 
 **Definition.** Externalized authorization separates the policy decision point (PDP), which evaluates
@@ -321,6 +325,8 @@ Choose where policy decision points run.
 Identity governance and administration (IGA) decides who should have access, provisions it, reviews it
 and removes it. It is the process side of authorization: without it, even the best model accumulates
 excessive access over time.
+
+![Figure 7.3 — Joiner, mover and leaver processes driven by the HR source](../../assets/diagrams/rendered/ch07-jml.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 Joiner, Mover and Leaver Processes
 
@@ -761,6 +767,8 @@ open incident or change ticket, without approval; activation was logged and samp
 staff moved to named accounts on the zero trust gateway with per-session approval. Top-tier roles
 required approval by a second administrator and use of a privileged access workstation. Store servers
 became middle-tier systems, administered only through the privileged access path.
+
+![Figure 7.4 — Just-in-time privileged access to store systems](../../assets/diagrams/rendered/ch07-jit-access.png){#fig-7-4 width="100%"}
 
 **Costs and measures.** The programme took eight months and about 1,600 days of effort, plus licences for
 the privileged access platform. Standing privileged role assignments fell from 1,180 to 64, most of the

@@ -37,6 +37,8 @@ years, because the systems that must be replaced take longest to change.
 An organization cannot manage cryptography it cannot see. The inventory shows where cryptography is used; agility makes it
 possible to change it without redesigning every system.
 
+![Figure 15.1 — From cryptographic discovery to agility](../../assets/diagrams/rendered/ch15-crypto-inventory.png){#fig-15-1 width="100%"}
+
 ### 15.1.1 Cryptographic Inventory
 
 **Definition.** A cryptographic inventory is a maintained record of the cryptographic assets in use — algorithms, protocols, keys,
@@ -163,6 +165,8 @@ Choose how teams consume cryptography.
 Cryptography is only as strong as the protection of its keys. Key management architecture decides where keys live, how they are organized,
 who can use and administer them, and how they are created, rotated, recovered and destroyed.
 
+![Figure 15.2 — A key hierarchy with envelope encryption and escrow](../../assets/diagrams/rendered/ch15-key-hierarchy.png){#fig-15-2 width="100%"}
+
 ### 15.2.1 Key Hierarchy
 
 **Definition.** A key hierarchy organizes keys in layers, in which higher-level keys protect lower-level keys and only the top keys need the
@@ -280,6 +284,8 @@ Choose where a class of keys is held.
 
 Public key infrastructure binds keys to identities through certificates. Chapter 9 covered certificates for workloads and their automation; this
 section covers the design of the infrastructure itself: hierarchy, policies, revocation, public certificates and recovery from compromise.
+
+![Figure 15.3 — A PKI hierarchy with automated enrolment](../../assets/diagrams/rendered/ch15-pki.png){#fig-15-3 width="100%"}
 
 ### 15.3.1 Hierarchy and Trust Domains
 
@@ -647,6 +653,8 @@ longest-lived data, introduced dual classical and post-quantum signatures for ne
 largest SaaS suppliers. Phase 3, to 2031, would create a new private PKI root generation with post-quantum algorithms, migrate token signing when identity standards
 and products supported it, and retire the legacy profile as the last store devices were refreshed. Symmetric encryption of stored data, already AES with 256-bit
 keys, needed no change.
+
+![Figure 15.4 — The order of a post-quantum migration](../../assets/diagrams/rendered/ch15-pqc-plan.png){#fig-15-4 width="100%"}
 
 **Costs and measures.** The plan was costed at about 1.4 million euros over six years beyond normal refresh budgets, mostly for PKI work, testing and early
 replacement of 140 network appliances that would never support hybrid key exchange. After the first year, 63% of external TLS sessions used hybrid key exchange,

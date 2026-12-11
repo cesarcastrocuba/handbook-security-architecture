@@ -36,6 +36,8 @@ access their purpose needs through masked, audited and purpose-bound views rathe
 Data cannot be protected if nobody knows it exists. Discovery finds data, classification describes the harm its loss would
 cause, and lifecycle rules decide how long it should exist at all.
 
+![Figure 14.1 — From discovery to controls by label](../../assets/diagrams/rendered/ch14-classification.png){#fig-14-1 width="100%"}
+
 ### 14.1.1 Data Inventory and Ownership
 
 **Definition.** A data inventory is a maintained record of the data stores an organization operates, the categories of data
@@ -283,6 +285,8 @@ Encryption is widely deployed and widely misunderstood. Turning on storage encry
 protect against an attacker who queries the database with a stolen password. Encryption architecture decides which layer encrypts,
 who holds the keys and which threats each choice addresses.
 
+![Figure 14.2 — Encryption layers and key management](../../assets/diagrams/rendered/ch14-encryption-layers.png){#fig-14-2 width="100%"}
+
 ### 14.3.1 Encryption Layers and Threats
 
 **Definition.** Encryption layers are the points at which data can be encrypted at rest — storage, file system, database, and
@@ -408,6 +412,8 @@ Choose who controls the keys for cloud and SaaS data.
 
 The safest place for sensitive data is in as few systems as possible. Tokenization replaces sensitive values with substitutes that are
 useless outside a controlled service, so that most systems process tokens instead of real data.
+
+![Figure 14.3 — Tokenization at the payment provider and scope reduction](../../assets/diagrams/rendered/ch14-tokenization.png){#fig-14-3 width="100%"}
 
 ### 14.4.1 Tokenization Models
 
@@ -669,6 +675,8 @@ customer service. A small re-identification interface, callable only by the camp
 for customers whose consent record allowed the purpose. The order database and the product used customer-managed keys, and raw-zone access was limited to
 pipeline identities. Query audit was extended to all reads of restricted columns, with volume baselines per identity. Copies outside the platform were
 deleted or replaced by governed views, and DLP rules used exact data matching against the product's contact fields.
+
+![Figure 14.4 — Purpose-based access to the customer data product](../../assets/diagrams/rendered/ch14-data-product.png){#fig-14-4 width="100%"}
 
 **Costs and measures.** The work took about nine months and cost about 0.8 million euros, mostly in changes to consumers and in the purpose catalogue. People
 able to read direct identifiers fell from about 140 to 12, all in customer service and campaign operations. Copies outside the platform fell from 37 to 6, all

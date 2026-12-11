@@ -163,6 +163,8 @@ The architecture trilogy distinguishes enterprise, solution and software archite
 time horizon. Security architecture exists at each of the three levels, with different questions,
 artefacts and partners, and many security failures happen at the boundary between levels.
 
+![Figure 1.1 — Security architecture at enterprise, solution and software level](../../assets/diagrams/rendered/ch01-three-levels.png){#fig-1-1 width="100%"}
+
 ### 1.2.1 Enterprise Security Architecture
 
 **Definition.** Enterprise security architecture sets the security direction for the whole
@@ -407,6 +409,8 @@ Architects and security specialists often use the same words with different mean
 fixes the vocabulary used throughout the book, consistent with ISO/IEC 27000 and NIST usage, and
 shows how the terms combine into risk.
 
+![Figure 1.2 — Threat actors, threats, vulnerabilities, assets, controls and risk](../../assets/diagrams/rendered/ch01-vocabulary.png){#fig-1-2 width="100%"}
+
 ### 1.4.1 Assets and Their Value
 
 **Definition.** An asset is anything of value to the organization that needs protection: information,
@@ -525,6 +529,8 @@ Choose the starting point of security analysis.
 Security architecture is not a document produced once. It follows a lifecycle from strategy to
 design, implementation, operation and evolution, and each stage hands information to the next and
 back. This section describes the lifecycle used throughout the book.
+
+![Figure 1.3 — The security architecture lifecycle](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-3 width="100%"}
 
 ### 1.5.1 Strategy and Context
 
@@ -655,6 +661,8 @@ principles, a first common control set mapped to PCI DSS, ISO/IEC 27001 and the 
 obligations, and a two-year roadmap whose first items were tokenization, phishing-resistant
 authentication and payment-page script control. The architecture was reviewed by the board's risk
 committee every six months.
+
+![Figure 1.4 — The reference retailer's security architecture scope](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-4 width="100%"}
 
 **Costs and measures.** The first year cost the two architect positions, about 30 days of business
 owners' time for the attribute profiles and threat models, and no new products: the first roadmap

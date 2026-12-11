@@ -40,6 +40,8 @@ and many things inform the decision. Naming those roles, and keeping them separa
 product plays several of them, is what turns a collection of access tools into an architecture that
 can be reasoned about, tested and audited.
 
+![Figure 10.1 — Logical components of a zero trust architecture](../../assets/diagrams/rendered/ch10-zt-components.png){#fig-10-1 width="100%"}
+
 ### 10.1.1 The Zero Trust Logical Model
 
 **Definition.** The zero trust logical model, as set out in NIST Special Publication 800-207, *Zero
@@ -306,6 +308,8 @@ laptop is still a compromised session. This section covers how devices obtain an
 health is measured and attested, and how devices that cannot run an agent — shared handhelds,
 partner laptops, payment terminals and sensors — are brought into the same decisions.
 
+![Figure 10.2 — Device signals combined into a posture decision](../../assets/diagrams/rendered/ch10-device-trust.png){#fig-10-2 width="100%"}
+
 ### 10.3.1 Device Identity
 
 **Definition.** Device identity is a credential bound to a specific device, ideally to a key stored
@@ -423,6 +427,8 @@ network access replaces network-level remote access with per-application access 
 policy engine; security service edge and secure access service edge bundle it with web, cloud and
 network security services delivered from the provider's points of presence. These are product
 categories, so this section describes them by the logical roles of Section 10.1 they fill.
+
+![Figure 10.3 — Security service edge for private apps, SaaS and the internet](../../assets/diagrams/rendered/ch10-ztna-sse.png){#fig-10-3 width="100%"}
 
 ### 10.4.1 Zero Trust Network Access
 
@@ -679,6 +685,8 @@ functions using the cache, and refused order refunds and price changes, which we
 closed. Every decision, live or cached, was logged locally and forwarded when the link returned.
 Policies were written as code in the shared repository and tested against 140 access scenarios
 before each release.
+
+![Figure 10.4 — Zero trust access for store and warehouse staff](../../assets/diagrams/rendered/ch10-store-zt.png){#fig-10-4 width="100%"}
 
 **Costs and measures.** The design added one enclave gateway pair per site (two for resilience) and
 a cache service in each distribution centre. After the rollout, every staff session in stores was

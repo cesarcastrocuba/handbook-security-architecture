@@ -36,6 +36,8 @@ an inconvenience rather than a hazard.
 Retail OT and IoT are less visible than in manufacturing or utilities, but they are everywhere: in every store, every distribution
 centre and every delivery vehicle. Understanding what the estate contains, how it differs from IT and who owns it is the first step.
 
+![Figure 18.1 — Cyber-physical systems in stores and distribution centres](../../assets/diagrams/rendered/ch18-cyber-physical.png){#fig-18-1 width="100%"}
+
 ### 18.1.1 The Retail Cyber-Physical Estate
 
 **Definition.** The retail cyber-physical estate is the set of connected devices and control systems that interact with the physical
@@ -159,6 +161,8 @@ Choose how OT assets are discovered.
 The central architectural control for cyber-physical systems is separation. IEC 62443 formalizes it as zones — groups of assets with common security
 requirements — joined by conduits, the controlled communication paths between them.
 
+![Figure 18.2 — Zones and conduits in a distribution centre](../../assets/diagrams/rendered/ch18-zones-conduits.png){#fig-18-2 width="100%"}
+
 ### 18.2.1 IEC 62443 Zones and Conduits
 
 **Definition.** In IEC 62443, a zone is a grouping of assets that share security requirements, and a conduit is a grouping of communication channels
@@ -272,6 +276,8 @@ Choose how a critical OT zone exchanges data with IT.
 
 The store checkout is where the retailer takes money. It combines tills, payment terminals, self-checkouts and mobile devices, and it carries the strictest
 compliance obligations of any store system.
+
+![Figure 18.3 — Semi-integrated point of sale with P2PE terminals](../../assets/diagrams/rendered/ch18-pos-architecture.png){#fig-18-3 width="100%"}
 
 ### 18.3.1 Store Payment Architecture
 
@@ -490,6 +496,8 @@ Choose how a vulnerable device that cannot be patched is handled.
 
 In cyber-physical systems, security failures can cause physical harm, and safety mechanisms can be affected by security controls. Architecture must keep safety first and
 make sure security measures never undermine it.
+
+![Figure 18.4 — Degraded operation of a distribution centre after ransomware](../../assets/diagrams/rendered/ch18-dc-ransomware.png){#fig-18-4 width="100%"}
 
 ### 18.5.1 The Safety–Security Relationship
 

@@ -36,6 +36,8 @@ than negotiating them per project.
 Security threat models ask how an attacker could compromise confidentiality, integrity or availability. Privacy threat models also ask how
 the system, operating exactly as designed, could harm the people whose data it processes.
 
+![Figure 16.1 — STRIDE and LINDDUN on the same data flow diagram](../../assets/diagrams/rendered/ch16-linddun.png){#fig-16-1 width="100%"}
+
 ### 16.1.1 Privacy Harms and Security Threats
 
 **Definition.** Privacy harms are adverse effects on individuals arising from the processing of their personal data, whether through a
@@ -157,6 +159,8 @@ Choose how privacy threat modelling is integrated.
 Privacy-enhancing technologies (PETs) let organizations use data while revealing less of it. They range from long-established techniques such as
 aggregation to newer cryptographic and statistical methods. Choosing among them requires understanding what each protects and what it costs.
 
+![Figure 16.2 — Privacy-enhancing technology patterns](../../assets/diagrams/rendered/ch16-pets.png){#fig-16-2 width="100%"}
+
 ### 16.2.1 De-identification and Anonymization
 
 **Definition.** De-identification removes or transforms identifying information in a dataset; anonymization is de-identification strong enough
@@ -275,6 +279,8 @@ Individuals have rights over their personal data: to access it, correct it, eras
 consent. Honouring these rights for millions of customers and thousands of employees across a hundred or more systems is an architectural problem,
 not an administrative one.
 
+![Figure 16.3 — Handling a data subject request across systems](../../assets/diagrams/rendered/ch16-dsr-flow.png){#fig-16-3 width="100%"}
+
 ### 16.3.1 Rights, Deadlines and Volumes
 
 **Definition.** Data subject rights are the rights granted to individuals by data protection law, each with conditions, exceptions and response
@@ -389,6 +395,8 @@ Choose how systems participate in data subject requests.
 
 Deletion is the privacy control that most often fails silently. Records are marked as deleted but remain in tables, copies, logs and backups. A
 deletion architecture defines what deletion means for each kind of data, implements it consistently and proves that it happened.
+
+![Figure 16.4 — Retention and deletion of customer data](../../assets/diagrams/rendered/ch16-retention.png){#fig-16-4 width="100%"}
 
 ### 16.4.1 Retention Rules as Code
 

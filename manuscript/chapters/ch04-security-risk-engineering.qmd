@@ -39,6 +39,8 @@ according to a checklist or a product catalogue. It needs a risk vocabulary shar
 a method for identifying risks that fits design work, and a way of linking each risk to the parts of
 the architecture that create or reduce it.
 
+![Figure 4.1 — From important business service to residual risk decision](../../assets/diagrams/rendered/ch04-risk-flow.png){#fig-4-1 width="100%"}
+
 ### 4.1.1 Risk Vocabulary and Standards
 
 **Definition.** Information security risk is the effect of uncertainty on objectives arising from
@@ -181,6 +183,8 @@ Qualitative ratings are fast and familiar, but they cannot say whether a control
 is worth buying, nor compare cyber risk with other enterprise risks. Quantitative methods estimate the
 frequency and magnitude of loss as ranges and distributions. They are not more precise than
 qualitative ones; they are more honest about uncertainty and more useful for decisions.
+
+![Figure 4.2 — The factor structure of a quantified loss scenario](../../assets/diagrams/rendered/ch04-fair-model.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Why Qualitative Matrices Fall Short
 
@@ -466,6 +470,8 @@ Attackers do not attack risks; they follow paths. A path begins at an entry poin
 hosts, networks and applications, and ends at an asset worth reaching. Identifying the assets that
 matter most, the paths that lead to them and the choke points where a few controls cut many paths is one
 of the highest-return activities in security architecture.
+
+![Figure 4.3 — An attack path from initial access to the crown jewels](../../assets/diagrams/rendered/ch04-attack-path.png){#fig-4-3 width="100%"}
 
 ### 4.4.1 Identifying Crown Jewels
 
@@ -764,6 +770,8 @@ between 10% and 35%. The simulation showed that option C reduced the 90th-percen
 about 21 million to about 5 million euros, within the board's tolerance of 8 million, while options A and
 B alone did not reach tolerance. The committee approved option C; option A's managed service was deferred
 to the following year's budget.
+
+![Figure 4.4 — Treatment options for store ransomware and their modelled loss](../../assets/diagrams/rendered/ch04-ransomware-quant.png){#fig-4-4 width="100%"}
 
 **Costs and measures.** Option C cost about 2.3 million euros over two years, against an expected annual
 loss reduction of about 3.4 million. After delivery, the retailer measured the factors rather than
