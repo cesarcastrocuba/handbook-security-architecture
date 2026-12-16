@@ -535,8 +535,8 @@ security outcomes. Security architects working as platform designers and enabler
 **Why it is needed.** Security teams cannot review every change in organizations that deploy many times a day. Platforms let a small team influence everything built on them.
 
 This is the direction the whole book has pointed towards. A security architecture practice that designs platforms, patterns and guardrails, measures their adoption and
-effectiveness, and reserves human review for the unusual, scales in a way that one built on reviews and tools cannot. *Secure Software Delivery* develops this idea for the
-delivery pipeline, and *Detection and Incident Response* for operations.
+effectiveness, and reserves human review for the unusual, scales in a way that one built on reviews and tools cannot. [*Secure Software Delivery*]({SSD:23.3}) develops this idea for the
+delivery pipeline, and [*Detection and Incident Response*]({DIR:13.1}) for operations.
 
 **Example.** The reference retailer's practice reviewed emerging directions yearly with the enterprise architecture board, recording each as a watch item, a design principle or a
 roadmap initiative. Post-quantum migration and AI security became roadmap initiatives; continuous access evaluation and digital identity wallets became watch items with design

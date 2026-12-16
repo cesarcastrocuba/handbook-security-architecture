@@ -224,7 +224,7 @@ spend part of their time as the team's security contact, trained and supported b
 **What it includes.** A selection process, usually voluntary with the team lead's agreement. A time
 allocation, such as 10% of working time. Training on threat modelling, secure design patterns and the
 practice's services. A community of practice with regular sessions. Recognition in career paths. The
-*Secure Software Delivery Handbook* describes the champion's role in delivery in detail.
+[*Secure Software Delivery Handbook*]({SSD:2.5}) describes the champion's role in delivery in detail.
 
 **Why it is needed.** Champions are how the practice reaches the many decisions that are too small for
 a review. A champion who knows the patterns can apply them in a sprint and escalate only what departs
@@ -328,7 +328,7 @@ fixed.
 
 **What it includes.** A trigger in the delivery process, such as the start of discovery for tier 1 and 2
 initiatives. A facilitated threat modelling session with the team, using the methods of Chapter 4 and
-the team-level practice described in the *Secure Software Delivery Handbook*. A short output: the main
+the team-level practice described in the [*Secure Software Delivery Handbook*]({SSD:4.1}). A short output: the main
 threats, the patterns to use and the open questions. A follow-up at design review.
 
 **Why it is needed.** A security review after the design is complete can only accept, reject or add

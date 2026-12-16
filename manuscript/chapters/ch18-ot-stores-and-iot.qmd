@@ -250,7 +250,7 @@ Monitoring of conduits and remote access sessions. Correlation with IT events.
 
 Monitoring is valuable only if someone can interpret it. An alert that a PLC received a program download means nothing to an analyst who does not know whether
 maintenance was scheduled. Linking alerts to change records and remote access approvals, and giving OT owners a role in triage, turns monitoring into detection.
-*Detection and Incident Response* covers OT detection engineering in depth.
+[*Detection and Incident Response*]({DIR:7.3}) covers OT detection engineering in depth.
 
 **Example.** The reference retailer defined a distribution centre template with six zones — supervisory, control, safety, mobile robot fleet, building
 management and supplier equipment — behind an OT DMZ, with target SL 2 and SL 3 for control zones of automated sorting and storage. Stores used the site template

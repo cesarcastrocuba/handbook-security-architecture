@@ -15,7 +15,7 @@ rules once were, and on continuous posture management that compares what exists 
 *Enterprise Architecture Handbook* covers cloud strategy, landing zones and sovereignty at enterprise level
 in {EA:14.2}; the *Solutions Architecture Handbook* covers cloud foundations for one solution in {SA:12.1}
 and tenancy and guardrails on a shared platform in {SA:17.6} and {SA:17.7}. This chapter supplies the
-security architecture beneath those decisions. *Secure Software Delivery* covers infrastructure as code and
+security architecture beneath those decisions. [*Secure Software Delivery*]({SSD:16}) covers infrastructure as code and
 the delivery of guardrails through pipelines.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -488,7 +488,7 @@ prioritized, fixed at the source and prevented from recurring.
 
 **What it includes.** Findings routed to the owning team's backlog, not a central queue. Service levels by
 severity. Fixes made in infrastructure-as-code sources, not in the console, so they do not drift back. Shift-left
-checks in pipelines that block the same misconfiguration before deployment (as *Secure Software Delivery*
+checks in pipelines that block the same misconfiguration before deployment (as [*Secure Software Delivery*]({SSD:16.2})
 describes). Promotion of recurring findings to preventive organization policies. Metrics: open critical
 findings, time to fix and recurrence rate.
 
@@ -560,7 +560,7 @@ Network and endpoint tools see little of this; control plane logs see all of it.
 
 Forensic readiness must be designed in advance. During an incident, responders need permissions to snapshot
 disks, preserve logs and analyse resources in an isolated account. Creating those roles and procedures in the
-middle of an incident wastes hours. *Detection and Incident Response* covers cloud investigation in depth.
+middle of an incident wastes hours. [*Detection and Incident Response*]({DIR:14.3}) covers cloud investigation in depth.
 
 **Example.** The reference retailer deployed a CNAPP across its cloud accounts. The first scan reported about
 11,000 findings; the security architecture practice defined 12 critical rules and drove them to zero in eight
