@@ -319,7 +319,7 @@ the entity responsible.
 obligations such as audit trails of privileged actions.
 
 **What it includes.** Strong authentication of subjects (Chapter 6). Signatures on documents,
-artefacts and messages. Tamper-evident audit logs (the *Detection and Incident Response Handbook*).
+artefacts and messages. Tamper-evident audit logs (the [*Detection and Incident Response Handbook*]({DIR:5.5})).
 Unique identities instead of shared accounts.
 
 **Why it is needed.** Many disputes and investigations fail not because data was lost but because
@@ -573,7 +573,7 @@ controls; assurance is the evidence that they were built as designed and work as
 **Purpose.** It closes the gap between the intended architecture and the real one.
 
 **What it includes.** Security requirements in backlogs and pipelines, covered in depth by the
-*Secure Software Delivery Handbook*. Configuration baselines and policy as code. Security testing and
+[*Secure Software Delivery Handbook*]({SSD:3.2}). Configuration baselines and policy as code. Security testing and
 reviews. Evidence collected automatically where possible (Chapter 22).
 
 **Why it is needed.** Designs that are never verified drift from reality within months.
@@ -588,7 +588,7 @@ operations learns back into design.
 **Purpose.** It makes the architecture learn from incidents, detections and failures.
 
 **What it includes.** Telemetry that each design must produce for detection. Incident findings that
-change controls. Control effectiveness measures. The *Detection and Incident Response Handbook*
+change controls. Control effectiveness measures. The [*Detection and Incident Response Handbook*]({DIR:5.1})
 describes the operating side; this book defines what the design must provide to it.
 
 **Why it is needed.** An architecture that does not produce telemetry cannot be defended, and one that

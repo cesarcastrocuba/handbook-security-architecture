@@ -248,7 +248,7 @@ data platforms and SaaS applications.
 **What it includes.** Native audit logs from databases and data platforms, including query text where feasible. Monitoring of
 privileged and service account activity. Baselines of normal query volumes per identity. Alerts for bulk reads, unusual hours,
 access to restricted columns and queries from new locations. Retention of audit records aligned with investigation and legal needs.
-Feeds to the detection platform covered in *Detection and Incident Response*.
+Feeds to the detection platform covered in [*Detection and Incident Response*]({DIR:5.1}).
 
 **Why it is needed.** Many data breaches use valid credentials. Without audit at the data layer, an investigation can show that an
 account signed in but not what it read.

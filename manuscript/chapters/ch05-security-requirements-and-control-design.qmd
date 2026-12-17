@@ -135,7 +135,7 @@ continuously.
 The handover from architecture to delivery is where requirements are most often lost. A practical rule is
 that every security requirement for a tier 1 or tier 2 system must appear either as a backlog item, an
 acceptance criterion, a pipeline check or an inherited platform control before the design is approved.
-*Secure Software Delivery* describes how delivery teams turn those items into verified software.
+[*Secure Software Delivery*]({SSD:3.2}) describes how delivery teams turn those items into verified software.
 
 ### 5.1.5 Requirements Baselines
 
@@ -695,7 +695,7 @@ road implements it once, so that hundreds of teams inherit a correct implementat
 
 Paved roads shift the architect's role from reviewing designs to designing defaults. Every hour spent
 making the paved road better saves many hours of review, and every departure from it is a signal that the
-road does not yet fit some real need. *Secure Software Delivery* describes how platform teams build and
+road does not yet fit some real need. [*Secure Software Delivery*]({SSD:23.3}) describes how platform teams build and
 operate these roads.
 
 ### 5.5.5 Governing Patterns

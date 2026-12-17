@@ -633,7 +633,7 @@ Choose the access token format for an API tier.
 Identity systems are the most valuable target in a modern estate: compromise them and every application
 that trusts them follows. Attackers target users, authenticators, recovery processes, tokens,
 federation trusts and the identity infrastructure itself. Defending identity is therefore a design
-discipline, not only a monitoring task; *Detection and Incident Response* covers identity threat
+discipline, not only a monitoring task; [*Detection and Incident Response*]({DIR:8}) covers identity threat
 detection and response in depth.
 
 ### 6.5.1 Credential and Authentication Attacks

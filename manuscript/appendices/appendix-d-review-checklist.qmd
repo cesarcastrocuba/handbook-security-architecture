@@ -104,7 +104,7 @@ These items check that what the system holds and exchanges is protected through 
 
 ## D.6 Applications and APIs
 
-These items check the code the business exposes and the logic it implements (Chapter 17). Secure coding, security testing and the software supply chain are reviewed with the *Secure Software Delivery Handbook*.
+These items check the code the business exposes and the logic it implements (Chapter 17). Secure coding, security testing and the software supply chain are reviewed with the [*Secure Software Delivery Handbook*]({SSD:5}).
 
 | Item | Evidence | Section |
 | :--- | :--- | :--- |
@@ -140,7 +140,7 @@ These items check the domains where security architecture meets different owners
 
 ## D.8 Resilience and Recovery
 
-These items check that the system can be contained and recovered when prevention fails (Chapter 21). Detection and incident handling are reviewed with the *Detection and Incident Response Handbook*.
+These items check that the system can be contained and recovered when prevention fails (Chapter 21). Detection and incident handling are reviewed with the [*Detection and Incident Response Handbook*]({DIR:1.2}).
 
 | Item | Evidence | Section |
 | :--- | :--- | :--- |
@@ -226,8 +226,8 @@ The *Solutions Architecture Handbook*'s Appendix F consolidates the security req
 | F.5-3 | Hardened, securely configured systems | 3.4.3, 13.1.1, 13.1.2 | Benchmark compliance; golden image definitions |
 | F.5-4 | Periodic vulnerability scanning; remediation by criticality | 13.1.4, 12.4.1 | Vulnerability reports against service levels |
 | F.5-5 | Patch firmware, operating systems, middleware and applications | 13.1.4, 18.4.3 | Patch compliance; rebuild and redeploy dates |
-| F.5-6 | Annual penetration test of externally accessible systems | 4.4.4, 21.5.3 | Test reports and remediation status; *Secure Software Delivery Handbook* for testing practice |
-| F.5-7 | Continuous logging, monitoring and response | 12.2.4, 12.4.5, 21.3.3 | Logging by default; telemetry specification; *Detection and Incident Response Handbook* for operations |
+| F.5-6 | Annual penetration test of externally accessible systems | 4.4.4, 21.5.3 | Test reports and remediation status; [*Secure Software Delivery Handbook*]({SSD:9.2}) for testing practice |
+| F.5-7 | Continuous logging, monitoring and response | 12.2.4, 12.4.5, 21.3.3 | Logging by default; telemetry specification; [*Detection and Incident Response Handbook*]({DIR:5.1}) for operations |
 
 : Coverage of SA Table F.5 — System security
 
@@ -249,14 +249,14 @@ The *Solutions Architecture Handbook*'s Appendix F consolidates the security req
 
 | Req. | Requirement (short form) | Unit | Evidence |
 | :--- | :--- | :--- | :--- |
-| F.7-1 | Developer training and secure coding standards | 17.1.1, 22.1.5 | Training records; *Secure Software Delivery Handbook* for coding standards |
+| F.7-1 | Developer training and secure coding standards | 17.1.1, 22.1.5 | Training records; [*Secure Software Delivery Handbook*]({SSD:5.5}) for coding standards |
 | F.7-2 | Agreed OWASP ASVS level | 17.1.2 | Level per application; verification results |
 | F.7-3 | Threat-model applications and systems | 4.3.1, 2.3.2 | Threat model records |
-| F.7-4 | Static source code analysis | 17.1.5 | Pipeline results; *Secure Software Delivery Handbook* |
-| F.7-5 | Software composition analysis | 17.1.5, 19.1.5 | Dependency and SBOM results; *Secure Software Delivery Handbook* |
-| F.7-6 | Authenticated dynamic application scans | 17.1.5 | Scan results; *Secure Software Delivery Handbook* |
+| F.7-4 | Static source code analysis | 17.1.5 | Pipeline results; [*Secure Software Delivery Handbook*]({SSD:7.1}) |
+| F.7-5 | Software composition analysis | 17.1.5, 19.1.5 | Dependency and SBOM results; [*Secure Software Delivery Handbook*]({SSD:7.2}) |
+| F.7-6 | Authenticated dynamic application scans | 17.1.5 | Scan results; [*Secure Software Delivery Handbook*]({SSD:8.1}) |
 | F.7-7 | Penetration tests | 4.4.4, 17.1.5 | Test reports and remediation status |
-| F.7-8 | Notify customers of vulnerabilities with CVSS rating | 19.1.5, 22.2.3 | Disclosure process; *Secure Software Delivery Handbook* for vulnerability handling |
+| F.7-8 | Notify customers of vulnerabilities with CVSS rating | 19.1.5, 22.2.3 | Disclosure process; [*Secure Software Delivery Handbook*]({SSD:21.2}) for vulnerability handling |
 
 : Coverage of SA Table F.7 — Application security
 
@@ -274,7 +274,7 @@ The *Solutions Architecture Handbook*'s Appendix F consolidates the security req
 | :--- | :--- | :--- | :--- |
 | F.9-1 | Business continuity and disaster recovery plans tested annually | 21.2.1, 21.5.1, 21.5.2 | Recovery plans (Appendix B.10); test records |
 | F.9-2 | RTO and RPO in the service agreement | 21.4.5 | Objectives per service; contract schedule |
-| F.9-3 | Report incidents within the agreed deadline | 22.2.5, 19.4.1 | Reporting decision tree; notification clauses; *Detection and Incident Response Handbook* |
+| F.9-3 | Report incidents within the agreed deadline | 22.2.5, 19.4.1 | Reporting decision tree; notification clauses; [*Detection and Incident Response Handbook*]({DIR:18.1}) |
 | F.9-4 | Security contact and corrective plan after an incident | 21.5.5, 19.4.1 | Contact in contract; post-incident improvement records |
 | F.9-5 | Restrict physical access to systems and media | 13.5.5 | Physical security standard; access records |
 

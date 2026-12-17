@@ -430,7 +430,7 @@ Triggers for reassessment.
 **Why it is needed.** Annual reassessment misses events between cycles, such as a supplier breach or a sudden exposure of its systems.
 
 The organization's own telemetry is the most reliable monitoring signal. Supplier accounts that sign in at unusual hours, API clients that suddenly request much more data, or connections from
-new locations indicate a problem at the supplier, whatever its rating. Detection rules for third-party access, covered in *Detection and Incident Response*, are part of third-party risk architecture.
+new locations indicate a problem at the supplier, whatever its rating. Detection rules for third-party access, covered in [*Detection and Incident Response*]({DIR:16.5}), are part of third-party risk architecture.
 
 ### 19.4.5 Regulatory Requirements for Third Parties
 

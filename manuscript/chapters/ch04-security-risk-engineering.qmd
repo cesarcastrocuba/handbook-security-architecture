@@ -323,7 +323,7 @@ Threat modelling one application is a well-understood practice. Most real attack
 applications: an attacker enters through a supplier portal, moves through an integration platform and
 reaches a payment service owned by a different team. Threat modelling at system-of-systems scale finds
 those paths by modelling services, shared platforms and the trust relationships between them. The
-application-level practice in delivery is the subject of *Secure Software Delivery*; this section covers
+application-level practice in delivery is the subject of [*Secure Software Delivery*]({SSD:4.1}); this section covers
 the architecture level.
 
 ### 4.3.1 The Four Questions at Every Scale
@@ -416,7 +416,7 @@ and red teams a shared vocabulary.
 ATT&CK coverage maps are easily misused. A heat map showing that most techniques have some detection
 says nothing about whether those detections work, whether they cover the assets that matter, or whether
 the techniques are relevant to the organization's adversaries. Coverage should be assessed for the
-techniques on top scenarios' paths, and validated by testing, as *Detection and Incident Response*
+techniques on top scenarios' paths, and validated by testing, as [*Detection and Incident Response*]({DIR:6.4})
 describes.
 
 ### 4.3.5 Keeping Models Alive

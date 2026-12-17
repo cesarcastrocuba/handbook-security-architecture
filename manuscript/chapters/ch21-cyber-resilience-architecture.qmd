@@ -14,7 +14,7 @@ may control administrator accounts and may have deleted or encrypted the backups
 blast radius, cyber recovery with immutable backups, vaults and clean rooms, ransomware-resilient design, the minimum viable company,
 and testing resilience. The *Enterprise Architecture Handbook* covers operational resilience and continuity at enterprise level in
 {EA:15.6}; the *Solutions Architecture Handbook* covers availability, recovery and continuity for one solution in {SA:12.4}.
-*Detection and Incident Response* covers how incidents are detected and handled; this chapter covers the architecture that makes
+[*Detection and Incident Response*]({DIR:15}) covers how incidents are detected and handled; this chapter covers the architecture that makes
 containment and recovery possible.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -228,7 +228,7 @@ once systems are verified. Templates that create the clean room on demand in a s
 within hours.
 
 Clean rooms should be ready before they are needed. Building one during an incident, while executives ask when the shop will reopen, invites shortcuts. A templated clean
-room that can be deployed in hours, exercised regularly, turns recovery into a rehearsed procedure. *Detection and Incident Response* covers the forensic and eradication
+room that can be deployed in hours, exercised regularly, turns recovery into a rehearsed procedure. [*Detection and Incident Response*]({DIR:15.2}) covers the forensic and eradication
 work done inside it.
 
 ### 21.2.5 Recovery Sequencing and Dependencies
@@ -515,7 +515,7 @@ business, legal, communication and suppliers. Use of the out-of-band channel. Fi
 **Why it is needed.** Plans that have never been discussed under pressure contain gaps in authority, information and coordination that only exercises reveal.
 
 Exercises should be uncomfortable. A scenario that the team handles easily teaches little; one that forces trade-offs between revenue and containment, or reveals that
-nobody knows who can authorize store isolation, produces improvements. *Detection and Incident Response* covers the design and running of exercises in detail.
+nobody knows who can authorize store isolation, produces improvements. [*Detection and Incident Response*]({DIR:20.1}) covers the design and running of exercises in detail.
 
 ### 21.5.3 Adversary Emulation and Purple Teaming
 

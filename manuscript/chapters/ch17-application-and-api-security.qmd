@@ -13,7 +13,7 @@ the shared components and requirements that make applications secure by default,
 controls that keep browsers and mobile clients from turning against their users, the security of events and messages between systems, and
 the defences against abuse of legitimate business functions. The *Solutions Architecture Handbook* covers secure development and security
 testing for one solution in {SA:13.5}; the *Software Architecture Handbook* covers API security design in {SW:12.6} and front-end
-architecture in {SW:13}. *Secure Software Delivery* covers how secure code is built, tested and released; this chapter covers the
+architecture in {SW:13}. [*Secure Software Delivery*]({SSD:5}) covers how secure code is built, tested and released; this chapter covers the
 architecture into which that code fits.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -130,7 +130,7 @@ against running applications, authenticated where possible. Tests of authorizati
 for weekly releases.
 
 Authorization testing deserves particular investment because broken access control dominates real breaches. Automated tests that call every API
-endpoint as several users, checking that each sees only its own objects, catch the flaws that scanners miss. *Secure Software Delivery* covers
+endpoint as several users, checking that each sees only its own objects, catch the flaws that scanners miss. [*Secure Software Delivery*]({SSD:8.5}) covers
 testing pipelines in depth; the architecture's role is to define which assurance each tier requires.
 
 **Example.** The reference retailer adopted ASVS 5.0 at level 2 for all customer-facing and internal applications and level 3 for payment, refund

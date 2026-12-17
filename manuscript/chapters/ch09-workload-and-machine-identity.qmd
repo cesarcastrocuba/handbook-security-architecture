@@ -218,7 +218,7 @@ where it runs, what it is, what code it executes — before issuing it an identi
 join tokens. Workload attestation using selectors such as namespace, service account, container image
 digest or process attributes. Policies mapping attested properties to identities. Integration with
 supply chain evidence, such as requiring signed images with provenance before issuing an identity to a
-workload (as *Secure Software Delivery* describes). Confidential computing attestation for workloads that
+workload (as [*Secure Software Delivery*]({SSD:13.5}) describes). Confidential computing attestation for workloads that
 need hardware-backed guarantees.
 
 **Why it is needed.** Identity without attestation is a label anyone can claim. Attestation ties the
@@ -411,7 +411,7 @@ repositories for keys within minutes of exposure. Detection and automatic revoca
 
 Detection is only valuable with response. A secret scanner that opens tickets nobody handles creates a
 record of known exposures. Automated revocation for credential types that support it, and service levels
-for manual rotation of the rest, turn detection into protection. *Secure Software Delivery* covers the
+for manual rotation of the rest, turn detection into protection. [*Secure Software Delivery*]({SSD:15.5}) covers the
 pipeline side in depth.
 
 ### 9.3.5 Legacy and Constrained Systems
@@ -571,7 +571,7 @@ attacks. Signing links artefact identity to the build system's identity, which i
 
 Signing is where workload identity and supply chain security meet. The build pipeline is a workload; its
 identity signs the artefact; the runtime verifies the signature before issuing the deployed workload its
-own identity. *Secure Software Delivery* covers the build side; this chapter's concern is that each link
+own identity. [*Secure Software Delivery*]({SSD:13.4}) covers the build side; this chapter's concern is that each link
 in that chain uses identities and credentials as strong as the rest of the architecture.
 
 **Example.** The reference retailer restructured its private PKI into an offline root and three issuing
@@ -709,7 +709,7 @@ cannot be answered, and neither can regulators or customers.
 Delegated identities make audit meaningful. A log entry that says "service account svc-ai performed a
 refund" is nearly useless; one that says "agent order-assistant acting for store employee 4471, refund of
 32 euros on order 889, approved by policy R-17" supports investigation and accountability.
-*Detection and Incident Response* uses the same records to detect and respond to agent misuse.
+[*Detection and Incident Response*]({DIR:21.2}) uses the same records to detect and respond to agent misuse.
 
 **Example.** The reference retailer's first production agent helped contact centre staff answer order
 questions and propose refunds. It ran under its own workload identity, obtained tokens through token

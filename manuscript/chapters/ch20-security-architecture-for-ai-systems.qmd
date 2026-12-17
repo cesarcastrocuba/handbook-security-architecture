@@ -419,7 +419,7 @@ and terminology of adversarial machine learning.
 
 **What it includes.** ATLAS tactics from reconnaissance to impact, with techniques such as prompt injection, model evasion, poisoning and model extraction, and
 case studies of real incidents. The NIST taxonomy of attacks on predictive and generative AI — evasion, poisoning, privacy and abuse — with mitigations and their
-limits. Use in AI red teaming scenarios and in detection engineering, covered in *Detection and Incident Response*.
+limits. Use in AI red teaming scenarios and in detection engineering, covered in [*Detection and Incident Response*]({DIR:21.2}).
 
 **Why it is needed.** Red teams and detection engineers need more detail than a top-ten list. ATLAS and the NIST taxonomy provide it.
 
@@ -529,7 +529,7 @@ specific one that matters. Using AI to produce a first draft, which an architect
 
 **What it includes.** Alert summarization and triage. Natural-language queries over security data. Enrichment with threat intelligence. Drafting of incident
 reports. Suggested containment actions with human approval. Architecture requirements for the security data these tools need, and for their access to
-response tooling. Detailed design in *Detection and Incident Response*.
+response tooling. Detailed design in [*Detection and Incident Response*]({DIR:21.4}).
 
 **Why it is needed.** Security operations face more alerts than analysts can handle. AI can reduce routine work if its outputs are trustworthy.
 
@@ -545,7 +545,7 @@ reads, which attackers can influence.
 
 **What it includes.** Code assistants used by developers and platform engineers. Generation of infrastructure as code and policies as code. Automated fix
 suggestions for vulnerabilities. Review of generated code by the same pipeline checks as human code. Guidance on what not to share with assistants.
-Detailed design in *Secure Software Delivery* and the *Software Architecture Handbook*.
+Detailed design in [*Secure Software Delivery*]({SSD:10.2}) and the *Software Architecture Handbook*.
 
 **Why it is needed.** Most code will soon be written with AI assistance. Security architecture must ensure that the paved roads and checks apply to it.
 

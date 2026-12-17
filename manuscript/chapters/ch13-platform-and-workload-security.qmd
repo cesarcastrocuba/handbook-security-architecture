@@ -15,7 +15,7 @@ chapter covers hardening and immutable infrastructure, container and Kubernetes 
 serverless and managed services with tenant isolation, confidential computing, and end-user devices, media and
 physical security. The *Solutions Architecture Handbook* covers container and runtime platforms for one
 solution in {SA:12.3}, remote access and endpoint controls in {SA:13.4.4} and physical security and media
-handling in {SA:13.4.6}. *Secure Software Delivery* covers how images and artefacts are built and verified;
+handling in {SA:13.4.6}. [*Secure Software Delivery*]({SSD:13}) covers how images and artefacts are built and verified;
 this chapter covers the runtime that receives them.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -182,7 +182,7 @@ are stored and deployed.
 **What it includes.** Minimal base images, such as distroless or slim images, from the golden image programme.
 Scanning at build and continuously in the registry. Signing of images by the build pipeline and verification at
 deployment. Private registries with access control, replication and immutable tags. Policies that block images
-from untrusted registries. Software bills of materials for each image (as *Secure Software Delivery*
+from untrusted registries. Software bills of materials for each image (as [*Secure Software Delivery*]({SSD:14.2})
 describes).
 
 **Why it is needed.** Public images often contain outdated packages, unnecessary tools and sometimes malware.
