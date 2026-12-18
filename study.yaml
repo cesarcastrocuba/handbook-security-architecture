@@ -1,0 +1,37 @@
+# Study products of this book (HandbookForge HF-DEC-010) and the facts its posters need.
+#
+# posters: per chapter, the poster a product shows by default and the posters that need facts the
+# callouts do not hold (timeline, levels). Every `text` is quoted word for word from the cited
+# section, and every number in a heading or figure appears in it; `handbookforge study --check`
+# refuses anything else.
+posters:
+  6:
+    default: road
+    timeline:
+      section: "6.6"
+      title: Consolidating Three Workforce Directories
+      subtitle: "Worked example 6.6: the 24-month integration programme"
+      axis: {start: 0, end: 24, step: 3, prefix: M, limit: {at: 24, label: 24-month integration programme}}
+      items:
+        - {at: 0, tag: Start, label: "Three directories, two identity providers", text: "11 trust and synchronization relationships connected the directories"}
+        - {at: 9, tag: By month 9, label: Two-way trusts removed, text: "Both two-way trusts were removed by month 9"}
+        - {at: 19, tag: Month 19, label: Acquired directory decommissioned, text: "The acquired company's directory was decommissioned in month 19 after 30 days without authentication traffic"}
+        - {at: 20, tag: Month 20, label: Programme complete, text: "The programme took 20 months and about 9,000 days of effort across identity, application and store teams"}
+      figures:
+        - {value: "16,500 → 13,900", label: Workforce identities}
+        - {value: "108 / 24 / 18", label: Applications federated / legacy / retired}
+        - {value: "3 days → 22 minutes", label: "Leaver deprovisioning, median"}
+      callout:
+        label: Failure scenario
+        text: "a leaver test found that a dismissed employee could still use a merchandising planning application for up to 30 days"
+    levels:
+      section: "6.2.2"
+      title: Authentication Assurance Levels
+      subtitle: "Section 6.2.2: choose the level per transaction"
+      items:
+        - {short: AAL3, label: Phishing-resistant and hardware-bound, text: "multi-factor authentication with a phishing-resistant, hardware-bound cryptographic authenticator at AAL3"}
+        - {short: AAL2, label: Multi-factor, text: "Revision 4 requires that a phishing-resistant option be offered and accepts syncable authenticators such as synced passkeys"}
+        - {short: AAL1, label: Single factor, text: "single-factor authentication"}
+      callout:
+        label: Why it is needed
+        text: '"Admin access requires AAL3" is a precise requirement; "admin access requires strong authentication" is not'
