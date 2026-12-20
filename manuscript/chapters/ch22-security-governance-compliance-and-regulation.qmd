@@ -205,6 +205,12 @@ Own-brand products are the surprise for many retailers. A smart kitchen scale or
 manufacturer under the CRA, with obligations for vulnerability handling and updates throughout the support period. Identifying such products, and contracting
 with the actual producers to meet those obligations, is a governance task that falls between product, legal and security teams.
 
+The AI Act's timetable changed in 2026: the amendments adopted through the digital omnibus moved the obligations for Annex III high-risk systems to 2 December 2027,
+while the prohibitions and the obligations for general-purpose AI models already apply (Section 20.4.5). The retailer manages both acts through one structure. Its AI
+management system, built on ISO/IEC 42001 alongside the ISMS, holds the AI inventory and records for each system whether the retailer is provider, deployer or
+neither, and the control framework maps the AI Act's cybersecurity and logging duties to the same controls that serve the CRA and NIS2, so that one piece of evidence
+answers all three.
+
 ### 22.2.4 Contractual and Sector Requirements
 
 **Definition.** Contractual and sector requirements are security obligations imposed through contracts with partners and customers, or through sector rules

@@ -90,6 +90,16 @@ Good scenarios are specific enough to be falsifiable. "Cyber attack disrupts sto
 systems on a Saturday, stopping card payments in more than half of the stores" is. The second can be
 traced through the architecture, estimated and tested.
 
+AI systems need scenarios of their own, written in the same form. "The assistant is hacked" is not a
+scenario; "text hidden in a customer email steers the contact-centre assistant into issuing goodwill
+vouchers it should not, at a cost that grows until someone notices" is, and it points at the controls
+that matter: tool limits enforced outside the model, budgets per session and monitoring of redemptions.
+The OWASP lists for LLM and agentic applications and MITRE ATLAS (Chapter 20) supply the methods, while
+the business consequence still comes from the service profile. The NIST AI Risk Management Framework
+expects AI risks to sit inside the organization's general risk process, not in a separate register, so
+the retailer's AI governance board feeds its AI scenarios into the same register, quantification and
+acceptance rules as every other risk.
+
 ### 4.1.3 Linking Risk to Architecture Elements
 
 **Definition.** Risk-to-architecture linking records, for each scenario, the architecture elements that

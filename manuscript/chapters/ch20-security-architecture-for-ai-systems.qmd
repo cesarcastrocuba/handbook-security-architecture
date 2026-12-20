@@ -400,15 +400,25 @@ reinventing threat lists and helps demonstrate diligence.
 
 **Purpose.** It gives teams a common checklist of LLM risks for design, review and testing.
 
-**What it includes.** In its 2025 edition: prompt injection; sensitive information disclosure; supply chain; data and model poisoning; improper output handling;
-excessive agency; system prompt leakage; vector and embedding weaknesses; misinformation; and unbounded consumption. Descriptions, examples and mitigation
-strategies for each. Related OWASP guidance on agentic AI threats.
+**What it includes.** In its 2026 edition, released in August 2026: prompt injection; sensitive information disclosure; excessive agency; supply chain; data and
+model poisoning; unbounded consumption; misinformation; hidden context exposure, which broadens the earlier system prompt leakage to everything placed in the
+model's context; vector and embedding weaknesses; and improper output handling. Descriptions, examples and mitigation strategies for each. A companion list, the
+OWASP Top 10 for Agentic Applications 2026, published in December 2025, for systems in which models plan and act: agent goal hijack, tool misuse and
+exploitation, identity and privilege abuse, agentic supply chain vulnerabilities, unexpected code execution, memory and context poisoning, insecure inter-agent
+communication, cascading failures, human-agent trust exploitation and rogue agents.
 
 **Why it is needed.** Teams new to AI need a short, practical list. The Top 10 serves the same role as the OWASP web and API lists in Chapter 17.
 
 The list maps well onto the architecture of this chapter. Prompt injection and excessive agency are addressed by external enforcement and narrow tools;
 disclosure and vector weaknesses by permission-aware retrieval; supply chain and poisoning by provenance controls; output handling by Chapter 17's encoding
 rules; consumption by gateway limits. Using the list as a review checklist for every AI design ensures none is forgotten.
+
+The 2026 edition states the stance of this chapter in its own words: stop trying to build a model that cannot be fooled, and build the system so that nothing
+important breaks when it is. Once a model acts through tools or keeps memory between sessions, the agentic list takes over. Its entries map onto Sections 20.3
+and 9.5: goal hijack and tool misuse onto narrow tools and enforcement outside the model, identity and privilege abuse onto delegated identity, memory and
+context poisoning onto treating stored memory as untrusted input with an owner and an expiry, cascading failures and inter-agent communication onto limits on
+delegation depth and authenticated agent protocols, and human-agent trust exploitation onto approval steps that show people what will actually happen rather
+than the agent's summary of it.
 
 ### 20.4.2 MITRE ATLAS and the Adversarial ML Taxonomy
 
@@ -442,6 +452,11 @@ confabulation and value chain integration, with suggested actions.
 The AI RMF complements the cybersecurity frameworks of Chapter 3. The organization can report AI security through its CSF profile while using the AI RMF
 and its generative AI profile to structure AI-specific assessment, keeping security architects and AI governance teams working from compatible material.
 
+NIST is also building a Cyber AI Profile of CSF 2.0, NIST IR 8596, published as a preliminary draft in December 2025. It organizes AI-related cybersecurity
+outcomes into three focus areas: securing AI system components, using AI for cyber defence and thwarting AI-enabled attacks. The three areas match the division
+of this trilogy: this chapter covers the first, and [*Detection and Incident Response*]({DIR:21}) covers the other two. Because the profile is still a draft,
+the retailer tracks it but reports through its existing CSF profile.
+
 ### 20.4.4 ISO/IEC 42001
 
 **Definition.** ISO/IEC 42001:2023 specifies requirements for an AI management system, covering policies, risk assessment, impact assessment, controls and
@@ -458,6 +473,12 @@ separate structure.
 Building the AI management system on the existing ISMS shares risk methods, document control, internal audit and management review. Security controls for AI
 systems then sit in one statement of applicability with their information security counterparts, and the security architecture practice reviews AI designs
 through the same tiers as other designs.
+
+Two further standards complete the set. ISO/IEC 42005:2025 gives guidance on AI system impact assessment, which 42001 requires and which Chapter 16 combines
+with the data protection impact assessment. ETSI EN 304 223, published in December 2025, sets baseline cyber security requirements for AI models and systems as
+13 principles across five lifecycle phases, from secure design through development, deployment and maintenance to secure end of life, including documenting
+data, models and prompts and disposing of them properly. Its requirements are concrete enough to put in a supplier questionnaire, and the retailer uses them
+that way for AI services (Chapter 19).
 
 ### 20.4.5 The EU AI Act
 
@@ -652,16 +673,21 @@ conversations.
 - [ ] All model use goes through a governed gateway with approved models, attribution, limits and logging.
 - [ ] Retrieval uses the user's permissions or audience-specific indexes, and sources have owners and change control.
 - [ ] Agents have narrow tools, delegated identities, policy enforcement, isolation and human approval for consequential actions.
-- [ ] AI designs are reviewed against the OWASP Top 10 for LLM Applications and red-teamed with ATLAS-based scenarios.
+- [ ] AI designs are reviewed against the current OWASP Top 10 for LLM Applications and, for agents, the OWASP Top 10 for Agentic Applications, and red-teamed
+  with ATLAS-based scenarios.
 - [ ] AI governance builds on the ISMS and covers AI Act obligations, including logs and oversight for high-risk systems.
 :::
 
 ## 20.7 Further Reading
 
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. OWASP, 2024.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
+- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. MITRE, current version.
 - Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations*. NIST AI 100-2 E2025, 2025.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.
 - ISO/IEC 42001:2023, *Information technology — Artificial intelligence — Management system*.
+- ISO/IEC 42005:2025, *Information technology — Artificial intelligence (AI) — AI system impact assessment*.
+- European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
+- National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act). *Official Journal of the European Union*, 2024.

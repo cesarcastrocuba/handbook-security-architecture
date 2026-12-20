@@ -12,6 +12,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | Account takeover (ATO) | The use of a customer's or employee's account by an attacker, usually after credential stuffing, phishing or recovery abuse. | 8.2.1 |
 | ACME | Automatic Certificate Management Environment: the protocol for automated issuance and renewal of certificates. | 9.4.3 |
 | Admission control | Policy evaluated when a workload is deployed to a cluster, rejecting images or configurations that break the standard. | 13.2.3 |
+| Agent goal hijack | Redirecting an AI agent's objective, usually through injected content, so that it pursues an attacker's goal with its own tools. | 20.4.1 |
 | AI platform | A shared platform that provides a model gateway, approved models, evaluation and curated retrieval to teams building AI features. | 20.2.1 |
 | Assume breach | A design stance that asks what an attacker who controls a component can reach next, and limits it. | 21.1.1 |
 | Attack path | A sequence of identities, permissions, hosts and weaknesses that leads an attacker from an entry point to a crown jewel. | 4.4.2 |
@@ -85,6 +86,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | PKI | Public key infrastructure: the hierarchy of certificate authorities, policies and services that issue and revoke certificates. | 15.3 |
 | Policy as code | Policies expressed in a machine-readable language, versioned, tested and enforced automatically. | 10.1.5, 22.3.2 |
 | Post-quantum cryptography (PQC) | Public-key algorithms believed secure against quantum computers. | 15.4 |
+| Memory poisoning | Planting false or malicious content in an AI agent's stored memory or context so that it shapes later actions. | 20.4.1 |
 | Prompt injection | Instructions placed in input or retrieved content that cause an AI model to act against its intended use. | 20.1.2 |
 | Protect surface | In zero trust, a small set of critical data, applications, assets and services around which controls are designed first. | 10.5.1 |
 | Pseudonymization | Replacing identifiers with pseudonyms so that data cannot be attributed to a person without separately held information. | 14.4.3 |

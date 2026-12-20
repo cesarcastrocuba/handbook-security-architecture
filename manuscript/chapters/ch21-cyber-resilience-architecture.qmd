@@ -429,6 +429,11 @@ Degraded modes must be practised. A paper picking process documented years ago, 
 pressure. Exercising each procedure at least yearly, with the people who would run it, keeps it alive, as the reference retailer did for its distribution centres
 (Chapter 18).
 
+Services that depend on AI need a degraded mode too. If the model provider is unavailable, or an assistant must be switched off because it is being manipulated,
+customers and staff still need a route. The retailer's customer assistant can be disabled at the model gateway without a release, and contacts then go to the contact
+centre as they did before the assistant existed. Designing that switch, and testing that the service works without the model, matters more as agents take over work
+that people used to do: an organization that has let the manual skill lapse cannot fall back to it.
+
 ### 21.4.4 Crisis Communication and Infrastructure
 
 **Definition.** Crisis communication infrastructure provides the means for responders, executives, staff and partners to communicate when normal systems are compromised or

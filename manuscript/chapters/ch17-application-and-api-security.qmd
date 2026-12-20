@@ -234,6 +234,13 @@ Expensive operations need specific limits. An endpoint that sends a verification
 premium-rate numbers, costing the organization money directly. Limits per phone number, per account and per address, and monitoring of spend, contain
 such abuse. Data extraction through legitimate endpoints, such as paging through a product or store catalogue, needs limits sized to genuine use.
 
+Endpoints backed by large language models change the cost equation. Each request can consume thousands of tokens of paid inference, one prompt can trigger a
+chain of tool calls, and an attacker can use a public assistant as free compute or drive its bill up on purpose; the OWASP Top 10 for LLM Applications 2026
+ranks this unbounded consumption sixth. Limits should therefore count tokens and tool calls as well as requests, per user, per session and in total, with daily
+budgets that degrade the service gracefully when reached, as the retailer's customer assistant does (Section 20.6). Tool servers exposed to agents, such as
+Model Context Protocol servers, are APIs in their own right: they belong in the API inventory, behind the gateway, with the same authentication, object-level
+authorization and limits as any other API.
+
 ### 17.2.5 Partner and Third-Party APIs
 
 **Definition.** Partner and third-party API security covers APIs exposed to partners and APIs the organization consumes from others.

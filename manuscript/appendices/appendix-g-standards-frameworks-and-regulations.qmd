@@ -132,10 +132,14 @@ This appendix brings together, in one place, the security frameworks, standards,
 | NIST SP 800-161 | NIST, Revision 1 | Cybersecurity supply chain risk management | 19 |
 | ISO/IEC 27036 | ISO/IEC, series | Information security in supplier relationships | 19 |
 | AICPA Trust Services Criteria | AICPA, 2017 with revised points of focus | Basis of SOC 2 reports used as supplier assurance | 19 |
-| ISO/IEC 42001 | ISO/IEC, 2023 edition | AI management system | 20 |
+| ISO/IEC 42001 | ISO/IEC, 2023 edition | AI management system | 20, 22 |
 | NIST AI RMF | NIST AI 100-1 (2023) and Generative AI Profile | AI risk management | 20 |
 | NIST AI 100-2 | NIST, E2025 edition | Taxonomy of adversarial machine learning attacks | 20 |
-| OWASP Top 10 for LLM Applications | OWASP, 2025 edition | Risks of applications built on large language models | 20 |
+| OWASP Top 10 for LLM Applications | OWASP, 2026 edition | Risks of applications built on large language models | 17, 20 |
+| OWASP Top 10 for Agentic Applications | OWASP, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 6, 20 |
+| ISO/IEC 42005 | ISO/IEC, 2025 edition | AI system impact assessment | 16, 20 |
+| ETSI EN 304 223 | ETSI, V2.1.1 (2025) | Baseline cyber security requirements for AI models and systems | 19, 20 |
+| NIST IR 8596 (Cyber AI Profile) | NIST, preliminary draft (2025) | CSF 2.0 outcomes for securing AI, AI-enabled defence and AI-enabled attacks | 20 |
 | MITRE ATLAS | MITRE, current version | Adversary techniques against AI systems | 20 |
 
 : Third-party and AI references

@@ -438,6 +438,15 @@ the payment service can show that a refund was requested by a store employee thr
 application and the order service, rather than only by "the order service". That trail matters for fraud
 investigation and for non-repudiation.
 
+AI agents are the newest participants in delegation chains, and token exchange is how they should join
+them. An agent acting for a customer or an employee should exchange the person's token for one that names
+the agent as actor, is limited to the tools it calls and expires within minutes. Every downstream log
+then shows both the person and the agent, and a hijacked agent holds no more than one narrow delegation.
+Agents that call APIs with a shared service account, or with the person's full token, lose both
+properties; the OWASP Top 10 for Agentic Applications lists the resulting identity and privilege abuse
+among the main risks of agents. Section 9.5 develops agent identity, and Section 20.3 the tool gateway
+that enforces it.
+
 ### 6.3.5 High-Assurance Profiles: FAPI 2.0
 
 **Definition.** The Financial-grade API (FAPI) 2.0 Security Profile, published by the OpenID Foundation, is
