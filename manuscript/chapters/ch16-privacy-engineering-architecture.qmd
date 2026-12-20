@@ -113,6 +113,13 @@ Assessments should produce architecture decisions, not only documents. An assess
 or "retain location data for 30 days" should become a requirement in the design and a control that can be tested. Combining the privacy and
 security reviews into one design authority step, with shared templates, avoids two late reviews of the same design.
 
+AI systems are a frequent trigger for assessment. Using personal data to train, fine-tune or ground a model, or using a model to profile customers or
+monitor staff, is likely to need a data protection impact assessment, and the AI Act adds a fundamental rights impact assessment for some deployers of
+high-risk systems. ISO/IEC 42005:2025 gives guidance on AI system impact assessment that covers effects on individuals and groups more broadly. One
+assessment with privacy, security and AI questions, rather than three, keeps the findings consistent. The questions that matter most for architecture
+are which personal data reaches the model or its context, whether it can be extracted or memorized, how long prompts and outputs are logged, and how an
+erasure request reaches indexes, logs and fine-tuned models (Section 16.3).
+
 ### 16.1.5 Privacy by Design and by Default
 
 **Definition.** Privacy by design builds privacy protections into systems from the start; privacy by default means that, without any action by

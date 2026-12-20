@@ -135,6 +135,9 @@ These items check the domains where security architecture meets different owners
 | AI systems are inventoried and use the AI platform, the model gateway and curated retrieval | Inventory entry; platform use | 20.2 |
 | Agent tools are permitted by policy with delegated tokens and human approval for risky actions | Tool policy; approval rules | 20.3.2, 20.3.4 |
 | AI-specific threats such as prompt injection and excessive agency are in the threat model | Threat model record | 20.1 |
+| Agent designs are reviewed against the OWASP Top 10 for Agentic Applications, including memory poisoning and cascading failures | Review record | 20.4.1 |
+| Model providers and AI features in SaaS are assessed as suppliers, with terms on retention, training use and incident notice | Supplier record; contract | 19.2.3 |
+| AI services have a tested degraded mode and can be switched off without a release | Runbook; test record | 21.4.3 |
 
 : Operational technology, third parties and AI checklist
 

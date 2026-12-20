@@ -117,6 +117,12 @@ Propagation is where labelling usually breaks. A restricted column copied into a
 tag unless the pipeline carries it. Lineage tools in modern data platforms can propagate tags along transformations, and data
 contracts can declare the classification of each published field.
 
+Labels are also the control that keeps AI retrieval honest. An assistant that retrieves from indexes built over documents and records can respect
+classification and audience only if the labels travel into the index and the retrieval layer filters on them. The retailer learned this when an
+unlabelled staff guide reached the customer assistant's index (Section 20.6); its rule now is that content without an audience label is excluded from
+every index, and that training and fine-tuning datasets carry the classification of their most sensitive source. Data used to train or ground a model
+is data like any other, with an owner, a retention period and deletion obligations.
+
 ### 14.1.5 Retention, Minimization and Disposal
 
 **Definition.** Data lifecycle controls decide how long each category of data is kept, reduce what is collected and stored, and

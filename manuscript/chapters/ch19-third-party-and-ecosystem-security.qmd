@@ -209,6 +209,12 @@ Integrations are third parties with standing access to data. An integration appr
 database, is a supplier relationship without a contract or review. Treating integrations with broad scopes as high-tier third parties, with owners and periodic
 review, closes the gap.
 
+AI services and AI features inside SaaS deserve the same scrutiny. A model provider receives prompts that may contain customer data and internal documents; an
+assistant switched on inside a collaboration suite or a CRM can read everything its users can see; and an agent connected to several SaaS products becomes an
+integration with broad scopes. The retailer treats model providers as high-tier suppliers whose contracts state whether prompts and outputs may be retained or used
+for training, how long logs are kept, where processing happens and how incidents are notified, and it reviews AI features in existing SaaS before they are enabled
+rather than after. Shadow AI, staff pasting data into unapproved tools, is handled like shadow SaaS: discover it, then sanction, replace or block (Section 19.2.1).
+
 ### 19.2.4 Identity and Data Controls for SaaS
 
 **Definition.** Identity and data controls for SaaS apply the organization's identity, access and data protection architecture to SaaS services.

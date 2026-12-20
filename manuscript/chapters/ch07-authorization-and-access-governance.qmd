@@ -133,6 +133,16 @@ Fine-grained checks belong close to the data, because only the service knows whi
 Gateways can reject requests without the right scope cheaply, but they cannot replace object-level
 checks. The architecture should state clearly which layer is responsible for which decision.
 
+Actions taken by AI agents are where fine-grained checks matter most. An agent's token may carry the
+scope to start returns, but whether this return, for this order and this value, may be started is a
+decision for the policy engine at the tool or the service, not for the model that composed the request.
+The retailer's assistant tools pass each call through a policy engine with limits that the model can
+neither see nor change, such as one goodwill voucher per delayed order (Section 20.6). Rich authorization
+requests suit actions that need a person's explicit approval, because the approval names the exact
+transaction instead of granting a scope the agent could reuse. Agents also belong in identity governance:
+each has an owner, appears in access reviews and is removed when its use case ends, like any other
+non-human identity (Chapter 9).
+
 ### 7.1.5 Combining Models
 
 **Definition.** Combining models uses different authorization models for different layers or domains,

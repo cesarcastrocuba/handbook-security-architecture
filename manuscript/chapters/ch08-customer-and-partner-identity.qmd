@@ -256,6 +256,16 @@ during a product launch and how much friction to accept at checkout involve mark
 legal as well as security. The architecture should make policies configurable and measurable so these
 owners can decide with data.
 
+Customers' own AI agents are a new kind of automated traffic. Browsers driven by assistants, and agents
+that compare prices, fill baskets or track orders on a customer's behalf, look like bots to traditional
+defences, yet some act with the customer's consent and are likely to grow as a channel. Blocking them all
+turns away customers; admitting them all invites the abuse that bot management exists to stop. The
+architecture should give such agents a sanctioned route, such as delegated access through the customer's
+identity with narrow scopes and the consent recorded in the preference service, while keeping payment,
+changes of address and account recovery behind steps that the customer completes in person. Schemes that
+let agents identify themselves cryptographically to websites are emerging; until they mature, the decision
+rests on behaviour and on what the agent is allowed to do.
+
 ### 8.2.4 Risk-Based Authentication for Customers
 
 **Definition.** Risk-based authentication for customers evaluates signals about each sign-in and

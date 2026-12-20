@@ -109,14 +109,18 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations*. NIST Special Publication 800-161 Revision 1, 2022.
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2). *Official Journal of the European Union*, 2022.
 - European Telecommunications Standards Institute. *ETSI EN 303 645: Cyber Security for Consumer Internet of Things — Baseline Requirements*. ETSI, current version.
+- European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
 - International Electrotechnical Commission. *IEC 62443, Security for industrial automation and control systems* (series). IEC, current parts.
 - ISO/IEC 27036 (series), *Cybersecurity — Supplier relationships*.
 - ISO/IEC 42001:2023, *Information technology — Artificial intelligence — Management system*.
+- ISO/IEC 42005:2025, *Information technology — Artificial intelligence (AI) — AI system impact assessment*.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. MITRE, current version.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
+- National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
 - OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. OWASP, 2024.
+- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
 - OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.
 - PCI Security Standards Council. *Mobile Payments on COTS (MPoC) Standard*. PCI SSC, current version.
 - PCI Security Standards Council. *PIN Transaction Security (PTS) Point of Interaction (POI) Modular Security Requirements*. PCI SSC, current version.
