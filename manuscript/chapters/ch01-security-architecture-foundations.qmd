@@ -689,7 +689,36 @@ criterion beside business criticality, which brought 23 additional applications 
 - [ ] Scoping considers both business criticality and data sensitivity.
 :::
 
-## 1.7 Further Reading
+## 1.7 Chapter Review
+
+### 1.7.1 Key Takeaways
+
+- Security architecture is related to security products, policies and operations but is none of
+  them; it describes security services and controls independently of the products that implement
+  them.
+- Security architecture exists at enterprise, solution and software level, with different questions
+  and artefacts, and many failures happen at the seams between levels.
+- Confidentiality, integrity and availability remain core objectives, but authenticity,
+  accountability, privacy, resilience and safety are objectives in their own right.
+- Assets, threats, vulnerabilities and controls are used in a shared vocabulary consistent with
+  ISO/IEC 27000 and NIST, and they combine into risk.
+- Security architecture follows a lifecycle from strategy to design, implementation, operation and
+  evolution, with information handed forward and back.
+
+### 1.7.2 Review Questions
+
+1. Why is security architecture not the same as a set of security products, policies or operations,
+   and what does it produce instead (Section 1.1)?
+2. What questions does security architecture answer at enterprise, solution and software level, and
+   why do failures cluster at the seams between them (Section 1.2)?
+3. When is a business attributes profile per service a better way to express security objectives
+   than CIA ratings per system (Section 1.3)?
+4. What are the strengths and limits of starting security analysis from assets, from threats or from
+   a control framework (Section 1.4)?
+5. In the retailer's scoping work, why did customer service tools with exports of customer data fall
+   outside the first scope, and which second scoping criterion fixed the gap (Section 1.6)?
+
+## 1.8 Further Reading
 
 - Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven
   Approach*. CRC Press, 2005.

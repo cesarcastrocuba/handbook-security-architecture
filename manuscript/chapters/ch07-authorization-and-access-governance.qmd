@@ -807,7 +807,33 @@ the same two-person rule and alerting, and added a quarterly break-glass exercis
   outside the identity provider.
 :::
 
-## 7.7 Further Reading
+## 7.7 Chapter Review
+
+### 7.7.1 Key Takeaways
+
+- Authorization can be expressed by role, attribute, relationship or scope; each fits a different
+  problem, and most estates need more than one model.
+- Externalized authorization moves decisions to a policy decision service, so policies can be
+  reviewed as a whole and changed without code releases.
+- Identity governance and administration decides who should have access, provisions it, reviews it
+  and removes it; without it, access accumulates over time.
+- Privileged access turns a foothold into control of the estate, so standing privilege should give
+  way to just-in-time activation with justification and, where needed, approval.
+- Third-party and B2B access is often the least governed, created in a hurry and removed late, and
+  needs the same lifecycle as workforce access.
+
+### 7.7.2 Review Questions
+
+1. When does a domain need ABAC or ReBAC rather than RBAC (Section 7.1)?
+2. Where can policy decision points run, and what does each placement mean for latency, availability
+   and consistency (Section 7.2)?
+3. How should an application that does not support automated provisioning be governed (Section 7.3)?
+4. What are the trade-offs between standing privileged accounts, just-in-time activation and
+   just-in-time with approval and session recording (Section 7.4)?
+5. In removing standing privilege from store systems, why did a certificate expiry stop store
+   support from elevating, and what changes made the break-glass path usable (Section 7.6)?
+
+## 7.8 Further Reading
 
 - Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone, K. *Guide to
   Attribute Based Access Control (ABAC) Definition and Considerations*. NIST Special Publication 800-162,

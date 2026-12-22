@@ -773,7 +773,34 @@ weekly automated comparison of devices seen on terminal segments with the termin
 - [ ] Server egress is denied by default, TLS inspection scope is documented, and outbound volumes are baselined.
 :::
 
-## 11.7 Further Reading
+## 11.7 Chapter Review
+
+### 11.7.1 Key Takeaways
+
+- Segmentation limits the spread of compromise, reduces regulatory scope and makes traffic visible;
+  microsegmentation applies where the value justifies the effort.
+- Every link between sites, clouds, partners and services is a possible attack path and a channel to
+  protect.
+- Edge protection, through WAF, WAAP and DDoS mitigation, filters malicious traffic before it
+  reaches applications and APIs.
+- Domains, DNS and email are part of the organization's identity on the internet, and DMARC, DNS and
+  domain controls protect them from spoofing and hijacking.
+- Egress control and inspection limit how malware receives commands and how stolen data leaves.
+
+### 11.7.2 Review Questions
+
+1. When is microsegmentation for crown jewels enough, and when is microsegmentation for every
+   workload justified (Section 11.1)?
+2. Why is API integration with partner credentials usually preferred to a site-to-site VPN into
+   internal networks (Section 11.2)?
+3. What are the trade-offs between always-on edge mitigation, on-demand scrubbing and own capacity
+   for DDoS protection (Section 11.3)?
+4. What does each DMARC policy, from `p=none` to `p=reject`, assume about a domain's legitimate
+   senders (Section 11.4)?
+5. In segmenting the cardholder data environment, how did a signage player end up on the terminal
+   segment, and which controls stopped it recurring (Section 11.6)?
+
+## 11.8 Further Reading
 
 - Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson, 2023.
 - PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing

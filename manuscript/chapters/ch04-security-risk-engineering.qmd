@@ -812,7 +812,35 @@ discovery to the quarterly exposure measurement.
 - [ ] Every acceptance has a business owner, an expiry and monitored conditions.
 :::
 
-## 4.7 Further Reading
+## 4.7 Chapter Review
+
+### 4.7.1 Key Takeaways
+
+- A risk-based architecture chooses and places controls according to the risks they treat, not
+  according to a checklist or a product catalogue.
+- Quantitative methods estimate frequency and magnitude of loss as ranges, which lets the
+  organization judge whether a control is worth its cost.
+- Most real attacks cross applications, so threat modelling must also work at system-of-systems
+  scale, with teams owning service models and the practice owning their composition.
+- Attackers follow paths from entry points through identities, hosts, networks and applications to
+  crown jewels; analysing those paths shows where controls cut the most risk.
+- Each significant scenario ends in a treatment decision, an explicit acceptance of residual risk
+  and monitoring of whether the treatment works.
+
+### 4.7.2 Review Questions
+
+1. What is the difference between asset-based and event-based risk identification, and why does the
+   chapter combine them (Section 4.1)?
+2. Where is quantitative risk analysis worth its effort, and what can it answer that qualitative
+   ratings cannot (Section 4.2)?
+3. Who should own threat modelling across many systems, and what does the composition of service
+   models add (Section 4.3)?
+4. What are the trade-offs between manual workshops, automated graph analysis and testing for
+   analysing attack paths (Section 4.4)?
+5. In the store ransomware example, what blind spot did the purple team exercise reveal in the
+   identity path analysis, and how was it closed (Section 4.6)?
+
+## 4.8 Further Reading
 
 - ISO/IEC 27005:2022, *Information security, cybersecurity and privacy protection — Guidance on managing
   information security risks*.

@@ -716,7 +716,35 @@ require the store operations owner's approval.
 - [ ] Every decision is logged with its inputs and forwarded to security operations.
 :::
 
-## 10.7 Further Reading
+## 10.7 Chapter Review
+
+### 10.7.1 Key Takeaways
+
+- A zero trust architecture separates the roles that decide, enforce and inform access, even when
+  one product plays several of them.
+- Zero trust is reached through many small changes, and maturity models give those changes an order
+  and a measure.
+- The device is a subject of its own: a valid user on a compromised device is still a compromised
+  session.
+- Zero trust network access replaces network-level remote access with per-application access decided
+  by policy, often delivered within SSE or SASE.
+- Migration starts from flat networks and old remote access, so the first wave must be chosen for
+  risk reduction and feasibility.
+
+### 10.7.2 Review Questions
+
+1. How do criteria-based, score-based and contextual trust algorithms differ, and which resources
+   suit each (Section 10.1)?
+2. What does a maturity model such as the CISA Zero Trust Maturity Model give a programme, and what
+   are its limits (Section 10.2)?
+3. How can devices that cannot be fully managed be admitted without weakening device trust
+   (Section 10.3)?
+4. What are the trade-offs between single-provider SASE, separate SSE and SD-WAN providers, and ZTNA
+   only (Section 10.4)?
+5. In the store and warehouse access example, why were handhelds in 30 stores refused stock access,
+   and which test and approval rules were added (Section 10.6)?
+
+## 10.8 Further Reading
 
 - Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special
   Publication 800-207, 2020.

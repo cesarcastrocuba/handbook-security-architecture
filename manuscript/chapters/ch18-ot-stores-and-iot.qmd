@@ -648,7 +648,34 @@ required integrator validation and an agreed window for every OT update, and add
 - [ ] OT playbooks, offline backups and manual procedures are agreed with operations and exercised.
 :::
 
-## 18.7 Further Reading
+## 18.7 Chapter Review
+
+### 18.7.1 Key Takeaways
+
+- Retail OT and IoT are present in every store, distribution centre and vehicle, and knowing what
+  the estate contains is the starting point.
+- The central control for cyber-physical systems is separation into zones joined by controlled
+  conduits, as IEC 62443 formalizes.
+- The checkout carries the strictest compliance obligations of any store system, and payment
+  integration choices decide how much of it is in scope.
+- Connected devices are secure only if they can be identified, configured, updated and retired over
+  lives that may span a decade, and most of this is decided at purchase.
+- Security failures in cyber-physical systems can cause physical harm, so safety comes first and
+  security measures must never undermine it.
+
+### 18.7.2 Review Questions
+
+1. What are the trade-offs of supplier records, passive discovery and selective active queries for
+   discovering OT assets (Section 18.1)?
+2. When should a critical OT zone use a one-way gateway rather than brokered two-way flows through
+   the OT DMZ (Section 18.2)?
+3. How does semi-integrated payment with validated P2PE change the scope of the till compared with
+   full integration (Section 18.3)?
+4. How should a vulnerable device that cannot be patched be handled (Section 18.4)?
+5. In securing warehouse automation, how did an IT update policy stop the sorter, and which
+   separation between IT and OT management followed (Section 18.6)?
+
+## 18.8 Further Reading
 
 - International Electrotechnical Commission. *IEC 62443, Security for industrial automation and control systems* (series). IEC, current parts.
 - Stouffer, K. et al. *Guide to Operational Technology (OT) Security*. NIST Special Publication 800-82 Revision 3, 2023.

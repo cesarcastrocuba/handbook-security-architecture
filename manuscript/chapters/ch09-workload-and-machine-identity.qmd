@@ -791,7 +791,35 @@ renewal in a test environment.
 - [ ] AI agents have their own identities, act through narrow delegations and are registered and audited.
 :::
 
-## 9.7 Further Reading
+## 9.7 Chapter Review
+
+### 9.7.1 Key Takeaways
+
+- Non-human identities usually outnumber human ones, and each needs an owner in the inventory, with
+  a defined response when no owner can be found.
+- Workload identity federation lets a workload prove who it is with a platform-issued credential and
+  exchange it for access, without a stored secret.
+- The secrets that remain, such as passwords for legacy databases, should be made dynamic,
+  short-lived or brokered.
+- Certificates underpin TLS, mutual TLS and code signing, and they cause outages when they expire
+  unnoticed; short lifetimes need automated renewal and monitoring.
+- AI agents combine properties of workloads and delegated users, so the authority under which they
+  act must be chosen deliberately.
+
+### 9.7.2 Review Questions
+
+1. How should a non-human identity with no identifiable owner be handled, and why is disabling it
+   immediately not always right (Section 9.1)?
+2. When does SPIFFE-based identity across platforms justify its effort compared with native identity
+   per platform (Section 9.2)?
+3. What are the options for services that must reach a legacy database that accepts only passwords
+   (Section 9.3)?
+4. What are the trade-offs of workload certificate lifetimes measured in hours, days or months
+   (Section 9.4)?
+5. In the secretless order service, why did failed certificate renewals go unnoticed for hours, and
+   which monitoring and testing changes followed (Section 9.6)?
+
+## 9.8 Further Reading
 
 - SPIFFE Project. *SPIFFE Specification*. Cloud Native Computing Foundation, current version.
 - Siriwardena, P. and Dias, N. *Microservices Security in Action*. Manning, 2020.

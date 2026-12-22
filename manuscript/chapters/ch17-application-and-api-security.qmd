@@ -662,7 +662,35 @@ added synthetic tests for challenge flows with test cards from several issuers, 
 - [ ] Sensitive business flows have abuse cases, server-side limits and invariants, and shared fraud signals.
 :::
 
-## 17.7 Further Reading
+## 17.7 Chapter Review
+
+### 17.7.1 Key Takeaways
+
+- An application security reference architecture says which requirements apply and which shared
+  components provide security functions, so teams do not rebuild them.
+- APIs expose business functions directly and are the main target of automated attacks, so each API
+  is inventoried, authenticated, authorized and validated.
+- Browser and mobile front ends run outside the organization's control, beside third-party scripts,
+  so token storage and script control are architectural decisions.
+- Event-driven systems raise the same questions as APIs about sender, permission, integrity and
+  readers, through brokers and webhooks.
+- The most costly attacks on a retailer often exploit legitimate functions such as promotions,
+  refunds and stock reservations rather than technical flaws.
+
+### 17.7.2 Review Questions
+
+1. When should application security requirements be met by shared components and templates rather
+   than by each team (Section 17.1)?
+2. Where should API request validation be enforced, and when is it worth doing both at the gateway
+   and in services (Section 17.2)?
+3. Why is a backend-for-frontend with an HttpOnly session cookie safer than tokens in browser
+   storage (Section 17.3)?
+4. How much data should an event carry, and when are encrypted sensitive fields needed
+   (Section 17.4)?
+5. In controlling payment-page scripts, why did some 3-D Secure challenges fail after enforcement,
+   and what changes made later policy changes safer (Section 17.6)?
+
+## 17.8 Further Reading
 
 - Madden, N. *API Security in Action*. Manning, 2020.
 - Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press, 2022.

@@ -635,7 +635,35 @@ flagging systems outside the population as failures. Internal audit added a year
 - [ ] Board reporting shows top risks against appetite, a few key indicators with trends, and the decisions required.
 :::
 
-## 22.7 Further Reading
+## 22.7 Chapter Review
+
+### 22.7.1 Key Takeaways
+
+- Policies state what is required, standards say how and procedures say who does what; personnel
+  security applies them to people from hiring to departure.
+- A European retailer faces regulation as operator, as seller of products and as processor of data,
+  and mapping it once into the control framework avoids parallel programmes.
+- Compliance as code expresses controls in machine-readable form, checks them continuously and
+  produces evidence as a by-product.
+- Exceptions acknowledge that no organization meets every standard everywhere; risk acceptance makes
+  them deliberate decisions by someone with authority.
+- Board reporting must help directors understand risk, decide and oversee, and under NIS2 they can
+  be held personally responsible.
+
+### 22.7.2 Review Questions
+
+1. What are the trade-offs of publishing security standards in a document system, a repository with
+   checks or a GRC platform (Section 22.1)?
+2. Why does mapping new regulation into the common control framework scale better than a programme
+   per regulation (Section 22.2)?
+3. When should a control's operation be evidenced by automated tests rather than periodic manual
+   evidence or attestation (Section 22.3)?
+4. Who should accept a residual security risk, and why do most risks belong with the business owner
+   (Section 22.4)?
+5. In the evidence model example, why did the MFA control show green while some administrators used
+   passwords alone, and how were automated tests changed (Section 22.6)?
+
+## 22.8 Further Reading
 
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2). *Official Journal of the European Union*, 2022.
 - Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA). *Official Journal of the European Union*, 2022.

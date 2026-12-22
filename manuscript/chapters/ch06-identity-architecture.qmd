@@ -842,7 +842,35 @@ interim measure until its next release supported deprovisioning.
 - [ ] Revocation targets are tested end to end for every application serving important services.
 :::
 
-## 6.7 Further Reading
+## 6.7 Chapter Review
+
+### 6.7.1 Key Takeaways
+
+- An identity fabric of directories, identity providers, governance tools and protocols should be
+  designed deliberately rather than grown one application at a time.
+- The strength of authentication should follow the risk of the transaction, with phishing-resistant
+  methods such as passkeys where the risk is high.
+- Federation makes single sign-on, partner access and API delegation possible, and it is also where
+  many identity vulnerabilities live.
+- Session and token design decides how long a stolen credential stays useful, how fast access can be
+  revoked and what clients hold that is worth stealing.
+- Identity systems are the most valuable target in the estate, so users, authenticators, recovery,
+  tokens, federation trusts and the identity infrastructure all need protection.
+
+### 6.7.2 Review Questions
+
+1. What are the options for a target workforce identity topology, and why does the chapter warn
+   against letting it grow application by application (Section 6.1)?
+2. When are synced passkeys acceptable, and when are device-bound passkeys or security keys needed
+   (Section 6.2)?
+3. Why does token exchange per hop with audience restriction protect a chain of services better than
+   passing the original token through (Section 6.3)?
+4. What are the trade-offs between opaque tokens with introspection and self-contained JWTs for an
+   API tier (Section 6.4)?
+5. In the directory consolidation, why could a dismissed employee still use a planning application
+   for up to 30 days, and which requirements were added for applications (Section 6.6)?
+
+## 6.8 Further Reading
 
 - National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special Publication
   800-63-4, 2025.

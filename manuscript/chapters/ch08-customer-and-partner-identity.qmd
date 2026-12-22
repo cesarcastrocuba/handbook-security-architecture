@@ -804,7 +804,35 @@ linking events were added to the takeover detection rules.
   account value.
 :::
 
-## 8.7 Further Reading
+## 8.7 Chapter Review
+
+### 8.7.1 Key Takeaways
+
+- Customer identity shares protocols with workforce identity but differs in scale, user experience,
+  privacy obligations and threat profile.
+- Account takeover, driven by leaked credentials and automation, is the dominant threat to customer
+  identity, and responses range from blocking to step-up to restricting sensitive actions.
+- Consent, preferences and other lawful bases decide how customer data may be used, and downstream
+  systems must learn about changes in time.
+- Partner and marketplace access combines B2B identity with delegated administration and must be
+  bounded by ceilings the organization sets.
+- Proofing, recovery and passkeys are tightly linked, and recovery is where most customer
+  authentication is attacked.
+
+### 8.7.2 Review Questions
+
+1. What are the trade-offs between a commercial CIAM service, an in-house identity server and
+   extending the workforce provider for customers (Section 8.1)?
+2. How should the response to a suspicious customer sign-in be chosen between blocking, step-up and
+   allowing with restrictions (Section 8.2)?
+3. Why might downstream systems subscribe to consent change events rather than rely on nightly
+   synchronization (Section 8.3)?
+4. When is delegated administration within ceilings preferable to central administration of partner
+   users (Section 8.4)?
+5. In the account merge after the acquisition, how could an attacker link to a victim's account, and
+   which linking rule closed the gap (Section 8.6)?
+
+## 8.8 Further Reading
 
 - National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special Publication
   800-63-4, 2025.

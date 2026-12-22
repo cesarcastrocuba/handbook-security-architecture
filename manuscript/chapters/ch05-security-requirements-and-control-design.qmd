@@ -802,7 +802,35 @@ include a comparison of the control's evidence scope with the obligation's scope
   design authority.
 :::
 
-## 5.7 Further Reading
+## 5.7 Chapter Review
+
+### 5.7.1 Key Takeaways
+
+- Good security requirements come from the business attribute profile, the risk scenarios and the
+  obligations, and they are written so they can be designed, tested and traced.
+- Controls differ in what they do, how they work and where they sit; a sound architecture layers
+  them so that the failure of one does not mean the failure of the defence.
+- Control catalogues provide the raw material; the common control framework is the organization's
+  own set, mapped to every obligation.
+- A control that exists is not necessarily a control that works; effectiveness asks whether it
+  modifies the risk as designed and as operated.
+- Security patterns are the unit of reuse below reference architectures, and they can be offered as
+  documents, paved roads or mandatory platform controls.
+
+### 5.7.2 Review Questions
+
+1. How should security requirements reach delivery teams, and when is a baseline with backlog items
+   and pipeline checks better than a document per project (Section 5.1)?
+2. When should a control that many systems need sit in a shared platform, in each application or in
+   both (Section 5.2)?
+3. What are the trade-offs of keeping the common control framework in spreadsheets, a GRC platform
+   or structured data in a repository (Section 5.3)?
+4. How should a critical shared control be assured, and what does continuous monitoring add to
+   independent testing (Section 5.4)?
+5. In the common control set for PCI DSS, NIS2 and ISO 27001, why did the assessor reject the log
+   review evidence, and what check was added to every mapping review (Section 5.6)?
+
+## 5.8 Further Reading
 
 - Joint Task Force. *Security and Privacy Controls for Information Systems and Organizations*. NIST
   Special Publication 800-53 Revision 5, 2020.

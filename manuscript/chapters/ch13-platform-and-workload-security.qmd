@@ -754,7 +754,35 @@ for emergency fixes that still met the policies.
   sanitization.
 :::
 
-## 13.7 Further Reading
+## 13.7 Chapter Review
+
+### 13.7.1 Key Takeaways
+
+- Hardening reduces the attack surface; immutable infrastructure keeps systems hardened by replacing
+  them rather than changing them in place.
+- Containers and Kubernetes bring strong tools for consistency and isolation, but their defaults are
+  permissive and need deliberate policy.
+- Serverless functions and managed services shift platform security to the provider but add
+  per-function permissions, event inputs and tenant isolation concerns.
+- Confidential computing protects data while it is processed, at the cost of attestation and
+  platform constraints.
+- End-user devices, media and buildings are part of the security architecture, with choices such as
+  how personal phones are used for work.
+
+### 13.7.2 Review Questions
+
+1. What are the trade-offs between patching in place, rebuilding from updated images and using a
+   managed service where the provider patches (Section 13.1)?
+2. When does a sensitive containerized workload need a dedicated node pool or a dedicated cluster
+   rather than a namespace (Section 13.2)?
+3. How do silo, pool and bridge models differ for tenant isolation in a multi-tenant service
+   (Section 13.3)?
+4. When are confidential virtual machines with attestation worth adopting for sensitive data in the
+   cloud (Section 13.4)?
+5. In the hardened checkout runtime, why was an urgent fix rejected only at admission, and how did
+   the team align pipeline checks with admission (Section 13.6)?
+
+## 13.8 Further Reading
 
 - Center for Internet Security. *CIS Benchmarks*. CIS, current versions.
 - Souppaya, M., Morello, J. and Scarfone, K. *Application Container Security Guide*. NIST Special Publication 800-190, 2017.
@@ -765,3 +793,5 @@ for emergency fixes that still met the policies.
 - National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special Publication 800-88
   Revision 2, 2025.
 - ISO/IEC 27002:2022, *Information security, cybersecurity and privacy protection — Information security controls*.
+- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*.
+  O'Reilly, 2024.
