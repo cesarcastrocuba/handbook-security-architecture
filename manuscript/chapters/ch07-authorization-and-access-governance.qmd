@@ -620,6 +620,8 @@ Suppliers, partners, contractors and customers' businesses increasingly need acc
 organization's systems. Their access is often the least governed: created in a hurry, owned by nobody
 and removed late or never. Many serious incidents began with a supplier's credentials.
 
+![Figure 7.4 — Governed supplier access through a zero trust gateway](../../assets/diagrams/rendered/ch07-third-party-access.png){#fig-7-4 width="100%"}
+
 ### 7.5.1 Third-Party Access Patterns
 
 **Definition.** Third-party access patterns are the ways external parties obtain access: federation from
@@ -778,7 +780,7 @@ staff moved to named accounts on the zero trust gateway with per-session approva
 required approval by a second administrator and use of a privileged access workstation. Store servers
 became middle-tier systems, administered only through the privileged access path.
 
-![Figure 7.4 — Just-in-time privileged access to store systems](../../assets/diagrams/rendered/ch07-jit-access.png){#fig-7-4 width="100%"}
+![Figure 7.5 — Just-in-time privileged access to store systems](../../assets/diagrams/rendered/ch07-jit-access.png){#fig-7-5 width="100%"}
 
 **Costs and measures.** The programme took eight months and about 1,600 days of effort, plus licences for
 the privileged access platform. Standing privileged role assignments fell from 1,180 to 64, most of the

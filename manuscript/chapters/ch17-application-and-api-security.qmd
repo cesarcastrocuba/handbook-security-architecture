@@ -287,6 +287,8 @@ Web front ends run in the customer's browser, outside the organization's control
 organization does not manage. Front-end security architecture uses the browser's and platform's security features to keep clients from being turned
 against their users.
 
+![Figure 17.3 — Front-end controls in the customer's browser](../../assets/diagrams/rendered/ch17-front-end.png){#fig-17-3 width="100%"}
+
 ### 17.3.1 The Browser Security Model
 
 **Definition.** The browser security model is the set of rules browsers enforce to isolate content from different origins, chiefly the same-origin policy
@@ -401,7 +403,7 @@ Choose where browser applications keep tokens.
 Event-driven systems pass messages through brokers and webhooks rather than direct calls. The security questions are the same as for APIs — who sent
 this, may they send it, has it been altered, who can read it — but the answers are often neglected because no user is directly involved.
 
-![Figure 17.3 — Securing events, topics and webhooks](../../assets/diagrams/rendered/ch17-event-security.png){#fig-17-3 width="100%"}
+![Figure 17.4 — Securing events, topics and webhooks](../../assets/diagrams/rendered/ch17-event-security.png){#fig-17-4 width="100%"}
 
 ### 17.4.1 Broker Security Architecture
 
@@ -510,6 +512,8 @@ Choose how much data an event carries.
 
 The most costly attacks on a retailer often exploit no technical vulnerability. They use legitimate functions — promotions, refunds, gift cards, stock
 reservations, account sign-up — in ways the business did not intend, at a scale only automation allows.
+
+![Figure 17.5 — Defences against business logic abuse](../../assets/diagrams/rendered/ch17-logic-abuse.png){#fig-17-5 width="100%"}
 
 ### 17.5.1 Business Logic Threats
 
@@ -640,7 +644,7 @@ allowed it. A script inventory recorded each script's owner, purpose and approva
 combined CSP violation reports with a synthetic browser that loaded the payment page every 15 minutes, compared scripts and headers with the approved baseline and
 alerted the security operations centre.
 
-![Figure 17.4 — The scripts allowed on the payment page](../../assets/diagrams/rendered/ch17-payment-page.png){#fig-17-4 width="100%"}
+![Figure 17.6 — The scripts allowed on the payment page](../../assets/diagrams/rendered/ch17-payment-page.png){#fig-17-6 width="100%"}
 
 **Costs and measures.** The work took about three months and cost about 180,000 euros, mostly in checkout changes and testing. Scripts on the payment page fell from
 47 to 9. Conversion on the payment step did not change measurably. In its first six months, the same pattern applied to the other checkout pages detected two unauthorized script changes made

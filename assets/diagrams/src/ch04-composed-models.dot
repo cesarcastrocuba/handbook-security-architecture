@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ s1 [label="Service model\nonline ordering"];
+ s2 [label="Service model\nstore sales"];
+ s3 [label="Service model\npayments"];
+ sh [class="focal", label="Shared components\ndirectory, integration\nplatform, backups"];
+ est [label="Estate map\ncross-service\nattack paths"];
+ s1 -> sh; s2 -> sh; s3 -> sh; sh -> est;
+}

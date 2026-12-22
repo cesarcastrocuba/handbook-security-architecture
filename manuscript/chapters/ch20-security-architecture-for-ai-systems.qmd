@@ -394,6 +394,8 @@ Choose the autonomy of an agent that takes business actions.
 AI security is young, but frameworks, taxonomies and regulation now give architects a shared vocabulary and a set of external expectations. Using them avoids
 reinventing threat lists and helps demonstrate diligence.
 
+![Figure 20.4 — AI security frameworks and regulation feeding AI controls](../../assets/diagrams/rendered/ch20-ai-frameworks.png){#fig-20-4 width="100%"}
+
 ### 20.4.1 OWASP Top 10 for LLM Applications
 
 **Definition.** The OWASP Top 10 for LLM Applications is a community list of the most critical security risks for applications built on large language models.
@@ -527,6 +529,8 @@ Choose how AI governance is structured.
 AI is also a tool for security architects. It can speed up threat modelling, design review, documentation and analysis, but it brings the same risks into the
 security function that this chapter describes elsewhere.
 
+![Figure 20.5 — AI-assisted security work under human review](../../assets/diagrams/rendered/ch20-ai-in-practice.png){#fig-20-5 width="100%"}
+
 ### 20.5.1 AI-Assisted Threat Modelling and Design Review
 
 **Definition.** AI-assisted threat modelling and design review use language models to draft threat lists, check designs against standards and summarize findings.
@@ -653,7 +657,7 @@ content. Retrieval used a customer-facing index built from the policy set. Rate 
 signals from the edge (Chapter 17). Conversations were logged with sources and tool calls for 90 days. A red team ran about 1,200 attack prompts from ATLAS-based scenarios
 before launch and monthly afterwards.
 
-![Figure 20.4 — The customer service assistant](../../assets/diagrams/rendered/ch20-customer-assistant.png){#fig-20-4 width="100%"}
+![Figure 20.6 — The customer service assistant](../../assets/diagrams/rendered/ch20-customer-assistant.png){#fig-20-6 width="100%"}
 
 **Costs and measures.** The work took about five months and cost about 450,000 euros, including red teaming and contact centre integration. In pre-launch testing, the
 guardrails blocked about 88% of injection attempts; none of the remainder caused an unauthorized action or disclosure, because tools and data access were enforced outside

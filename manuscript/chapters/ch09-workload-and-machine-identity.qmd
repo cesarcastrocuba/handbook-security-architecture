@@ -465,6 +465,8 @@ Certificates bind public keys to identities and underpin TLS, mutual TLS, code s
 authentication. They are also a leading cause of outages, when they expire unnoticed. Short lifetimes and
 full automation address both security and reliability.
 
+![Figure 9.4 — A private PKI with automated, short-lived certificates](../../assets/diagrams/rendered/ch09-cert-lifecycle.png){#fig-9-4 width="100%"}
+
 ### 9.4.1 Public Key Infrastructure Architecture
 
 **Definition.** Public key infrastructure (PKI) architecture defines the certificate authorities, their
@@ -604,7 +606,7 @@ risks: they can be manipulated through their inputs, they may chain many actions
 behaviour is less predictable than conventional code. Chapter 20 covers AI system security more broadly;
 this section covers their identity.
 
-![Figure 9.4 — An AI agent acting on behalf of a user through a tool gateway](../../assets/diagrams/rendered/ch09-agent-identity.png){#fig-9-4 width="100%"}
+![Figure 9.5 — An AI agent acting on behalf of a user through a tool gateway](../../assets/diagrams/rendered/ch09-agent-identity.png){#fig-9-5 width="100%"}
 
 ### 9.5.1 What Makes Agent Identity Different
 

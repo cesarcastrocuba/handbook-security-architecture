@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ ia [label="Initial access"];
+ pe [label="Privilege\nescalation"];
+ lm [label="Lateral\nmovement"];
+ ex [label="Exfiltration"];
+ bk [label="Destroy\nbackups"];
+ en [label="Encryption\nat scale"];
+ ctl [class="focal", label="Design controls\nseparate backup identity,\negress limits, isolation"];
+ ia -> pe -> lm -> ex -> bk -> en;
+ ctl -> pe [style=dashed]; ctl -> ex [style=dashed]; ctl -> bk [style=dashed];
+}

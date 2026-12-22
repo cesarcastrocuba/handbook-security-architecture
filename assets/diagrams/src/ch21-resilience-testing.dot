@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ rt [label="Restore tests\nweekly samples,\nquarterly full"];
+ tt [label="Tabletop\nexercises"];
+ ae [label="Adversary emulation\nand purple teaming"];
+ fi [label="Failure injection\nstore offline,\nIdP outage"];
+ learn [class="focal", label="Blameless review\nfindings with owners"];
+ upd [label="Updated architecture,\nrunbooks and\nobjectives"];
+ rt -> learn; tt -> learn; ae -> learn; fi -> learn; learn -> upd;
+}

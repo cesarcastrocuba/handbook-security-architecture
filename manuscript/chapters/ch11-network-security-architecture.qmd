@@ -458,6 +458,8 @@ Domains, DNS and email are part of the organization's identity on the internet. 
 phish customers and employees, hijack them to redirect traffic, and abuse them to hide command and control.
 Securing them protects the organization's reputation and its users.
 
+![Figure 11.4 — Email authentication with SPF, DKIM and DMARC](../../assets/diagrams/rendered/ch11-email-auth.png){#fig-11-4 width="100%"}
+
 ### 11.4.1 Domain Portfolio and Registrar Security
 
 **Definition.** Domain portfolio security manages the organization's registered domains and protects them
@@ -592,6 +594,8 @@ Choose the DMARC policy for a domain.
 Outbound traffic is how malware receives commands and how stolen data leaves. Many networks allow any
 internal system to reach any internet destination. Egress control limits outbound traffic to what each
 workload and user needs, and inspection gives visibility of what does leave.
+
+![Figure 11.5 — Egress control by workload type](../../assets/diagrams/rendered/ch11-egress.png){#fig-11-5 width="100%"}
 
 ### 11.5.1 Egress Policy by Workload Type
 
@@ -746,7 +750,7 @@ used in the original stores, so that card data was encrypted at the terminal and
 store network. Terminal management moved to the central terminal management segment. Allowed flows from the
 terminal segment were limited to the payment provider's endpoints and the management segment.
 
-![Figure 11.4 — Reducing the cardholder data environment with P2PE and tokenization](../../assets/diagrams/rendered/ch11-cde-segmentation.png){#fig-11-4 width="100%"}
+![Figure 11.6 — Reducing the cardholder data environment with P2PE and tokenization](../../assets/diagrams/rendered/ch11-cde-segmentation.png){#fig-11-6 width="100%"}
 
 **Costs and measures.** The programme took seven months and cost about 1.1 million euros, mostly terminals and
 store network equipment. The number of devices in PCI DSS scope fell by about 2,300 to the terminals, the

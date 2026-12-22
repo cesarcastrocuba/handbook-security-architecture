@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ root [label="Offline root CA\nkeys in HSM"];
+ ica [label="Issuing CAs\nworkloads, devices,\nusers"];
+ acme [class="focal", label="Automated issuance\nACME, renewal at\nhalf lifetime"];
+ inv [label="Certificate\ninventory"];
+ use [label="TLS, mTLS,\ndevice and code\nsigning"];
+ root -> ica -> acme -> use; acme -> inv;
+}

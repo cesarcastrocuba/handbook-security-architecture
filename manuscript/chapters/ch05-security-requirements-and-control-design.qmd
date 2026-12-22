@@ -329,6 +329,8 @@ built from that material and mapped to every obligation. The *Enterprise Archite
 introduces the common control framework in {EA:15.5}. This section covers how to build, structure and
 maintain it.
 
+![Figure 5.3 — The common control framework as the hub between catalogues and obligations](../../assets/diagrams/rendered/ch05-ccf-hub.png){#fig-5-3 width="100%"}
+
 ### 5.3.1 Major Control Catalogues
 
 **Definition.** Control catalogues are published, structured collections of security and privacy
@@ -469,7 +471,7 @@ A control that exists is not necessarily a control that works. Effectiveness ask
 as designed and as operated, actually modifies the risk it was meant to modify. Assurance is the
 evidence that gives stakeholders justified confidence in that answer.
 
-![Figure 5.3 — From a designed control to an effective one](../../assets/diagrams/rendered/ch05-assurance.png){#fig-5-3 width="100%"}
+![Figure 5.4 — From a designed control to an effective one](../../assets/diagrams/rendered/ch05-assurance.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 Design and Operating Effectiveness
 
@@ -771,7 +773,7 @@ to approve and oversee the measures and to follow training. Nine controls were a
 strengthened, bringing the framework to 180 controls. The PCI DSS team moved to the shared framework,
 and evidence lists for PCI DSS, NIS2 and ISO/IEC 27001 were generated from it, filtered by scope.
 
-![Figure 5.4 — One common control set mapped to several obligations](../../assets/diagrams/rendered/ch05-common-controls.png){#fig-5-4 width="100%"}
+![Figure 5.5 — One common control set mapped to several obligations](../../assets/diagrams/rendered/ch05-common-controls.png){#fig-5-5 width="100%"}
 
 **Costs and measures.** The mapping took about 90 days of analyst and architect effort; implementing the
 gaps took most of a year. Automated evidence rose from 68% to 74% of controls. The PCI DSS assessment,

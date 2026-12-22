@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ ai [label="AI platform\ndrafts threat models,\nsummaries, fixes"];
+ rev [class="focal", label="Architect review\nhuman approval"];
+ dec [label="Accepted design\nor action"];
+ gov [label="Evaluation and\nautonomy levels\nper tool"];
+ ai -> rev -> dec; gov -> ai [style=dashed]; rev -> gov [style=dashed, label=" errors found"];
+}

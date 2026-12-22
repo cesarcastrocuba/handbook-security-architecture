@@ -336,6 +336,8 @@ those paths by modelling services, shared platforms and the trust relationships 
 application-level practice in delivery is the subject of [*Secure Software Delivery*]({SSD:4.1}); this section covers
 the architecture level.
 
+![Figure 4.3 — Service threat models composed through shared components](../../assets/diagrams/rendered/ch04-composed-models.png){#fig-4-3 width="100%"}
+
 ### 4.3.1 The Four Questions at Every Scale
 
 **Definition.** The four questions popularized by Adam Shostack and the Threat Modeling Manifesto — what
@@ -481,7 +483,7 @@ hosts, networks and applications, and ends at an asset worth reaching. Identifyi
 matter most, the paths that lead to them and the choke points where a few controls cut many paths is one
 of the highest-return activities in security architecture.
 
-![Figure 4.3 — An attack path from initial access to the crown jewels](../../assets/diagrams/rendered/ch04-attack-path.png){#fig-4-3 width="100%"}
+![Figure 4.4 — An attack path from initial access to the crown jewels](../../assets/diagrams/rendered/ch04-attack-path.png){#fig-4-4 width="100%"}
 
 ### 4.4.1 Identifying Crown Jewels
 
@@ -621,6 +623,8 @@ Analysis ends in decisions. For each significant scenario the organization choos
 accepts the residual risk explicitly and monitors whether the treatment works. The architecture's role is
 to offer treatment options with their costs and effects, and to make sure that accepted risks are
 visible, owned and revisited.
+
+![Figure 4.5 — Risk treatment options and accepted residual risk](../../assets/diagrams/rendered/ch04-treatment-options.png){#fig-4-5 width="100%"}
 
 ### 4.5.1 Treatment Options
 
@@ -781,7 +785,7 @@ about 21 million to about 5 million euros, within the board's tolerance of 8 mil
 B alone did not reach tolerance. The committee approved option C; option A's managed service was deferred
 to the following year's budget.
 
-![Figure 4.4 — Treatment options for store ransomware and their modelled loss](../../assets/diagrams/rendered/ch04-ransomware-quant.png){#fig-4-4 width="100%"}
+![Figure 4.6 — Treatment options for store ransomware and their modelled loss](../../assets/diagrams/rendered/ch04-ransomware-quant.png){#fig-4-6 width="100%"}
 
 **Costs and measures.** Option C cost about 2.3 million euros over two years, against an expected annual
 loss reduction of about 3.4 million. After delivery, the retailer measured the factors rather than

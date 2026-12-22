@@ -390,6 +390,8 @@ Choose how card payments are integrated with the till.
 Connected devices are secure only if they can be identified, configured, updated and retired safely throughout lives that may span a decade. Most of these properties
 are decided when the device is bought.
 
+![Figure 18.4 — The security lifecycle of a connected device](../../assets/diagrams/rendered/ch18-device-lifecycle.png){#fig-18-4 width="100%"}
+
 ### 18.4.1 Secure Procurement
 
 **Definition.** Secure procurement specifies security requirements for devices and control systems before purchase and verifies that suppliers meet them.
@@ -497,7 +499,7 @@ Choose how a vulnerable device that cannot be patched is handled.
 In cyber-physical systems, security failures can cause physical harm, and safety mechanisms can be affected by security controls. Architecture must keep safety first and
 make sure security measures never undermine it.
 
-![Figure 18.4 — Degraded operation of a distribution centre after ransomware](../../assets/diagrams/rendered/ch18-dc-ransomware.png){#fig-18-4 width="100%"}
+![Figure 18.5 — Degraded operation of a distribution centre after ransomware](../../assets/diagrams/rendered/ch18-dc-ransomware.png){#fig-18-5 width="100%"}
 
 ### 18.5.1 The Safety–Security Relationship
 

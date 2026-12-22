@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ iso [label="ISO/IEC 27001\nAnnex A (anchor)"];
+ nist [label="NIST SP 800-53\nand CIS Controls"];
+ obl [label="PCI DSS, NIS2,\ncontracts"];
+ ccf [class="focal", label="Common control\nframework\nowner, scope, evidence"];
+ el [label="Architecture elements\nwith scope attributes"];
+ rep [label="Reports\nCSF 2.0 profile, SoA"];
+ iso -> ccf; nist -> ccf; obl -> ccf [label=" mapped"]; ccf -> el [label=" scoped to"]; ccf -> rep;
+}

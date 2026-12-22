@@ -498,6 +498,8 @@ Authentication happens once; sessions and tokens carry its result through every 
 design decides how long a stolen credential is useful, how fast access can be revoked and whether the
 browser or mobile client holds anything worth stealing.
 
+![Figure 6.4 — Tokens kept server-side by a back end for front end](../../assets/diagrams/rendered/ch06-bff-tokens.png){#fig-6-4 width="100%"}
+
 ### 6.4.1 Opaque Tokens and Introspection
 
 **Definition.** An opaque token is a random reference that carries no readable information; the resource
@@ -809,7 +811,7 @@ directory, now synchronized from the cloud identity, and 18 were retired. The ac
 was decommissioned in month 19 after 30 days without authentication traffic. Both two-way trusts were
 removed by month 9; the remaining synchronization ran one way from the authoritative source.
 
-![Figure 6.4 — Consolidating three workforce directories](../../assets/diagrams/rendered/ch06-directory-consolidation.png){#fig-6-4 width="100%"}
+![Figure 6.5 — Consolidating three workforce directories](../../assets/diagrams/rendered/ch06-directory-consolidation.png){#fig-6-5 width="100%"}
 
 **Costs and measures.** The programme took 20 months and about 9,000 days of effort across identity,
 application and store teams, much of it application testing. Workforce identities fell from about 16,500

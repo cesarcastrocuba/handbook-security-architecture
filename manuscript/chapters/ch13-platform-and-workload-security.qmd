@@ -447,6 +447,8 @@ Encryption protects data at rest and in transit, but data must normally be decry
 moment it is visible to the operating system, the hypervisor and anyone who controls them. Confidential computing
 protects data in use by processing it inside hardware-based trusted execution environments.
 
+![Figure 13.4 — Attestation before key release in confidential computing](../../assets/diagrams/rendered/ch13-attestation.png){#fig-13-4 width="100%"}
+
 ### 13.4.1 Trusted Execution Environments
 
 **Definition.** A trusted execution environment (TEE) is a hardware-protected area of a processor in which code and
@@ -727,7 +729,7 @@ container-optimized operating system replaced every 14 days, SSH was removed, an
 privileged access path. Secrets moved from Kubernetes secrets to the secrets manager through a storage driver, and runtime
 detection was deployed on all nodes.
 
-![Figure 13.4 — The hardened runtime for the checkout platform](../../assets/diagrams/rendered/ch13-checkout-runtime.png){#fig-13-4 width="100%"}
+![Figure 13.5 — The hardened runtime for the checkout platform](../../assets/diagrams/rendered/ch13-checkout-runtime.png){#fig-13-5 width="100%"}
 
 **Costs and measures.** The programme took one quarter and about 160 days of effort from the platform team and the four
 service teams. Critical vulnerabilities in running images fell from 312 to 9, all with exceptions and dates. All application

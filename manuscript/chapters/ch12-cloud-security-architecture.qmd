@@ -319,6 +319,8 @@ any network and disable any control through the provider's API, from anywhere. C
 numerous, fine-grained and combined in ways that make effective permissions hard to see. Governing them is
 one of the central tasks of cloud security architecture.
 
+![Figure 12.3 — Managing cloud entitlements towards least privilege](../../assets/diagrams/rendered/ch12-entitlements.png){#fig-12-3 width="100%"}
+
 ### 12.3.1 The Cloud Permission Model
 
 **Definition.** The cloud permission model is the set of mechanisms by which providers grant identities the
@@ -457,7 +459,7 @@ intended state and with security baselines; cloud-native protection secures the 
 Together they form the detective and protective layer that complements the preventive guardrails of the
 landing zone.
 
-![Figure 12.3 — Posture management from code to runtime](../../assets/diagrams/rendered/ch12-posture.png){#fig-12-3 width="100%"}
+![Figure 12.4 — Posture management from code to runtime](../../assets/diagrams/rendered/ch12-posture.png){#fig-12-4 width="100%"}
 
 ### 12.4.1 Cloud Security Posture Management
 
@@ -755,7 +757,7 @@ managed service with private endpoints — came with infrastructure-as-code temp
 pattern needed no individual review; the pricing engine and the two personal-data applications received full threat
 models.
 
-![Figure 12.4 — Guardrails for the first migration wave](../../assets/diagrams/rendered/ch12-migration-guardrails.png){#fig-12-4 width="100%"}
+![Figure 12.5 — Guardrails for the first migration wave](../../assets/diagrams/rendered/ch12-migration-guardrails.png){#fig-12-5 width="100%"}
 
 **Costs and measures.** Designing and testing the guardrails and patterns took about 120 days of effort from
 security and platform engineers. All 31 applications migrated on schedule; 27 fitted a pattern and four needed

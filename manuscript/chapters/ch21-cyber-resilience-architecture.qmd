@@ -272,6 +272,8 @@ Choose the cyber recovery capability for an important service.
 Ransomware is the threat that most often turns a security incident into a business crisis. It combines intrusion, privilege escalation, data theft, destruction of
 backups and encryption at scale. Architecture can disrupt each stage.
 
+![Figure 21.3 — The ransomware attack chain and the design controls that break it](../../assets/diagrams/rendered/ch21-ransomware-chain.png){#fig-21-3 width="100%"}
+
 ### 21.3.1 The Ransomware Attack Chain
 
 **Definition.** The ransomware attack chain is the sequence of stages in a typical ransomware operation, from initial access to extortion.
@@ -378,7 +380,7 @@ Choose how stores are handled when ransomware is detected centrally.
 When everything is down, the organization must decide what it needs first to keep operating. The minimum viable company is that smallest set of services, data, people and
 infrastructure, defined in advance with the business.
 
-![Figure 21.3 — The minimum viable company and what it depends on](../../assets/diagrams/rendered/ch21-mvc.png){#fig-21-3 width="100%"}
+![Figure 21.4 — The minimum viable company and what it depends on](../../assets/diagrams/rendered/ch21-mvc.png){#fig-21-4 width="100%"}
 
 ### 21.4.1 Defining the Minimum Viable Company
 
@@ -491,6 +493,8 @@ Choose how to cover the gap between severe-scenario recovery time and business t
 
 Resilience that has not been tested is a hypothesis. Testing ranges from restoring a single backup to rebuilding the minimum viable company in a clean room, and from
 tabletop discussions to adversary emulation.
+
+![Figure 21.5 — Kinds of resilience testing feeding one learning loop](../../assets/diagrams/rendered/ch21-resilience-testing.png){#fig-21-5 width="100%"}
 
 ### 21.5.1 Restore Testing
 
@@ -610,7 +614,7 @@ HSM partition. Copies were scanned for malware and compared with expected volume
 about two hours. The recovery sequence was automated where possible: identity, DNS, PKI and secrets, logging, platforms, data, then the order platform, payment integration and supplier
 payment.
 
-![Figure 21.4 — The recovery sequence measured in the second exercise](../../assets/diagrams/rendered/ch21-recovery-sequence.png){#fig-21-4 width="100%"}
+![Figure 21.6 — The recovery sequence measured in the second exercise](../../assets/diagrams/rendered/ch21-recovery-sequence.png){#fig-21-6 width="100%"}
 
 **Costs and measures.** The vault took about ten months to build and cost about 1.9 million euros, with running costs of about 420,000 euros a year. In the second full exercise, the
 team restored the minimum viable company's central systems in about 22 hours using only vault assets: identity in 6 hours, PKI and secrets in 3, platforms and data in 7 and applications

@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; pol; coe; inv;}
+ {rank=same; exc; mon; evd;}
+ pol [class="focal", label="Cryptographic policy\nand four standards"];
+ coe [label="Centre of expertise\nand platform owners"];
+ inv [label="Cryptographic\ninventory"];
+ exc [label="Exceptions with\ncompensating controls"];
+ mon [label="Scans, certificate\nand key-usage\nmonitoring"];
+ evd [label="Evidence for\nPCI DSS and NIS2"];
+ pol -> coe -> inv; inv -> exc; inv -> mon -> evd; exc -> evd;
+}

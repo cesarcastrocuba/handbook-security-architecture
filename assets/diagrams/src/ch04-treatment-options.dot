@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ sc [label="Analysed\nrisk scenario"];
+ mod [label="Modify\narchitecture or\nadd controls"];
+ ret [label="Retain"];
+ avo [label="Avoid"];
+ sha [label="Share\ninsurance, contract"];
+ acc [class="focal", label="Residual risk\naccepted by the\nbusiness owner"];
+ kri [label="Key risk indicators\nand quarterly report"];
+ sc -> mod; sc -> ret; sc -> avo; sc -> sha;
+ mod -> acc; ret -> acc; sha -> acc; acc -> kri;
+}

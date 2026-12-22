@@ -1,0 +1,6 @@
+digraph G {
+ rankdir=LR;
+ t [label="Traditional"]; i [label="Initial"]; a [class="focal", label="Advanced"]; o [label="Optimal"];
+ p [label="Pillars: identity, devices,\nnetworks, applications, data\n+ visibility, automation,\ngovernance"];
+ t -> i -> a -> o; p -> t [style=dashed];
+}

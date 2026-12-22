@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ ig1 [label="IG1\nessential hygiene\n56 safeguards"];
+ ig2 [class="focal", label="IG2\n+74 safeguards\n(130 in total)"];
+ ig3 [label="IG3\nall safeguards for\nhigh-risk environments"];
+ bm [label="CIS Benchmarks\nLevel 1 and Level 2"];
+ ccf [label="Common control\nframework"];
+ ig1 -> ig2 -> ig3; ig2 -> ccf; bm -> ccf;
+}

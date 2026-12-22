@@ -523,6 +523,8 @@ Choose how to adopt post-quantum key exchange on a channel.
 Cryptography touches every team but belongs to none. Governance gives it policy, ownership, a route for exceptions, monitoring and evidence for
 regulators, so that decisions about algorithms and keys are made once and applied everywhere.
 
+![Figure 15.4 — Cryptographic governance from policy to evidence](../../assets/diagrams/rendered/ch15-crypto-governance.png){#fig-15-4 width="100%"}
+
 ### 15.5.1 Cryptographic Policy and Standards
 
 **Definition.** A cryptographic policy states the organization's rules for using cryptography and managing keys, supported by standards for algorithms,
@@ -654,7 +656,7 @@ largest SaaS suppliers. Phase 3, to 2031, would create a new private PKI root ge
 and products supported it, and retire the legacy profile as the last store devices were refreshed. Symmetric encryption of stored data, already AES with 256-bit
 keys, needed no change.
 
-![Figure 15.4 — The order of a post-quantum migration](../../assets/diagrams/rendered/ch15-pqc-plan.png){#fig-15-4 width="100%"}
+![Figure 15.5 — The order of a post-quantum migration](../../assets/diagrams/rendered/ch15-pqc-plan.png){#fig-15-5 width="100%"}
 
 **Costs and measures.** The plan was costed at about 1.4 million euros over six years beyond normal refresh budgets, mostly for PKI work, testing and early
 replacement of 140 network appliances that would never support hybrid key exchange. After the first year, 63% of external TLS sessions used hybrid key exchange,
