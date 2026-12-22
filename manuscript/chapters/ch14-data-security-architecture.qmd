@@ -708,7 +708,35 @@ re-identification interface, and added an egress check that blocked exports of c
   broad raw access.
 :::
 
-## 14.7 Further Reading
+## 14.7 Chapter Review
+
+### 14.7.1 Key Takeaways
+
+- Data cannot be protected if nobody knows it exists: discovery finds it, classification describes
+  the harm of its loss and lifecycle rules decide how long it exists.
+- Data-centric controls protect data according to its classification wherever it is, deciding what
+  each person or workload may see.
+- Storage encryption protects against a stolen disk, not against an attacker who queries the
+  database with a stolen password; key control determines what encryption really protects.
+- Tokenization keeps sensitive values in as few systems as possible and reduces the scope of
+  regulation.
+- Analytics platforms concentrate data and access, so they need purpose-based access, masking and
+  pseudonymization.
+
+### 14.7.2 Review Questions
+
+1. Why does the chapter combine defaults by system and domain with automated discovery for
+   classification (Section 14.1)?
+2. Where can fine-grained data access be enforced, and what are the trade-offs of each place
+   (Section 14.2)?
+3. What does each key control model, from provider-managed keys to external key management, protect
+   against (Section 14.3)?
+4. When are provider or network tokens, internal vaulted tokenization or vaultless tokens the better
+   fit (Section 14.4)?
+5. In the customer data product, how did a legacy service account bypass the consent filter, and
+   which controls were added (Section 14.6)?
+
+## 14.8 Further Reading
 
 - DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. 2nd edition. Technics Publications, 2017.
 - Scarfone, K., Souppaya, M. and Sexton, M. *Guide to Storage Encryption Technologies for End User Devices*. NIST Special Publication 800-111,

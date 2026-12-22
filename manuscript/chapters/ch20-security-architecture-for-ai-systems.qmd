@@ -678,7 +678,35 @@ conversations.
 - [ ] AI governance builds on the ISMS and covers AI Act obligations, including logs and oversight for high-risk systems.
 :::
 
-## 20.7 Further Reading
+## 20.7 Chapter Review
+
+### 20.7.1 Key Takeaways
+
+- AI systems inherit every threat to ordinary software and add new ones that come from how models
+  learn and how they process language.
+- Models, training data and retrieved content are the core assets, and a shared platform that
+  governs how they are obtained, stored and used gives consistent control.
+- Agents that use tools can act, so autonomy, isolation, guardrails and the authority under which
+  they act must be designed deliberately.
+- Frameworks, taxonomies and regulation give architects a shared vocabulary and external
+  expectations, and an AI management system can build on the existing ISMS.
+- AI can speed up threat modelling and review in the security practice, but it brings the same risks
+  into the security function.
+
+### 20.7.2 Review Questions
+
+1. Why is user-delegated access or a purpose-built data view safer than a broad service account for
+   an AI system (Section 20.1)?
+2. What are the security trade-offs between a provider-hosted model, a self-hosted open model and a
+   fine-tuned model (Section 20.2)?
+3. How should the autonomy of an agent that takes business actions be chosen, and what limits apply
+   at each level (Section 20.3)?
+4. When is an AI management system built on the existing ISMS preferable to separate AI governance,
+   and what does it require (Section 20.4)?
+5. In securing the customer service assistant, how did staff-only discount codes reach customers,
+   and which controls were added to indexing and content (Section 20.6)?
+
+## 20.8 Further Reading
 
 - OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
 - OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
@@ -691,3 +719,4 @@ conversations.
 - European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
 - National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act). *Official Journal of the European Union*, 2024.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.

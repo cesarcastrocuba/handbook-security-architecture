@@ -605,7 +605,35 @@ initiative to cover cloud roles with directory rights, and added an attack path 
 - [ ] Emerging directions are reviewed yearly and classified as watch items, design principles or initiatives.
 :::
 
-## 23.7 Further Reading
+## 23.7 Chapter Review
+
+### 23.7.1 Key Takeaways
+
+- Measurement turns security architecture into a managed discipline, but measures must reflect real
+  risk, be collected reliably and drive the right behaviour.
+- Maturity assessments find gaps and guide investment when used well, and become scores to chase
+  when used badly.
+- A security roadmap turns priorities into funded initiatives, connected to the enterprise roadmap
+  and argued in business terms.
+- Modernizing legacy security means retiring tools, patterns and duplicated controls deliberately,
+  with monitoring of their remaining use.
+- Designs made today should leave room for emerging directions that are already visible in
+  standards, products and attacks.
+
+### 23.7.2 Review Questions
+
+1. When should security measures rest on control coverage, on key risk indicators tied to scenarios
+   or on quantified exposure (Section 23.1)?
+2. How do self-assessment, evidence-based internal assessment and independent assessment differ in
+   what they can show (Section 23.2)?
+3. What are the trade-offs between a central security budget and security embedded in product and
+   platform budgets (Section 23.3)?
+4. When is gradual migration with usage monitoring a safer way to retire a legacy control than a
+   hard cut-over (Section 23.4)?
+5. In the three-year roadmap, why did the privileged access initiative report green while its risk
+   indicator worsened, and what rule now governs initiative status (Section 23.6)?
+
+## 23.8 Further Reading
 
 - National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures*. NIST Special Publication 800-55
   Volume 1, 2024.

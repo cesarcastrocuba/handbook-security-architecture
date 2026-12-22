@@ -678,7 +678,35 @@ population with canary stores, and kept a classical-only listener for the remain
 - [ ] Cryptographic exceptions have owners, compensating controls and end dates.
 :::
 
-## 15.7 Further Reading
+## 15.7 Chapter Review
+
+### 15.7.1 Key Takeaways
+
+- An organization cannot manage cryptography it cannot see; a cryptographic inventory and
+  crypto-agility make change possible without redesigning every system.
+- Cryptography is only as strong as the protection of its keys, so key management decides where keys
+  live, who administers them and how they are rotated and destroyed.
+- PKI design covers hierarchies, issuance, revocation and the operating model of private certificate
+  authorities.
+- Post-quantum migration is driven by published standards and regulatory timelines, and hybrid key
+  exchange lets organizations start before classical algorithms are retired.
+- Cryptographic governance gives policy, ownership, exceptions, monitoring and evidence, so that
+  decisions about algorithms and keys are made once.
+
+### 15.7.2 Review Questions
+
+1. Why is a cryptographic inventory the starting point of agility, and how should teams consume
+   cryptography (Section 15.1)?
+2. When should a class of keys be held in a cloud key service, a dedicated HSM or an external key
+   manager (Section 15.2)?
+3. What are the trade-offs of operating a private certificate authority as a cloud service, in-house
+   with HSMs or through a managed PKI provider (Section 15.3)?
+4. Why does the chapter discuss hybrid key exchange as a step between waiting for products and
+   post-quantum only (Section 15.4)?
+5. In the post-quantum migration plan, why did older handhelds fail after hybrid key exchange was
+   enabled, and what changes were made to the rollout (Section 15.6)?
+
+## 15.8 Further Reading
 
 - Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson, 2023.
 - Barker, E. *Recommendation for Key Management: Part 1 — General*. NIST Special Publication 800-57 Part 1 Revision 5, 2020.

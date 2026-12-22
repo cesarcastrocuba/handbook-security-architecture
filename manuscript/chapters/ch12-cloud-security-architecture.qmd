@@ -784,7 +784,34 @@ remediation.
 - [ ] Residency, key control and exit plans are decided per data class and important service.
 :::
 
-## 12.7 Further Reading
+## 12.7 Chapter Review
+
+### 12.7.1 Key Takeaways
+
+- Most cloud incidents arise on the customer's side of the shared responsibility model, so
+  customer-side duties must be mapped per service and assigned.
+- A secure landing zone builds security into the foundation of every workload: account structure,
+  identity, network, logging, security services and policies.
+- In cloud, permissions are the perimeter, so changes to production should flow through pipelines,
+  with read-only human access and just-in-time elevation.
+- Posture management compares actual configuration with intended state, and cloud-native protection
+  secures workloads at run time.
+- Multi-cloud use and sovereignty questions shape key control, residency and exit choices.
+
+### 12.7.2 Review Questions
+
+1. Who should carry customer-side responsibilities for a cloud service, and why must they be
+   explicit (Section 12.1)?
+2. When should a cloud security rule be preventive, detective with auto-remediation or detective
+   with a ticket (Section 12.2)?
+3. Why does the chapter treat permissions as the cloud perimeter, and how should engineers change
+   production resources (Section 12.3)?
+4. What are the trade-offs of provider-native tools, a consolidated CNAPP and best-of-breed tools
+   for posture and protection (Section 12.4)?
+5. In the first migration wave, why did product images disappear from the website, and how did the
+   team change public content and new remediation rules (Section 12.6)?
+
+## 12.8 Further Reading
 
 - Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5*. CSA,
   2024.
@@ -796,4 +823,5 @@ remediation.
   personally identifiable information (PII) in public clouds acting as PII processors*.
 - European Parliament and Council. *Regulation (EU) 2023/2854 (Data Act)*. Official Journal of the European Union,
   2023.
+- Morris, K. *Infrastructure as Code*, 3rd ed. O'Reilly, 2025.
 - Cloud providers' security reference architectures and benchmarks, as labelled examples.

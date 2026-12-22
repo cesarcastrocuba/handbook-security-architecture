@@ -632,7 +632,35 @@ customer data product with escrowed keys (Chapter 14) became part of every exerc
 - [ ] Restore tests use only vault assets, and findings from exercises are tracked to closure.
 :::
 
-## 21.7 Further Reading
+## 21.7 Chapter Review
+
+### 21.7.1 Key Takeaways
+
+- Assume breach is a design stance: each component is designed as if its neighbours, network or
+  administrators may be compromised, and blast radius measures the damage.
+- Cyber recovery needs copies the attacker cannot reach, an identity separate from production and a
+  clean place to restore into.
+- Ransomware combines intrusion, privilege escalation, data theft, destruction of backups and
+  encryption at scale, and design must limit each of these stages.
+- The minimum viable company is the smallest set of services, data, people and infrastructure needed
+  to keep operating, defined in advance.
+- Resilience that has not been tested is a hypothesis; tests range from single restores to
+  rebuilding the minimum viable company in a clean room.
+
+### 21.7.2 Review Questions
+
+1. When are cells with independent infrastructure worth their cost compared with segmentation within
+   one platform (Section 21.1)?
+2. What does a cyber recovery vault with separate identity give that immutable backups in production
+   do not (Section 21.2)?
+3. How should stores be handled when ransomware is detected centrally, and what does each option
+   cost (Section 21.3)?
+4. How can the gap between severe-scenario recovery time and business tolerance be covered
+   (Section 21.4)?
+5. In the first full vault exercise, why did recovery stop at the data step, and which key escrow
+   and checks were added (Section 21.6)?
+
+## 21.8 Further Reading
 
 - Ross, R. et al. *Developing Cyber-Resilient Systems: A Systems Security Engineering Approach*. NIST Special Publication 800-160 Volume 2 Revision 1, 2021.
 - Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184, 2016.

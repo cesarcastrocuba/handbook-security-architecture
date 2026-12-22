@@ -683,7 +683,34 @@ period with soft deletion in high-impact systems before irreversible deletion, s
 - [ ] Transfers, residency, remote access and sub-processors are mapped, assessed and enforced through platform controls.
 :::
 
-## 16.7 Further Reading
+## 16.7 Chapter Review
+
+### 16.7.1 Key Takeaways
+
+- Privacy threat models ask not only how an attacker could compromise data, but also how the system,
+  working as designed, could harm the people whose data it holds.
+- Privacy-enhancing technologies let organizations use data while revealing less of it, from
+  aggregation to cryptographic and statistical methods.
+- Honouring data subject rights for millions of customers across many systems is an architecture
+  problem, not only a process.
+- Deletion is the privacy control that most often fails silently, because records remain in tables,
+  copies, logs and backups.
+- Transfers and residency rules restrict where personal data can go and who can reach it.
+
+### 16.7.2 Review Questions
+
+1. How does a privacy threat model differ from a security threat model, and how can the two be
+   combined (Section 16.1)?
+2. When are aggregated reports, a clean room or differentially private outputs the right way to
+   share results with a partner (Section 16.2)?
+3. What are the trade-offs between manual tasks, an orchestrator and event-driven participation for
+   data subject requests (Section 16.3)?
+4. When is crypto-shredding a better deletion method than hard deletion or anonymization
+   (Section 16.4)?
+5. In the deletion across 150 applications, why did one erasure request delete data of 23 other
+   customers, and how were matching and deletion changed (Section 16.6)?
+
+## 16.8 Further Reading
 
 - Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: Privacy Threat Modeling Framework*. DistriNet, KU Leuven, current version.
 - ISO/IEC 27701:2025, *Information security, cybersecurity and privacy protection — Privacy information management systems — Requirements and guidance*.

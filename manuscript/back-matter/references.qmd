@@ -1,6 +1,6 @@
 # References {.unnumbered}
 
-Sources are grouped by topic, in the order of the parts of the handbook. They are the works recommended in the Further Reading sections of the chapters; a source that serves several chapters is listed once, under the part where it is first used. Books are cited with the edition and year of the copy used for this handbook. Standards, frameworks, specifications and regulations are cited by their maintaining body and version; Appendix G indexes them by topic with the chapters that use them. Security standards and regulations change often; consult the maintainer for the current version before relying on specific clauses. Topics that belong to the enterprise, solution and system levels are covered by the references of the architecture trilogy, and secure delivery and security operations by the references of the sibling security books.
+Sources are grouped by topic, in the order of the parts of the handbook. They are the works recommended in the Further Reading sections of the chapters; a source that serves several chapters is listed once, under the part where it is first used. Books are cited with the edition and year of the copy used for this handbook. Books marked "Recommended acquisition" are further reading added after this handbook was written, not sources of its text. Standards, frameworks, specifications and regulations are cited by their maintaining body and version; Appendix G indexes them by topic with the chapters that use them. Security standards and regulations change often; consult the maintainer for the current version before relying on specific clauses. Topics that belong to the enterprise, solution and system levels are covered by the references of the architecture trilogy, and secure delivery and security operations by the references of the sibling security books.
 
 ## Security Architecture Foundations and Practice
 
@@ -78,6 +78,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Dworkin, M. *Recommendation for Block Cipher Modes of Operation: Methods for Format-Preserving Encryption*. NIST Special Publication 800-38G, 2016.
 - European Parliament and Council. *Regulation (EU) 2023/2854 (Data Act)*. Official Journal of the European Union, 2023.
 - European Union Agency for Cybersecurity. *Pseudonymisation Techniques and Best Practices*. ENISA, 2019.
+- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly, 2024. Recommended acquisition.
 - ISO/IEC 27017:2015, *Information technology — Security techniques — Code of practice for information security controls based on ISO/IEC 27002 for cloud services*.
 - ISO/IEC 27018:2019, *Information technology — Security techniques — Code of practice for protection of personally identifiable information (PII) in public clouds acting as PII processors*.
 - ISO/IEC 27701:2025, *Information security, cybersecurity and privacy protection — Privacy information management systems — Requirements and guidance*.
@@ -85,6 +86,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Kucherawy, M. and Zwicky, E. (eds.). *Domain-based Message Authentication, Reporting, and Conformance (DMARC)*. IETF RFC 7489, 2015.
 - Lukša, M. *Kubernetes in Action*. Manning, 2018.
 - Margolis, D., Risher, M., Ramakrishnan, B., Brotman, A. and Jones, J. *SMTP MTA Strict Transport Security (MTA-STS)*. IETF RFC 8461, 2018.
+- Morris, K. *Infrastructure as Code*, 3rd ed. O'Reilly, 2025.
 - National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special Publication 800-88 Revision 2, 2025.
 - National Institute of Standards and Technology. *Module-Lattice-Based Digital Signature Standard*. FIPS 204, 2024.
 - National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation Mechanism Standard*. FIPS 203, 2024.
@@ -110,6 +112,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2). *Official Journal of the European Union*, 2022.
 - European Telecommunications Standards Institute. *ETSI EN 303 645: Cyber Security for Consumer Internet of Things — Baseline Requirements*. ETSI, current version.
 - European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025. Recommended acquisition.
 - International Electrotechnical Commission. *IEC 62443, Security for industrial automation and control systems* (series). IEC, current parts.
 - ISO/IEC 27036 (series), *Cybersecurity — Supplier relationships*.
 - ISO/IEC 42001:2023, *Information technology — Artificial intelligence — Management system*.

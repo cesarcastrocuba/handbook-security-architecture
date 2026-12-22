@@ -837,7 +837,34 @@ in view.
   versions and tracked departures.
 :::
 
-## 3.7 Further Reading
+## 3.7 Chapter Review
+
+### 3.7.1 Key Takeaways
+
+- SABSA's value lies in business attribute profiling, layer-by-layer derivation of controls and
+  two-way traceability, more than in its matrix.
+- NIST CSF 2.0 is an outcome framework: it states what a programme should achieve, not how, and its
+  profiles express current and target states.
+- ISO/IEC 27001 sets the requirements of an information security management system and ISO/IEC 27002
+  gives guidance on the Annex A controls.
+- CIS Controls and Benchmarks are prescriptive where CSF and ISO/IEC 27001 are not: they say which
+  safeguards to implement first and how to harden systems.
+- Reference security architectures capture proven designs for recurring problems and are one of the
+  most effective ways to scale a practice.
+
+### 3.7.2 Review Questions
+
+1. Why is full SABSA traceability for the whole estate not the usual choice, and what do most
+   enterprises do instead (Section 3.1)?
+2. What do CSF 2.0 profiles and tiers express, and how should their scope be chosen (Section 3.2)?
+3. What role does the Statement of Applicability play in an ISO/IEC 27001 management system, and how
+   should its initial scope be chosen (Section 3.3)?
+4. When should an organization adopt public hardening benchmarks with a deviation register rather
+   than write its own standards (Section 3.4)?
+5. In the retailer's target profiles, why was the first draft three times the available budget, and
+   what rule did the practice add for targets above Tier 3 (Section 3.6)?
+
+## 3.8 Further Reading
 
 - Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven Approach*.
   CRC Press, 2005.

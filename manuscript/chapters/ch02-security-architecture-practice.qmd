@@ -695,7 +695,35 @@ new champions with experienced ones for their first three months.
   capacity.
 :::
 
-## 2.7 Further Reading
+## 2.7 Chapter Review
+
+### 2.7.1 Key Takeaways
+
+- A practice without a mandate negotiates its authority in every project; a charter sets what it
+  decides, advises on and is informed about, and a service catalogue tells teams what to ask for.
+- A small central team cannot design security for hundreds of systems, so mature practices federate
+  across a central core, domain security architects and security champions.
+- Early, proportionate and self-service engagement changes designs at low cost; late, uniform and
+  manual engagement finds problems when they are expensive to fix.
+- A security design authority handles standards, deviations, high-risk designs and residual risks
+  that business owners must accept, and it must decide at a known speed.
+- Design compromises, deferred controls and exceptions accumulate as security architecture debt,
+  which needs a register, a priority and a way to fund its paydown.
+
+### 2.7.2 Review Questions
+
+1. What should a security architecture charter state, and how does a service catalogue change how
+   delivery teams use the practice (Section 2.1)?
+2. How do a central team, domain architects with champions and embedded architects differ as
+   federation models (Section 2.2)?
+3. Why does risk tiering of initiatives matter for choosing the engagement model of a mid-risk
+   initiative (Section 2.3)?
+4. When is a separate security design authority preferable to a combined architecture and security
+   authority (Section 2.4)?
+5. In the retailer's practice after the acquisition, why did champions approve departures from paved
+   roads without escalating, and which three changes followed (Section 2.6)?
+
+## 2.8 Further Reading
 
 - Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise
   Architecture Management*. Springer, 2012.

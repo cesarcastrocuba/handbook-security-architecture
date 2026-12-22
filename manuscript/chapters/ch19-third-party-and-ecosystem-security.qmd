@@ -618,7 +618,34 @@ any credential reset, staged resets with named application owners, and added the
 - [ ] Divestitures and transitional services end with all cross-access removed and evidenced.
 :::
 
-## 19.7 Further Reading
+## 19.7 Chapter Review
+
+### 19.7.1 Key Takeaways
+
+- Third-party risk architecture adds the technical view to procurement: what each third party can
+  reach, how it connects and what software it supplies.
+- SaaS services hold more data and processes every year, so approval, configuration and integrations
+  need a tiered, data-driven approach.
+- Many organizations depend on the same few providers, so concentration and fourth-party risk need
+  fallbacks and exit plans.
+- Contracts, audit rights, independent assurance reports and continuous monitoring give ongoing
+  leverage and visibility after onboarding.
+- An acquisition is the largest third-party onboarding there is, bringing systems, identities,
+  suppliers and security debt at once under time pressure.
+
+### 19.7.2 Review Questions
+
+1. Why is a zero trust supplier gateway with named accounts preferred to a site-to-site VPN for
+   supplier support staff (Section 19.1)?
+2. How does tiered approval by data and integration balance speed and risk for new SaaS services
+   (Section 19.2)?
+3. What are the options for responding to concentration on a critical provider (Section 19.3)?
+4. What does each source of assurance for a critical supplier provide, and why might they be
+   combined (Section 19.4)?
+5. In the Day-1 security work for the acquired chain, why did stores open with old prices, and what
+   step was added before any credential reset (Section 19.6)?
+
+## 19.8 Further Reading
 
 - Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations*. NIST Special Publication 800-161 Revision 1, 2022.
 - ISO/IEC 27036 (series), *Cybersecurity — Supplier relationships*.
