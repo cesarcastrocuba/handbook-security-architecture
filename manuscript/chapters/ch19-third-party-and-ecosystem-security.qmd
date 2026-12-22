@@ -69,6 +69,15 @@ questionnaires mapped to a recognized framework for moderate tiers. Review of in
 critical tiers (19.4.3). Technical reviews, architecture walkthroughs and testing for critical tiers. External attack surface checks. Reassessment
 cycles per tier and on significant change. Findings tracked to remediation or risk acceptance.
 
+Assessment effort grows with the tier, as the table summarizes.
+
+| Tier | Assessment | Main evidence |
+| :--- | :--- | :--- |
+| All third parties | Screening | Sanctions, financial stability, basic security posture |
+| Moderate | Standard questionnaire mapped to a recognized framework | Questionnaire answers |
+| High | Review of independent assurance | Assurance reports and certifications |
+| Critical | Technical review, architecture walkthrough and testing | Assurance reports, test results, attack surface checks |
+
 **Why it is needed.** Long questionnaires sent to every supplier produce volumes of unverified answers. Proportionate assessment produces fewer,
 more reliable conclusions where they matter.
 
@@ -418,6 +427,15 @@ of compliance.
 **What it includes.** SOC 2 Type 2 reports against the AICPA Trust Services Criteria, covering a period of operation. ISO/IEC 27001 certificates with their scope and statement of applicability.
 PCI DSS attestations for service providers handling card data, as PCI DSS requirement 12.8 expects. Cloud-specific schemes. Review of scope, period, exceptions and complementary user entity
 controls. Tracking of report expiry.
+
+Each kind of assurance report covers something different, and each needs its own checks before it is relied on.
+
+| Report | Covers | Check before relying on it |
+| :--- | :--- | :--- |
+| SOC 2 Type 2 | Operation of controls against the Trust Services Criteria over a period | Scope, period, exceptions, complementary user entity controls |
+| ISO/IEC 27001 certificate | A management system for a stated scope | Scope and statement of applicability |
+| PCI DSS attestation | Service providers handling card data | Services covered and date |
+| Cloud-specific schemes | Cloud services | Services and regions covered |
 
 **Why it is needed.** Reports are only useful if read. A certificate whose scope excludes the service in use, or a report with significant exceptions, provides little assurance.
 

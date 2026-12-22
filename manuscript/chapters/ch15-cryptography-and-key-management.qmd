@@ -73,6 +73,15 @@ successors as they become available; password hashing with memory-hard functions
 for signatures, 3DES and RSA keys below 2,048 bits, with dates. Alignment with NIST SP 800-131A and national guidance. Review at least
 yearly.
 
+An approved list states one choice per purpose and names what is no longer allowed, as the table shows.
+
+| Purpose | Approved | Deprecated or disallowed |
+| :--- | :--- | :--- |
+| Symmetric encryption | AES with 256-bit keys in authenticated modes such as GCM | 3DES |
+| Hashing | SHA-2 or SHA-3 | SHA-1 for signatures |
+| Key exchange and signatures | Elliptic curves or RSA of adequate size, moving to post-quantum successors | RSA keys below 2,048 bits |
+| Password storage | Memory-hard password hashing functions | Fast general-purpose hashes |
+
 **Why it is needed.** Cryptographic libraries offer dozens of options, many unsafe. A short approved list turns an expert decision into a
 default.
 
@@ -433,6 +442,17 @@ has published the first standards for them.
 scheme for general use. FIPS 205, SLH-DSA, a hash-based signature scheme with conservative security assumptions and large signatures. FN-DSA, a compact
 lattice signature being standardized as FIPS 206, and HQC, a code-based key encapsulation mechanism selected in 2025 as a backup to ML-KEM. Stateful
 hash-based signatures for firmware signing. Protocol specifications from the IETF for TLS, certificates and other uses.
+
+The standardized and selected algorithms differ in purpose and trade-offs, as the table summarizes.
+
+| Algorithm | Standard | Purpose | Notable trait |
+| :--- | :--- | :--- | :--- |
+| ML-KEM | FIPS 203 | Key establishment | Lattice-based; the main replacement for key exchange |
+| ML-DSA | FIPS 204 | General-purpose signatures | Lattice-based |
+| SLH-DSA | FIPS 205 | Signatures | Hash-based; conservative assumptions, large signatures |
+| FN-DSA | FIPS 206 (in progress) | Signatures | Compact lattice signatures |
+| HQC | Selected in 2025 | Key establishment | Code-based backup to ML-KEM |
+| Stateful hash-based signatures | Separate specifications | Firmware signing | Requires careful state management |
 
 **Why it is needed.** Algorithm choice affects performance, sizes and interoperability for decades. Standards reduce the risk of choosing an algorithm that
 is later broken or unsupported.

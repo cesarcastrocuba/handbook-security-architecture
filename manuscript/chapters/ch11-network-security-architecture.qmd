@@ -379,6 +379,14 @@ organization's links. Content delivery networks that absorb traffic for cacheabl
 defences: rate limiting, challenges, caching and graceful degradation. Always-on versus on-demand mitigation.
 Runbooks and contacts with providers.
 
+The three kinds of attack exhaust different resources and need different defences, as the table summarizes.
+
+| Attack | Resource exhausted | Main defence |
+| :--- | :--- | :--- |
+| Volumetric | Network link capacity | Anycast networks and scrubbing services with far greater capacity |
+| Protocol | State in network devices | Scrubbing and edge filtering |
+| Application layer | Application resources, through seemingly valid requests | Rate limiting, challenges, caching, graceful degradation |
+
 **Why it is needed.** DDoS attacks are cheap to launch and increasingly large. For a retailer, an attack
 during a major sale can cost more than many breaches. Only providers with large distributed capacity can
 absorb the biggest attacks.
@@ -517,6 +525,14 @@ messages that fail, progressing from monitoring (`p=none`) to quarantine and rej
 visibility of all sources sending as the domain. Policies for non-sending domains that reject all mail.
 Requirements from large mailbox providers, which since 2024 expect bulk senders to authenticate with SPF, DKIM
 and DMARC.
+
+The three mechanisms check different things and only work together, as the table shows.
+
+| Mechanism | What it proves | Published as | Weakness alone |
+| :--- | :--- | :--- | :--- |
+| SPF | The sending server is authorized for the envelope domain | DNS record listing sources | Breaks on forwarding; does not cover the visible From address |
+| DKIM | The message was signed by the domain and not altered | DNS public key, signature in the header | Says nothing about what receivers should do on failure |
+| DMARC | The visible From domain aligns with SPF or DKIM, and what to do on failure | DNS policy with reporting addresses | Depends on SPF and DKIM being in place |
 
 **Why it is needed.** Spoofed emails from the organization's own domain are among the most convincing phishing
 messages for customers and employees. A DMARC reject policy stops direct spoofing at receivers that enforce it.

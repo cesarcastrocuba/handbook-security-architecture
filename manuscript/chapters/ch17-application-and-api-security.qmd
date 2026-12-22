@@ -126,6 +126,17 @@ results feed decisions.
 against running applications, authenticated where possible. Tests of authorization rules with multiple users and roles. Penetration testing for tier
 1 applications and significant changes. Abuse-case tests for business logic (17.5). Results linked to the risk register and to release decisions.
 
+Each testing technique finds a different class of weakness at a different point in delivery, as the table compares.
+
+| Technique | Finds | When |
+| :--- | :--- | :--- |
+| Static analysis | Code-level weaknesses | On every change |
+| Software composition analysis | Vulnerable dependencies | On every build and continuously |
+| Dynamic and API testing | Weaknesses visible in a running application | Before release, authenticated where possible |
+| Multi-user authorization tests | Broken access control | In pipelines and before release |
+| Penetration testing | Chained and design weaknesses | Tier 1 applications and significant changes |
+| Abuse-case tests | Business logic abuse | With the features they protect |
+
 **Why it is needed.** Each technique finds different weaknesses. Static analysis misses authorization flaws; penetration tests are too infrequent
 for weekly releases.
 
@@ -172,6 +183,15 @@ exposure classes group APIs by who can reach them.
 **What it includes.** Public APIs for customers and mobile apps, partner APIs, internal APIs and administrative APIs. Specifications, such as
 OpenAPI documents, versioned with code. Data classification of request and response fields. Authentication and authorization models. Discovery from
 gateways, traffic analysis and code to find undocumented, deprecated and shadow APIs (Chapter 11). Retirement of unused versions.
+
+The exposure classes differ in who calls the API and in the controls each needs, as the table summarizes.
+
+| Class | Callers | Authentication | Main concerns |
+| :--- | :--- | :--- | :--- |
+| Public | Customers, web and mobile apps | User tokens through the authorization code flow with PKCE | Object-level authorization, bots, abuse |
+| Partner | Suppliers, marketplaces, carriers | Mutual TLS or private-key JWT, scoped tokens | Over-broad scopes, contractual limits |
+| Internal | Other services of the organization | Workload identity, mutual TLS | Lateral movement, implicit trust |
+| Administrative | Operators and support tools | Phishing-resistant authentication, privileged paths | Privilege abuse, exposure to the internet |
 
 **Why it is needed.** Unknown APIs are unprotected APIs. Improper inventory management is one of the OWASP API Security Top 10 risks, and old
 versions left running are a common route for attackers.

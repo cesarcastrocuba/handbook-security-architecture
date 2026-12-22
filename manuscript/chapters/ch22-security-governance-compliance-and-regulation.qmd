@@ -200,6 +200,16 @@ vulnerabilities from September 2026 and full application from December 2027. Obl
 products. Own-brand connected products, for which a retailer may be treated as the manufacturer. Procurement benefits as suppliers' products must comply (Chapter
 18). AI Act obligations as deployer and, where relevant, provider of AI systems (Chapter 20).
 
+Each regulation reaches the retailer in a different role, as the table summarizes.
+
+| Regulation | Retailer's role | Main security duties |
+| :--- | :--- | :--- |
+| NIS2 | Important entity | Risk-management measures, management accountability, incident reporting |
+| GDPR | Controller of personal data | Security of processing, breach notification, data protection by design |
+| PCI DSS v4.0.1 | Merchant, by contract | Protection of card data and the systems in scope |
+| Cyber Resilience Act | Manufacturer of own-brand connected products; importer or distributor of others | Secure design, vulnerability handling, updates, conformity checks |
+| AI Act | Deployer and sometimes provider of AI systems | Duties by risk tier, including robustness and cybersecurity for high-risk systems |
+
 **Why it is needed.** Retailers sell connected products, sometimes under their own brands, and use AI systems. Product regulation creates obligations in roles
 that security teams may not have considered.
 
@@ -242,6 +252,17 @@ within set timelines.
 within one month. GDPR notification to the supervisory authority within 72 hours of becoming aware of a personal data breach, and to individuals without undue
 delay where risk is high. Card brand and acquirer notification under PCI DSS obligations. CRA reporting for manufacturers. Contractual notifications to partners.
 A single decision tree that identifies which obligations an incident triggers.
+
+The main reporting obligations differ in trigger, deadline and recipient, as the table summarizes.
+
+| Obligation | Trigger | Deadline | Recipient |
+| :--- | :--- | :--- | :--- |
+| NIS2 early warning | Significant incident | 24 hours from awareness | Competent authority or CSIRT |
+| NIS2 incident notification | Significant incident | 72 hours from awareness | Competent authority or CSIRT |
+| NIS2 final report | Significant incident | One month after notification | Competent authority or CSIRT |
+| GDPR notification | Personal data breach | 72 hours from awareness | Supervisory authority |
+| GDPR communication | Breach with high risk to individuals | Without undue delay | Affected individuals |
+| PCI DSS obligations | Suspected compromise of card data | As card brands and acquirer require | Card brands and acquirer |
 
 **Why it is needed.** A single incident can trigger several obligations with different timelines, authorities and thresholds. Working them out during the
 incident wastes the hours that the timelines allow.

@@ -71,6 +71,15 @@ transmission, sharing, printing, retention and disposal. Special categories that
 card data, health data, credentials and personal data of minors. Default levels for unlabelled data. Guidance for
 aggregation, where a dataset is more sensitive than its individual fields.
 
+A four-level scheme with retail examples and typical handling rules looks like this.
+
+| Level | Retail examples | Typical handling |
+| :--- | :--- | :--- |
+| Public | Published prices, store locations | No restrictions |
+| Internal | Store operating procedures, internal directories | Employees only; no public sharing |
+| Confidential | Customer profiles, supplier contracts, sales figures | Need-to-know access, encrypted in transit and at rest |
+| Restricted | Payment card data, credentials, health data, data of minors | Named access, strongest controls, specific obligations |
+
 **Why it is needed.** Without a scheme, every team invents its own sense of sensitivity, and controls are either too weak for
 the most sensitive data or too heavy for everything else.
 
@@ -307,6 +316,16 @@ transparent encryption, which protects data files and backups but not queries. C
 application, which protects specific values from administrators and from anyone who reads the database without the key.
 Application-level encryption before data reaches the store. Encryption in transit between all components (Chapter 11). A threat
 matrix that maps each layer to what it does and does not prevent.
+
+Each encryption layer stops some threats and not others, which is why the threat matrix matters more than the number of layers.
+
+| Layer | Protects against | Does not protect against |
+| :--- | :--- | :--- |
+| Storage and volume | Lost or stolen media, improper disposal | Anyone who can query the running system |
+| Database transparent encryption | Copied data files and backups | Queries by users and administrators |
+| Column or field encryption | Administrators and readers without the key | The application that holds the key |
+| Application-level encryption | The store and its operators | A compromised application |
+| Encryption in transit | Interception between components | Compromised endpoints |
 
 **Why it is needed.** Each layer has a cost in complexity and capability. Encrypting at the wrong layer gives a false sense of security
 or breaks search, sorting and joins without protecting against the threat that matters.

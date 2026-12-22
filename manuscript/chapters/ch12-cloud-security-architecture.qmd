@@ -56,6 +56,16 @@ service, where the customer remains responsible for identities, access, data cla
 of security features and use. Responsibilities that always stay with the customer: identities and access,
 data, and configuration choices.
 
+The customer's share of responsibility shrinks as the service model rises, but never disappears, as the table shows.
+
+| Layer | IaaS | PaaS and managed services | SaaS |
+| :--- | :--- | :--- | :--- |
+| Facilities, hardware, virtualization | Provider | Provider | Provider |
+| Operating system, runtime, middleware | Customer | Provider | Provider |
+| Application code | Customer | Customer | Provider |
+| Configuration of security features | Customer | Customer | Customer |
+| Identities, access and data | Customer | Customer | Customer |
+
 **Why it is needed.** Customers who believe "the cloud is secure" leave storage public, keys unrotated and
 logs disabled. Providers secure their part well; the customer's part is where breaches happen.
 
@@ -534,6 +544,17 @@ Kubernetes posture management and code scanning. A resource graph linking identi
 data and vulnerabilities. Attack path analysis that combines, for example, an internet-exposed workload with a
 critical vulnerability and a role that can read sensitive data. Prioritization by combined risk rather than by
 individual finding.
+
+A cloud-native application protection platform combines capabilities that answer different questions, as the table summarizes.
+
+| Capability | Question it answers |
+| :--- | :--- |
+| Cloud security posture management | Are resources configured against the rules? |
+| Cloud workload protection | Are workloads vulnerable or behaving maliciously? |
+| Cloud infrastructure entitlement management | Who can effectively do what, and which rights are unused? |
+| Data security posture management | Where is sensitive data, and who can reach it? |
+| Kubernetes posture management | Are clusters and their workloads configured safely? |
+| Attack path analysis | Which combinations of findings lead to sensitive data? |
 
 **Why it is needed.** Individual findings are numerous and mostly low risk on their own. A vulnerability on an
 internal workload with no permissions is far less urgent than the same vulnerability on an exposed workload

@@ -58,6 +58,18 @@ secrets issued by internal and external services. X.509 certificates for TLS, mu
 devices. Tokens issued to pipelines and automation. Device identities for laptops, handhelds, terminals
 and sensors (Chapter 10). AI agent identities (Section 9.5).
 
+The types differ in who issues them and in how their credentials leak, as the table summarizes.
+
+| Type | Issued by | Typical credential | Main risk |
+| :--- | :--- | :--- | :--- |
+| Service account | Directory or database | Static password | Never rotated, shared between systems |
+| Application registration or service principal | Identity provider or cloud | Client secret or certificate | Secrets copied into code and configuration |
+| Cloud role or workload identity | Cloud or container platform | Short-lived token | Over-broad permissions |
+| API key or client secret | Internal or external service | Static key | Leaks through repositories and logs |
+| Certificate | Public or private certificate authority | Key pair | Expiry outages, weak key protection |
+| Pipeline or automation token | Source control and build systems | Token | Reach into production from the pipeline |
+| AI agent identity | Agent platform | Workload identity plus delegated tokens | Actions beyond the principal's intent |
+
 **Why it is needed.** Each type has different issuance, storage, rotation and revocation mechanisms. A
 programme that addresses only directory service accounts misses the cloud keys, API tokens and
 certificates where most current risk lies.
@@ -340,6 +352,16 @@ issued automatically (Section 9.4). Dynamic secrets created on demand by a secre
 lease, such as database credentials valid for an hour. Static secrets stored in a secrets manager, retrieved
 at runtime and rotated automatically. Static secrets in configuration files or environment variables,
 permitted only with a recorded exception and a migration plan.
+
+The hierarchy ranks credential approaches from the most to the least preferred, as the table shows.
+
+| Rank | Approach | Typical lifetime | Condition |
+| :--- | :--- | :--- | :--- |
+| 1 | Federation and platform identity | Minutes | Default for workloads |
+| 2 | Short-lived certificates issued automatically | Hours to days | Where mutual TLS or signing is needed |
+| 3 | Dynamic secrets from a secrets manager | Lease, such as one hour | Systems that accept generated credentials |
+| 4 | Vaulted static secrets, rotated automatically | Rotation period | Systems that cannot use the above |
+| 5 | Static secrets in configuration or environment variables | Until changed by hand | Only with a recorded exception and migration plan |
 
 **Why it is needed.** "Use a vault" is not enough; a vault full of static, never-rotated secrets has only
 moved the problem. The hierarchy pushes each integration towards the strongest option it supports.

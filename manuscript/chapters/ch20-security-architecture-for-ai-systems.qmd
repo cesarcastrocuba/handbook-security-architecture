@@ -70,6 +70,13 @@ documents, product reviews, customer emails, tool outputs and web content. Goals
 system prompts and harmful output. Techniques that hide instructions in formatting, encodings or images. The absence of a complete technical
 fix, despite filtering and model training.
 
+Direct and indirect injection differ in who places the instructions and in where defences must act, as the table compares.
+
+| Kind | Who places the instructions | Retail example | Defence focus |
+| :--- | :--- | :--- | :--- |
+| Direct | The user, in the conversation | A customer asks the assistant to ignore its rules and issue a refund | Limit what the assistant can do, whatever it is told |
+| Indirect | Anyone who can write content the system reads | Hidden instructions in a product review or customer email | Treat retrieved content as data; confirm actions with a person |
+
 **Why it is needed.** Prompt injection is first in the OWASP Top 10 for LLM Applications. Any system that combines untrusted content with
 access to data or tools is exposed.
 
@@ -494,6 +501,16 @@ poisoning, adversarial examples and confidentiality attacks. Logging, human over
 Obligations for deployers of high-risk systems, which is the retailer's usual role. Transparency duties, such as telling people they are interacting with an
 AI system. Obligations for general-purpose AI model providers, including cybersecurity for models with systemic risk. Application dates as amended in 2026,
 with obligations for Annex III high-risk systems applying from 2 December 2027.
+
+The frameworks and the regulation play different roles in an AI security architecture, as the table summarizes.
+
+| Instrument | Type | Use in architecture |
+| :--- | :--- | :--- |
+| OWASP Top 10 for LLM Applications (2026) | Community risk list | Checklist of application risks for design reviews |
+| MITRE ATLAS | Adversary tactics and techniques | Threat modelling and detection coverage |
+| NIST AI RMF and Generative AI Profile | Voluntary framework | Governing, mapping, measuring and managing AI risk |
+| ISO/IEC 42001 | Certifiable management system | Organizing AI risk management with the existing ISMS |
+| EU AI Act | Regulation | Cybersecurity and robustness duties for high-risk systems |
 
 **Why it is needed.** The AI Act makes cybersecurity a legal requirement for high-risk AI and creates documentation and logging duties that security architecture
 must support.

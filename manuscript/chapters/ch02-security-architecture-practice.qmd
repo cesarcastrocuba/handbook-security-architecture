@@ -313,6 +313,14 @@ business service, personal or payment data, internet exposure, privileged access
 new technology? Tiers, such as tier 1 (full engagement), tier 2 (review) and tier 3 (self-service
 checklist). A rule that re-tiers an initiative when its scope changes.
 
+The tiers differ in what triggers them and in how much of the practice's time each initiative receives, as the table shows.
+
+| Tier | Typical triggers | Engagement | Main artefacts |
+| :--- | :--- | :--- | :--- |
+| Tier 1 | An important business service, payment data, internet exposure or privileged access | Full engagement from discovery to design review | Threat model, trust boundary diagram, design decision |
+| Tier 2 | Personal data, a new supplier or a new technology, without tier 1 triggers | Review at design | Short threat model and review record |
+| Tier 3 | None of the above | Self-service checklist | Completed checklist |
+
 **Why it is needed.** Treating every initiative the same either overloads the practice or makes reviews
 superficial. Tiering is the simplest lever to scale a practice without hiring.
 
@@ -550,6 +558,16 @@ weaken or omit controls.
 standards. Debt from shortcuts taken under time pressure. Debt from changes in the threat landscape or
 regulation that make existing designs insufficient. Debt from acquisitions that bring different
 standards.
+
+Debt arrives from different sources, and each source has its natural moment for repayment, as the table summarizes.
+
+| Source | Example | Natural repayment |
+| :--- | :--- | :--- |
+| Accepted exceptions | A supplier integration without single sign-on | At the exception's expiry date |
+| Legacy systems | An identity store that predates current standards | Inside modernization or migration projects |
+| Shortcuts under time pressure | A service account with broad rights before a peak season | Reserved team capacity in the next increments |
+| Changes in threats or regulation | Encryption that no longer meets a new requirement | A planned remediation item with a date |
+| Acquisitions | An acquired estate with different standards | Integration tranches, with bridging controls meanwhile |
 
 **Why it is needed.** Unrecorded debt is discovered by attackers or auditors. Recorded debt can be
 prioritized, funded and paid down.

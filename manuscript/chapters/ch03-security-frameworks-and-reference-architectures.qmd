@@ -211,6 +211,17 @@ for incident management, analysis, reporting and communication, and mitigation. 
 incident recovery plan execution and communication. Each subcategory is a short outcome statement, such
 as the one requiring that the confidentiality, integrity and availability of data at rest are protected.
 
+The six functions divide the outcomes of the framework as the table shows; Govern frames the other five.
+
+| Function | Focus | Example categories |
+| :--- | :--- | :--- |
+| Govern (GV) | Direction and oversight | Organizational context, risk strategy, roles, policy, supply chain |
+| Identify (ID) | Understanding what must be protected | Asset management, risk assessment, improvement |
+| Protect (PR) | Safeguards | Identity and access control, awareness, data security, platform security |
+| Detect (DE) | Finding attacks and anomalies | Continuous monitoring, adverse event analysis |
+| Respond (RS) | Acting on a detected incident | Incident management, analysis, reporting, mitigation |
+| Recover (RC) | Restoring assets and operations | Recovery plan execution, communication |
+
 **Why it is needed.** Outcome statements are stable across technologies. A subcategory written in 2024
 applies equally to a store network and a serverless platform, which makes the CSF a durable backbone
 for reporting even as the architecture changes underneath.
@@ -537,6 +548,14 @@ departments, sensitive data and regulatory obligations. IG3, adding the remainin
 organizations with dedicated security staff and data or services whose compromise would cause
 significant harm. Guidance for choosing a group based on data sensitivity, regulatory exposure and
 staff.
+
+The implementation groups are cumulative, and each targets a different kind of organization, as the table summarizes.
+
+| Group | Safeguards | Cumulative total | Intended for |
+| :--- | :--- | :--- | :--- |
+| IG1 | 56 | 56 | Every organization: essential cyber hygiene |
+| IG2 | 74 more | 130 | Several departments, sensitive data, regulatory obligations |
+| IG3 | 23 more | 153 | Dedicated security staff, data or services that attract skilled attackers |
 
 **Why it is needed.** A list of 153 safeguards overwhelms a small team; a list of 56 can be finished.
 IGs also give architects a vocabulary for differentiating parts of a large estate: store devices might
