@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ snd [label="Sending services\nincluding marketing\nproviders"];
+ spf [label="SPF\nauthorized sources"];
+ dkim [label="DKIM\nsignature"];
+ dmarc [class="focal", label="DMARC policy\nand alignment"];
+ rcv [label="Receiving server\ndeliver, quarantine\nor reject"];
+ rep [label="Aggregate reports\nto the domain owner"];
+ snd -> spf; snd -> dkim; spf -> dmarc; dkim -> dmarc; dmarc -> rcv; rcv -> rep [style=dashed];
+}

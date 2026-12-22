@@ -523,6 +523,8 @@ Personal data travels: to cloud regions, SaaS providers, support teams, partners
 transfers outside the European Economic Area, and some contracts and regulators require data to stay in specific locations. Architecture decides
 where data is stored, processed and accessed from, and how that is proven.
 
+![Figure 16.5 — Residency and transfer controls for personal data](../../assets/diagrams/rendered/ch16-residency.png){#fig-16-5 width="100%"}
+
 ### 16.5.1 Transfer Mechanisms and Assessments
 
 **Definition.** Transfer mechanisms are the legal instruments that allow personal data to be transferred outside the European Economic Area;

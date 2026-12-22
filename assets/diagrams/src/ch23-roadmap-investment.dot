@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; st; ini; pr;}
+ {rank=same; case; fund; rev;}
+ st [label="Current and target\nstates, debt"];
+ ini [label="Initiatives\nby theme"];
+ pr [class="focal", label="Ranked by risk\nreduction per euro"];
+ case [label="Investment case\noptions and ranges"];
+ fund [label="Funding: central,\nproduct, programme"];
+ rev [label="Quarterly review\nyearly re-plan"];
+ st -> ini -> pr -> case -> fund -> rev; rev -> pr [style=dashed];
+}

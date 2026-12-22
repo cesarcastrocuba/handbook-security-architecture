@@ -250,6 +250,8 @@ Choose how maturity is assessed.
 A security roadmap turns priorities into a sequence of funded initiatives. It must connect to the enterprise roadmap, compete for investment on business terms
 and adapt as threats and the business change.
 
+![Figure 23.3 — From target state to a funded, reviewed security roadmap](../../assets/diagrams/rendered/ch23-roadmap-investment.png){#fig-23-3 width="100%"}
+
 ### 23.3.1 Building a Security Roadmap
 
 **Definition.** A security roadmap is a time-sequenced plan of initiatives that move security architecture from its current state towards its target, with
@@ -356,7 +358,7 @@ Choose how security initiatives are funded.
 Every established organization carries legacy security: tools bought for threats that have changed, patterns designed for networks that no longer exist, and controls
 duplicated after acquisitions. Modernizing them is as important as adding new capabilities.
 
-![Figure 23.3 — Consolidating legacy security tools](../../assets/diagrams/rendered/ch23-legacy-modernization.png){#fig-23-3 width="100%"}
+![Figure 23.4 — Consolidating legacy security tools](../../assets/diagrams/rendered/ch23-legacy-modernization.png){#fig-23-4 width="100%"}
 
 ### 23.4.1 Security Debt
 
@@ -582,7 +584,7 @@ other three distribution centres); and consolidation (security tools from 27 to 
 expected risk reduction range, its cost, its owner, what it would retire and its dependencies on the enterprise roadmap. Regulatory items, such as CRA readiness before December 2027, were
 scheduled by deadline. The roadmap was reviewed quarterly by the enterprise architecture board and re-planned yearly.
 
-![Figure 23.4 — The five themes of the three-year roadmap](../../assets/diagrams/rendered/ch23-roadmap-themes.png){#fig-23-4 width="100%"}
+![Figure 23.5 — The five themes of the three-year roadmap](../../assets/diagrams/rendered/ch23-roadmap-themes.png){#fig-23-5 width="100%"}
 
 **Costs and measures.** The roadmap was costed at about 11.5 million euros over three years, partly offset by about 1.1 million euros a year of tool consolidation savings once complete.
 The estimated reduction in the 90th-percentile loss of the top three scenarios was about 40%, with the store ransomware scenario expected to fall from about 6 million to about 4 million

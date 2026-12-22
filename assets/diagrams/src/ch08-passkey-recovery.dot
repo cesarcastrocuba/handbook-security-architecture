@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; reg; pk; lost;}
+ {rank=same; plat; ver; hv;}
+ reg [label="Registration,\nsign-in or checkout"];
+ pk [class="focal", label="Synced passkey\nseveral per account"];
+ lost [shape=diamond, label="Device\nlost?"];
+ plat [label="Platform recovery\nof synced passkeys"];
+ ver [label="Verified email or\nphone, single-use code"];
+ hv [label="Stronger recovery\nfor high-value accounts"];
+ reg -> pk -> lost; lost -> plat [label=" first"]; lost -> ver [label=" fallback"]; ver -> hv [style=dashed];
+}

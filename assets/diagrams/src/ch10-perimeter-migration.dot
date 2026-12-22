@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; ps; fl; aud;}
+ {rank=same; enf; off;}
+ ps [label="Protect surfaces\nfrom crown jewels"];
+ fl [label="Map transaction\nflows"];
+ aud [label="Policies in\naudit mode"];
+ enf [class="focal", label="Enforce by user\ngroup and app risk"];
+ off [label="Retire VPN and\nbroad network rules"];
+ ps -> fl -> aud -> enf -> off;
+}

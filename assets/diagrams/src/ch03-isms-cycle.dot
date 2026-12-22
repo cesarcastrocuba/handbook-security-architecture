@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; ctx; lead; plan; soa;}
+ {rank=same; op; eval; imp;}
+ ctx [label="Context and scope\n(clause 4)"];
+ lead [label="Leadership\nand policy (5)"];
+ plan [class="focal", label="Planning: risk\nassessment and\ntreatment (6)"];
+ soa [label="Statement of\nApplicability\nAnnex A, 93 controls"];
+ op [label="Support and\noperation (7, 8)"];
+ eval [label="Performance\nevaluation (9)"];
+ imp [label="Improvement\n(10)"];
+ ctx -> lead -> plan -> op -> eval -> imp; plan -> soa; imp -> plan [style=dashed];
+}

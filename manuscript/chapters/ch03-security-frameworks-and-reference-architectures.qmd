@@ -342,6 +342,8 @@ reference for running information security as a managed, audited system. For the
 is the organizational machine within which architecture decisions are made, risks are treated and
 controls are evidenced.
 
+![Figure 3.3 — The ISO/IEC 27001 management system clauses and the Statement of Applicability](../../assets/diagrams/rendered/ch03-isms-cycle.png){#fig-3-3 width="100%"}
+
 ### 3.3.1 The Management System Clauses
 
 **Definition.** Clauses 4 to 10 of ISO/IEC 27001:2022 are the mandatory requirements of an ISMS:
@@ -494,6 +496,8 @@ non-profit organization, and are built by communities of practitioners. They are
 the CSF and ISO/IEC 27001 are not: they say which safeguards to implement first and how to configure
 specific technologies securely.
 
+![Figure 3.4 — CIS Controls implementation groups and benchmarks feeding the common control framework](../../assets/diagrams/rendered/ch03-cis-groups.png){#fig-3-4 width="100%"}
+
 ### 3.4.1 The CIS Controls Version 8.1
 
 **Definition.** The CIS Controls version 8.1, published in 2024, are a prioritized set of 18 controls
@@ -639,7 +643,7 @@ relationships, the controls they implement and the conditions under which the de
 reference architectures are the most effective way to scale a security architecture practice, because
 they turn decisions taken once into designs reused many times.
 
-![Figure 3.3 — What each framework contributes to the retailer's architecture](../../assets/diagrams/rendered/ch03-framework-roles.png){#fig-3-3 width="100%"}
+![Figure 3.5 — What each framework contributes to the retailer's architecture](../../assets/diagrams/rendered/ch03-framework-roles.png){#fig-3-5 width="100%"}
 
 ### 3.5.1 What a Reference Security Architecture Is
 
@@ -804,7 +808,7 @@ its platforms. CIS Implementation Groups and Benchmark levels were assigned by e
 received a one-page view per service: target outcomes, current gaps, trend and the roadmap items that
 closed them.
 
-![Figure 3.4 — From current and target profiles to a roadmap](../../assets/diagrams/rendered/ch03-target-profile.png){#fig-3-4 width="100%"}
+![Figure 3.6 — From current and target profiles to a roadmap](../../assets/diagrams/rendered/ch03-target-profile.png){#fig-3-6 width="100%"}
 
 **Costs and measures.** Building the mappings took about 160 days of architect and analyst effort over
 four months, and the common control framework grew from 142 to 171 controls, mostly governance and

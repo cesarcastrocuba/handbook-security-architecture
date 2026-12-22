@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ srv [label="Servers and\nworkloads"];
+ usr [label="User devices"];
+ px [class="focal", label="Forward proxy\ndomain allow-list,\ndeny by default"];
+ swg [label="Secure web gateway\nfiltering, selective\nTLS inspection, DLP"];
+ pe [label="Private endpoints\nfor cloud services"];
+ net [label="Internet"];
+ srv -> px -> net; usr -> swg -> net; srv -> pe [style=dashed];
+}

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ ac [label="Abuse cases in\nthreat models"];
+ bot [label="Bot management\nper flow"];
+ lim [class="focal", label="Limits and invariants\nrefund never exceeds\npayment"];
+ fr [label="Fraud scoring at\ncheckout and refund"];
+ fb [label="Chargebacks and\nconfirmed fraud"];
+ ac -> lim; bot -> lim; lim -> fr; fb -> fr [label=" feedback"];
+}

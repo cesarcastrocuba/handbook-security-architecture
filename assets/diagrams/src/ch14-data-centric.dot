@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ lab [label="Classification\nlabels and tags"];
+ pol [class="focal", label="Data access policy\nidentity, label,\npurpose, context"];
+ mask [label="Row filters and\ndynamic masking"];
+ dlp [label="DLP at email, web,\nSaaS and endpoints"];
+ rm [label="Rights management\non documents"];
+ aud [label="Data activity\naudit and alerts"];
+ lab -> pol; pol -> mask; pol -> dlp; pol -> rm; mask -> aud [style=dashed];
+}

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ tee [label="Confidential VM\nor enclave"];
+ ev [label="Signed hardware\nevidence of code\nand configuration"];
+ att [class="focal", label="Attestation service\nchecks expected\nvalues and policy"];
+ kms [label="Key management\nreleases key only\nto attested workload"];
+ data [label="Encrypted data\nprocessed in memory"];
+ tee -> ev -> att -> kms; kms -> tee [label=" key"]; tee -> data;
+}

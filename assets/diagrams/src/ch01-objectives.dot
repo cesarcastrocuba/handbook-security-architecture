@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ cia [label="Confidentiality,\nintegrity, availability"];
+ auth [label="Authenticity and\naccountability"];
+ priv [label="Privacy"];
+ res [label="Resilience\nand safety"];
+ attr [class="focal", label="Business attributes\nper service, with\nmeasurable targets"];
+ ctl [label="Risks and\ncontrols"];
+ cia -> attr; auth -> attr; priv -> attr; res -> attr; attr -> ctl [label=" traced to"];
+}

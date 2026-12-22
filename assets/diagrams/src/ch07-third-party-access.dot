@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ sup [label="Supplier or\npartner staff"];
+ spon [label="Sponsor\nend date, attestation"];
+ ztg [class="focal", label="Zero trust gateway\nnamed account,\nphishing-resistant MFA"];
+ appr [label="Per-session\napproval"];
+ sys [label="Specific systems\nnot networks"];
+ mon [label="Monitoring and\nautomatic expiry"];
+ sup -> ztg; spon -> ztg [style=dashed]; ztg -> appr -> sys; ztg -> mon [style=dashed];
+}

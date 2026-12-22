@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ des [label="Design or\nexception request"];
+ prec [shape=diamond, label="Follows\nprecedent?"];
+ async [label="Asynchronous\ndecision"];
+ sda [class="focal", label="Security design\nauthority\nchecklist per tier"];
+ rec [label="Decision record\nin shared repository"];
+ dig [label="Monthly digest\nand precedent"];
+ des -> prec; prec -> async [label=" yes"]; prec -> sda [label=" no"];
+ async -> rec; sda -> rec -> dig; dig -> prec [style=dashed];
+}

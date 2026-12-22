@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; idp; role; pol;}
+ {rank=same; ciem; fix;}
+ idp [label="Workforce IdP\nphishing-resistant"];
+ role [label="Role templates\nshort-lived credentials"];
+ pol [label="Identity and\nresource policies,\ncross-account trust"];
+ ciem [class="focal", label="Entitlement management\neffective permissions,\nunused, escalation paths"];
+ fix [label="Right-sizing\nfrom observed usage"];
+ idp -> role -> pol -> ciem -> fix; fix -> role [style=dashed];
+}

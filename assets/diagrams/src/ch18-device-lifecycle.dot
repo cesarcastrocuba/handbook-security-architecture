@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; proc; onb; cfg;}
+ {rank=same; upd; eol;}
+ proc [label="Procurement\nETSI EN 303 645,\nIEC 62443-4-2"];
+ onb [label="Onboarding\ndevice certificate,\nsegment by identity"];
+ upd [class="focal", label="Signed updates\nthrough management\nplatform"];
+ cfg [label="Baselines and\nunique credentials"];
+ eol [label="End of life\nisolate, wipe,\nremove credentials"];
+ proc -> onb -> cfg -> upd -> eol;
+}

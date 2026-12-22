@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ data [label="Personal data\nby category"];
+ lz [class="focal", label="Approved regions\nenforced by landing\nzone policies"];
+ tr [label="Transfer outside EEA\nmechanism and impact\nassessment"];
+ sup [label="Processors and\nsub-processors\nunder agreements"];
+ key [label="Encryption and\nkey custody\nkept by the\norganization"];
+ data -> lz; data -> tr -> sup; key -> sup [style=dashed, label=" protects"];
+}

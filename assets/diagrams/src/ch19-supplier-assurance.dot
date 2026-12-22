@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ cl [label="Contract clauses\nby tier"];
+ ar [label="Audit rights and\nassessments"];
+ rep [label="Assurance reports\nSOC 2, ISO/IEC 27001,\nPCI DSS"];
+ mon [label="Continuous monitoring\nattack surface, ratings"];
+ inv [class="focal", label="Third-party inventory\nfindings and actions"];
+ cl -> inv; ar -> inv; rep -> inv; mon -> inv;
+}

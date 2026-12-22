@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ op [label="As operator\nNIS2"];
+ dp [label="As data controller\nGDPR"];
+ pay [label="As merchant\nPCI DSS"];
+ prod [label="As product seller\nCRA, AI Act"];
+ con [label="Contracts and\ninsurance"];
+ ccf [class="focal", label="Control framework\none mapping"];
+ inc [label="Reporting clocks\n24 h, 72 h, one month"];
+ op -> ccf; dp -> ccf; pay -> ccf; prod -> ccf; con -> ccf; ccf -> inc;
+}

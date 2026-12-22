@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ owasp [label="OWASP Top 10\nfor LLM Applications"];
+ atlas [label="MITRE ATLAS"];
+ rmf [label="NIST AI RMF and\ngenerative AI profile"];
+ iso [class="focal", label="AI management system\nISO/IEC 42001\non the ISMS"];
+ act [label="EU AI Act\nobligations"];
+ ctl [label="Controls for\nAI systems"];
+ owasp -> ctl; atlas -> ctl; rmf -> iso; act -> iso; iso -> ctl;
+}

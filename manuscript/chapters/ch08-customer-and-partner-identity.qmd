@@ -617,6 +617,8 @@ lose it and how they authenticate day to day are tightly linked. Recovery is whe
 authentication schemes are weakest, and passkeys offer both stronger authentication and a chance to
 redesign recovery.
 
+![Figure 8.4 — Passkey enrolment and layered recovery for customers](../../assets/diagrams/rendered/ch08-passkey-recovery.png){#fig-8-4 width="100%"}
+
 ### 8.5.1 Identity Proofing for Customers
 
 **Definition.** Identity proofing establishes that a customer is a real, specific person, at an identity
@@ -775,7 +777,7 @@ combined. Imported consent flags were treated as unversioned; customers were ask
 preferences at first sign-in, and marketing was suspended for those who did not. Passkey enrolment was
 offered during the linking journey.
 
-![Figure 8.4 — Merging customer accounts only after proof of control](../../assets/diagrams/rendered/ch08-account-merge.png){#fig-8-4 width="100%"}
+![Figure 8.5 — Merging customer accounts only after proof of control](../../assets/diagrams/rendered/ch08-account-merge.png){#fig-8-5 width="100%"}
 
 **Costs and measures.** The programme took 11 months and about 1,400 days of effort, mostly journey design,
 testing and contact centre preparation. By the end of the contract, 71% of overlapping customers had

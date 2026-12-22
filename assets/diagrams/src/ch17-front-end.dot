@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ br [label="Customer browser\nsame-origin policy"];
+ csp [class="focal", label="Nonce-based CSP\nscripts, frames,\nform targets"];
+ tp [label="Approved third-party\nscripts and tag\nmanager"];
+ sep [label="Separate domains for\nuploads and microsites"];
+ bff [label="BFF session cookie\nSecure, HttpOnly,\nSameSite"];
+ br -> csp; tp -> csp [label=" allowed by"]; br -> bff; sep -> br [style=dashed];
+}

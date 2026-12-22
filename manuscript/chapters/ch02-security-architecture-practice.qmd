@@ -418,6 +418,8 @@ Even with paved roads and champions, some decisions need a formal forum: standar
 high-risk designs and residual risks that business owners must accept. The security design authority
 is that forum. Its value depends on consistency, speed and transparency.
 
+![Figure 2.4 — Decisions through the security design authority and precedent](../../assets/diagrams/rendered/ch02-design-authority.png){#fig-2-4 width="100%"}
+
 ### 2.4.1 The Security Design Authority
 
 **Definition.** The security design authority is the forum that takes security architecture decisions
@@ -534,7 +536,7 @@ Every design compromise, deferred control and accepted exception leaves somethin
 cost effort later. Security architecture debt is that accumulated cost. Like technical debt, it is not
 always bad; unlike most technical debt, it can turn into an incident without warning.
 
-![Figure 2.4 — The lifecycle of a security architecture debt item](../../assets/diagrams/rendered/ch02-debt-lifecycle.png){#fig-2-4 width="100%"}
+![Figure 2.5 — The lifecycle of a security architecture debt item](../../assets/diagrams/rendered/ch02-debt-lifecycle.png){#fig-2-5 width="100%"}
 
 ### 2.5.1 What Security Architecture Debt Is
 

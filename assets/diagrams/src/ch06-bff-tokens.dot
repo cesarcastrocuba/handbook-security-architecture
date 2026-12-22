@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ br [label="Browser\nsession cookie\nSecure, HttpOnly"];
+ bff [class="focal", label="Back end for front end\nconfidential client,\ntokens server-side"];
+ idp [label="Authorization\nserver"];
+ api [label="APIs\nvalidate iss, aud, exp\n5-15 min tokens"];
+ br -> bff; bff -> idp [label=" code flow,\nrotated refresh"]; bff -> api [label=" access token"];
+}
