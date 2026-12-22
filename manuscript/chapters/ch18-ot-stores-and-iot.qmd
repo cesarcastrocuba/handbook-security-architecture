@@ -212,6 +212,17 @@ boundary, such as historians, file transfer, patch distribution and remote acces
 management servers. Control level for PLCs and controllers. Field level for sensors and actuators. Safety systems separated from control. Rules that traffic
 terminates in the DMZ rather than passing through it.
 
+The reference model places each kind of system at a level, with a demilitarized zone between business and operational systems.
+
+| Level | Retail and logistics examples | Main rule |
+| :--- | :--- | :--- |
+| Enterprise | Warehouse management, ERP | No direct connection to control or field levels |
+| OT demilitarized zone | Historians, file transfer, patch distribution, remote access gateways | Traffic terminates here rather than passing through |
+| Supervisory | Warehouse control systems, HMIs, building management servers | Reached only from the DMZ |
+| Control | PLCs and controllers | Configuration changes only in maintenance windows |
+| Field | Sensors and actuators | Reached only from the control level |
+| Safety | Safety instrumented systems | Separated from control systems |
+
 **Why it is needed.** Direct connections from enterprise systems to controllers are the most common path by which IT incidents become OT incidents.
 
 The DMZ principle — every flow ends in the DMZ and a new one starts from it — is simple and effective. A warehouse management system sends orders to a
@@ -402,6 +413,16 @@ are decided when the device is bought.
 integrators. Obligations from the EU Cyber Resilience Act, under which manufacturers of products with digital elements must handle vulnerabilities and provide security
 updates, with full application from December 2027. No default passwords, secure update mechanisms, vulnerability disclosure and a defined support period. Software bills
 of materials. Security questionnaires and testing for critical devices. Contractual remedies when support ends early.
+
+Procurement requirements come from different sources depending on the kind of device, as the table summarizes.
+
+| Source | Applies to | Typical requirements |
+| :--- | :--- | :--- |
+| ETSI EN 303 645 | Consumer-grade IoT devices | No default passwords, secure updates, vulnerability disclosure |
+| IEC 62443-4-2 | Industrial components | Component security capabilities at a declared level |
+| IEC 62443-2-4 | Integrators and service providers | Secure integration and maintenance practices |
+| EU Cyber Resilience Act | Manufacturers of products with digital elements | Vulnerability handling and security updates; full application from December 2027 |
+| The organization's contract | Every supplier | Defined support period, SBOM, remedies when support ends early |
 
 **Why it is needed.** A device without update capability or with a two-year support period, installed for ten years, becomes an unpatchable liability.
 

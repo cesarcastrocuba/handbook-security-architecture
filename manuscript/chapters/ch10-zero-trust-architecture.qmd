@@ -381,6 +381,15 @@ access control (IEEE 802.1X) where supported and device profiling where not. Seg
 limits headless devices to the few destinations they need (Chapter 11 and Chapter 18). Separate
 policies for each device class.
 
+Each device class proves its identity differently and gets a different access approach, as the table summarizes.
+
+| Device class | Identity | Posture evidence | Access approach |
+| :--- | :--- | :--- | :--- |
+| Managed laptop or phone | Device certificate or hardware-bound key | Management and endpoint detection reports | Full access per policy |
+| Unmanaged or personal device | None, or a registered browser | Limited | Portal, browser isolation or app protection; narrower rights |
+| Shared device, such as a store handheld | Device certificate in shared mode | Management reports | Short user session on top of the device |
+| Headless device, such as a sensor | IEEE 802.1X or device profiling | Network behaviour | Segmented to the few destinations it needs |
+
 **Why it is needed.** Stores and warehouses have more shared and headless devices than users. A zero
 trust design that covers only laptops leaves most of the operational estate on implicit trust.
 
@@ -444,6 +453,14 @@ hides applications from anyone who has not been authorized.
 that the application has no inbound exposure. A broker that plays the policy enforcement role and
 asks the policy engine for each session. An agent on managed devices and an agentless browser mode
 for others. Continuous evaluation that can end a session when posture or risk changes.
+
+Zero trust network access, the security service edge and the secure access service edge cover nested scopes, as the table compares.
+
+| Approach | Scope | Main components | What it replaces |
+| :--- | :--- | :--- | :--- |
+| ZTNA | Private applications | Connectors, broker, device agent or browser mode | Network VPN for application access |
+| SSE | ZTNA plus internet and SaaS use | ZTNA, web filtering, SaaS visibility, inline data protection | On-premises proxies and gateways |
+| SASE | SSE plus the site network | SSE with software-defined edge devices in each site | Separate WAN and security stacks |
 
 **Why it is needed.** A user on a virtual private network can usually reach far more than the
 applications they need, and so can malware on their device. Per-application access shrinks the

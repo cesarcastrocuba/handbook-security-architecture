@@ -230,6 +230,14 @@ seccomp profile and no host namespaces or host paths. Policy engines for additio
 labels, approved registries and verified signatures, as labelled examples. Resource limits. Exceptions per
 namespace with owners.
 
+The three Pod Security Standards differ in what they allow and where they fit, as the table summarizes.
+
+| Profile | What it allows | Use for |
+| :--- | :--- | :--- |
+| Privileged | Everything, including host namespaces and paths | Only system components that need it, as named exceptions |
+| Baseline | Most workloads, while blocking known privilege escalations | Workloads that cannot yet meet Restricted |
+| Restricted | Non-root, dropped capabilities, runtime default seccomp, no host access | Default for application namespaces |
+
 **Why it is needed.** Default Kubernetes allows privileged containers, host mounts and root users. One such
 container is often enough to escape to the node and from there to the cluster. Admission control makes the secure
 configuration mandatory.
@@ -461,6 +469,13 @@ confidential virtual machines, that protect a whole virtual machine from the hyp
 with keys held in the processor. Implementations by several processor vendors, as labelled examples. Confidential
 containers that run container workloads in confidential virtual machines. The Confidential Computing Consortium, a
 Linux Foundation project, which promotes common definitions and open-source tooling.
+
+The two kinds of trusted execution environment differ in what they protect and in what they ask of applications, as the table compares.
+
+| Kind | Protects | Application changes | Typical use |
+| :--- | :--- | :--- | :--- |
+| Process-level enclave | Part of an application | Usually needed | Key management and signing services |
+| Confidential virtual machine | A whole virtual machine, from the hypervisor and host | Usually none | Lifting sensitive workloads into public cloud |
 
 **Why it is needed.** In cloud and shared environments, the organization does not control the hypervisor or the
 host. TEEs reduce the trust it must place in the platform operator and its staff, which matters for sovereignty,

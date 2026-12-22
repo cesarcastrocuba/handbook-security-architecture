@@ -352,6 +352,15 @@ disables all access promptly, including federated applications, local accounts, 
 badges. Special cases: rehires, long absences, name changes, contractors converting to employees.
 Timeliness targets, such as disabling access within one hour of termination.
 
+Each lifecycle event has its own trigger and its own way of failing, as the table summarizes.
+
+| Event | Trigger | Access action | Typical failure |
+| :--- | :--- | :--- | :--- |
+| Joiner | Record created in the human resources system | Birthright access for the role | Access copied from a colleague instead of the role |
+| Mover | Change of role or location | Grant new access, remove old access after a short overlap | Access accumulates across moves |
+| Leaver | Termination recorded | Disable all access, tokens and badges, such as within one hour | Local accounts and tokens left active |
+| Special cases | Rehire, long absence, name change, contractor conversion | Case-specific handling | Duplicate or orphaned identities |
+
 **Why it is needed.** Movers are the main source of excessive access: people take on new roles and keep
 their old rights. Leavers who retain access are a persistent audit finding and a real risk. Automated JML
 driven by authoritative events addresses both.
@@ -394,6 +403,14 @@ focus: highlighting outliers, dormant access and toxic combinations rather than 
 Automatic revocation when a reviewer removes access or fails to respond. Event-based micro-reviews, such
 as reviewing access after a move. Metrics: revocation rates and rubber-stamping indicators such as
 approval of all items in seconds.
+
+Review campaigns can be organized in three ways, each suited to a different question, as the table compares.
+
+| Campaign by | Reviewer sees | Best at finding |
+| :--- | :--- | :--- |
+| Manager | All access of each team member | Access that no longer fits a person's job |
+| Application owner | All users of one application | Users who should not reach that application |
+| Entitlement | Everyone holding one sensitive entitlement | Excessive holders of privileged or toxic rights |
 
 **Why it is needed.** Reviews are required by many frameworks and catch accumulation that JML misses.
 Badly designed reviews, however, become rubber stamps: managers approve hundreds of lines they do not
@@ -488,6 +505,14 @@ virtualization, deployment pipelines, backup and key management. A middle tier f
 applications. A lower tier for user devices. Rules: administrators of a higher tier never sign in to
 lower-tier systems with higher-tier credentials; each tier has its own accounts, devices and management
 paths. Enterprise access models published by vendors as labelled examples of this approach.
+
+Each tier holds different systems and keeps its own accounts, devices and management paths, as the table summarizes.
+
+| Tier | Systems | Compromise gives | Rule |
+| :--- | :--- | :--- | :--- |
+| Top: control plane | Identity systems, cloud and virtualization management, pipelines, backup, key management | Control of the whole estate | Administered only from privileged access workstations |
+| Middle | Servers and business applications | Control of those systems and their data | Separate accounts from the top tier |
+| Lower | User devices | Control of a user's device and sessions | Never signed in to with higher-tier credentials |
 
 **Why it is needed.** The most common path to full compromise is an administrator signing in to a
 compromised workstation or server, leaving credentials that the attacker harvests and reuses upwards.

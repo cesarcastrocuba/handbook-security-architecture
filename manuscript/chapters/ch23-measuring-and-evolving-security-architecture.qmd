@@ -48,6 +48,15 @@ simulated attacks a control stopped. Efficiency measures, such as review lead ti
 incidents or estimated exposure in risk scenarios. Leading indicators that predict risk and lagging indicators that record it. Guidance in NIST SP
 800-55 and ISO/IEC 27004.
 
+The four kinds of measure answer different questions, and a balanced set uses all of them, as the table shows.
+
+| Kind | Question | Example |
+| :--- | :--- | :--- |
+| Implementation | Is the control in place everywhere it should be? | Share of servers reporting to endpoint detection |
+| Effectiveness | Does the control work? | Share of simulated attacks stopped |
+| Efficiency | What does the control cost in time and money? | Review lead time, cost per assessment |
+| Impact | What happened, or could happen, to the business? | Losses from incidents, estimated scenario exposure |
+
 **Why it is needed.** Most security reporting relies on implementation measures, which show that controls exist but not that they work or reduce risk.
 
 A balanced set combines types. Coverage of phishing-resistant authentication is an implementation measure; the share of account takeover attempts that
@@ -174,6 +183,15 @@ cybersecurity risk governance and management, from partial to adaptive.
 **What it includes.** The six functions of CSF 2.0 — govern, identify, protect, detect, respond and recover — and their categories and subcategories. Current
 and target profiles per important service or organizational scope. Tiers from partial and risk-informed to repeatable and adaptive. Gap analysis between
 profiles. Use in board reporting and supervisory dialogue.
+
+The four CSF tiers describe how rigorous and adaptive risk management is, as the table summarizes.
+
+| Tier | Name | Characteristics |
+| :--- | :--- | :--- |
+| 1 | Partial | Ad hoc, reactive practices with limited awareness of risk |
+| 2 | Risk Informed | Practices approved by management but not applied consistently across the organization |
+| 3 | Repeatable | Practices approved as policy, applied consistently and updated as needs change |
+| 4 | Adaptive | Practices adjusted continuously from lessons learned and predictive indicators |
 
 **Why it is needed.** A common framework makes assessments comparable over time and understandable to boards, auditors and peers.
 

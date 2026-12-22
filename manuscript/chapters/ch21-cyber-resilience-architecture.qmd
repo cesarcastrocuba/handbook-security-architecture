@@ -171,6 +171,16 @@ that production systems, credentials and recent data may be compromised.
 encryption and malware. Cyber recovery features: immutable copies, isolation, separate identity, integrity verification, clean environments and longer retention to
 reach a point before compromise. Different recovery objectives for the two scenarios. Plans that cover both.
 
+Disaster recovery and cyber recovery answer different scenarios, as the table compares.
+
+| Aspect | Disaster recovery | Cyber recovery |
+| :--- | :--- | :--- |
+| Scenario | Site, region or component failure | Deliberate destruction or encryption by an attacker |
+| Copies | Replicas and snapshots of current production | Immutable, isolated copies |
+| What copies contain | Whatever production contains, including malware | A point before the compromise, verified for integrity |
+| Identity and administration | Shared with production | Separate identity domain and administrators |
+| Recovery target | Short, often minutes to hours | Longer and realistic, including investigation and clean rebuild |
+
 **Why it is needed.** Replication protects against a lost data centre, not against an attacker who encrypts data that then replicates. Many organizations discover this
 during their first ransomware attack.
 
@@ -424,6 +434,15 @@ for example by re-entry from suppliers or stores.
 **What it includes.** Offline store trading with cached data (Chapter 18). Paper-based or spreadsheet processes for picking, receiving and ordering. Manual payment of
 critical suppliers and staff with bank fallback procedures. Customer service scripts for when systems are unavailable. Printed or offline copies of essential
 information. Training and periodic exercise of each procedure. Defined limits of each degraded mode.
+
+Each degraded mode keeps one minimum capability running and has its own limits, as the table summarizes.
+
+| Capability | Degraded mode | Depends on |
+| :--- | :--- | :--- |
+| Store sales | Offline trading with cached prices, products and staff credentials | Till caches and offline card limits agreed with the acquirer |
+| Picking, receiving and ordering | Paper or spreadsheet processes | Printed or offline reference data |
+| Paying suppliers and staff | Manual payment through bank fallback procedures | Offline contact lists and bank channels |
+| Customer service | Scripts for when systems are unavailable | Out-of-band communication channels |
 
 **Why it is needed.** Recovery of complex systems takes days. Organizations that can operate manually during that time lose far less than those that must stop.
 

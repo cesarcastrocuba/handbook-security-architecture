@@ -247,6 +247,17 @@ limited products, inventory denial through basket hoarding and price scraping. S
 the network and behaviour. Responses: allow, monitor, challenge, slow down, serve alternative content or
 block. Placement at the edge, at the gateway and in the application.
 
+Automated abuse in retail goes well beyond sign-in, and each form targets something different, as the table shows.
+
+| Abuse | Target | Typical responses |
+| :--- | :--- | :--- |
+| Fake account creation | Sign-up incentives and promotions | Challenge, slow down, block |
+| Promotion abuse | Discount and loyalty budgets | Monitor and limit per device or account |
+| Gift card cracking | Stored balances | Rate limits, challenge, block |
+| Scalping of limited products | Fair access to scarce items | Challenge at checkout, purchase limits |
+| Inventory denial by basket hoarding | Stock available to genuine customers | Basket expiry, limits per session |
+| Price scraping | Pricing data | Monitor, slow down or serve alternative content |
+
 **Why it is needed.** In retail, a large share of traffic on sale days can be automated. Bots buy limited
 stock for resale, drain gift card balances and inflate infrastructure costs. Identity defences that stop
 at sign-in leave these abuses untouched.
@@ -632,6 +643,15 @@ and financing, or high-value gift cards, using document checks, trusted digital 
 verification by regulated parties. Proofing at the moment it is needed rather than at registration.
 Retention of proofing evidence only as long as necessary. Use of national or regional digital identity
 wallets where available.
+
+Proofing strength follows the service a customer asks for, not the account, as the table shows.
+
+| Customer need | Proofing level | Typical method |
+| :--- | :--- | :--- |
+| Ordinary shopping account | Self-asserted (IAL1) | Verified email or phone |
+| Age-restricted products | Verified age | Document check or trusted digital identity |
+| Credit and financing | Strong identity verification | Verification by a regulated party |
+| High-value gift cards | Verified identity | Document check or digital identity wallet |
 
 **Why it is needed.** Requiring strong proofing for all customers would destroy conversion; requiring none
 for high-risk services invites fraud and breaches legal duties such as age restrictions. Proofing per

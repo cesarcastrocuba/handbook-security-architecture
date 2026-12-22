@@ -226,6 +226,14 @@ duties, approvals, training and supplier management. Physical controls protectin
 such as locks, cameras and tamper-evident seals on payment terminals. The four themes of ISO/IEC 27001
 Annex A — organizational, people, physical and technological — as a related grouping.
 
+The three natures differ in how a control is implemented and in the evidence that shows it works, as the table summarizes.
+
+| Nature | Implemented through | Examples | Typical evidence |
+| :--- | :--- | :--- | :--- |
+| Technical | Technology | Encryption, access control, logging | Configuration scans, tool reports |
+| Organizational | People and processes | Segregation of duties, approvals, training, supplier management | Records, review sign-offs, training completion |
+| Physical | Sites and equipment | Locks, cameras, tamper-evident seals on payment terminals | Inspections, seal checks, visitor logs |
+
 **Why it is needed.** Technical architects tend to neglect organizational controls and overestimate
 technical ones; compliance teams sometimes do the reverse. Many scenarios, such as refund fraud or
 insider data theft, need both kinds together.
@@ -551,6 +559,16 @@ exercises (Chapter 4). Breach and attack simulation that repeats known technique
 replays attacker behaviour and checks for alerts. Recovery testing, such as restoration from backups
 within the target time. Results linked to controls in the common control framework, updating their
 effectiveness rating.
+
+Each testing method answers a different question about a control, as the table compares.
+
+| Method | Question it answers | Typical scope |
+| :--- | :--- | :--- |
+| Penetration testing | Can the path be exploited? | Scenarios and attack paths |
+| Red, purple and assumed-breach exercises | How far does a realistic attacker get, and what is seen? | An important business service end to end |
+| Breach and attack simulation | Do controls still stop known techniques? | Repeated, automated techniques |
+| Detection testing | Does attacker behaviour raise the expected alerts? | Detection rules and their pipelines |
+| Recovery testing | Can the service be restored within its target time? | Backups and recovery procedures |
 
 **Why it is needed.** Configuration evidence says a control is present; only testing shows that it works
 in combination with everything else. Many incidents involve controls that were configured but bypassed,

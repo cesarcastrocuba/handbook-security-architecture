@@ -232,6 +232,16 @@ organization, and secondary loss, arising from reactions of other parties such a
 regulators. Six forms of loss: productivity, response, replacement, fines and judgements, competitive
 advantage and reputation.
 
+The FAIR factors decompose risk into quantities that can each be estimated from evidence, as the table summarizes.
+
+| Factor | Meaning | Typical evidence |
+| :--- | :--- | :--- |
+| Threat event frequency | How often a threat actor acts against the asset | Threat intelligence, incident history |
+| Vulnerability | Probability that an action results in loss | Threat capability against control strength, test results |
+| Loss event frequency | How often loss occurs | Derived from the two factors above |
+| Primary loss | Loss borne directly by the organization | Response, replacement and productivity costs |
+| Secondary loss | Loss from reactions of customers, regulators and others | Fines, judgements, reputation and competitive effects |
+
 **Why it is needed.** Without a model, estimates mix factors and double-count them. FAIR forces analysts
 to state what they are estimating and why, which makes analyses comparable and reviewable.
 
@@ -396,6 +406,16 @@ business objectives. LINDDUN for privacy threats: linking, identifying, non-repu
 disclosure, unawareness and non-compliance. Kill-chain and ATT&CK-based analysis that maps scenarios to
 adversary tactics and techniques. Trust-boundary and dependency analysis over the architecture
 repository.
+
+The methods suit different questions at service and estate scale, as the table compares.
+
+| Method | Starting point | Best for | Main output |
+| :--- | :--- | :--- | :--- |
+| Attack trees | An attacker goal | Comparing alternative paths by cost, skill and detectability | A decomposed goal with annotated paths |
+| PASTA | Business objectives | Risk-centric analysis of an important service | Scenarios ranked by business impact |
+| LINDDUN | Personal data flows | Privacy threats | Privacy threats and mitigations |
+| ATT&CK-based analysis | Adversary tactics and techniques | Control coverage along realistic paths | Coverage map of prevent, detect and contain |
+| Trust-boundary and dependency analysis | The architecture repository | Shared services and trust relationships across the estate | Estate-level trust map |
 
 **Why it is needed.** No single method fits every question. Attack trees suit one high-value goal; PASTA
 suits a business service with strong risk context; ATT&CK suits detection and resilience planning;

@@ -360,6 +360,17 @@ recovery; safety matters wherever digital systems control physical processes.
 immutable backups and clean rooms (Chapter 21). Safety considerations for warehouse automation,
 cold chain and store equipment (Chapter 18).
 
+Each objective asks a different question of an asset, and each calls for different controls, as the table summarizes.
+
+| Objective | Question it answers | Typical controls | Retail example |
+| :--- | :--- | :--- | :--- |
+| Confidentiality | Who may read it? | Classification, access control, encryption | Customer profiles |
+| Integrity | Can it be changed without detection? | Signatures, change control, reconciliation | Price lists and orders |
+| Availability | Is it there when needed, within tolerance? | Redundancy, capacity, recovery | Store tills and online ordering |
+| Authenticity and accountability | Who did it, and can they deny it? | Strong authentication, unique identities, tamper-evident logs | Refunds approved in stores |
+| Privacy | Is personal data used only as people expect? | Minimization, retention, data-subject rights | Loyalty programme data |
+| Resilience and safety | Can the service recover, and can it harm anyone? | Immutable backups, clean rooms, safety interlocks | Cold chain and warehouse automation |
+
 **Why it is needed.** Prevention alone fails eventually. An architecture judged only on prevention
 has no answer to ransomware that gets through.
 
@@ -479,6 +490,17 @@ controls offered as a reusable capability to many systems.
 compensating (Chapter 5). Control layers: people, process, technology. Security services such as
 identity, key management, logging and vulnerability management. Mapping of controls to the risks
 they treat.
+
+The control types differ in when they act relative to an incident, as the table shows with retail examples.
+
+| Control type | When it acts | Purpose | Retail example |
+| :--- | :--- | :--- | :--- |
+| Preventive | Before | Stop the event from happening | Phishing-resistant sign-in for staff |
+| Detective | During | Reveal that the event is happening | Alerts on unusual refund patterns |
+| Corrective | After | Limit damage and restore the correct state | Revoking a compromised account's sessions |
+| Deterrent | Before | Discourage the attempt | Visible monitoring at self-checkouts |
+| Recovery | After | Restore the service | Restoring order services from immutable backups |
+| Compensating | Instead | Reduce risk where the preferred control is not possible | Extra monitoring around a legacy system that cannot use single sign-on |
 
 **Why it is needed.** Controls chosen without reference to risk become a collection; controls
 grouped into services become an architecture.

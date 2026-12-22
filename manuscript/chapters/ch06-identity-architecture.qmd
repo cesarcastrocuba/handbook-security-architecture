@@ -209,6 +209,16 @@ vulnerable to fatigue attacks unless combined with number matching and context. 
 authenticators such as smart cards, security keys and platform authenticators, which can be resistant to
 phishing. Biometrics, usually used locally to unlock a cryptographic key rather than sent to a server.
 
+Authenticators differ mainly in whether they resist phishing, as the table summarizes.
+
+| Authenticator | Main weaknesses | Resists phishing |
+| :--- | :--- | :--- |
+| Password or PIN | Phishing, reuse, credential stuffing | No |
+| One-time code by SMS or voice | Phishing, SIM swapping, interception | No |
+| Time-based one-time password app | Real-time phishing | No |
+| Push approval | Fatigue attacks without number matching and context | No |
+| Smart card, security key or platform authenticator | Loss of the device; recovery design | Yes, when origin-bound |
+
 **Why it is needed.** "Multi-factor" is not one level of security. A password and an SMS code stop
 password reuse but not a phishing proxy; a security key stops both. Designs that treat all multi-factor
 methods as equal leave the organization exposed to attacks that are now routine.
@@ -405,6 +415,17 @@ devices with limited input. Refresh tokens for obtaining new access tokens. Depr
 implicit grant and the resource owner password credentials grant, both discouraged by the OAuth 2.0
 Security Best Current Practice (RFC 9700) and omitted from OAuth 2.1. Pushed authorization requests
 (RFC 9126) and rich authorization requests (RFC 9396) for high-assurance and fine-grained cases.
+
+The grants serve different clients, and two of them no longer belong in new designs, as the table shows.
+
+| Grant | Used for | Status |
+| :--- | :--- | :--- |
+| Authorization code with PKCE | User-delegated access by any client | Recommended |
+| Client credentials | Service-to-service access | Recommended |
+| Device authorization (RFC 8628) | Devices with limited input | Recommended where needed |
+| Refresh token | New access tokens without a new sign-in | Recommended, rotated or sender-constrained |
+| Implicit | Former browser clients | Discouraged by RFC 9700, omitted from OAuth 2.1 |
+| Resource owner password credentials | Former first-party clients | Discouraged by RFC 9700, omitted from OAuth 2.1 |
 
 **Why it is needed.** Choosing the wrong grant is a design flaw that no implementation can fix. The
 implicit grant exposes tokens in browser history and logs; the password grant trains users to give

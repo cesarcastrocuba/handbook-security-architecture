@@ -68,6 +68,18 @@ disclosure, unawareness and non-compliance — describe the main kinds of privac
 and flow. Threat trees and examples for each category. Lighter variants for quick reviews and more thorough variants for high-risk systems.
 Mapping of identified threats to mitigations such as minimization, pseudonymization, transparency and user control.
 
+The seven LINDDUN categories each name a different privacy threat, as the table shows with retail examples and typical mitigations.
+
+| Category | Threat | Retail example | Typical mitigation |
+| :--- | :--- | :--- | :--- |
+| Linking | Data items or actions are linked to each other | Joining loyalty and web browsing histories | Separate pseudonyms per domain |
+| Identifying | A person is identified from data | Re-identifying a customer from purchase patterns | Minimization, generalization |
+| Non-repudiation | A person cannot deny an action when they should be able to | Permanent records of sensitive purchases | Limited retention, plausible deniability |
+| Detecting | Someone learns that data about a person exists | Inferring membership from a service's responses | Uniform responses |
+| Data disclosure | Personal data is disclosed beyond what is needed | Sharing full profiles with a marketing partner | Minimization, purpose-based access |
+| Unawareness | People do not know or control what happens to their data | Unexplained personalization | Transparency, user control |
+| Non-compliance | Processing breaks law, policy or consent | Using data beyond its consented purpose | Purpose binding, privacy impact assessments |
+
 **Why it is needed.** Without a structure, privacy reviews depend on the reviewer's memory and tend to focus only on disclosure, missing threats
 such as linkage, inference and lack of transparency.
 
@@ -196,6 +208,13 @@ individual's data is included, achieved by adding calibrated random noise.
 **What it includes.** A privacy budget, epsilon, that quantifies the permitted leakage and is consumed by each query. Noise mechanisms for counts,
 sums and other statistics. Central differential privacy, where a trusted curator adds noise, and local differential privacy, where each device
 adds noise before sending data. Libraries and platforms that manage budgets. Accuracy analysis for intended uses.
+
+Central and local differential privacy place trust and noise in different places, as the table compares.
+
+| Variant | Who adds noise | Trust required | Accuracy |
+| :--- | :--- | :--- | :--- |
+| Central | A trusted curator, after collecting raw data | The curator sees raw data | Higher for the same budget |
+| Local | Each device, before sending | None in the collector | Lower; needs many contributors |
 
 **Why it is needed.** Aggregates and models can leak information about individuals through repeated or carefully designed queries. Differential
 privacy bounds that leakage regardless of the attacker's background knowledge.
@@ -489,6 +508,14 @@ result.
 Cryptographic erase for encrypted media. Certificates of sanitization from disposal providers. Verification of deletion in systems through sampling
 and automated checks, such as searching for deleted identifiers in live stores and the data platform. Evidence attached to data subject requests and
 retention reports.
+
+The three sanitization methods of NIST SP 800-88 differ in strength and in what remains usable afterwards, as the table shows.
+
+| Method | What it does | Media reusable | Typical use |
+| :--- | :--- | :--- | :--- |
+| Clear | Overwrites or resets data against simple recovery | Yes | Reuse inside the organization |
+| Purge | Makes recovery infeasible even with laboratory techniques; includes cryptographic erase | Yes | Media leaving the organization's control |
+| Destroy | Physically destroys the media | No | Failed media or the most sensitive data |
 
 **Why it is needed.** Deletion without verification is a claim. Audits, regulators and customers may ask the organization to prove that data is gone.
 
