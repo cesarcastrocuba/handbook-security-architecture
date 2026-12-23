@@ -35,3 +35,11 @@ posters:
       callout:
         label: Why it is needed
         text: '"Admin access requires AAL3" is a precise requirement; "admin access requires strong authentication" is not'
+
+# Reference cards (HandbookForge HF-DEC-017): the book card goes in the Introduction after the
+# Objectives, each chapter card after its "When to Use This Chapter" box. Every word on a card is
+# quoted from the manuscript and the shape of each chapter card is chosen by HandbookForge from
+# what the chapter holds.
+cards:
+  book: true
+  chapters: all
