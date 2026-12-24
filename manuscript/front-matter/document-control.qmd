@@ -5,12 +5,12 @@
 | Title | Security Architecture Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.7.0 |
+| Version | 1.8.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
-| Scope | The Security Architect Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Scope | The Security Architect Role, Chapters 1–23, Conclusions, Appendices A–I and References |
 | Companion works | The architecture trilogy — *Enterprise Architecture Handbook*, *Solutions Architecture Handbook* and *Software Architecture Handbook* — and the sibling security books, *Secure Software Delivery Handbook* and *Detection and Incident Response Handbook*; all are cross-referenced rather than repeated |
 | Review cycle | At least annually, and whenever a referenced standard, framework or regulation publishes a new version |
 
@@ -21,6 +21,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.4.0 | December 2026 | Figures edition: 30 new figures, at least one in every chapter, drawn in the book's transparent style for sections that had none, such as the ISO/IEC 27001 management system (Chapter 3), risk treatment options (Chapter 4), email authentication (Chapter 11), confidential computing attestation (Chapter 13) and the ransomware attack chain (Chapter 21); the book now holds 122 figures, and figure numbers within each chapter follow the new order; toolkit 0.44.0: on a phone, the table of contents opens on the left |
+| 1.8.0 | December 2026 | Learning inside the book: Appendix I, Answers to the Review Questions (one short answer per review question, each restating the section it cites); a "Practice this chapter" box after each chapter's Review Questions (with a QR code in the PDF, Word and EPUB editions); a "Study this book" section with an overview, practice by chapter (flashcards, quiz, mind map with its own control bar, guided tour and per-chapter downloads), reading paths by role, a final exam and the book's flashcards as Anki and CSV downloads. No chapter text changes. |
 | 1.7.0 | December 2026 | Reference cards redrawn: every card stands upright in every edition and is followed by its boxes as text (What it is, Key Takeaways and When to Use This Chapter; for the book card, the Objectives and where to start), and a box that does not fit moves whole to the next page; in Word the card is drawn with native shapes and text boxes laid out as in the PDF, so every word can be searched and edited; the book card prints at the full text width (toolkit 0.48.0) |
 | 1.6.2 | December 2026 | Clarifications: why the cache did not help in the failed policy release (10.6); the store firewall before the enclave gateway (11.6); four hours as the technical offline limit and two hours as the impact tolerance (18.3.5); how a customer-managed key can be escrowed and what covers stores during a long recovery (21.6) |
 | 1.6.1 | December 2026 | Web reference cards sit on the page colour: the light card no longer draws a white background of its own; PDF and Word are unchanged (toolkit 0.46.0) |
