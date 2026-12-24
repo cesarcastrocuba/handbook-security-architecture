@@ -720,7 +720,8 @@ where the previous design had let it reach the stock application and the order b
 **Failure scenario.** In the first pilot region, a policy change that required a fresh posture signal
 for stock functions was released on a Saturday. The device-management service updated handheld
 posture only once a day, so by mid-morning every handheld in 30 stores was refused stock access. The
-cache did not help, because the new rule invalidated it. The rule was rolled back from the policy
+cache did not help, because it is read only when the decision service cannot be reached, and the service
+was reachable and refusing. The rule was rolled back from the policy
 repository within 40 minutes. The review added a test that checks each rule against the freshness of
 the signals it uses, moved posture updates to hourly, and made policy releases on peak trading days
 require the store operations owner's approval.

@@ -637,12 +637,15 @@ payment.
 
 **Costs and measures.** The vault took about ten months to build and cost about 1.9 million euros, with running costs of about 420,000 euros a year. In the second full exercise, the
 team restored the minimum viable company's central systems in about 22 hours using only vault assets: identity in 6 hours, PKI and secrets in 3, platforms and data in 7 and applications
-in 6, with online ordering taking its first orders at hour 20. Exercises ran twice a year, and the vault's scope was reviewed whenever an important service gained a dependency.
+in 6, with online ordering taking its first orders at hour 20. Stores can trade offline for only four of these hours, so the
+manual procedures of Section 21.4.3 have to cover the rest. Exercises ran twice a year, and the vault's scope was reviewed whenever an important service gained a dependency.
 
 **Failure scenario.** The first full exercise stopped for about nine hours at the data step. The order database copies had been taken correctly, but they were encrypted under a
 customer-managed key held only in the production key service, which the scenario treated as destroyed, and the key had not been included in escrow because it was created after the
 vault's scope was set. The team restored the exercise by simulating access to production keys, recorded the gap, and changed the process: every customer-managed key protecting data in
-the vault's scope was escrowed automatically to the vault's HSM partition when created, a daily check compared keys used by copied data with keys in escrow, and the restore test of the
+the vault's scope was escrowed automatically to the vault's HSM partition when created. Such keys are generated in an HSM
+and imported into the key service, because a key generated inside a cloud key service normally cannot be
+exported. A daily check compared keys used by copied data with keys in escrow, and the restore test of the
 customer data product with escrowed keys (Chapter 14) became part of every exercise.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Cyber Resilience Architecture"}

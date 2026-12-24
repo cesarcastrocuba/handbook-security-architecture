@@ -745,7 +745,8 @@ Choose the scope of TLS inspection for user traffic.
 **Context and constraints.** Tokenization at the payment provider kept the reference retailer's order services
 out of most PCI DSS scope; the cardholder data environment (CDE) consisted mainly of about 1,600 payment
 terminals in stores, the terminal management segment and the tokenization interface. In the original stores,
-terminals sat on a dedicated segment behind the enclave gateway. In the 40 acquired stores, they shared a flat
+terminals sat on a dedicated segment behind the store firewall, a role the enclave gateway of Chapter 10
+takes over where it is installed. In the 40 acquired stores, they shared a flat
 network with tills, back-office PCs, cameras and guest Wi-Fi controllers, which brought about 2,300 additional
 devices into scope and was one of the security debt items recorded in Chapter 2. The next PCI DSS assessment was
 eight months away, stores could not close for network work, and the store sales service's two-hour offline
