@@ -379,7 +379,7 @@ an offline mode into a store closure.
 **Example.** The reference retailer's stores used semi-integrated, PTS-approved terminals with a validated P2PE solution, about 1,600 terminals in total, inspected weekly
 and compared with inventory (Chapter 11). Tills ran from a single locked-down image with allow-listing, and a remote reimaging test rebuilt all tills of a store in 3 hours.
 Self-checkouts used the same terminals in tamper-detecting enclosures. Mobile acceptance for queue-busting used PTS-approved readers on managed handhelds. Stores could trade
-offline for up to 4 hours with offline authorization limits agreed with the acquirer, and refunds and price overrides failed closed offline.
+offline for up to 4 hours, a margin over the two-hour impact tolerance of store sales, with offline authorization limits agreed with the acquirer, and refunds and price overrides failed closed offline.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Assuming P2PE removes all store obligations. Terminals are replaced, the P2PE listing is cited, and nobody follows the instruction manual: terminals are not inventoried,
