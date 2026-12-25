@@ -1,36 +1,36 @@
 {
   "books": {
     "AIE": {
-      "edition": "1.3.0",
+      "edition": "1.6.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
       "slug": "ai-software-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.3.0/book-source.zip",
-      "source_sha256": "53c4aafc07bba4eff4e78143f9bbe707753da0520fdbe31d19159ada03d633aa",
-      "tag": "v1.3.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.6.0/book-source.zip",
+      "source_sha256": "eea569428bcc5c414fda56430d2ac02a684886041a487a9e37a4f08b8dae86c5",
+      "tag": "v1.6.0"
     },
     "AIG": {
-      "edition": "1.3.0",
+      "edition": "1.5.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
       "slug": "enterprise-ai-governance-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.3.0/book-source.zip",
-      "source_sha256": "c2be690a9f1f75259fa5eaaf34e36fef6d815eb97c6ea33368dac3f6eab7cb81",
-      "tag": "v1.3.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.5.0/book-source.zip",
+      "source_sha256": "3ed24766f6ad61a64206df800b9d5442c28f80f5cb6a22f02495a82a995a01cb",
+      "tag": "v1.5.0"
     },
     "AIS": {
-      "edition": "1.3.0",
+      "edition": "1.5.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
       "slug": "ai-systems-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.3.0/book-source.zip",
-      "source_sha256": "8cc66e1346400dcbfc353b9bd2b8d272590aa242c6f6cc84e1b795059856896f",
-      "tag": "v1.3.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.5.0/book-source.zip",
+      "source_sha256": "10546816f3eaa3cee9798c30ad32aac880638979ee37c4b4187e88f80adce39c",
+      "tag": "v1.5.0"
     },
     "DIR": {
-      "edition": "1.10.0",
+      "edition": "1.11.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.10.0/book-source.zip",
-      "source_sha256": "95bc3dafe4703472cc351fa66c73294c7f6ab5ebb21bbcd7b5742e65ac005309",
-      "tag": "v1.10.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.11.0/book-source.zip",
+      "source_sha256": "f1457875089c4cf478d945d8301de7768e85ccaae038540190b4ffafa6d3c6a8",
+      "tag": "v1.11.0"
     },
     "EA": {
       "edition": "1.8.0",
@@ -49,12 +49,12 @@
       "tag": "v6.11.0"
     },
     "SSD": {
-      "edition": "1.10.0",
+      "edition": "1.11.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
       "slug": "secure-software-delivery-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.10.0/book-source.zip",
-      "source_sha256": "aed603cdc441028d54c25185143bb4a541270ad6b55631cdfe36543772e6d233",
-      "tag": "v1.10.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.11.0/book-source.zip",
+      "source_sha256": "b910042a72333f4392155123b5e7aa08813a12c371f16a5e7d1398bc9b607602",
+      "tag": "v1.11.0"
     },
     "SW": {
       "edition": "1.8.0",
@@ -75,6 +75,14 @@
           "slug": "acquired-chain-day-one",
           "title": "Day-1 security for the acquired chain",
           "url": "https://cesarcastrocuba.github.io/docforge-security-architecture/site/acquired-chain-day-one/index.html"
+        },
+        {
+          "sections": [
+            "13.5"
+          ],
+          "slug": "agents-on-laptops",
+          "title": "AI agents on employee laptops",
+          "url": "https://cesarcastrocuba.github.io/docforge-security-architecture/site/agents-on-laptops/index.html"
         },
         {
           "sections": [
@@ -126,8 +134,8 @@
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/latest/download/cases-index.json",
-      "index_sha256": "da8920da719267785cd015cc3a23b82953e6e92ad944ddbfe5648219e21b3a5f",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/download/v1.3.0/",
+      "index_sha256": "5a001447f5e02b073ffe71682f9ab544bb41eff1fc48b5b8f182cfb86ad08e80",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-security-architecture/releases/download/v1.4.1/",
       "repository": "https://github.com/cesarcastrocuba/docforge-security-architecture",
       "site": "https://cesarcastrocuba.github.io/docforge-security-architecture/",
       "title": "Security architecture cases"
