@@ -17,6 +17,11 @@ Architecture Handbook* covers AI security, privacy and governance for one soluti
 *Enterprise Architecture Handbook* covers AI governance and regulation in {EA:22.3}; the *Software Architecture Handbook* covers
 model-backed components in {SW:25}. Chapter 9 covered identity for AI agents; this chapter covers the rest of their security architecture.
 
+The AI trilogy develops the subject of this chapter in three books. The *Enterprise AI Governance
+Handbook* covers the enterprise level from {AIG:1.1}. The *AI Systems Architecture Handbook* covers
+the design of one AI system from {AIS:1.1}. The *AI Software Engineering Handbook* covers the
+software and the work with coding agents from {AIE:1.1}.
+
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Teams are deploying assistants and agents faster than security reviews can follow.
 - An assistant can read internal documents or customer records, and nobody has checked whose data it can reach.
@@ -741,3 +746,8 @@ conversations.
 - National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act). *Official Journal of the European Union*, 2024.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
+- Section 20.1 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.1, Threats to AI Systems]({AIS:16.1}); *Enterprise AI Governance Handbook*, [Section 13.1, Sources of AI Risk]({AIG:13.1}).
+- Section 20.2 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.4, Protecting Data in Prompts, Indexes and Logs]({AIS:16.4}) and [Section 6.5, Permissions, Freshness and Citations]({AIS:6.5}).
+- Section 20.3 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.2, Containing Prompt Injection]({AIS:16.2}) and [Section 15.3, Action Guardrails]({AIS:15.3}); *AI Software Engineering Handbook*, [Section 8.3, Sandboxes and Permissions]({AIE:8.3}).
+- Section 20.4 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 11.1, The EU AI Act and Its Timeline]({AIG:11.1}) and [Section 10.1, ISO/IEC 42001 in Practice]({AIG:10.1}).
+- Section 20.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 20.5, AI in the Architecture Practice]({AIG:20.5}); *AI Software Engineering Handbook*, [Section 16.4, Architecture Reviews with AI]({AIE:16.4}).
