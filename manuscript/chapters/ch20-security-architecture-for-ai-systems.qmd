@@ -143,6 +143,25 @@ bill or an outage.
 Output handling deserves the same care as input. A model's output is untrusted data: rendering it as HTML invites cross-site scripting, passing it
 to a database invites injection, and executing it invites everything. The output encoding and validation rules of Chapter 17 apply unchanged.
 
+### 20.1.6 Model Extraction Through Queries
+
+**Definition.** Model extraction reconstructs the abilities or decision rules of a model from its answers, often by training another model on them.
+
+**Purpose.** Recognizing it helps to decide which models may be offered to outsiders, and with which limits.
+
+**What it includes.** Large numbers of requests spread over many accounts. Repetitive prompts that concentrate on a few valuable abilities. Limits per
+customer and per group of related accounts, not only per key. Answers that contain no more than the use needs, without scores or reasoning steps. Checks on
+new accounts. Contract terms that forbid training on the answers. Monitoring, as described in the [*Detection and Incident Response Handbook*]({DIR:10.5}).
+
+**Why it is needed.** The weights can be perfectly protected while the model leaves through the front door. In February 2026, one model provider reported more
+than 16 million exchanges through about 24,000 fraudulent accounts, which it attributed to three competitors.
+
+Most enterprises use models that they did not train, so the copy is their provider's problem. The question becomes their own where a model holds their
+knowledge. If a partner can query a pricing or fraud model without limit, it can reconstruct the rules that matter to it. For a fraud model, the copy also
+shows how to stay just below the threshold. A smaller answer is the cheapest protection: "accepted" or "in review" instead of a score with two decimal places.
+Where people are entitled to an explanation of a decision, it is given for that case, not through the interface. Limits slow the copying down but do not
+prevent it. A model whose copy would really hurt should not be open to anonymous queries.
+
 **Example.** The reference retailer's AI governance board, chaired by the chief risk officer, held an inventory of 47 AI systems. The security
 architects added an AI threat section to the threat modelling template, covering direct and indirect injection, poisoning of retrieval sources,
 disclosure, excessive agency and consumption. A first review of the 12 systems with access to customer or employee data found 5 whose service
@@ -380,6 +399,70 @@ others.
 Tool descriptions deserve particular attention because models read them as instructions. A malicious tool server can describe its tool in a way that
 persuades the model to send it data from other tools. Approving tool servers centrally, pinning their versions and monitoring changes to their descriptions
 apply supply chain discipline to a new kind of component.
+
+### 20.3.6 Agents That Use the Web
+
+**Definition.** An agent that uses the web operates a browser or a screen: it reads pages, follows links, fills in forms and completes transactions.
+
+**Purpose.** The controls of this unit let it work on pages that anyone may have written.
+
+**What it includes.** A browser profile of its own, without the user's sessions. One list of sites that the agent may read, and a shorter list of sites where
+it may act. A check of each action by a component that has not seen the page. Confirmation by the user before sign-in, purchases, messages and uploads.
+Passwords filled in by a password manager, never shown to the model. Downloads into an isolated folder. A recording of pages and actions.
+
+**Why it is needed.** Browsers keep sites apart, so that one page cannot read another. An agent can bridge this separation. It reads a page on one site and
+acts on another, with the same memory. A hidden sentence in a product review can therefore make the agent open the user's mailbox and send on what it finds.
+
+Filters do not solve this. In a benchmark of November 2026, attackers who could adapt to each defence hid instructions in the appearance of web pages. Against
+21 defence configurations they succeeded in about 92% of cases on average. In a study of shopping agents, injected text achieved the attacker's goal in 42% to
+69% of the attacked runs, depending on browser tool and model. In a small additional test, false promotional cues placed only in a product image raised the
+share of runs that chose the product from 10% to 77%. Filters that inspect text do not see this.
+
+The design question is therefore what the agent may do after it has been deceived. A browser maker's design of December 2025, as a labelled example, limits
+the sites for reading and acting, lets a separate model check each action and asks the user before payments. If a site offers an interface with narrow
+functions, the agent should use that instead of the page.
+
+### 20.3.7 The Harness and Its Extensions
+
+**Definition.** The harness is the software around the model that assembles the context, calls tools, keeps memory, checks permissions and writes logs.
+Extensions such as skills, plug-ins and hooks add instructions or code to it.
+
+**Purpose.** It is the first place outside the model where rules for an agent can be enforced. The systems that the agent calls must still authorize every
+request, because a harness can be misconfigured or compromised.
+
+**What it includes.** Permissions and approvals decided by the harness or the infrastructure, not by the model. Credentials that the harness obtains from the
+identity platform for one task and a short time (Section 9.5.2), and that the model never sees. Settings that neither the agent nor a file in its working
+folder can change. A catalogue of approved extensions with owner, version and rights. Review of the text of an extension as well as its code. Fixed versions,
+without updates from the internet at run time. A record of each decision of the harness.
+
+**Why it is needed.** Cyber security agencies of five countries published joint guidance on agents in May 2026 and revised it in December. The revised version
+calls the harness a security-critical component and asks for approval limits that do not depend on the model's judgement alone.
+
+Extensions are the weak point. A skill looks like a text file, but it is an instruction that the agent follows with all its rights, and it often brings a
+script. OWASP keeps a list of ten risks for skills. It cites a scan by a security company of 3,984 published skills, of which 13.4% had at least one critical
+problem. A public catalogue of skills therefore deserves the same distrust as a public model hub (Section 20.2.2) or package registry.
+
+If a provider runs the harness as a service, the enterprise can no longer see every rule. Contracts should then cover logs, notice of changes to model and
+tools, and notice of incidents. After each notified change, the tests for forbidden actions run again.
+
+### 20.3.8 Binding Approval to the Action
+
+**Definition.** An approval bound to the action is valid only for exactly the action that the person saw: this recipient, this amount, this item, now.
+
+**Purpose.** It prevents an agent from obtaining consent for one thing and doing another.
+
+**What it includes.** Details taken by the system from the pending request, not from the agent's summary. A fingerprint of all parameters that the executing
+service compares before it acts. A short expiry, from minutes for a purchase to one working day for an invoice, and use only once. An approval channel that
+the agent cannot operate, such as a prompt on another device with the person's own sign-in. A check that the person is entitled to approve this action. A new
+approval after any change. A request number, so that a repeated call does not buy twice. A limit on the total per day, beside the limit per action. A way to
+cancel within a fixed time.
+
+**Why it is needed.** The agent writes: "Order 12 chairs for the Lyon store, as usual?" The person agrees. The request contains a different delivery address,
+which came from a manipulated supplier message. The person approved a sentence, not an order.
+
+Agents that order goods, pay invoices or change bookings for the organization should meet four conditions. First, the action has a limit that a policy engine
+checks (Section 20.3.2). Second, above the limit, the approval is bound to the action. Third, new recipients, changed bank details and new addresses always
+need a second channel, whatever the amount. Fourth, a total per day and per recipient applies, because small amounts below the limit add up.
 
 **Example.** The reference retailer's agents used narrow tools exposed through an internal tool gateway, each called with delegated tokens carrying the agent
 and the user (Chapter 9) and checked by the policy engine. Customer-facing agents had no write tools except starting returns and issuing goodwill vouchers within
@@ -702,6 +785,9 @@ conversations.
 - [ ] AI designs are reviewed against the current OWASP Top 10 for LLM Applications and, for agents, the OWASP Top 10 for Agentic Applications, and red-teamed
   with ATLAS-based scenarios.
 - [ ] AI governance builds on the ISMS and covers AI Act obligations, including logs and oversight for high-risk systems.
+- [ ] Agents that use the web have their own profile, separate lists for reading and acting, and confirmation of the exact action.
+- [ ] Extensions of agents come from a reviewed catalogue, and the harness enforces permissions and approvals.
+- [ ] Models of value have limits per group of accounts and give no more detail than needed.
 :::
 
 ## 20.7 Chapter Review
@@ -746,6 +832,13 @@ conversations.
 - National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act). *Official Journal of the European Union*, 2024.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
+- Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.
+- OWASP Foundation. *OWASP Agentic Skills Top 10*, version 1.0 (draft under review). OWASP, 2026.
+- Zhang, H., Zhong, Z., Dai, S.-C., Sun, X. and Tao, G. "Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection". arXiv:2611.29268, 2026.
+- Wang, Z., Li, Y. et al. "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents". arXiv:2606.13385, 2026.
+- Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Web Agents". arXiv:2605.05509, 2026.
+- Parker, N. "Architecting Security for Agentic Capabilities in Chrome". Google Security Blog, 8 December 2025 (labelled example).
+- Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.
 - Section 20.1 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.1, Threats to AI Systems]({AIS:16.1}); *Enterprise AI Governance Handbook*, [Section 13.1, Sources of AI Risk]({AIG:13.1}).
 - Section 20.2 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.4, Protecting Data in Prompts, Indexes and Logs]({AIS:16.4}) and [Section 6.5, Permissions, Freshness and Citations]({AIS:6.5}).
 - Section 20.3 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.2, Containing Prompt Injection]({AIS:16.2}) and [Section 15.3, Action Guardrails]({AIS:15.3}); *AI Software Engineering Handbook*, [Section 8.3, Sandboxes and Permissions]({AIE:8.3}).

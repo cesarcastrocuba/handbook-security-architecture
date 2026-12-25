@@ -144,6 +144,33 @@ Authorization testing deserves particular investment because broken access contr
 endpoint as several users, checking that each sees only its own objects, catch the flaws that scanners miss. [*Secure Software Delivery*]({SSD:8.5}) covers
 testing pipelines in depth; the architecture's role is to define which assurance each tier requires.
 
+### 17.1.6 Flaws Below the Application
+
+**Definition.** A flaw below the application is a vulnerability in the language runtime or web framework that handles a request before the application's own
+code runs.
+
+**Purpose.** The architecture prepares for it, because the application cannot defend itself against it.
+
+**What it includes.** A register of the runtime and framework version that each service really runs. Supported versions only. A prepared way to block a
+request pattern at the edge, or to take a service off the internet. Processes with few rights, few secrets and restricted outbound connections. A rebuild that
+does not depend on the team that wrote the service.
+
+Two labelled examples show how little time there is.
+
+| Example | What happened | Lesson |
+| :--- | :--- | :--- |
+| React Server Components, December 2025 | One request could run code on the server without sign-in. Applications could be affected even if they had no server functions of their own | Teams must know what the framework adds |
+| PHP, October 2026 | Two critical flaws that could let an attacker run code without sign-in. Limited details leaked a day before the release, which was brought forward, and attacks were seen on the day of the release | The first patch window is measured in hours |
+
+**Why it is needed.** Input validation, authorization and careful code do not help if the flaw is triggered before they run. What helps is the design around
+the process. If the process can read one database and reach two addresses, the attacker cannot easily go further. They still hold everything that passes
+through the process: its secrets, its users' sessions and the pages it sends. Few rights limit the damage; they do not remove it.
+
+Temporary rules at the edge buy time, but they are not a fix. In the first example, the maintainers told users not to rely on the providers' filters. In the
+second, they stated that there was no complete mitigation, only the update. A service that was reachable before the update is treated as possibly compromised:
+preserve logs, look for new files, accounts and jobs, rebuild it from a clean image and replace the secrets that the process could read. The [*Secure Software
+Delivery Handbook*]({SSD:20.4}) describes the emergency update itself.
+
 **Example.** The reference retailer adopted ASVS 5.0 at level 2 for all customer-facing and internal applications and level 3 for payment, refund
 and privileged administration applications. The platform team published service templates for its two main languages with authentication,
 authorization clients, headers, redacting logs and secret access built in. After a year, 71% of services had been created from or migrated to the
@@ -397,6 +424,35 @@ anyone who extracts their details.
 
 App attestation is a signal, not a guarantee. It raises the cost of automated abuse and modified clients, but attackers can bypass it on rooted devices.
 Treating it as one input to risk decisions at the API, alongside bot signals and account behaviour, uses it well; treating it as authentication does not.
+
+### 17.3.6 Reverse Engineering and Cloned Applications
+
+**Definition.** Reverse engineering recovers the workings of a program from what is delivered to users; cloning copies its appearance or function under
+another name.
+
+**Purpose.** The architect decides what is allowed to leave the server, because everything that leaves it can be read.
+
+**What it includes.** A decision for each element, taken before the first release.
+
+| Element | Can it be protected? | Decision |
+| :--- | :--- | :--- |
+| Keys and passwords shared by all copies, internal addresses | No | Keep them on the server; a key created on each device belongs in its key store (Section 17.3.5) |
+| Price rules, fraud rules and models | Only on the server | Send the result, not the rule |
+| Code in the app or browser | Only made harder to read | Assume that it is public |
+| Requests to the API | No | Authorize each one on the server |
+| Name, logo, texts and layout | Legally, not technically | Register the brand and monitor for copies |
+
+The Mobile Application Security Verification Standard groups the measures that raise the effort under resilience: checking the platform, detecting changes,
+and making static and dynamic analysis harder. They are an addition for applications with a real reason, such as payment or paid content. They do not replace
+the other controls.
+
+**Why it is needed.** Teams hide a key in the app and call it obfuscation. Tools now explain decompiled code in plain language, so hiding buys less time each
+year. Whoever finds the key has the same rights as the app, on every device.
+
+The layout and texts of a shop can be copied without any reverse engineering. No technical control prevents this. What limits the harm is that customers can
+recognize the genuine shop, and that copies disappear quickly. This means few official addresses, one publisher name in the app stores, sign-in that works
+only on the genuine address (Section 8.5.3) and a prepared takedown process. The sign-in protects the account, not a customer who pays on the copy. The
+[*Detection and Incident Response Handbook*]({DIR:16.2}) describes that process.
 
 **Example.** The reference retailer moved user-uploaded review images and campaign microsites to separate domains, introduced nonce-based CSP in report-only mode
 across the shop and then enforced it on checkout, account and payment pages. The backend-for-frontend for web checkout (Chapter 6) kept tokens off the browser.
@@ -684,6 +740,8 @@ added synthetic tests for challenge flows with test cards from several issuers, 
 - [ ] Browser applications handling sensitive data keep tokens on the server through a backend-for-frontend.
 - [ ] Brokers enforce topic-level grants, webhooks are verified and confirmed, and consumers are idempotent.
 - [ ] Sensitive business flows have abuse cases, server-side limits and invariants, and shared fraud signals.
+- [ ] Each service has a known, supported runtime and framework, and can be shielded or taken offline within hours.
+- [ ] No secret shared by all copies is shipped in an app or front end, and copies of the brand are monitored.
 :::
 
 ## 17.7 Chapter Review
@@ -723,3 +781,7 @@ added synthetic tests for challenge flows with test cards from several issuers, 
 - OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.
 - OWASP Foundation. *Application Security Verification Standard*, version 5.0. OWASP, 2025.
 - PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI SSC, 2024.
+- React Team. "Critical Security Vulnerability in React Server Components". React Blog, 3 December 2025.
+- PHP Group. "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now". php.net, 21 October 2026.
+- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
+- OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE. OWASP, current version.

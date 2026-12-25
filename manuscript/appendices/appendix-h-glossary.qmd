@@ -13,6 +13,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | ACME | Automatic Certificate Management Environment: the protocol for automated issuance and renewal of certificates. | 9.4.3 |
 | Admission control | Policy evaluated when a workload is deployed to a cluster, rejecting images or configurations that break the standard. | 13.2.3 |
 | Agent goal hijack | Redirecting an AI agent's objective, usually through injected content, so that it pursues an attacker's goal with its own tools. | 20.4.1 |
+| Agentic browser | A browser in which an AI agent reads pages and acts for the user. | 20.3.6 |
 | AI platform | A shared platform that provides a model gateway, approved models, evaluation and curated retrieval to teams building AI features. | 20.2.1 |
 | Assume breach | A design stance that asks what an attacker who controls a component can reach next, and limits it. | 21.1.1 |
 | Attack path | A sequence of identities, permissions, hosts and weaknesses that leads an attacker from an entry point to a crown jewel. | 4.4.2 |
@@ -54,6 +55,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | FAPI 2.0 | A high-assurance security profile of OAuth and OpenID Connect, originally for financial APIs. | 6.3.5 |
 | Federation | Trust between identity providers and applications so that users authenticate once and present assertions or tokens elsewhere. | 6.3 |
 | Guardrail | A preventive or detective control built into a platform, such as an organization policy in a landing zone. | 12.2.2 |
+| Harness (agent) | The software around a model that builds the context, calls tools, keeps memory and enforces permissions. | 20.3.7 |
 | Harvest now, decrypt later | Recording encrypted traffic today to decrypt it once quantum computers can break current public-key cryptography. | 15.4.1 |
 | HSM | Hardware security module: a tamper-resistant device that generates, stores and uses keys. | 15.2.2 |
 | Hybrid key exchange | A key exchange that combines a classical and a post-quantum algorithm, secure if either holds. | 15.4.3 |
@@ -67,9 +69,11 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | Landing zone | The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed. | 12.2 |
 | Least privilege | Granting each identity only the permissions needed for its task, for only as long as needed. | 1.1.5, 12.3.2 |
 | LINDDUN | A privacy threat modelling method covering linking, identifying, non-repudiation, detecting, data disclosure, unawareness and non-compliance. | 16.1.2 |
+| Mandate (agent payment) | A signed statement of what an agent may buy for a customer, with limits and an expiry date. | 8.2.6 |
 | Microsegmentation | Fine-grained segmentation that controls traffic between individual workloads rather than between networks. | 11.1.3 |
 | Minimum viable company (MVC) | The smallest set of services, data and people the organization needs to keep operating after a severe attack. | 21.4.1 |
 | ML-KEM, ML-DSA, SLH-DSA | The post-quantum key encapsulation and signature algorithms standardized in FIPS 203, 204 and 205. | 15.4.2 |
+| Model extraction | Reconstructing the abilities or decision rules of a model from its answers, often by training another model on them. | 20.1.6 |
 | Model gateway | A component through which all calls to AI models pass, applying authentication, guardrails, logging and quotas. | 20.2.1 |
 | mTLS | Mutual TLS: TLS in which both client and server authenticate with certificates. | 9.4.4 |
 | NAC | Network access control: admission of devices to a network segment based on their identity and posture. | 11.6 |
@@ -79,6 +83,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | P2PE | Point-to-point encryption: card data encrypted in a validated terminal and decrypted only by the payment provider. | 18.3.2 |
 | PAM | Privileged access management: vaulting, brokering, just-in-time elevation and session control for privileged accounts. | 7.4.3 |
 | Passkey | A FIDO credential that replaces passwords with a key pair bound to a site, synced or bound to a device. | 6.2.3 |
+| Patch wave | A period in which many urgent updates arrive at once. | 13.1.6 |
 | Paved road | A supported, secure-by-default way to build or run something, offered as a platform or template. | 2.3.3, 5.5.4 |
 | PAW | Privileged access workstation: a dedicated, hardened device used only for administration. | 7.4.2 |
 | PDP and PEP | Policy decision point and policy enforcement point: the components that decide and enforce access. | 7.2.1, 10.1 |
@@ -111,6 +116,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | Service mesh | An infrastructure layer that handles service-to-service traffic, typically with mutual TLS and authorization. | 11.2.3 |
 | Shadow SaaS | SaaS adopted without review, often discovered through network or identity logs. | 19.2.1 |
 | Shared responsibility model | The division of security responsibilities between a cloud or SaaS provider and its customer. | 12.1.1 |
+| Skill (agent) | A package of instructions, often with scripts, that an agent loads for a task. | 20.3.7 |
 | SPIFFE | Secure Production Identity Framework for Everyone: a standard for workload identities across platforms. | 9.2.4 |
 | SSE | Security service edge: cloud-delivered secure web gateway, CASB and zero trust network access. | 10.4.2 |
 | SSPM | SaaS security posture management: continuous checking of SaaS configurations and integrations. | 19.2.2 |

@@ -275,7 +275,7 @@ architecture should give such agents a sanctioned route, such as delegated acces
 identity with narrow scopes and the consent recorded in the preference service, while keeping payment,
 changes of address and account recovery behind steps that the customer completes in person. Schemes that
 let agents identify themselves cryptographically to websites are emerging; until they mature, the decision
-rests on behaviour and on what the agent is allowed to do.
+rests on behaviour and on what the agent is allowed to do (Section 8.2.6).
 
 ### 8.2.4 Risk-Based Authentication for Customers
 
@@ -319,6 +319,45 @@ contained and how well customers are treated determine the business impact and t
 Notifications are both a control and a risk. Alerts about new sign-ins and contact changes let customers
 spot takeover early, but attackers imitate them in phishing campaigns. Notifications should never contain
 links that ask customers to sign in, and they should point to the app or a typed address instead.
+
+### 8.2.6 Purchases by Customers' Agents
+
+**Definition.** A purchase by a customer's agent is an order that software places with the customer's
+authority, whether the customer is watching or not.
+
+**Purpose.** It lets the shop accept genuine orders from agents and prove afterwards what the customer
+had allowed.
+
+**What it includes.** Three questions kept apart, each with its own evidence. Narrow scopes for browsing,
+baskets and orders. Limits on value and frequency for each customer. Goods that agents may not buy, such
+as gift cards and scarce items. The same price, stock and return rules as for every other order, checked
+on the server. A record of the evidence with the order.
+
+| Question | Evidence | What it does not prove |
+| :--- | :--- | :--- |
+| Which agent sent the request? | A signature that matches a key published at the agent's stated web address, with a short expiry | Who really operates the agent, that it is honest, that the request is authorized, or that it is not a replay |
+| For which customer does it act? | A delegated token, issued after the customer has signed in | That the customer wants this order |
+| What did the customer allow? | Confirmation of the exact basket, or a signed mandate with limits and an expiry date | That the agent chose well |
+
+**Why it is needed.** The customer says that the order was a mistake, the operator says that the agent
+followed its instructions, and the shop has shipped the goods. Without evidence for the third question,
+the shop has little to show in a dispute, and usually bears the loss.
+
+The standards are still young. An IETF working group is defining signatures for automated traffic, still
+a draft in October 2026. The draft says plainly that a valid signature does not show that a request is
+authorized. Open payment protocols for agents separate two cases: the customer confirms a finished
+basket, or signs in advance what the agent may buy while the customer is away. The second case needs
+tighter limits, because nobody looks at the basket.
+
+The default remains that of Section 8.2.3: the customer completes the payment in person. A mandate signed
+in advance is an exception for small amounts, known delivery addresses and named goods. A new address or
+account recovery is never covered by it. The confirmation must come from the customer through a page or
+device that the agent does not control. The shop checks the signature, limits, expiry and revocation, and
+accepts each mandate only as often as it allows. The rules for authenticating the payment, such as strong
+customer authentication in the European Union, still apply.
+
+The [*Enterprise AI Governance Handbook*]({AIG:19.4}) covers which orders the enterprise accepts and its
+remaining duties as seller.
 
 **Example.** After the credential stuffing attack described in Chapter 1, the reference retailer deployed
 bot detection at the edge, breached password screening, rate limiting aware of residential proxies and
@@ -824,6 +863,8 @@ linking events were added to the takeover detection rules.
 - [ ] Tenant isolation is enforced in services and tested on every data path.
 - [ ] Passkeys are offered to customers, passwords can be removed, and recovery is proportionate to
   account value.
+- [ ] Orders by customers' agents carry evidence of the agent, the customer and what the customer
+  allowed.
 :::
 
 ## 8.7 Chapter Review
@@ -866,3 +907,6 @@ linking events were added to the takeover detection rules.
 - W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 2*. W3C Recommendation,
   2021.
 - European Data Protection Board. *Guidelines 05/2020 on consent under Regulation 2016/679*. EDPB, 2020.
+- Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft
+  draft-ietf-webbotauth-httpsig-protocol-01, October 2026.
+- *Agent Payments Protocol (AP2) Specification*. Open specification, version 0.2 (labelled example).

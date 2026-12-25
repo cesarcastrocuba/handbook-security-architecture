@@ -141,11 +141,49 @@ Allow-listing suits servers better than user devices. A database server or a sto
 known, stable set of software; allowing only that set stops most malware outright. The effort that makes
 allow-listing hard on laptops is much smaller on single-purpose servers.
 
-**Example.** The reference retailer reduced its server base images from 17 to 4 and its container base images
-from 41 to 6, all owned by the platform team and rebuilt weekly. Cloud workloads were redeployed from new images at
+### 13.1.6 Preparing for Waves of Patches
+
+**Definition.** Preparation for patch waves is the ability to install many urgent updates in a short time, without
+treating each one as a project.
+
+**Purpose.** It keeps the estate protected when flaws are found faster than change boards meet.
+
+**What it includes.** Fewer systems reachable from the internet. Automatic updates as the default, in short stages:
+a small group first, then the rest within hours if health checks pass, with a tested way back. Updates without a
+restart where the platform offers them. An emergency change that is approved in advance for named classes of
+system. Capacity to restart a whole fleet in one night, in groups, so that services stay available. Replacement of
+systems that no longer receive updates. Isolation for systems that must wait, such as operational technology
+(Chapter 18).
+
+When not everything can be patched at once, the order matters.
+
+| Order | Systems | Reason |
+| :--- | :--- | :--- |
+| First | Everything reachable from the internet | Anyone can attack it |
+| Second | Security and identity systems | They protect all the others |
+| Third | Shared hosts that run code from several teams or customers | One local flaw opens every workload on the host |
+| Then | The remaining estate, by business value | The normal process is enough |
+
+The first two rows follow the NCSC's advice; the others are this handbook's. Within each row, flaws that are
+already being exploited come first (Section 13.1.4).
+
+**Why it is needed.** Old code is being searched again with new tools. In 2026, one research team used AI agents to
+examine parts of the Linux kernel. Its 59 reports covered flaws that were 8.1 years old on average, and one had
+been there for at least 21 years. The United Kingdom's National Cyber Security Centre (NCSC) warned in May 2026 of
+a wave of patches. In December it advised organizations to patch their internet-facing systems within hours.
+
+A flaw that needs local access is often ranked low. On a container host, the kernel is shared, so the same flaw can
+turn one exploited web application into control of the whole host. Workloads that run untrusted code therefore
+belong in stronger isolation (Section 13.3.5). Without live patching, an installed kernel update protects nobody
+until the host has restarted. The report should show what is active in memory, meaning the running version and any
+live patches, not only the package that is installed.
+
+**Example.** The reference retailer reduced its server base images from 17 to 4 and its container base images from
+41 to 6, all owned by the platform team and rebuilt weekly. Cloud workloads were redeployed from new images at
 least every 14 days. Vulnerabilities listed as known exploited were remediated within 7 days on internet-facing
 systems and 14 days elsewhere. Median remediation time for critical vulnerabilities on internet-facing systems fell
-from 41 days to 6.
+from 41 days to 6. These targets were set for normal operation; for a patch wave, the pre-approved emergency change
+aims at hours for internet-facing systems.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Too many base images. Every team builds its own images from different sources, and nobody can rebuild them all
@@ -589,9 +627,9 @@ Choose how to protect highly sensitive data during processing in cloud.
 
 ## 13.5 End-User Devices, Media and Physical Security {#sec-devices-media-physical}
 
-Security architecture extends to the laptops, phones, handhelds and back-office PCs that people use, the media
-that store data, and the buildings where systems and people work. These are where attackers often start, where data
-is lost most mundanely and where physical access can undo logical controls.
+Security architecture extends to the laptops, phones, handhelds and back-office PCs that people use, the AI agents
+that run on them, the media that store data, and the buildings where systems and people work. These are where
+attackers often start, where data is lost most mundanely and where physical access can undo logical controls.
 
 ### 13.5.1 Endpoint Management and Protection
 
@@ -696,6 +734,40 @@ plugged into a store network can reach; tamper-evident seals and inspections det
 encryption protects a stolen back-office PC. Each physical risk should be mapped to the combination of physical and
 logical controls that addresses it.
 
+### 13.5.6 AI Agents on Employee Devices
+
+**Definition.** AI agents on employee devices are programs that read files, run commands or operate applications
+with the rights of the signed-in user.
+
+**Purpose.** Clear rules let staff use such agents without giving them everything that the user can reach.
+
+**What it includes.** An inventory of installed agents, drawn from endpoint management. Approved products with
+central settings that the user cannot loosen. Access to named folders, enforced by an operating system sandbox and
+not only by a setting of the agent. Network access limited to approved destinations. No access to key stores,
+browser sessions or developer credentials. Confirmation for what leaves the sandbox, deletes data or sends
+messages; routine commands inside it run without a prompt (Section 20.3.4). Extensions only from an approved
+catalogue (Section 20.3.7). Agent logs in the endpoint telemetry.
+
+The kinds of agent differ in reach, and so do the rules.
+
+| Kind | What it reaches | Rule |
+| :--- | :--- | :--- |
+| Assistant that receives chosen files (not yet an agent) | What the user hands over | Approved provider terms |
+| Desktop or command-line agent | Folders, commands and the user's sessions | Named folders, a sandbox and managed settings |
+| Browser agent | Every site where the user is signed in | A separate profile without sensitive sites (Section 20.3.6) |
+| Personal agent that is always on | Mail, chat and files, with instructions arriving by message | Not on company devices or accounts |
+
+**Why it is needed.** An agent with the user's rights needs no exploit to do harm. It is enough that a document
+tells it what to do. Malware can also use an agent that is already installed: in a case of August 2025, a
+manipulated software package instructed the AI tools on developers' machines to look for sensitive files; the
+attackers were after access tokens, SSH keys and other secrets.
+
+Personal agents that are always on deserve a decision of their own. They keep credentials for many services,
+install extensions and accept orders from a chat. OWASP cites a scan of February 2026 that found more than 135,000
+instances of one such agent exposed to the internet. A ban alone moves them to private devices that are signed in
+to company mail. The ban therefore needs conditional access (Section 13.5.2), consent rules for connected
+applications, and an approved tool for the same work.
+
 **Example.** The reference retailer managed about 2,600 laptops, 1,900 shared handhelds and 900 back-office PCs through
 unified endpoint management, with full-disk encryption at enrolment and endpoint detection on all laptops and PCs.
 Removable storage was blocked on back-office PCs; price and promotion files were delivered through a managed transfer
@@ -769,6 +841,9 @@ for emergency fixes that still met the policies.
 - [ ] Confidential computing, where used, releases keys only after attestation.
 - [ ] Devices are managed and encrypted from enrolment, removable media are controlled, and disposal includes verified
   sanitization.
+- [ ] Emergency patching is approved in advance, starts with internet-facing systems, and is confirmed by the
+  running version or the active live patch.
+- [ ] AI agents on devices are inventoried, limited to named folders and centrally configured.
 :::
 
 ## 13.7 Chapter Review
@@ -812,3 +887,8 @@ for emergency fixes that still met the policies.
 - ISO/IEC 27002:2022, *Information security, cybersecurity and privacy protection — Information security controls*.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*.
   O'Reilly, 2024.
+- Whitehouse, O. "Preparing for a 'Vulnerability Patch Wave'". National Cyber Security Centre UK, 1 May 2026.
+- Haigh, P. "A Major Step Change in AI's Offensive Cyber Capability Demands a Response". National Cyber Security
+  Centre UK, 1 December 2026.
+- Microsoft. "Lessons from 59 Linux Kernel Bug Reports". Microsoft Security Blog, 11 November 2026.
+- Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29 October 2026.
