@@ -58,6 +58,7 @@ These items check how people, customers, partners, workloads and agents authenti
 | Workloads use platform-issued identities; no long-lived secrets in code or pipelines | Workload identity design; secret scan result | 9.2, 9.3 |
 | AI agents act with delegated, scoped credentials and are registered | Agent registry entry; delegation design | 9.5 |
 | Access decisions use the zero trust policy service and the required signals | Policy enforcement point; signals used | 10.1 |
+| Orders placed by customers' agents record the agent, the customer and the permission | Order record with evidence | 8.2.6 |
 
 : Identity and access checklist
 
@@ -78,6 +79,8 @@ These items check that the system runs in a defensible place, mostly through inh
 | Admission policies, network policies and runtime detection apply to the workloads | Cluster policy configuration | 13.2.3–13.2.5 |
 | Vulnerabilities are fixed within the standard's deadlines | Vulnerability report against service levels | 13.1.4 |
 | End-user and store devices are managed, encrypted and meet posture rules | Device management records | 13.5 |
+| Emergency patches have an agreed order, and the running version or the active live patch is confirmed | Exercise result; version report | 13.1.6 |
+| AI agents on user devices are approved, limited to named folders and centrally configured | Device inventory; managed settings | 13.5.6 |
 
 : Networks, cloud and platforms checklist
 
@@ -116,6 +119,8 @@ These items check the code the business exposes and the logic it implements (Cha
 | Front ends use a content security policy and control third-party scripts | Policy; script inventory | 17.3.2, 17.3.3 |
 | Events and webhooks are authenticated, integrity-protected and minimized | Broker grants; signature verification | 17.4 |
 | Abuse cases are modelled and business invariants enforced server-side | Abuse cases; invariants | 17.5.2, 17.5.4 |
+| Runtime and framework versions are known and supported, with a way to shield the service | Version register; edge rule or shutdown test | 17.1.6 |
+| Apps and front ends ship no secret shared by all copies and no rule that only the client enforces | Test with a changed client | 17.3.6 |
 
 : Applications and APIs checklist
 
@@ -138,6 +143,10 @@ These items check the domains where security architecture meets different owners
 | Agent designs are reviewed against the OWASP Top 10 for Agentic Applications, including memory poisoning and cascading failures | Review record | 20.4.1 |
 | Model providers and AI features in SaaS are assessed as suppliers, with terms on retention, training use and incident notice | Supplier record; contract | 19.2.3 |
 | AI services have a tested degraded mode and can be switched off without a release | Runbook; test record | 21.4.3 |
+| Limits against model extraction apply to groups of accounts | Limit configuration | 20.1.6 |
+| Browsing agents have their own profile and separate lists for reading and acting | Agent configuration; test page | 20.3.6 |
+| Agent extensions are reviewed, fixed in version and removable everywhere | Catalogue entry | 20.3.7 |
+| Approval covers exactly the action that is executed | Test with a changed address | 20.3.8 |
 
 : Operational technology, third parties and AI checklist
 

@@ -137,6 +137,8 @@ This appendix brings together, in one place, the security frameworks, standards,
 | NIST AI 100-2 | NIST, E2025 edition | Taxonomy of adversarial machine learning attacks | 20 |
 | OWASP Top 10 for LLM Applications | OWASP, 2026 edition | Risks of applications built on large language models | 17, 20 |
 | OWASP Top 10 for Agentic Applications | OWASP, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 6, 20 |
+| OWASP Agentic Skills Top 10 | OWASP, version 1.0, draft under review (2026) | Risks of skills and other agent extensions | 20 |
+| Careful Adoption of Agentic AI Services | Cyber security agencies of five countries, May 2026, updated December 2026 | Guidance on harness, privileges, approvals and providers of agents | 20 |
 | ISO/IEC 42005 | ISO/IEC, 2025 edition | AI system impact assessment | 16, 20 |
 | ETSI EN 304 223 | ETSI, V2.1.1 (2025) | Baseline cyber security requirements for AI models and systems | 19, 20 |
 | NIST IR 8596 (Cyber AI Profile) | NIST, preliminary draft (2025) | CSF 2.0 outcomes for securing AI, AI-enabled defence and AI-enabled attacks | 20 |
