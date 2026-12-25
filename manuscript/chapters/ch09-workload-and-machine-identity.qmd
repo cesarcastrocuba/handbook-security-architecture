@@ -856,3 +856,4 @@ renewal in a test environment.
   and Certificate-Bound Access Tokens*. IETF RFC 8705, 2020.
 - Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*. IETF RFC
   8693, 2020.
+- Section 9.5 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.3, Agent Identity and Delegated Access]({AIS:16.3}); *Enterprise AI Governance Handbook*, [Section 19.2, Agent Registry and Identity]({AIG:19.2}).
