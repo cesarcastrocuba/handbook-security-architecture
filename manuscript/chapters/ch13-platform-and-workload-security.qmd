@@ -466,8 +466,8 @@ strongest boundary.
 | :--- | :--- | :--- |
 | Process on a shared host | Containers with Docker, Podman or containerd | The shared kernel |
 | User-space kernel | gVisor | The interception layer, then the kernel |
-| WebAssembly runtime | Wasmtime, WasmEdge | The runtime and the capabilities it grants |
-| Micro-virtual machine | Firecracker, Kata Containers, Cloud Hypervisor | The minimal hypervisor |
+| WebAssembly runtime | WasmEdge, Wasmtime | The runtime and the capabilities it grants |
+| Micro-virtual machine | Cloud Hypervisor, Firecracker, Kata Containers | The minimal hypervisor |
 | Full virtual machine or separate host | Hypervisors of the cloud platforms; dedicated hosts | The hypervisor or the physical separation |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
