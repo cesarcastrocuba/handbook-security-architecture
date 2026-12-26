@@ -85,6 +85,25 @@ several providers — for example a partner's provider or a social login — and
 applications in one format. Synchronization between directories, with a declared direction and
 authority for each attribute.
 
+**Market examples (as of December 2026).**
+
+| Kind | Examples |
+| :--- | :--- |
+| Workforce identity provider | Google Cloud Identity, JumpCloud, Microsoft Entra ID, Okta Workforce Identity, Ping Identity; Keycloak (open source) |
+| Customer identity (Chapter 8) | Amazon Cognito, Auth0, Microsoft Entra External ID, Ping Identity; Keycloak, Ory (open source) |
+| Privileged access (Chapter 7) | BeyondTrust, CyberArk, Delinea, Teleport; HashiCorp Vault and OpenBao for secrets |
+| Identity governance (Chapter 7) | Omada, SailPoint, Saviynt; Evolveum midPoint (open source) |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Workforce identity providers serve employees and contractors, with tight integration into devices and
+business applications. Customer identity platforms are built for millions of users, self-service
+registration and branding, as Chapter 8 explains. Privileged access tools broker and record
+administrative sessions and keep secrets out of people's hands. Identity governance tools run access
+requests, reviews and the joiner, mover and leaver processes. Large organizations often buy them
+from different vendors; some suites cover several rows, which simplifies integration and deepens
+dependence. Open-source options cover most rows and shift the effort from licences to operation.
+
 **Why it is needed.** Organizations that treat "the directory" as a single thing end up with legacy
 protocols reaching cloud applications, cloud administrators managed in an on-premises domain, or the
 reverse. Distinguishing the roles lets the architecture keep legacy dependencies contained while new
@@ -698,7 +717,7 @@ authentication and replays them from the attacker's environment.
 **Purpose.** It bypasses authentication entirely, including multi-factor authentication.
 
 **What it includes.** Theft by information-stealing malware on endpoints, by malicious browser extensions,
-by cross-site scripting and by adversary-in-the-middle proxies. Theft of refresh tokens from mobile
+by cross-site scripting and by adversary-in-the-middle proxies. Two related tricks obtain tokens without stealing them: *consent phishing* makes a user grant a malicious application access through a genuine consent screen, and *device code phishing* makes a user enter an attacker's code on a genuine sign-in page. Defences against them are admin approval for applications that request broad permissions, and disabling the device code flow where no device needs it. Theft of refresh tokens from mobile
 devices or developer machines. Defences: sender-constrained tokens, short lifetimes, refresh rotation with
 reuse detection, binding sessions to device posture, re-evaluation of sessions on context change,
 endpoint protection against information stealers and the BFF pattern for browsers.

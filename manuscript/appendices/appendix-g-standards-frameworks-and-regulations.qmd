@@ -37,6 +37,7 @@ This appendix brings together, in one place, the security frameworks, standards,
 
 | Reference | Issuer and edition | Use in security architecture | See |
 | :--- | :--- | :--- | :--- |
+| eIDAS Regulation, revised | Regulation (EU) 2024/1183; wallets by 24 December 2026, acceptance by regulated private parties and very large platforms from December 2027 | European Digital Identity Wallets, selective disclosure, relying party registration | 8.5.6 |
 | NIST SP 800-63-4 | NIST, Digital Identity Guidelines (2025) | Identity, authenticator and federation assurance levels | 6, 8 |
 | WebAuthn and FIDO2 | W3C Web Authentication Level 2 (2021); FIDO Alliance specifications | Phishing-resistant authentication and passkeys | 6, 8 |
 | SAML 2.0 | OASIS | Federation with legacy and enterprise applications | 6 |
