@@ -68,6 +68,11 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Thorgersen, S. and Silva, P. I. *Keycloak — Identity and Access Management for Modern Applications*, 2nd ed. Packt, 2023. (Labelled product example.)
 - W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 2*. W3C Recommendation, 2021.
 
+- European Union. *Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards
+  establishing the European Digital Identity Framework*. 2024.
+- Federal Bureau of Investigation and partners. Public service announcements on North Korean IT
+  workers posing as remote employees. 2022–2025.
+
 ## Infrastructure, Data, Cryptography and Privacy
 
 - Barker, E. and Roginsky, A. *Transitioning the Use of Cryptographic Algorithms and Key Lengths*. NIST Special Publication 800-131A Revision 2, 2019.
@@ -163,3 +168,25 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures*. NIST Special Publication 800-55 Volume 1, 2024.
 - National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 2: Developing an Information Security Measurement Program*. NIST Special Publication 800-55 Volume 2, 2024.
 - National Institute of Standards and Technology. *Open Security Controls Assessment Language (OSCAL)*. NIST, current version.
+
+## Documentation for the Market Examples
+
+The tables marked "Market examples (as of December 2026)" name products as examples, not as
+recommendations. Their documentation is updated continuously and is cited without a date.
+
+- Amazon Web Services. *AWS Security Reference Architecture*; *AWS Foundational Security Best
+  Practices*; documentation of AWS WAF and AWS Network Firewall.
+- Center for Internet Security. *CIS Benchmarks* for cloud platforms.
+- Google Cloud. *Enterprise foundations blueprint*; documentation of Google Cloud Armor, Cloud Next
+  Generation Firewall and Security Command Center.
+- Microsoft. *Microsoft Cybersecurity Reference Architectures*; *Microsoft cloud security
+  benchmark*; documentation of Azure Web Application Firewall, Azure Firewall, Microsoft Entra ID and
+  Microsoft Entra External ID.
+- OWASP Foundation. *OWASP Core Rule Set*; Coraza and ModSecurity projects.
+- Open-source projects, from their repositories: Calico, Cilium, Cloud Hypervisor, containerd,
+  Docker, Evolveum midPoint, Firecracker, gVisor, Kata Containers, Keycloak, nftables, OpenBao,
+  OPNsense, Ory, pfSense Community Edition, Podman, Squid, WasmEdge, Wasmtime.
+- Vendors, from their product documentation: Akamai, Amazon Cognito, Auth0, BeyondTrust, Cato
+  Networks, Check Point, Cisco, Cloudflare, CyberArk, Delinea, F5, Fastly, Fortinet, HashiCorp Vault,
+  Imperva, JumpCloud, Juniper Networks, Netskope, Okta, Omada, Palo Alto Networks, Ping Identity,
+  SailPoint, Saviynt, Teleport, Zscaler.

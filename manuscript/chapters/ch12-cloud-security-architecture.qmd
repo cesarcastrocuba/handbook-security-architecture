@@ -154,6 +154,29 @@ Matrix version 4 (Chapter 5). ISO/IEC 27017, which provides cloud-specific guida
 for both providers and customers. Providers' security benchmarks and well-architected frameworks, as
 labelled examples. CIS Benchmarks for cloud platforms (Chapter 3).
 
+The large providers publish their own security reference architectures and benchmarks. They play
+the role that well-architected frameworks play for the whole workload.
+
+**Market examples (as of December 2026).**
+
+| Provider or body | Reference architecture | Benchmark or control set |
+| :--- | :--- | :--- |
+| Amazon Web Services | AWS Security Reference Architecture | AWS Foundational Security Best Practices |
+| Center for Internet Security | Not applicable | CIS Benchmarks for each major cloud platform |
+| Google Cloud | Enterprise foundations blueprint | Security foundations guidance and Security Command Center findings |
+| Microsoft | Microsoft Cybersecurity Reference Architectures (MCRA) | Microsoft cloud security benchmark |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+A reference architecture shows how the provider's own services fit together: separate accounts for
+logging and security tooling, central identity, guardrail policies and detection. A benchmark is a
+list of settings that can be checked automatically, and posture tools (Section 12.4.1) report
+against it. The CIS Benchmarks are written by a community and cover each provider in a similar way,
+which makes them the usual choice for a common baseline across clouds. The providers' own benchmarks
+go deeper into their services and follow their changes faster. A multi-cloud estate typically uses
+the CIS Benchmarks for the common baseline and each provider's reference architecture for the design
+inside that cloud.
+
 **Why it is needed.** Cloud introduces control areas — organization policies, identity federation for
 workloads, control plane logging — that general frameworks treat briefly. Cloud-specific frameworks fill
 those gaps.

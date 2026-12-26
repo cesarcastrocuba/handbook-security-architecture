@@ -254,6 +254,7 @@ Automated abuse in retail goes well beyond sign-in, and each form targets someth
 | Fake account creation | Sign-up incentives and promotions | Challenge, slow down, block |
 | Promotion abuse | Discount and loyalty budgets | Monitor and limit per device or account |
 | Gift card cracking | Stored balances | Rate limits, challenge, block |
+| AI crawlers and assistants fetching pages | Content, catalogue and capacity | Decide what is licensed; robots rules, signed agent requests where offered, rate limits |
 | Scalping of limited products | Fair access to scarce items | Challenge at checkout, purchase limits |
 | Inventory denial by basket hoarding | Stock available to genuine customers | Basket expiry, limits per session |
 | Price scraping | Pricing data | Monitor, slow down or serve alternative content |
@@ -807,6 +808,41 @@ Choose the recovery path for a customer account with high value.
 | Verified email or phone only | Low-value accounts | Simple; account strength equals the email or phone account |
 | Verified channel plus waiting period and notifications | Accounts with balances or stored payment methods | Gives rightful customers time to react; delays legitimate recovery |
 | Identity verification through a trusted provider | Very high value or regulated services | Strong; cost and friction, and sensitive data to handle |
+:::
+
+### 8.5.6 Digital Identity Wallets
+
+**Definition.** A digital identity wallet is an application in which a person holds credentials,
+such as proof of identity, age or a licence, and presents them to a relying party with their
+consent.
+
+**Purpose.** It lets the organization verify a fact about a customer at high assurance without
+collecting a copy of the document.
+
+**What it includes.** Under the revised eIDAS Regulation, (EU) 2024/1183, each Member State must
+make at least one European Digital Identity Wallet available by 24 December 2026. From the end of
+December 2027, private parties that must authenticate customers strongly by law or contract, and
+very large online platforms, must accept it; micro and small enterprises are exempt. Selective
+disclosure lets the customer prove "over 18" without revealing the date of birth. Credentials are
+signed by the issuer and checked by the relying party against trusted issuer lists. The relying
+party registers with the national authority and states what it will ask for. The architecture
+treats the wallet as one more proofing method behind the customer identity platform (Section
+8.5.1), not as a separate sign-in system.
+
+**Why it is needed.** Age checks and identity proofing today often mean photos of documents, stored
+for years, and a breach waiting to happen. A wallet presentation gives the same assurance and leaves
+nothing worth stealing. For a retailer outside the mandatory scope, acceptance is a choice. Customers
+will soon expect it wherever a document was asked for before.
+
+**Example.** The reference retailer asks for proof of age for alcohol deliveries and identity
+checks for financing above 1,000 euros. It planned wallet acceptance for both in 2027, in the
+countries where wallets were live. The design kept the existing document check as a fallback, and
+it stored only the result, the issuer and the time, never the attributes.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Asking the wallet for everything. Requesting full name, address and date of birth to check an age
+throws away the main benefit. Request the one attribute the decision needs, and register only that
+with the authority.
 :::
 
 ## 8.6 Worked Example — Merging Customer Accounts After the Acquisition {#sec-customer-identity-worked-example}
