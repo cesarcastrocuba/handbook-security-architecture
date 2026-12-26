@@ -5,7 +5,7 @@
 | Title | Security Architecture Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.12.1 |
+| Version | 1.13.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.4.0 | December 2026 | Figures edition: 30 new figures, at least one in every chapter, drawn in the book's transparent style for sections that had none, such as the ISO/IEC 27001 management system (Chapter 3), risk treatment options (Chapter 4), email authentication (Chapter 11), confidential computing attestation (Chapter 13) and the ransomware attack chain (Chapter 21); the book now holds 122 figures, and figure numbers within each chapter follow the new order; toolkit 0.44.0: on a phone, the table of contents opens on the left |
+| 1.13.0 | December 2026 | Market examples and new subjects: Chapter 8 adds digital identity wallets under the revised eIDAS Regulation and AI crawlers among bots, Chapter 7 the verification of new hires against fraudulent remote workers, Chapter 6 consent and device code phishing, and Chapter 13 the ClickFix lure. Chapters 6, 11, 12 and 13 add dated tables of market examples, each with an explanation of the categories: identity platforms, firewalls, web application firewalls, security service edge, cloud security reference architectures and isolation levels. Products are named only in these tables, as examples and not recommendations. Appendix G, the glossary and the references follow. |
 | 1.12.1 | December 2026 | Links to a new case: Section 13.5 links to the companion case on AI agents on employee laptops, and the link lock is refreshed. No other text changes. |
 | 1.12.0 | December 2026 | On the web, Reference Cards listed right after the Overview in Study this book, with a box on the Overview, a link to each chapter's card from the study pages, an index and a full-screen button under each card (toolkit 0.51.0) |
 | 1.11.0 | December 2026 | Current attacks edition: nine new units on orders placed by customers' agents (8.2.6), waves of patches (13.1.6), AI agents on employee devices (13.5.6), flaws in runtimes and frameworks (17.1.6), reverse engineering and cloned applications (17.3.6), model extraction (20.1.6), agents that use the web (20.3.6), the harness and its extensions (20.3.7) and approval bound to the action (20.3.8), with new sources, checklist items and glossary terms |

@@ -76,6 +76,28 @@ payment service on HTTPS", rather than as address ranges. Rule owners and expiry
 Periodic review and removal of unused rules, informed by flow logs. Change control that requires a design
 reference for new rules.
 
+Allowed flows are enforced by firewalls of different kinds, often several on one path. The table
+groups them by where they stand.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it inspects |
+| :--- | :--- | :--- |
+| Next-generation firewall, appliance or virtual | Check Point Quantum, Cisco Secure Firewall, Fortinet FortiGate, Juniper SRX, Palo Alto Networks | Applications, users and threats at zone boundaries |
+| Native to a cloud platform | AWS Network Firewall, Azure Firewall, Google Cloud Next Generation Firewall | Traffic between networks of that cloud |
+| Inside clusters and hosts | Kubernetes network policies with Calico or Cilium; host firewalls such as nftables | Flows between workloads (Section 11.1.3) |
+| Open source for sites | OPNsense, pfSense Community Edition | Small sites and laboratories |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Next-generation firewalls recognize applications and users, not only addresses and ports, and they
+add intrusion prevention; they suit zone boundaries in data centres and sites. Cloud-native firewalls
+are managed services that scale with the cloud network, with fewer features and no hardware to run.
+Network policies and host firewalls enforce flows between individual workloads, which a boundary
+firewall cannot see. Open-source firewalls are practical for small sites and test environments. A
+design usually needs two of these layers: one at the boundary of each zone and one between
+workloads. The allowed-flow matrix is written once, and each layer enforces its part of it.
+
 **Why it is needed.** Rule sets grow by accretion: every project adds rules, few are removed, and after a
 few years nobody knows which ones are needed. Overly broad rules, such as "any to any" between zones,
 silently undo segmentation.
@@ -335,6 +357,29 @@ requests, often generated from API specifications. Virtual patching: temporary r
 a known vulnerability until the application is fixed. Deployment in front of applications, at a content
 delivery network, a cloud load balancer or an API gateway. Tuning to reduce false positives, and logging for
 detection.
+
+WAFs are offered in four forms. The form decides where the WAF sees traffic and who operates it,
+more than the rule set does.
+
+**Market examples (as of December 2026).**
+
+| Form | Examples | Fits when |
+| :--- | :--- | :--- |
+| At a content delivery network | Akamai App and API Protector, Cloudflare WAF, Fastly Next-Gen WAF | Public sites with global traffic and denial-of-service exposure |
+| Native to a cloud platform | AWS WAF, Azure Web Application Firewall, Google Cloud Armor | Applications behind that cloud's load balancers |
+| Appliance or software | F5 BIG-IP Advanced WAF, Fortinet FortiWeb, Imperva Web Application Firewall | On premises, or one policy across clouds |
+| Open source | Coraza, ModSecurity, each with the OWASP Core Rule Set | Own operation, full control of rules |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+A WAF at a content delivery network stops attacks far from the origin and absorbs volume, but it
+sees only traffic that passes through that network. A WAF native to a cloud platform is configured
+with the same tools as the rest of that cloud, and it ends at the cloud's boundary. Appliances and
+software WAFs can follow an application anywhere, at the price of operating them. Open-source
+engines with the OWASP Core Rule Set give full control and transparency of rules, and they need a
+team that tunes them. Many retailers combine two forms: a network edge for public sites and a cloud
+WAF or gateway policy for internal and partner APIs. What matters most in each form is the same:
+rules in version control (Section 11.3.5), a tuning process and logs that reach detection.
 
 **Why it is needed.** Applications have vulnerabilities, and fixing them takes time. A WAF reduces exposure to
 widely exploited techniques and buys time when a new vulnerability is disclosed.
@@ -646,6 +691,24 @@ filtering and logging.
 for users, on premises or delivered from the cloud as part of security service edge (Chapter 10). URL
 categorization and threat intelligence. Malware scanning of downloads. Logging of requests with user or
 workload identity. Authentication of users and workloads to the proxy.
+
+**Market examples (as of December 2026).** Security service edge, which delivers the gateway, private
+access and cloud access controls as one service:
+
+| Kind | Examples | Note |
+| :--- | :--- | :--- |
+| Security service edge offered by a security vendor | Cato Networks, Cisco Secure Access, Cloudflare One, Netskope One, Palo Alto Networks Prisma Access, Zscaler | Usually with software-defined WAN for a full SASE |
+| Open source building blocks | Squid as a forward proxy | For servers; no user-facing service edge |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Security service edge moves the secure web gateway, private access to internal applications and
+cloud access controls into one service delivered from the provider's points of presence. Users are
+protected wherever they work, and policy follows identity rather than location. Adding software-defined
+WAN for sites makes it secure access service edge (SASE), described in Chapter 10. The services differ
+mainly in the density of points of presence, the depth of data protection and how well they integrate
+with the organization's identity provider. Servers rarely need the full service: an explicit proxy
+with an allow-list, which open-source software provides, is often enough for them.
 
 **Why it is needed.** Firewalls see addresses; proxies see names and requests. Policies such as "allow only the
 payment provider's API" or "block newly registered domains" need application-layer visibility.

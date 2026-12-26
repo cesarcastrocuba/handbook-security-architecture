@@ -29,11 +29,13 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | CIAM | Customer identity and access management: the platform for customer registration, sign-in, consent and account recovery. | 8.1 |
 | Clean room (data) | An environment in which parties analyse combined data under agreed rules without seeing each other's records. | 14.5.5 |
 | Clean room (recovery) | An isolated recovery environment in which systems are rebuilt and checked before they return to production. | 21.2.4 |
+| ClickFix | A lure that asks a user to paste and run a command to fix a fake error or pass a fake check, so that the user runs the attacker's code. | 13.5.1 |
 | CNAPP | Cloud-native application protection platform: a combination of posture management, workload protection and entitlement analysis for cloud estates. | 12.4.4 |
 | Common control framework | One set of controls, held as data, mapped to every obligation the organization must meet. | 5.3.2 |
 | Compensating control | A control that reduces the risk of a requirement that cannot be met as written. | 5.2.5, 22.4.2 |
 | Conduit | In IEC 62443, the defined communication path between two zones, with its own security requirements. | 18.2.1 |
 | Confidential computing | Processing data inside hardware-based trusted execution environments that protect it from the host. | 13.4.1 |
+| Consent phishing | Tricking a user into granting a malicious application access through a genuine consent screen. | 6.5.2 |
 | Continuous control monitoring | Automated, frequent testing of controls against their full population, replacing periodic sampling where possible. | 5.4.3, 22.3.3 |
 | Control | A safeguard with a testable statement that treats one or more risks. | 1.4.4 |
 | Crown jewel | An asset whose compromise would cause the greatest harm to the organization. | 4.4.1 |
@@ -50,6 +52,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | DPoP | Demonstrating proof of possession: an OAuth mechanism that binds tokens to a key held by the client. | 6.4.4 |
 | Enclave gateway | A policy enforcement point at a site, such as a store, that controls access to local systems and caches policy for offline operation. | 10.1.3, 10.6 |
 | Envelope encryption | Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key management service. | 14.3.2 |
+| European Digital Identity Wallet | An application provided under the revised eIDAS Regulation in which a person holds and presents identity credentials with selective disclosure. | 8.5.6 |
 | Exception | An approved, time-limited departure from a standard or control, with compensating controls. | 22.4.1 |
 | FAIR | Factor Analysis of Information Risk: a model for quantifying risk as the frequency and magnitude of loss. | 4.2.2 |
 | FAPI 2.0 | A high-assurance security profile of OAuth and OpenID Connect, originally for financial APIs. | 6.3.5 |

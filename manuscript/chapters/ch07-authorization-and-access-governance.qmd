@@ -471,6 +471,32 @@ removing dormant access automatically and expiring requested access after 90 day
 reduced the number of items in each quarterly campaign by about 70%; revocation rates in reviews rose from
 2% to 11%, a sign that reviewers were looking at what mattered.
 
+### 7.3.6 Verifying New Hires
+
+**Definition.** Hire verification establishes that the person who starts work, and who receives
+access, is the person who was interviewed and checked.
+
+**Purpose.** It closes a path in which an attacker is hired, paid and given legitimate access.
+
+**What it includes.** Identity proofing of the new hire at a higher assurance level, such as IAL2 in
+NIST SP 800-63-4, before the first credential is issued. A live check that links the person in the
+video interview to the identity document. Equipment shipped only to the verified address, and an
+alert when it is forwarded. First sign-in from a managed device, followed by enrolment of a passkey
+in a supervised session. Early signals for the security team: remote-control tools installed in the
+first days, sign-ins from networks that do not match the stated location, salary paid to accounts
+that do not match the person. The same rules apply to contractors who receive internal accounts.
+
+**Why it is needed.** Governments have warned since 2022 that operatives of at least one state apply
+for remote IT jobs under false identities, are hired, and use the access to earn money or steal
+data. Joiner processes that trust the human resources record pass the attacker's identity on with
+full birthright access. Detection is the subject of the *Detection and Response Handbook*.
+
+**Example.** The reference retailer hires about 60 remote engineers a year. After a peer company
+reported a fraudulent hire, it added a live identity check before the first credential and shipped
+laptops only to verified addresses. In the first six months, two candidates withdrew when asked to
+appear for the check, and one laptop forwarding attempt raised an alert. None of the three received
+access.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Reviewing everything, every time. Campaigns present thousands of unreadable entitlements to managers, who
 approve them all to meet the deadline. Reduce what needs review through birthright roles, expiry and
