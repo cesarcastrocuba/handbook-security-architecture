@@ -794,22 +794,6 @@ passkey and 46% of sign-ins used one; account takeover among passkey users was c
 with stored payment methods or balances above a threshold who recovered by email faced a 24-hour waiting
 period before redemptions or new payment methods, with notifications to all verified channels.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Passkeys with a password still behind them. Customers enrol passkeys but keep a password, and attackers
-stuff the password as before. Let customers remove passwords once a passkey exists, and design recovery
-so that it is not easier than signing in.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose the recovery path for a customer account with high value.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Verified email or phone only | Low-value accounts | Simple; account strength equals the email or phone account |
-| Verified channel plus waiting period and notifications | Accounts with balances or stored payment methods | Gives rightful customers time to react; delays legitimate recovery |
-| Identity verification through a trusted provider | Very high value or regulated services | Strong; cost and friction, and sensitive data to handle |
-:::
-
 ### 8.5.6 Digital Identity Wallets
 
 **Definition.** A digital identity wallet is an application in which a person holds credentials,
@@ -843,6 +827,22 @@ it stored only the result, the issuer and the time, never the attributes.
 Asking the wallet for everything. Requesting full name, address and date of birth to check an age
 throws away the main benefit. Request the one attribute the decision needs, and register only that
 with the authority.
+:::
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Passkeys with a password still behind them. Customers enrol passkeys but keep a password, and attackers
+stuff the password as before. Let customers remove passwords once a passkey exists, and design recovery
+so that it is not easier than signing in.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the recovery path for a customer account with high value.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Verified email or phone only | Low-value accounts | Simple; account strength equals the email or phone account |
+| Verified channel plus waiting period and notifications | Accounts with balances or stored payment methods | Gives rightful customers time to react; delays legitimate recovery |
+| Identity verification through a trusted provider | Very high value or regulated services | Strong; cost and friction, and sensitive data to handle |
 :::
 
 ## 8.6 Worked Example — Merging Customer Accounts After the Acquisition {#sec-customer-identity-worked-example}

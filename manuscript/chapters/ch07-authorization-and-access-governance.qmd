@@ -471,22 +471,6 @@ removing dormant access automatically and expiring requested access after 90 day
 reduced the number of items in each quarterly campaign by about 70%; revocation rates in reviews rose from
 2% to 11%, a sign that reviewers were looking at what mattered.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Reviewing everything, every time. Campaigns present thousands of unreadable entitlements to managers, who
-approve them all to meet the deadline. Reduce what needs review through birthright roles, expiry and
-dormancy removal, describe entitlements in business language and focus reviews on risk.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose how to handle an application that does not support automated provisioning.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Build a custom connector | Important application; stable API | Automated JML; connector to maintain |
-| Federate with just-in-time provisioning and periodic reconciliation | Application supports federation but not provisioning | Accounts created on use; deprovisioning relies on reconciliation |
-| Manual tickets with service levels | Low-risk application; few users | No build effort; slow and error-prone deprovisioning |
-:::
-
 ### 7.3.6 Verifying New Hires
 
 **Definition.** Hire verification establishes that the person who starts work, and who receives
@@ -512,6 +496,22 @@ reported a fraudulent hire, it added a live identity check before the first cred
 laptops only to verified addresses. In the first six months, two candidates withdrew when asked to
 appear for the check, and one laptop forwarding attempt raised an alert. None of the three received
 access.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Reviewing everything, every time. Campaigns present thousands of unreadable entitlements to managers, who
+approve them all to meet the deadline. Reduce what needs review through birthright roles, expiry and
+dormancy removal, describe entitlements in business language and focus reviews on risk.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to handle an application that does not support automated provisioning.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Build a custom connector | Important application; stable API | Automated JML; connector to maintain |
+| Federate with just-in-time provisioning and periodic reconciliation | Application supports federation but not provisioning | Accounts created on use; deprovisioning relies on reconciliation |
+| Manual tickets with service levels | Low-risk application; few users | No build effort; slow and error-prone deprovisioning |
+:::
 
 ## 7.4 Privileged and Just-in-Time Access {#sec-privileged-access}
 
