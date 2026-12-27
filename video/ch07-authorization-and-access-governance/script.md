@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 80
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # Security Architecture Handbook: chapter 7, Authorization and Access Governance
