@@ -24,8 +24,8 @@ layout of MediaForge and the edition's site (`book-html.zip`) unpacked into `_si
 - source: the chapter card's header and the first Key Takeaway
 - caption: Any text the system reads can carry instructions.
 
-Security architecture for artificial intelligence systems. Assume any text the system reads can
-carry instructions, and design so following them cannot cause harm.
+Security architecture for artificial intelligence systems. Any text the system reads can carry
+instructions, so design it so that following them cannot cause harm.
 
 ## 2. The chapter at a glance
 

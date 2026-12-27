@@ -24,8 +24,8 @@ layout of MediaForge and the edition's site (`book-html.zip`) unpacked into `_si
 - source: the chapter card's header and the first Key Takeaway
 - caption: Design as if attackers are already inside.
 
-Cyber resilience architecture. Assume breach: design each component as if its neighbors, network or
-administrators may be compromised.
+Cyber resilience architecture. The stance is to assume breach, and to design each component as if
+its neighbors, network or administrators may be compromised.
 
 ## 2. The chapter at a glance
 

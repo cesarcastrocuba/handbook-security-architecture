@@ -24,7 +24,7 @@ layout of MediaForge and the edition's site (`book-html.zip`) unpacked into `_si
 - source: the chapter card's header and the first Key Takeaway
 - caption: Give each framework one job.
 
-Security frameworks and reference architectures. Give each framework one job: derive security from
+Security frameworks and reference architectures. Each framework gets one job: derive security from
 business attributes, state outcomes, run the management system, or harden.
 
 ## 2. The chapter at a glance

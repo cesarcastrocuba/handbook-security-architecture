@@ -24,8 +24,8 @@ layout of MediaForge and the edition's site (`book-html.zip`) unpacked into `_si
 - source: the chapter card's header and the first Key Takeaway
 - caption: Tier third parties by access and dependency.
 
-Third party and ecosystem security. Add the technical view to procurement: what each third party can
-reach, how it connects and what it supplies.
+Third party and ecosystem security. It adds the technical view to procurement: what each third party
+can reach, how it connects and what it supplies.
 
 ## 2. The chapter at a glance
 
