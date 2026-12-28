@@ -722,6 +722,7 @@
     }
   ],
   "links": {
-    "feed": "https://raw.githubusercontent.com/cesarcastrocuba/handbook-security-architecture/HEAD/podcast/en.xml"
+    "feed": "https://raw.githubusercontent.com/cesarcastrocuba/handbook-security-architecture/HEAD/podcast/en.xml",
+    "spotify": "https://open.spotify.com/show/3ShKeyc0emzwq2rAsQ4EOC"
   }
 }
