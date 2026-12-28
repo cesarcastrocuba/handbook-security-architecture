@@ -1,0 +1,87 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.800
+Security architecture for
+artificial intelligence systems.
+
+00:00:04.980 --> 00:00:07.920
+Any text the system reads
+can carry instructions, so
+
+00:00:07.920 --> 00:00:10.740
+design it so that following
+them cannot cause harm.
+
+00:00:11.470 --> 00:00:13.470
+Here is the chapter at a glance.
+
+00:00:13.630 --> 00:00:17.670
+At its center, the worked example:
+securing a customer service assistant
+
+00:00:17.670 --> 00:00:21.650
+that answers order questions,
+starts returns and offers vouchers.
+
+00:00:22.070 --> 00:00:25.010
+In short, these systems
+inherit every software
+
+00:00:25.010 --> 00:00:27.410
+threat and add new ones from language.
+
+00:00:27.710 --> 00:00:31.610
+The key ideas: models and
+training data are core assets, and
+
+00:00:31.610 --> 00:00:35.510
+agents that use tools can act, so
+their authority must be designed.
+
+00:00:35.830 --> 00:00:37.570
+Six sections cover it.
+
+00:00:38.043 --> 00:00:40.663
+A question from the chapter review: why is
+
+00:00:40.663 --> 00:00:43.743
+delegated access safer than
+a broad service account?
+
+00:00:44.003 --> 00:00:44.843
+Think about it.
+
+00:00:44.843 --> 00:00:49.143
+With a broad account, any injection
+exposes everything the account reads.
+
+00:00:49.423 --> 00:00:53.883
+With access delegated by the user, the
+model sees only what that user may see.
+
+00:00:53.883 --> 00:00:57.643
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:58.133 --> 00:01:01.493
+To see it applied, the worked
+example limits the assistant to
+
+00:01:01.493 --> 00:01:05.453
+four tools, acting with a token
+from the customer's own session.
+
+00:01:06.193 --> 00:01:09.053
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:09.053 --> 00:01:11.993
+mind map and guided tour,
+then Study this book.
+
+00:01:12.733 --> 00:01:14.973
+The full chapter, with its tables and its
+
+00:01:14.973 --> 00:01:18.093
+sources, is in the Security
+Architecture Handbook.

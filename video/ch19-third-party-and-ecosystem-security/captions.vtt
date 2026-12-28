@@ -1,0 +1,87 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.300
+Third party and ecosystem security.
+
+00:00:03.320 --> 00:00:06.420
+It adds the technical view to
+procurement: what each third
+
+00:00:06.420 --> 00:00:09.140
+party can reach, how it
+connects and what it supplies.
+
+00:00:09.980 --> 00:00:12.000
+Here is the chapter at a glance.
+
+00:00:12.160 --> 00:00:16.320
+At its center, a review checklist:
+third parties inventoried and
+
+00:00:16.320 --> 00:00:21.160
+tiered by access, data and dependency,
+connecting with named accounts.
+
+00:00:21.380 --> 00:00:24.160
+In short, spend assurance effort by tier.
+
+00:00:24.440 --> 00:00:29.360
+The key ideas: many depend on the
+same few providers, so plan fallbacks
+
+00:00:29.360 --> 00:00:33.480
+and exits, and an acquisition is
+the largest onboarding there is.
+
+00:00:33.480 --> 00:00:35.040
+Six sections cover it.
+
+00:00:35.543 --> 00:00:37.443
+A question from the
+chapter review: why give
+
+00:00:37.443 --> 00:00:40.283
+supplier support staff a
+gateway with named accounts?
+
+00:00:40.463 --> 00:00:41.283
+Think about it.
+
+00:00:41.283 --> 00:00:43.163
+A network tunnel is
+simple for the supplier
+
+00:00:43.163 --> 00:00:45.563
+but gives broad access
+and weak visibility.
+
+00:00:46.043 --> 00:00:50.383
+A zero trust gateway gives narrow,
+approved and recorded access.
+
+00:00:50.943 --> 00:00:54.763
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:55.302 --> 00:00:58.242
+To see it applied, the worked
+example stages detection
+
+00:00:58.242 --> 00:01:01.542
+and logging for the acquired
+chain before the deal closes.
+
+00:01:01.742 --> 00:01:04.642
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:04.682 --> 00:01:07.662
+mind map and guided tour,
+then Study this book.
+
+00:01:08.482 --> 00:01:10.722
+The full chapter, with its tables and its
+
+00:01:10.722 --> 00:01:13.842
+sources, is in the Security
+Architecture Handbook.

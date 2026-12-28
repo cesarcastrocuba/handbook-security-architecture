@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.720
+Security architecture foundations.
+
+00:00:04.060 --> 00:00:07.560
+Security architecture is not
+products, policies or operations; it
+
+00:00:07.560 --> 00:00:11.460
+describes security services and
+controls independently of any product.
+
+00:00:12.090 --> 00:00:14.150
+Here is the chapter at a glance.
+
+00:00:14.330 --> 00:00:18.070
+At its center, where the security
+function sits: inside the architecture
+
+00:00:18.070 --> 00:00:22.630
+practice, inside security, or with
+dual reporting when both are mature.
+
+00:00:22.970 --> 00:00:28.430
+In short, it replaces controls grown one
+audit at a time with deliberate design.
+
+00:00:28.750 --> 00:00:31.670
+The key ideas: security
+exists at enterprise, solution
+
+00:00:31.670 --> 00:00:34.750
+and software level, failures
+cluster at the seams, and
+
+00:00:34.750 --> 00:00:38.130
+threats, vulnerabilities and
+controls combine into risk.
+
+00:00:38.130 --> 00:00:39.590
+Six sections cover it.
+
+00:00:40.103 --> 00:00:42.963
+A question from the chapter
+review: why were the retailer's
+
+00:00:42.963 --> 00:00:45.423
+customer service tools left
+out of the first scope?
+
+00:00:45.623 --> 00:00:46.103
+Think about it.
+
+00:00:46.103 --> 00:00:49.883
+Scoping used business
+criticality only, and those tools
+
+00:00:49.883 --> 00:00:53.743
+supported no important service,
+though their data was sensitive.
+
+00:00:54.183 --> 00:00:56.403
+Data sensitivity became
+a second criterion.
+
+00:00:56.403 --> 00:01:00.863
+The chapter review has more
+questions, answered in Appendix I.
+
+00:01:01.396 --> 00:01:05.736
+To see it applied, the worked example
+scopes a retailer's security architecture
+
+00:01:05.736 --> 00:01:10.496
+by its six important business services,
+not by a framework gap assessment.
+
+00:01:10.636 --> 00:01:13.376
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:13.376 --> 00:01:16.336
+mind map and guided tour,
+then Study this book.
+
+00:01:17.086 --> 00:01:19.326
+The full chapter, with its tables and its
+
+00:01:19.326 --> 00:01:22.446
+sources, is in the Security
+Architecture Handbook.

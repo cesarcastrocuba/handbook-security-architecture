@@ -1,0 +1,90 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.180
+Security risk engineering.
+
+00:00:03.400 --> 00:00:06.000
+A risk based architecture
+places controls by the risks
+
+00:00:06.000 --> 00:00:09.260
+they treat, not by a checklist
+or a product catalog.
+
+00:00:10.100 --> 00:00:12.000
+Here is the chapter at a glance.
+
+00:00:12.160 --> 00:00:15.940
+At its center, the factors that
+break risk into quantities, like how
+
+00:00:15.940 --> 00:00:20.340
+often attackers act and what a loss
+costs, each estimated from evidence.
+
+00:00:20.780 --> 00:00:23.240
+In short, connect risk to the architecture
+
+00:00:23.240 --> 00:00:26.540
+by scenario, and quantify
+the big decisions.
+
+00:00:26.920 --> 00:00:31.500
+The key ideas: threat modeling works
+at estate level, attack paths lead
+
+00:00:31.500 --> 00:00:35.800
+to the assets that matter, and every
+treatment has an owner and an expiry.
+
+00:00:35.860 --> 00:00:37.340
+Six sections cover it.
+
+00:00:37.833 --> 00:00:39.793
+A question from the
+chapter review: where is
+
+00:00:39.793 --> 00:00:42.433
+quantitative risk
+analysis worth its effort?
+
+00:00:42.713 --> 00:00:43.353
+Think about it.
+
+00:00:43.353 --> 00:00:47.553
+For the top scenarios and large decisions,
+such as big investments or insurance.
+
+00:00:47.713 --> 00:00:50.093
+Ratings can rank risks, but only numbers
+
+00:00:50.093 --> 00:00:52.413
+can size them against
+the cost of controls.
+
+00:00:52.513 --> 00:00:55.973
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:56.523 --> 00:01:00.443
+To see it applied, the worked example
+prices ransomware in the retailer's
+
+00:01:00.443 --> 00:01:04.723
+stores, with estimates from
+operations, finance and the insurer.
+
+00:01:05.143 --> 00:01:08.523
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:08.523 --> 00:01:11.623
+mind map and guided tour,
+then Study this book.
+
+00:01:12.376 --> 00:01:14.616
+The full chapter, with its tables and its
+
+00:01:14.616 --> 00:01:17.736
+sources, is in the Security
+Architecture Handbook.

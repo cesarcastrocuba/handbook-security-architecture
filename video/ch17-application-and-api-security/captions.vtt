@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.960
+Application and interface
+security architecture.
+
+00:00:04.160 --> 00:00:06.440
+A reference architecture
+says which requirements
+
+00:00:06.440 --> 00:00:09.180
+apply and which shared
+components meet them.
+
+00:00:09.870 --> 00:00:11.850
+Here is the chapter at a glance.
+
+00:00:11.910 --> 00:00:15.970
+At its center, the key takeaway in
+five parts, from shared components
+
+00:00:15.970 --> 00:00:19.970
+and interfaces to front ends,
+events and business logic abuse.
+
+00:00:20.310 --> 00:00:22.810
+In short, make secure applications the
+
+00:00:22.810 --> 00:00:25.450
+default with shared
+components and a baseline.
+
+00:00:25.790 --> 00:00:29.050
+The key ideas: token storage and
+script control are architecture
+
+00:00:29.050 --> 00:00:33.190
+decisions, and the costliest attacks
+abuse promotions and refunds.
+
+00:00:33.550 --> 00:00:35.310
+Six sections cover it.
+
+00:00:35.783 --> 00:00:39.703
+A question from the chapter review:
+why keep tokens out of browser storage?
+
+00:00:39.943 --> 00:00:40.783
+Think about it.
+
+00:00:40.783 --> 00:00:43.383
+Any script can steal tokens
+from browser storage,
+
+00:00:43.383 --> 00:00:45.703
+and a malicious script can
+also read them in memory.
+
+00:00:45.943 --> 00:00:48.663
+With a session kept on the
+server and a cookie that
+
+00:00:48.663 --> 00:00:51.423
+scripts cannot read, tokens
+never reach the browser.
+
+00:00:51.423 --> 00:00:55.843
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:56.393 --> 00:00:59.533
+To see it applied, the worked
+example isolates the payment page
+
+00:00:59.533 --> 00:01:03.733
+after a skimming incident, allowing
+only the scripts payment needs.
+
+00:01:04.093 --> 00:01:07.473
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:07.493 --> 00:01:10.593
+mind map and guided tour,
+then Study this book.
+
+00:01:11.336 --> 00:01:13.576
+The full chapter, with its tables and its
+
+00:01:13.576 --> 00:01:16.696
+sources, is in the Security
+Architecture Handbook.

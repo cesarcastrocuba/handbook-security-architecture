@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.260
+Workload and machine identity.
+
+00:00:03.560 --> 00:00:06.700
+Machine identities usually
+outnumber human ones, and each
+
+00:00:06.700 --> 00:00:10.100
+needs an owner, with a defined
+response when none is found.
+
+00:00:10.870 --> 00:00:12.950
+Here is the chapter at a glance.
+
+00:00:13.130 --> 00:00:17.230
+At its center, an owner question:
+for an identity with none, disable
+
+00:00:17.230 --> 00:00:21.530
+it at once, disable it after notice,
+or hand it to the platform team.
+
+00:00:21.770 --> 00:00:25.090
+In short, platforms issue
+workload identities from
+
+00:00:25.090 --> 00:00:28.830
+attestation, and federate
+them instead of storing keys.
+
+00:00:29.210 --> 00:00:32.990
+The key ideas: automate short
+lived certificates, vault the few
+
+00:00:32.990 --> 00:00:36.610
+remaining secrets, and give agents
+their own scoped identities.
+
+00:00:36.750 --> 00:00:38.190
+Six sections cover it.
+
+00:00:38.673 --> 00:00:40.513
+A question from the chapter review:
+
+00:00:40.633 --> 00:00:43.333
+certificate lifetimes of
+hours, days or months?
+
+00:00:43.433 --> 00:00:43.973
+Think about it.
+
+00:00:43.973 --> 00:00:46.713
+Hours minimize exposure
+but need mature automation.
+
+00:00:46.813 --> 00:00:49.833
+Days balance both and leave
+time to fix failed renewals.
+
+00:00:50.173 --> 00:00:54.873
+Months allow manual renewal, but mean
+long exposure and outages at expiry.
+
+00:00:54.873 --> 00:00:59.393
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:59.933 --> 00:01:03.353
+To see it applied, the worked
+example gives the order service
+
+00:01:03.353 --> 00:01:07.493
+secretless access, with an identity
+attested by its signed image.
+
+00:01:07.833 --> 00:01:11.233
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:11.233 --> 00:01:14.313
+mind map and guided tour,
+then Study this book.
+
+00:01:15.076 --> 00:01:17.316
+The full chapter, with its tables and its
+
+00:01:17.316 --> 00:01:20.436
+sources, is in the Security
+Architecture Handbook.

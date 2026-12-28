@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.340
+Zero trust architecture in depth.
+
+00:00:03.340 --> 00:00:06.540
+Zero trust separates the
+roles that decide, enforce
+
+00:00:06.540 --> 00:00:10.100
+and inform access, even when
+one product plays several.
+
+00:00:10.860 --> 00:00:12.760
+Here is the chapter at a glance.
+
+00:00:12.860 --> 00:00:16.600
+At its center, how each device class
+proves its identity and posture,
+
+00:00:16.600 --> 00:00:20.700
+and the access it gets, from
+managed laptops to shared devices.
+
+00:00:20.940 --> 00:00:24.440
+In short, one logical decision
+service fed by explicit
+
+00:00:24.440 --> 00:00:27.720
+signals, with enforcement
+close to each resource.
+
+00:00:28.560 --> 00:00:32.640
+The key ideas: zero trust comes
+through many small changes, and a
+
+00:00:32.640 --> 00:00:36.480
+valid user on a compromised device
+is still a compromised session.
+
+00:00:36.480 --> 00:00:37.840
+Six sections cover it.
+
+00:00:38.313 --> 00:00:40.453
+A question from the
+chapter review: how do you
+
+00:00:40.453 --> 00:00:42.913
+admit devices that
+cannot be fully managed?
+
+00:00:43.073 --> 00:00:44.053
+Think about it.
+
+00:00:44.053 --> 00:00:47.193
+Through browser isolation or
+a portal, which leave no data
+
+00:00:47.193 --> 00:00:50.553
+at rest, or application
+protection on personal phones.
+
+00:00:50.853 --> 00:00:53.813
+Privileged and payment access
+still need managed devices.
+
+00:00:53.813 --> 00:00:58.293
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:58.833 --> 00:01:03.353
+To see it applied, the worked example
+gives store staff zero trust access,
+
+00:01:03.353 --> 00:01:07.573
+with a certificate on each shared
+handheld and a badge tap per shift.
+
+00:01:07.713 --> 00:01:10.433
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:10.433 --> 00:01:13.413
+mind map and guided tour,
+then Study this book.
+
+00:01:14.153 --> 00:01:16.393
+The full chapter, with its tables and its
+
+00:01:16.393 --> 00:01:19.513
+sources, is in the Security
+Architecture Handbook.

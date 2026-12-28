@@ -1,0 +1,727 @@
+{
+  "schema": "mediaforge.media-lock/1",
+  "videos": [
+    {
+      "id": "en/ch01-security-architecture-foundations",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch01-security-architecture-foundations.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 1, Security Architecture Foundations",
+      "seconds": 83.9,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch01-security-architecture-foundations.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch01-security-architecture-foundations.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch01-security-architecture-foundations.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch01-security-architecture-foundations.mp3"
+      },
+      "sha256": {
+        "mp4": "09dbd1cf8fffefc223f500511ba301ee2daf8658b28eb392f30d66d1ecfd221f",
+        "poster": "20dccc032fe2f5670e67346833bf4edde669c89b89ecea152f5b076a8433832c",
+        "vtt": "d98b9d50799a410d927a4f4ff29569d9cac0ba265bc985486f2b6dc668269793",
+        "mp3": "04404f00379250549fc600277fea059505a46795820a0ffe12e989628be18f31"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7312074,
+        "poster": 103194,
+        "vtt": 2169,
+        "mp3": 976060
+      },
+      "published": "2026-12-28T13:26:21+00:00"
+    },
+    {
+      "id": "en/ch02-security-architecture-practice",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch02-security-architecture-practice.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 2, The Security Architecture Practice",
+      "seconds": 81.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch02-security-architecture-practice.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch02-security-architecture-practice.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch02-security-architecture-practice.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch02-security-architecture-practice.mp3"
+      },
+      "sha256": {
+        "mp4": "3fed0b1bb565d627f984cc5fac11e8ba16ae775507f3a066cdc0c818a1b6bf05",
+        "poster": "6ec9b7d46fa8b8eaf89477448b4b5addf21417fe65dc92783cec148429095e1f",
+        "vtt": "6e9a3aa22575cfbc2c86ec9bf216e08acb6a68a27909ba7bce04b7cf06f67482",
+        "mp3": "da5cd3bcb75b66f0d7bdd54280a05999153e1b393581f0f0ca8b5c4491a6d07b"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7758859,
+        "poster": 106552,
+        "vtt": 2109,
+        "mp3": 947849
+      },
+      "published": "2026-12-28T13:26:27+00:00"
+    },
+    {
+      "id": "en/ch03-security-frameworks-and-reference-architectures",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch03-security-frameworks-and-reference-architectures.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 3, Security Frameworks and Reference Architectures",
+      "seconds": 84.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch03-security-frameworks-and-reference-architectures.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch03-security-frameworks-and-reference-architectures.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch03-security-frameworks-and-reference-architectures.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch03-security-frameworks-and-reference-architectures.mp3"
+      },
+      "sha256": {
+        "mp4": "7bbfba023b1a7305fe5541c9609e7f0e44747e05f2ccdf68a6af9535fff92fdc",
+        "poster": "0857e0f3f81f579e7a08d93006e603f5c2fff8ce81d1cd2e00ea1ceea21cbdd8",
+        "vtt": "23da144bbd8198b27de7aa5dbb8cc02e66eb9b659a19b9478bc16dc3dbd73711",
+        "mp3": "5bffe29736f3461e903e94352940e6fdaad2ffb93d2ba22d0fe5ba97e40e8f87"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7927120,
+        "poster": 122124,
+        "vtt": 2145,
+        "mp3": 977014
+      },
+      "published": "2026-12-28T13:26:35+00:00"
+    },
+    {
+      "id": "en/ch04-security-risk-engineering",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch04-security-risk-engineering.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 4, Security Risk Engineering",
+      "seconds": 79.2,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch04-security-risk-engineering.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch04-security-risk-engineering.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch04-security-risk-engineering.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch04-security-risk-engineering.mp3"
+      },
+      "sha256": {
+        "mp4": "569b1de778af7362a5438e8e5f088365c36bf93888441d4405e53869cb597095",
+        "poster": "380fcac0a5f09adc3ede146aec5905d7e88277815b81c4e15c61b8d30aa32e0e",
+        "vtt": "a1e9e271df67d98a566d007b54f760eb6dae63baa99836d9c1f4d61b449dca94",
+        "mp3": "2965c42d4522eabf519b18daece978868195be0f2aea5dc6fcc4975826f76cb8"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7826194,
+        "poster": 99365,
+        "vtt": 2077,
+        "mp3": 919314
+      },
+      "published": "2026-12-28T13:26:52+00:00"
+    },
+    {
+      "id": "en/ch05-security-requirements-and-control-design",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch05-security-requirements-and-control-design.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 5, Security Requirements and Control Design",
+      "seconds": 79.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch05-security-requirements-and-control-design.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch05-security-requirements-and-control-design.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch05-security-requirements-and-control-design.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch05-security-requirements-and-control-design.mp3"
+      },
+      "sha256": {
+        "mp4": "8706e6ad6ced52dc620252cff3834b5597e63a99c410d983b0c3d42f5d1cf720",
+        "poster": "244a7310f1e97d4c1d0a001ceaa1a037ab0cf03dc563901a300fa5ba48735b0c",
+        "vtt": "5da37edc5fd1fd72d18a44e71579fef31fddeffdfdb9b14650dbd28657d2adb5",
+        "mp3": "b86c28e2015931a8207004f91014a138055dfd53aeacb66dff59cbd838ac6b6f"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7289237,
+        "poster": 116338,
+        "vtt": 1991,
+        "mp3": 917761
+      },
+      "published": "2026-12-28T13:26:58+00:00"
+    },
+    {
+      "id": "en/ch06-identity-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch06-identity-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 6, Identity Architecture",
+      "seconds": 79.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch06-identity-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch06-identity-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch06-identity-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch06-identity-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "91160a8374cb1874da7d3a68dc8e46b85385a8c473cf9f5653cfe7c6fca7a0dc",
+        "poster": "313be1c669796dcc5810c636bb031ad68446b7ce04dd80d4067c8a5c32d716d1",
+        "vtt": "72047722c942a0cbde1f95e731c47360b9c9f70360c1b185b4ad217cb3bb3bf0",
+        "mp3": "6293184e15ac426522a71b30915a444a74fa93a3db72542edb4f5b54014c268a"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7948204,
+        "poster": 90164,
+        "vtt": 2092,
+        "mp3": 924952
+      },
+      "published": "2026-12-28T13:27:08+00:00"
+    },
+    {
+      "id": "en/ch07-authorization-and-access-governance",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch07-authorization-and-access-governance.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 7, Authorization and Access Governance",
+      "seconds": 80.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch07-authorization-and-access-governance.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch07-authorization-and-access-governance.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch07-authorization-and-access-governance.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch07-authorization-and-access-governance.mp3"
+      },
+      "sha256": {
+        "mp4": "90ae12614abc8b8ef09c7f0d8baf365061e5101d59f23ad57147b4196f594118",
+        "poster": "37275763eb587743f541cc5e98b9958f2121b736ad7a8886137d27bef0cd6804",
+        "vtt": "0fc597541e99ce830075f8aa16289ebcbc503636b3125df69f227729b329096d",
+        "mp3": "624652c0759eb23766cdb3f6f43f323a3eb00cbb9f1bbd2917e5adb0706630f6"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 8056608,
+        "poster": 111340,
+        "vtt": 2079,
+        "mp3": 935938
+      },
+      "published": "2026-12-28T13:27:13+00:00"
+    },
+    {
+      "id": "en/ch08-customer-and-partner-identity",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch08-customer-and-partner-identity.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 8, Customer and Partner Identity",
+      "seconds": 83.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch08-customer-and-partner-identity.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch08-customer-and-partner-identity.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch08-customer-and-partner-identity.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch08-customer-and-partner-identity.mp3"
+      },
+      "sha256": {
+        "mp4": "4ad3fd08e202155225936b9ff76e5f7cb04680f3e1f47ae5ff9da71871694ec3",
+        "poster": "10d55bef2d3ff793475621a9c437862c80b6c864ea1636f45f42d8014a7ffb1a",
+        "vtt": "71bbd1593fb92d222a9ace37eb4a2d49aec5f11a2b7a42bc2331b5864f7b84c7",
+        "mp3": "476383453e7b1fee03cf61426a7800da15bc52bf76a0427cb59a52ce9d43e363"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 8177900,
+        "poster": 102561,
+        "vtt": 2108,
+        "mp3": 964771
+      },
+      "published": "2026-12-28T13:27:19+00:00"
+    },
+    {
+      "id": "en/ch09-workload-and-machine-identity",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch09-workload-and-machine-identity.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 9, Workload and Machine Identity",
+      "seconds": 81.9,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch09-workload-and-machine-identity.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch09-workload-and-machine-identity.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch09-workload-and-machine-identity.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch09-workload-and-machine-identity.mp3"
+      },
+      "sha256": {
+        "mp4": "d3ec21b1dbf86ff4ffe21f6dd80fc35edf6d4ea52f32c2766c754f07c4cc04f5",
+        "poster": "b5273554e129cac40d21368fc462172807026de77e79dca48c31b646d22b9f2d",
+        "vtt": "c6fdc0c822a837f21eb6d4f5179c83c5457fdc59c667e4cf2c1c8624fa9fe011",
+        "mp3": "7bc7fec894aa1bd4d7eacdccfd187656b230377970ddb2416ce135878807b293"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7920896,
+        "poster": 103135,
+        "vtt": 2090,
+        "mp3": 951919
+      },
+      "published": "2026-12-28T13:27:37+00:00"
+    },
+    {
+      "id": "en/ch10-zero-trust-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch10-zero-trust-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 10, Zero Trust Architecture in Depth",
+      "seconds": 81.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch10-zero-trust-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch10-zero-trust-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch10-zero-trust-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch10-zero-trust-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "7cdcb3c643969dd288c7d392029592a2f586f05a2211933763ef92fe9295aa4a",
+        "poster": "6f18bbadfdac42b621bcadad4183e733e2849d774b8f7d6f91a589a6decc6a84",
+        "vtt": "87a33d6d6619912fd30b575a07342f1bcca08ebda84b52f124e605717d87f2f8",
+        "mp3": "1a74eb9c1bf0f45320b76e6785ef57dfecb2ad6afb4b13516c95053939edcd4d"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7673987,
+        "poster": 104510,
+        "vtt": 2094,
+        "mp3": 940638
+      },
+      "published": "2026-12-28T13:27:43+00:00"
+    },
+    {
+      "id": "en/ch11-network-security-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch11-network-security-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 11, Network Security Architecture",
+      "seconds": 78.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch11-network-security-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch11-network-security-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch11-network-security-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch11-network-security-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "da4d79091dc034e5a2a34eb4e1fb0be680f5db50f588e8f73d4afc594794ca35",
+        "poster": "e1c401a2d3b399158826b106e55af120ba2b5feab5f225c4e47bdf199e2a19c8",
+        "vtt": "909014f1f1ef59ea9352bee06516b784bcb0761b8f07373818cc79d1150b77e2",
+        "mp3": "60fb6f53d068c59716e809d1473e1f7430c852ac99985e746dc980c8844ee433"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 8305718,
+        "poster": 101952,
+        "vtt": 2026,
+        "mp3": 909288
+      },
+      "published": "2026-12-28T13:28:02+00:00"
+    },
+    {
+      "id": "en/ch12-cloud-security-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch12-cloud-security-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 12, Cloud Security Architecture",
+      "seconds": 77.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch12-cloud-security-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch12-cloud-security-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch12-cloud-security-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch12-cloud-security-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "8e0d52231174b207de78fdcfaaa95360fe5d792a814ec429b119fd7cfc5f5a4b",
+        "poster": "598053b1f19bba2fae66f6d2620f3f9087edb6eeb438c8b273f3e88799c735b4",
+        "vtt": "66b6edda645578349e8d157deed629ca2a3f725a576c594dfbf7400c757c4ab0",
+        "mp3": "eb50033cbf8364a61c9cd9163464e500f58ed230a003d3007f4060d699086f01"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7972807,
+        "poster": 97916,
+        "vtt": 1990,
+        "mp3": 901136
+      },
+      "published": "2026-12-28T13:28:09+00:00"
+    },
+    {
+      "id": "en/ch13-platform-and-workload-security",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch13-platform-and-workload-security.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 13, Platform and Workload Security",
+      "seconds": 79.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch13-platform-and-workload-security.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch13-platform-and-workload-security.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch13-platform-and-workload-security.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch13-platform-and-workload-security.mp3"
+      },
+      "sha256": {
+        "mp4": "ea9e3e52916da8e31f74168185ada6fafcfdc0b4dd42a666dce6e550a47d3373",
+        "poster": "537b078856a79df4efdb071f3e342f130e8f66519b988b3996679ad3ea1fb1ca",
+        "vtt": "9a49e5f98e85fa8c970fd9c2e083604f071783d78eee172e15358f14babe9e51",
+        "mp3": "45a7c6d94dfb85edc555da3f291d420e1c54a3d8bf7dcd76872cd9e4606fb012"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7441325,
+        "poster": 107116,
+        "vtt": 2123,
+        "mp3": 924022
+      },
+      "published": "2026-12-28T13:28:14+00:00"
+    },
+    {
+      "id": "en/ch14-data-security-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch14-data-security-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 14, Data Security Architecture",
+      "seconds": 81.3,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch14-data-security-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch14-data-security-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch14-data-security-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch14-data-security-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "2e7d27a15f842004843a4ccb2dfd7f0274da43127abda879f7969099384f3768",
+        "poster": "fed1084a6ff3987b690aef7f301356603fcd9fd76a6ba6d146a22cd333460a94",
+        "vtt": "89196c095f3fd22fae80919d1c1563efcbf94417e6305bf1ff0d7ae879ea92cd",
+        "mp3": "517e64579ee25cb27a01f0c084524cc3e709a763c4bfa0c66a0eb896cfdc2034"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7766905,
+        "poster": 98954,
+        "vtt": 2074,
+        "mp3": 943766
+      },
+      "published": "2026-12-28T13:28:20+00:00"
+    },
+    {
+      "id": "en/ch15-cryptography-and-key-management",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch15-cryptography-and-key-management.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 15, Cryptography and Key Management",
+      "seconds": 76.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch15-cryptography-and-key-management.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch15-cryptography-and-key-management.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch15-cryptography-and-key-management.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch15-cryptography-and-key-management.mp3"
+      },
+      "sha256": {
+        "mp4": "59943917c59585e5974831abdd953a5cd28888e8a85e12410d2f51fa4c94af48",
+        "poster": "e04de341ae98731b3085f938767962d93551332dfebd9f4e4083cf4128c984af",
+        "vtt": "b6be7088fd3f335e7293bb91b12b455ffd11e6a8b51babf497ea537b6bbf1adf",
+        "mp3": "dbdd2fe0f7be77f01fc7ae3ddd6c56432ff92e1388334af3d93e40d316608a49"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7466248,
+        "poster": 114955,
+        "vtt": 2045,
+        "mp3": 881391
+      },
+      "published": "2026-12-28T13:28:36+00:00"
+    },
+    {
+      "id": "en/ch16-privacy-engineering-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch16-privacy-engineering-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 16, Privacy Engineering Architecture",
+      "seconds": 74.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch16-privacy-engineering-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch16-privacy-engineering-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch16-privacy-engineering-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch16-privacy-engineering-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "00e6b99095a37819b5c729b3d130a55fda96162a098ebcfd4de7105d8026a5e4",
+        "poster": "a49c55745cb3682eb798488f71b311dae866b67a56ddaeb109920d42289323b3",
+        "vtt": "897f289da884eca6916300201eed7d8fb5575531c0621264f0831bb8392519b7",
+        "mp3": "f3c344a45216075f570b160d6eec1e6467fd11c4ab264c86d94c2955a55d123c"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7375260,
+        "poster": 107717,
+        "vtt": 1964,
+        "mp3": 861643
+      },
+      "published": "2026-12-28T13:28:41+00:00"
+    },
+    {
+      "id": "en/ch17-application-and-api-security",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch17-application-and-api-security.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 17, Application and API Security Architecture",
+      "seconds": 78.2,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch17-application-and-api-security.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch17-application-and-api-security.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch17-application-and-api-security.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch17-application-and-api-security.mp3"
+      },
+      "sha256": {
+        "mp4": "d3fd85d33300067e00b78db78b80aa1953e48792bd3b75a9ce09c30d905312cc",
+        "poster": "f5dfeffd8f88ac8aa311ba28792e2fb73101f37c204f97b2e8972863963fa927",
+        "vtt": "c4d6a2b22f8c9c8b518026335bd3d7a43be8434d1fa36f2b736aa16fedbb3d68",
+        "mp3": "7f78867ae5c08b788f3c44f22031c7726174bc4a9f6a3599ff589ab8ff6e14a4"
+      },
+      "script_commit": "4a9e5558a2b0e5abdf9188165b67a965198d844d",
+      "bytes": {
+        "mp4": 7517325,
+        "poster": 111101,
+        "vtt": 2082,
+        "mp3": 907105
+      },
+      "published": "2026-12-28T13:28:47+00:00"
+    },
+    {
+      "id": "en/ch18-ot-stores-and-iot",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch18-ot-stores-and-iot.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 18, Operational Technology, Stores and IoT",
+      "seconds": 75.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch18-ot-stores-and-iot.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch18-ot-stores-and-iot.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch18-ot-stores-and-iot.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch18-ot-stores-and-iot.mp3"
+      },
+      "sha256": {
+        "mp4": "a34c57d49b2da91f1cec31169069e51ed9ac8cde7bf35806ba5560160871be55",
+        "poster": "5dd05efa78c5b1f02521da2053d882e3991f6b6913fb929ec8a3e71313811ce6",
+        "vtt": "a739be7467cb883d4dacec154ac8406d66c9f7efc52b5748ce06594a5ef45c38",
+        "mp3": "ece26206412c04689b72016e07c3a1712d739e9887bdec50d7fdfbf803defcbf"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 8093747,
+        "poster": 115563,
+        "vtt": 1977,
+        "mp3": 874502
+      },
+      "published": "2026-12-28T13:28:54+00:00"
+    },
+    {
+      "id": "en/ch19-third-party-and-ecosystem-security",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch19-third-party-and-ecosystem-security.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 19, Third-Party and Ecosystem Security",
+      "seconds": 75.3,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch19-third-party-and-ecosystem-security.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch19-third-party-and-ecosystem-security.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch19-third-party-and-ecosystem-security.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch19-third-party-and-ecosystem-security.mp3"
+      },
+      "sha256": {
+        "mp4": "50e9ff21518bcac335b7e267ecae2d9d88490e3c56801566040988d5503effe5",
+        "poster": "93f8b1d4361e181030f156fb6d0eff263bc144f889d68e6d258379db428c3c0a",
+        "vtt": "d1229513dc9fc14e982416ee1e237ca04dfb7a3bed0e0845b857df9b454dcee5",
+        "mp3": "15d08bbb4eb0df36c571b5c6f691c9914553228e119fc02705592efffc9c62b6"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7743667,
+        "poster": 111162,
+        "vtt": 1968,
+        "mp3": 872617
+      },
+      "published": "2026-12-28T13:29:01+00:00"
+    },
+    {
+      "id": "en/ch20-security-architecture-for-ai-systems",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch20-security-architecture-for-ai-systems.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 20, Security Architecture for AI Systems",
+      "seconds": 79.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch20-security-architecture-for-ai-systems.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch20-security-architecture-for-ai-systems.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch20-security-architecture-for-ai-systems.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch20-security-architecture-for-ai-systems.mp3"
+      },
+      "sha256": {
+        "mp4": "565e56983c41209f880d02ac42bf2a5d497fa4fb9cbf095a3cbbd1ff7c975c11",
+        "poster": "bd748c35f3989e04e3e34eea5b7e3a20dc58da8c94b14fd4e49bd84165a945f0",
+        "vtt": "64f42238011ec669b13a4b5bb1cf61e986a804eb39adc8d682c065cbe9f69e69",
+        "mp3": "dce965c5191722ec89d42c6d048fc9e85e3faea0fee373cf0ccda392f341c69a"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7939977,
+        "poster": 114277,
+        "vtt": 2030,
+        "mp3": 923714
+      },
+      "published": "2026-12-28T13:29:07+00:00"
+    },
+    {
+      "id": "en/ch21-cyber-resilience-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch21-cyber-resilience-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 21, Cyber Resilience Architecture",
+      "seconds": 75.2,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch21-cyber-resilience-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch21-cyber-resilience-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch21-cyber-resilience-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch21-cyber-resilience-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "9eb623ff5e27737c8ee89f20f4fc8fa563c1f8eddbcaa41c9db85aa512546875",
+        "poster": "77f736d27df4755f2447f2394e8dfed83010f4de37b1a47e2f6307b9d5b552cd",
+        "vtt": "f102c6f2258efd095195ab8015455eb4c33ef4bf0f0d3260ff3c698ca1842c60",
+        "mp3": "f394b8045fe7bbb6a38d9c8dafff286f19a322a598a671acc0ceb15a838bf723"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7201325,
+        "poster": 103497,
+        "vtt": 1954,
+        "mp3": 870731
+      },
+      "published": "2026-12-28T13:29:13+00:00"
+    },
+    {
+      "id": "en/ch22-security-governance-compliance-and-regulation",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch22-security-governance-compliance-and-regulation.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 22, Security Governance, Compliance and Regulation",
+      "seconds": 79.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch22-security-governance-compliance-and-regulation.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch22-security-governance-compliance-and-regulation.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch22-security-governance-compliance-and-regulation.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch22-security-governance-compliance-and-regulation.mp3"
+      },
+      "sha256": {
+        "mp4": "0a4c63f2f86f8b408b855efd77eba148478e78cfc14bb00431f4af97fb6bc597",
+        "poster": "18c77c939540693e87c7956b3d65991179e0f4186f8cb6c7a2846212ad2f007c",
+        "vtt": "2a5c42ae3f24769cdcc7b43ca4a3d027b01cb2984982ab8c6a0d90a7d5a3b27d",
+        "mp3": "b39d3ea9c76a374e51e38a6f2dfb5a0de11d0f5ef05da014dbba6b9a1a26803c"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7699661,
+        "poster": 124223,
+        "vtt": 1928,
+        "mp3": 917768
+      },
+      "published": "2026-12-28T13:29:19+00:00"
+    },
+    {
+      "id": "en/ch23-measuring-and-evolving-security-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch23-measuring-and-evolving-security-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: chapter 23, Measuring and Evolving Security Architecture",
+      "seconds": 75.8,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch23-measuring-and-evolving-security-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch23-measuring-and-evolving-security-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch23-measuring-and-evolving-security-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-ch23-measuring-and-evolving-security-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "488c13d6de44b256cfd79ce16fe3e92bcaf770c6a54660fd71265a31a47163c5",
+        "poster": "a827a9568c4465ede8ae8c0bd4296407e7770e081cd3b0fe39f1bced2f6477f2",
+        "vtt": "be82b348fd89bffa8416667a3dd49424ffdd864e2d408cb176f16472e1c80971",
+        "mp3": "78bbcf49cfe380e3135b59689018de6bd4f3d3f91688945c052f1b3e730d5654"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 7075821,
+        "poster": 117618,
+        "vtt": 1988,
+        "mp3": 878583
+      },
+      "published": "2026-12-28T13:29:27+00:00"
+    },
+    {
+      "id": "en/overview",
+      "subject": {
+        "kind": "overview"
+      },
+      "language": "en",
+      "title": "Security Architecture Handbook: overview",
+      "seconds": 121.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-overview.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-overview.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-overview.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.0/en-overview.mp3"
+      },
+      "sha256": {
+        "mp4": "8e97194c21b6d50532bf9f511283e85f3cd7b26b40c2488f26a139c47554d55a",
+        "poster": "1598b6f7f222b0d2e01cff05957394e1af74a1cf15a2bef46a1ccf389b8070e3",
+        "vtt": "fd33d70a4258b7d463ec05cc9261eaa2f8ddf01bef16c29c2ff71ca2024fa61c",
+        "mp3": "d7cc914091a7ba81b037cb32052a3aaf0d4657858bbd352c64424a5e69530dea"
+      },
+      "script_commit": "7e089642afd4a2358a5fcf7339ef93a6f51f55b2",
+      "bytes": {
+        "mp4": 5305669,
+        "poster": 139056,
+        "vtt": 3096,
+        "mp3": 1428047
+      },
+      "published": "2026-12-28T13:26:16+00:00"
+    }
+  ],
+  "links": {
+    "feed": "https://raw.githubusercontent.com/cesarcastrocuba/handbook-security-architecture/HEAD/podcast/en.xml"
+  }
+}

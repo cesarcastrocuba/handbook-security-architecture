@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.360
+Network security architecture.
+
+00:00:03.860 --> 00:00:06.460
+Segmentation limits the
+spread of compromise,
+
+00:00:06.500 --> 00:00:09.660
+shrinks regulatory scope
+and makes traffic visible.
+
+00:00:10.410 --> 00:00:12.630
+Here is the chapter at a glance.
+
+00:00:12.950 --> 00:00:17.030
+At its center, the parts of the chapter:
+segmentation, secure connectivity
+
+00:00:17.030 --> 00:00:21.830
+and service mesh, edge protection,
+domains and email, and egress control.
+
+00:00:22.510 --> 00:00:26.850
+In short, segment by risk and
+function, and encrypt every link.
+
+00:00:27.150 --> 00:00:31.030
+The key ideas: every link is an
+attack path, domains and email are
+
+00:00:31.030 --> 00:00:34.850
+part of your identity, and outbound
+traffic goes only where needed.
+
+00:00:35.662 --> 00:00:38.502
+A question from the chapter
+review: why connect a
+
+00:00:38.502 --> 00:00:41.422
+partner through interfaces
+rather than a network tunnel?
+
+00:00:41.562 --> 00:00:42.522
+Think about it.
+
+00:00:42.542 --> 00:00:44.442
+Interfaces give narrow access and clear
+
+00:00:44.442 --> 00:00:47.202
+attribution, though both
+sides must build them.
+
+00:00:47.382 --> 00:00:50.122
+A tunnel is quick, but a
+compromised partner reaches
+
+00:00:50.122 --> 00:00:52.702
+internal networks, so
+it is never the default.
+
+00:00:52.702 --> 00:00:56.722
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:57.272 --> 00:01:00.792
+To see it applied, the worked
+example segments the cardholder data
+
+00:01:00.792 --> 00:01:05.032
+environment, moving the acquired
+stores onto the standard site template.
+
+00:01:05.112 --> 00:01:07.812
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:07.812 --> 00:01:10.772
+mind map and guided tour,
+then Study this book.
+
+00:01:11.543 --> 00:01:13.783
+The full chapter, with its tables and its
+
+00:01:13.783 --> 00:01:16.903
+sources, is in the Security
+Architecture Handbook.
