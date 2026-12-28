@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.120
+Customer and partner identity.
+
+00:00:03.220 --> 00:00:06.260
+It shares protocols with
+workforce identity, but differs
+
+00:00:06.260 --> 00:00:10.080
+in scale, user experience,
+privacy obligations and threats.
+
+00:00:10.630 --> 00:00:12.610
+Here is the chapter at a glance.
+
+00:00:12.850 --> 00:00:16.490
+At its center, the worked example:
+merging over a million customer
+
+00:00:16.490 --> 00:00:20.870
+accounts after an acquisition, many
+with emails that already existed.
+
+00:00:21.190 --> 00:00:23.970
+In short, one identity
+per customer, defended
+
+00:00:23.970 --> 00:00:26.970
+against automated attacks
+with layered controls.
+
+00:00:27.310 --> 00:00:31.550
+The key ideas: consent is versioned
+data, partners are governed as
+
+00:00:31.550 --> 00:00:35.630
+organizations, and recovery is
+designed as carefully as sign in.
+
+00:00:35.870 --> 00:00:37.450
+Six sections cover it.
+
+00:00:38.623 --> 00:00:41.203
+A question from the chapter
+review: when is delegated
+
+00:00:41.203 --> 00:00:44.463
+administration of partner
+users better than central?
+
+00:00:44.763 --> 00:00:45.763
+Think about it.
+
+00:00:45.823 --> 00:00:49.063
+When there are many partners
+with their own staff: delegation
+
+00:00:49.063 --> 00:00:53.303
+within ceilings scales, if partner
+administrators are protected.
+
+00:00:53.683 --> 00:00:56.303
+Central administration suits
+a few sensitive partners.
+
+00:00:56.303 --> 00:01:01.003
+The chapter review has more
+questions, answered in Appendix I.
+
+00:01:01.516 --> 00:01:05.396
+To see it applied, the worked
+example merges the acquired accounts,
+
+00:01:05.396 --> 00:01:09.536
+wrapping every old password hash
+in a modern algorithm on day one.
+
+00:01:09.696 --> 00:01:12.436
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:12.436 --> 00:01:15.396
+mind map and guided tour,
+then Study this book.
+
+00:01:16.146 --> 00:01:18.386
+The full chapter, with its tables and its
+
+00:01:18.386 --> 00:01:21.506
+sources, is in the Security
+Architecture Handbook.

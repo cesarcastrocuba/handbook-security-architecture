@@ -1,0 +1,89 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:02.780
+Identity architecture.
+
+00:00:03.100 --> 00:00:05.520
+Directories, identity
+providers, governance tools
+
+00:00:05.520 --> 00:00:07.920
+and protocols form a fabric
+that should be designed
+
+00:00:07.920 --> 00:00:10.780
+on purpose, not grown
+application by application.
+
+00:00:11.670 --> 00:00:13.650
+Here is the chapter at a glance.
+
+00:00:13.750 --> 00:00:17.870
+At its center, the parts of the chapter:
+the identity fabric, authentication
+
+00:00:17.870 --> 00:00:22.570
+assurance, federation, sessions and
+tokens, and the identity attack surface.
+
+00:00:22.870 --> 00:00:28.030
+In short, one authoritative source
+per population, and few providers.
+
+00:00:28.410 --> 00:00:33.110
+The key ideas: authentication strength
+follows transaction risk, with passkeys
+
+00:00:33.110 --> 00:00:37.770
+where risk is high, and token design
+limits how long a stolen credential works.
+
+00:00:38.323 --> 00:00:40.703
+A question from the chapter
+review: why exchange the
+
+00:00:40.703 --> 00:00:43.603
+token at each hop instead of
+passing the original along?
+
+00:00:43.803 --> 00:00:44.543
+Think about it.
+
+00:00:44.543 --> 00:00:48.183
+A compromised service can replay the
+original token anywhere it is accepted.
+
+00:00:48.623 --> 00:00:50.783
+Exchange at each hop
+gives least privilege and
+
+00:00:50.783 --> 00:00:53.743
+a clear audit trail, at
+the cost of more calls.
+
+00:00:53.743 --> 00:00:57.243
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:57.873 --> 00:01:01.593
+To see it applied, the worked
+example consolidates three workforce
+
+00:01:01.593 --> 00:01:06.133
+directories, with human resources
+as the single source for employees.
+
+00:01:06.433 --> 00:01:09.133
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:09.133 --> 00:01:12.093
+mind map and guided tour,
+then Study this book.
+
+00:01:12.833 --> 00:01:15.073
+The full chapter, with its tables and its
+
+00:01:15.073 --> 00:01:18.193
+sources, is in the Security
+Architecture Handbook.

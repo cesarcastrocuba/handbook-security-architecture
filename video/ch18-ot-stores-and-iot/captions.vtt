@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.820
+Operational technology,
+stores and connected devices.
+
+00:00:05.220 --> 00:00:07.720
+They are in every store,
+distribution center
+
+00:00:07.720 --> 00:00:10.460
+and vehicle, and knowing
+the estate comes first.
+
+00:00:11.120 --> 00:00:13.340
+Here is the chapter at a glance.
+
+00:00:13.600 --> 00:00:17.520
+At its center, the parts of the
+chapter: cyber physical systems,
+
+00:00:17.520 --> 00:00:22.040
+zones and conduits, payment terminals,
+device lifecycle, and safety.
+
+00:00:22.920 --> 00:00:25.460
+In short, treat these
+systems as a distinct
+
+00:00:25.460 --> 00:00:28.180
+estate with their own owners and risks.
+
+00:00:28.420 --> 00:00:31.620
+The key ideas: the central
+control is zones joined by
+
+00:00:31.620 --> 00:00:35.220
+controlled conduits, and security
+must never undermine safety.
+
+00:00:36.034 --> 00:00:37.834
+A question from the chapter review: when
+
+00:00:37.834 --> 00:00:40.054
+does a critical zone
+need a one way gateway?
+
+00:00:40.394 --> 00:00:41.174
+Think about it.
+
+00:00:41.174 --> 00:00:43.274
+When only monitoring
+data must leave the zone:
+
+00:00:43.274 --> 00:00:45.774
+it gives strong assurance
+but no commands in.
+
+00:00:46.014 --> 00:00:49.974
+Brokered two way flows are needed
+when operations send orders in.
+
+00:00:50.014 --> 00:00:53.634
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:54.193 --> 00:00:57.853
+To see it applied, the worked
+example secures warehouse automation
+
+00:00:57.853 --> 00:01:01.873
+with zones and conduits, and higher
+security levels for the sorter.
+
+00:01:02.233 --> 00:01:04.933
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:04.933 --> 00:01:07.893
+mind map and guided tour,
+then Study this book.
+
+00:01:08.634 --> 00:01:10.874
+The full chapter, with its tables and its
+
+00:01:10.874 --> 00:01:13.994
+sources, is in the Security
+Architecture Handbook.

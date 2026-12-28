@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.420
+Most organizations do not
+lack security products.
+
+00:00:04.480 --> 00:00:07.760
+They lack a design that says
+which risks those products treat,
+
+00:00:07.760 --> 00:00:11.340
+where each control sits, and what
+happens when one of them fails.
+
+00:00:12.170 --> 00:00:16.490
+The Security Architecture Handbook traces
+security from the business risks, through
+
+00:00:16.490 --> 00:00:20.730
+the services and controls that treat them,
+to the evidence that shows they work.
+
+00:00:20.870 --> 00:00:23.050
+It is a practitioner
+reference for designing
+
+00:00:23.050 --> 00:00:25.610
+security as one coherent architecture.
+
+00:00:26.512 --> 00:00:29.132
+It is the first book
+of a security trilogy.
+
+00:00:29.392 --> 00:00:31.472
+This one decides which
+controls are needed,
+
+00:00:31.472 --> 00:00:34.812
+where they sit and why,
+over months to years.
+
+00:00:35.212 --> 00:00:37.872
+Its siblings build and ship
+the software that implements
+
+00:00:37.872 --> 00:00:41.312
+them, and detect, contain
+and recover when they fail.
+
+00:00:42.062 --> 00:00:42.902
+Five parts.
+
+00:00:42.902 --> 00:00:45.722
+Foundations and practice,
+from risk to controls.
+
+00:00:45.722 --> 00:00:48.422
+Identity and trust, up to zero trust.
+
+00:00:48.422 --> 00:00:51.642
+Protecting infrastructure
+and data, keys and privacy.
+
+00:00:51.642 --> 00:00:54.942
+Applications and ecosystems, including
+
+00:00:54.942 --> 00:00:57.722
+stores, suppliers and
+artificial intelligence.
+
+00:00:57.722 --> 00:01:02.982
+Then resilience and governance: how to
+recover, comply, measure and improve.
+
+00:01:03.833 --> 00:01:07.453
+Every chapter has the same
+anatomy: a decision table with its
+
+00:01:07.453 --> 00:01:11.793
+tradeoffs, a worked example with
+its costs and a failure scenario, a
+
+00:01:11.793 --> 00:01:15.613
+review checklist, and review questions,
+each answered in an appendix.
+
+00:01:16.283 --> 00:01:19.310
+Examples share one retailer,
+with about a hundred and
+
+00:01:19.310 --> 00:01:22.486
+eighty stores, a web shop
+and an app, a hundred and
+
+00:01:22.486 --> 00:01:26.383
+fifty applications and six
+important business services.
+
+00:01:26.623 --> 00:01:29.443
+Along the way it acquires
+a competitor, faces new
+
+00:01:29.443 --> 00:01:32.683
+regulation, and suffers the
+attacks that test the design.
+
+00:01:33.404 --> 00:01:37.504
+It is written for security
+architects, and for the enterprise,
+
+00:01:37.544 --> 00:01:41.664
+solutions and software architects who
+own the security of their designs.
+
+00:01:42.224 --> 00:01:45.304
+Security leaders use it
+to govern, engineers to
+
+00:01:45.304 --> 00:01:48.564
+implement, and risk and audit
+professionals to assess.
+
+00:01:49.237 --> 00:01:52.837
+The handbook is free to read online,
+with two siblings: the Secure
+
+00:01:52.837 --> 00:01:56.677
+Software Delivery and the Detection
+and Incident Response Handbooks.
+
+00:01:57.077 --> 00:02:00.417
+This voice was generated with
+artificial intelligence from my own.

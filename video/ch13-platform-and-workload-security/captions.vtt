@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.500
+Platform and workload security.
+
+00:00:03.900 --> 00:00:07.100
+Hardening shrinks the attack
+surface, and immutable infrastructure
+
+00:00:07.100 --> 00:00:11.320
+keeps it small by replacing
+systems instead of changing them.
+
+00:00:12.000 --> 00:00:14.000
+Here is the chapter at a glance.
+
+00:00:14.120 --> 00:00:17.200
+At its center, the key takeaway
+in five parts, from hardened
+
+00:00:17.200 --> 00:00:20.740
+images and cluster policy to
+confidential computing and devices.
+
+00:00:21.120 --> 00:00:23.280
+In short, build from hardened, minimal
+
+00:00:23.280 --> 00:00:26.240
+images and replace them
+instead of patching.
+
+00:00:26.540 --> 00:00:29.920
+The key ideas: container defaults
+are permissive, and confidential
+
+00:00:29.920 --> 00:00:33.580
+computing protects data in use
+at the cost of attestation.
+
+00:00:33.840 --> 00:00:35.580
+Six sections cover it.
+
+00:00:36.063 --> 00:00:37.943
+A question from the
+chapter review: when is a
+
+00:00:37.943 --> 00:00:40.383
+namespace not enough for
+a sensitive workload?
+
+00:00:40.583 --> 00:00:41.623
+Think about it.
+
+00:00:41.683 --> 00:00:44.043
+A dedicated node pool
+fits higher sensitivity,
+
+00:00:44.043 --> 00:00:47.203
+with separate kernels but
+a shared control plane.
+
+00:00:47.463 --> 00:00:50.123
+A dedicated cluster fits regulated scope,
+
+00:00:50.123 --> 00:00:52.443
+like card data, with
+the strongest isolation.
+
+00:00:52.443 --> 00:00:56.683
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:57.243 --> 00:01:01.143
+To see it applied, the worked example
+hardens the checkout runtime in
+
+00:01:01.143 --> 00:01:06.023
+stages, with base images rebuilt
+weekly and only signed images admitted.
+
+00:01:06.323 --> 00:01:09.063
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:09.063 --> 00:01:12.023
+mind map and guided tour,
+then Study this book.
+
+00:01:12.763 --> 00:01:15.003
+The full chapter, with its tables and its
+
+00:01:15.003 --> 00:01:18.123
+sources, is in the Security
+Architecture Handbook.
