@@ -738,3 +738,4 @@ population with canary stores, and kept a classical-only listener for the remain
 - National Institute of Standards and Technology. *Stateless Hash-Based Digital Signature Standard*. FIPS 205, 2024.
 - National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography Standards*. NIST IR 8547, 2026.
 - Barker, E. and Roginsky, A. *Transitioning the Use of Cryptographic Algorithms and Key Lengths*. NIST Special Publication 800-131A Revision 2, 2019.
+- Section 15.2 in the data trilogy: *Data Architecture Handbook*, [Section 17.3, Customer-Managed Keys and Hardware Security Modules]({DA:17.3}); *Data Engineering Handbook*, [Section 17.2, Envelope Encryption with Key Services]({DE:17.2}).

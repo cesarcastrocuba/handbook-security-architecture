@@ -693,3 +693,4 @@ customer data product with escrowed keys (Chapter 14) became part of every exerc
 - ISO 22301:2019, *Security and resilience — Business continuity management systems — Requirements*.
 - Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk in the Cloud*. 2nd edition. O'Reilly, 2020.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
+- Section 21.2 in the data trilogy: *Data Architecture Handbook*, [Section 18.3, Immutable Backups and Ransomware]({DA:18.3}); *Data Governance Handbook*, [Section 17.3, Immutable and Isolated Copies]({DG:17.3}).

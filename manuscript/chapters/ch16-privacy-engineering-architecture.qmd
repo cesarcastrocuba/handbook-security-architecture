@@ -748,3 +748,7 @@ period with soft deletion in high-impact systems before irreversible deletion, s
 - National Institute of Standards and Technology. *NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management*, version 1.0. 2020.
 - National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special Publication 800-88 Revision 2, 2025.
 - Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Foundations and Trends in Theoretical Computer Science, 2014.
+- Section 16.2 in the data trilogy: *Data Governance Handbook*, [Section 11.5, Privacy-Enhancing Technologies]({DG:11.5}).
+- Section 16.3 in the data trilogy: *Data Governance Handbook*, [Section 10.4, Data Subject Rights at Scale]({DG:10.4}).
+- Section 16.4 in the data trilogy: *Data Governance Handbook*, [Section 15.4, Disposal and Defensible Deletion]({DG:15.4}) and [Section 16.5, Proving Deletion]({DG:16.5}).
+- Section 16.5 in the data trilogy: *Data Governance Handbook*, [Section 13.1, Residency and Sovereignty]({DG:13.1}) and [Section 13.2, International Transfers]({DG:13.2}).

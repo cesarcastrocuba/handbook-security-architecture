@@ -16,6 +16,11 @@ and privacy governance in {EA:10.6}. The *Solutions Architecture Handbook* cover
 solution in {SA:13.4.2} and tenant and environment segregation in {SA:13.4.3}. Chapter 15 covers key management and
 cryptographic agility in depth, and Chapter 16 covers privacy engineering; this chapter covers how data is protected.
 
+The data trilogy develops the subject of this chapter in three books. The *Data Governance Handbook*
+covers policy, privacy and the data lifecycle from {DG:1.1}. The *Data Architecture Handbook* covers
+stores, platforms and resilience from {DA:1.1}. The *Data Engineering Handbook* covers pipelines,
+data products and their operation from {DE:1.1}.
+
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Nobody can say with confidence where customer, employee or payment data is stored.
 - Classification exists as a policy, but no system enforces it or even records it.
@@ -768,3 +773,8 @@ re-identification interface, and added an egress check that blocked exports of c
 - PCI Security Standards Council. *Information Supplement: PCI DSS Tokenization Guidelines*. PCI SSC, 2011.
 - European Union Agency for Cybersecurity. *Pseudonymisation Techniques and Best Practices*. ENISA, 2019.
 - Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly, 2023.
+- Section 14.1 in the data trilogy: *Data Governance Handbook*, [Section 6.1, Classification Schemes]({DG:6.1}) and [Section 6.3, Automated Discovery and Labelling]({DG:6.3}).
+- Section 14.2 in the data trilogy: *Data Architecture Handbook*, [Section 16.2, Row, Column and Attribute Security]({DA:16.2}).
+- Section 14.3 in the data trilogy: *Data Architecture Handbook*, [Section 17.1, Encryption at Rest, Layer by Layer]({DA:17.1}); *Data Governance Handbook*, [Section 12.2, Encryption Policy at Rest, in Transit and in Use]({DG:12.2}).
+- Section 14.4 in the data trilogy: *Data Architecture Handbook*, [Section 16.3, Masking and Tokenization Services]({DA:16.3}); *Data Engineering Handbook*, [Section 16.2, Masking and Tokenization Implemented]({DE:16.2}).
+- Section 14.5 in the data trilogy: *Data Architecture Handbook*, [Section 16.5, Securing the Analytics Platform]({DA:16.5}).
