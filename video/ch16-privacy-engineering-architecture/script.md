@@ -67,9 +67,9 @@ has more questions, answered in Appendix I.
 - screen: Worked example: deletion across a hundred and fifty applications @example | Practice:
   flashcards, quiz, mind map, guided tour @practice | *Study this book @study
 
-To see it applied, the worked example orchestrates erasure across a hundred and fifty applications
-from one privacy request service. Then practice the chapter with its flashcards, quiz, mind map and
-guided tour, then Study this book.
+To see it applied, the worked example handles deletion requests for all its applications from one
+privacy request service. Then practice the chapter with its flashcards, quiz, mind map and guided
+tour, then Study this book.
 
 ## 5. Closing
 

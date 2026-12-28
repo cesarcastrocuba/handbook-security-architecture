@@ -54,9 +54,9 @@ Six sections cover it.
   @never | More questions in the chapter review @more
 
 A question from the chapter review: why keep tokens out of browser storage? Think about it. Any
-script can steal tokens from browser storage, and injected scripts reach them in memory. With a back
-end for the front end and a session cookie, tokens never reach the browser. The chapter review has
-more questions, answered in Appendix I.
+script can steal tokens from browser storage, and a malicious script can also read them in memory.
+With a back end for the front end and a session cookie, tokens never reach the browser. The chapter
+review has more questions, answered in Appendix I.
 
 ## 4. See it, then practice it
 
