@@ -1,5 +1,5 @@
 {
-  "commit": "11d83e7e6441098ae3ba67dff572ddfe81494ab2",
+  "commit": "39812144b99086e3b345fb664cf4b456c5907fda",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -681,6 +681,9 @@
       "year": 2026
     },
     "eu-regulation-2024-2847": {
+      "aliases": [
+        "Cyber Resilience Act"
+      ],
       "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
       "kind": "law",
       "label": "Regulation (EU) 2024/2847",
@@ -1628,6 +1631,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SSD": "A description of how a feature can be misused for gain or harm, used to derive limits, controls and negative tests."
+      },
       "broader": [
         "threat-model"
       ],
@@ -1672,6 +1678,9 @@
         "security",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SSD": "Policy evaluated when a workload is created in a cluster, rejecting images or settings that break the standard."
+      },
       "definition": "Policy evaluated when a workload is deployed to a cluster, rejecting images or configurations that break the standard.",
       "example": {
         "source": "book:SEC:13.2.3",
@@ -1843,6 +1852,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SSD": "Broken object-level authorization: an API returns or changes objects the caller does not own."
+      },
       "definition": "Broken object-level authorization: an API returns or changes objects the caller is not entitled to, because it checks only the token's scope.",
       "note": "The most common API flaw; fixed by authorization checks on each object in the service, not at the gateway.",
       "source": "book:SEC:17.2.3",
@@ -1927,6 +1939,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DIR": "An isolated environment in which systems are rebuilt and verified before they return to production."
+      },
       "definition": "An isolated recovery environment in which systems are rebuilt and checked before they return to production.",
       "not_confused_with": [
         "data-clean-room"
@@ -1939,6 +1954,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DIR": "A paste-and-run lure: a web page that persuades the user to copy a command and run it in the Run dialog or a terminal."
+      },
       "definition": "A lure that asks a user to paste and run a command to fix a fake error or pass a fake check, so that the user runs the attacker's code.",
       "note": "The user runs the attacker's command, so controls that inspect downloads do not see it.",
       "source": "book:SEC:13.5.1",
@@ -2033,6 +2051,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DIR": "A browser mechanism that restricts the scripts and connections a page may use; its violation reports are a detection signal."
+      },
       "definition": "Content security policy: a browser mechanism that restricts which scripts, frames and connections a page may use.",
       "example": {
         "source": "book:SEC:17.3.2",
@@ -2048,6 +2069,9 @@
         "security",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "SSD": "Automated testing of controls over complete populations on an ongoing basis."
+      },
       "definition": "Automated, frequent testing of controls against their full population, replacing periodic sampling where possible.",
       "example": {
         "source": "book:SEC:5.4.3",
@@ -2359,7 +2383,8 @@
       ],
       "book_definitions": {
         "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model.",
-        "SEC": "A preventive or detective control built into a platform, such as an organization policy in a landing zone."
+        "SEC": "A preventive or detective control built into a platform, such as an organization policy in a landing zone.",
+        "SSD": "A control that keeps teams within safe limits while letting them move fast, often automated."
       },
       "definition": "A limit within which teams may decide freely; technically, a check that enforces such a limit.",
       "example": {
@@ -2549,7 +2574,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
-        "SEC": "Granting each identity only the permissions needed for its task, for only as long as needed."
+        "SEC": "Granting each identity only the permissions needed for its task, for only as long as needed.",
+        "SSD": "Granting an identity only the permissions its task requires."
       },
       "definition": "The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.",
       "source": "book:CNA:19.2.1",
@@ -2620,6 +2646,7 @@
         "governance-compliance"
       ],
       "book_definitions": {
+        "DIR": "The smallest set of systems and data needed to keep the business operating, restored first after a destructive attack.",
         "SEC": "The smallest set of services, data and people the organization needs to keep operating after a severe attack."
       },
       "definition": "The smallest set of services and infrastructure the enterprise needs to keep trading after a destructive attack.",
@@ -2679,6 +2706,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SSD": "An identity used by software, such as a pipeline, workload, bot or agent."
+      },
       "definition": "An identity used by software rather than a person: service accounts, workload identities, API keys, certificates and agents.",
       "example": {
         "source": "book:SEC:9.1.1",
@@ -2778,6 +2808,9 @@
         "security",
         "architecture"
       ],
+      "book_definitions": {
+        "SSD": "A supported, opinionated path for a common engineering task that includes security controls by default."
+      },
       "definition": "A supported, secure-by-default way to build or run something, offered as a platform or template.",
       "example": {
         "source": "book:SEC:2.3.3",
@@ -2825,6 +2858,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DIR": "Authentication, such as FIDO2 passkeys, that cannot be relayed by a phishing site."
+      },
       "definition": "Authentication that cannot be relayed by a fake site, such as passkeys or certificate-based methods.",
       "example": {
         "source": "book:SEC:6.2.3",
@@ -2855,7 +2891,8 @@
         "security"
       ],
       "book_definitions": {
-        "SEC": "Policies expressed in a machine-readable language, versioned, tested and enforced automatically."
+        "SEC": "Policies expressed in a machine-readable language, versioned, tested and enforced automatically.",
+        "SSD": "Expressing rules as code that engines evaluate automatically, with tests and versioning."
       },
       "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
       "source": "book:ECS:16.4.4",
@@ -2902,7 +2939,8 @@
         "security"
       ],
       "book_definitions": {
-        "SEC": "Instructions placed in input or retrieved content that cause an AI model to act against its intended use."
+        "SEC": "Instructions placed in input or retrieved content that cause an AI model to act against its intended use.",
+        "SSD": "Instructions hidden in content an AI system processes that cause it to act against its user's intent."
       },
       "definition": "The attempt to steer a model by text that it processes, written by the user (direct) or hidden in other content (indirect).",
       "example": {
@@ -2950,6 +2988,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DIR": "Red and blue teams working together, technique by technique, to improve detection and response."
+      },
       "definition": "A joint exercise in which attackers and defenders work together to test and improve detection and controls.",
       "example": {
         "source": "book:SEC:21.5.3",
@@ -2996,6 +3037,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DIR": "An isolated, immutable store of backups that an attacker in the production environment cannot alter or delete."
+      },
       "definition": "An isolated environment, with its own identity, that holds immutable copies of the data and configuration needed for recovery.",
       "example": {
         "source": "book:SEC:21.2.3",
@@ -3085,6 +3129,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DIR": "A list of the components in a piece of software, used during incidents to find what is affected.",
+        "SSD": "Software bill of materials: a formal inventory of the components of a piece of software."
+      },
       "definition": "Software bill of materials: an inventory of the components in a software product.",
       "note": "Requested from suppliers so that a new vulnerability can be traced to the products that contain it.",
       "source": "book:SEC:19.1.5",
@@ -3137,6 +3185,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SSD": "An engineer in a delivery team who spends part of their time on security."
+      },
       "definition": "A member of a delivery team who spends part of their time on security and is the first point of contact for the practice.",
       "example": {
         "source": "book:SEC:2.2.3",
@@ -3263,7 +3314,8 @@
       ],
       "book_definitions": {
         "AIE": "A described procedure that an agent loads when a task requires it.",
-        "SEC": "A package of instructions, often with scripts, that an agent loads for a task."
+        "SEC": "A package of instructions, often with scripts, that an agent loads for a task.",
+        "SSD": "A package of instructions, often with scripts, that an agent loads for a task."
       },
       "definition": "A described procedure stored outside the instruction and loaded only when a case requires it.",
       "example": {
@@ -3350,6 +3402,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SSD": "A structured analysis of what can go wrong with a system or change and what to do about it."
+      },
       "definition": "A structured analysis of what can go wrong with a system and what the design does about it.",
       "example": {
         "source": "book:SEC:4.3",
@@ -3379,6 +3434,9 @@
         "security",
         "data"
       ],
+      "book_definitions": {
+        "DIR": "Replacing payment card numbers with tokens so that systems outside the payment provider never hold card data."
+      },
       "definition": "Replacing a sensitive value with a token that has no exploitable meaning, with a controlled service to recover the value.",
       "example": {
         "source": "book:SEC:14.4.1",
@@ -3450,7 +3508,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
-        "SEC": "An identity issued by a platform to a running workload, used instead of static secrets."
+        "SEC": "An identity issued by a platform to a running workload, used instead of static secrets.",
+        "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
       },
       "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
       "source": "book:ECS:16.3.4",
