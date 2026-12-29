@@ -670,8 +670,8 @@ Choose how to fund security debt reduction.
 architect positions, it acquired a regional competitor with 40 stores and its own estate of about
 46 applications, its own directory and a security team of three people, none of them architects. The
 integration was planned over 24 months in three tranches. The combined organization now had about 26
-stream-aligned teams, a weekly architecture design authority and an operational-resilience regulation
-to meet. The two security architects were spending more than 80% of their time on reviews; review lead
+stream-aligned teams and a weekly architecture design authority. It also had NIS2 continuity duties
+(Article 21) to meet, for which the board set an impact tolerance per important business service. The two security architects were spending more than 80% of their time on reviews; review lead
 time had risen to 3 weeks, and two integration projects had gone ahead without any security review.
 
 **Alternatives considered.** Three options for scaling the practice were compared.

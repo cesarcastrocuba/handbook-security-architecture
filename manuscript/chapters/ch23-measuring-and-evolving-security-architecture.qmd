@@ -460,7 +460,7 @@ retirement in the investment case, with the savings it brings, makes it part of 
 
 **Example.** The reference retailer's security debt register fell from 63 items to 29 in 18 months (Chapter 2). Its 27 security products were mapped to the 8 shared services, and
 a consolidation plan reduced them to 16 over three years, with savings of about 1.1 million euros a year once complete. The office VPN was switched off after 14 months, the acquired
-directory in month 19 and legacy authentication protocols in the remaining data centre by the end of the second year. Each new capability's investment case named what it would retire.
+directory in month 23 of the integration and legacy authentication protocols in the remaining data centre by the end of the second year. Each new capability's investment case named what it would retire.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Adding without removing. A new zero trust proxy, secrets manager or detection platform is introduced, and the old VPN, password vault and log tool keep running for years. Name the

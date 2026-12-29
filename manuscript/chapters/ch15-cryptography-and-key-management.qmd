@@ -657,7 +657,7 @@ Choose how cryptographic compliance is enforced.
 and the NIST deprecation date of 2030. The cryptographic inventory covered about 92% of the estate after a year. It showed quantum-vulnerable key exchange and
 signatures in every TLS connection, the service mesh, the SASE links between 220 stores and the clouds, supplier EDI connections, the PKI, code signing for
 handhelds and terminals, the identity provider's token signing and the payment provider's interfaces. Customer, order and employee data had retention of up to
-10 years or longer. About 1,600 payment terminals and 1,900 handhelds had fixed firmware roots and planned refresh cycles of 7 and 5 years. The plan had to
+10 years or longer. About 1,600 payment terminals and 2,900 handhelds had fixed firmware roots and planned refresh cycles of 7 and 5 years. The plan had to
 fit within normal refresh cycles as far as possible and avoid disrupting store trading.
 
 **Alternatives considered.** Three approaches were compared.

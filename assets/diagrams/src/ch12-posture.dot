@@ -1,9 +1,12 @@
 digraph G {
  rankdir=LR;
- iac [label="Infrastructure as code\npolicy checks in CI"];
- cspm [class="focal", label="Posture management\nruntime drift"];
+ cspm [class="focal", label="Detected at runtime\nposture management"];
+ ci [label="Pipeline check\ninfrastructure as code"];
+ pol [label="Organization policy\nprevents the class"];
  ciem [label="Entitlement\nanalysis"];
  cwp [label="Workload\nprotection"];
- fix [label="Owner ticket or\nauto-remediation"];
- iac -> cspm [label=" prevent"]; cspm -> fix; ciem -> fix; cwp -> fix;
+ fix [label="Owner backlog or\nauto-remediation"];
+ cspm -> ci [label=" recurring\n finding class"];
+ ci -> pol [label=" recurring\n finding class"];
+ cspm -> fix; ci -> fix; ciem -> fix; cwp -> fix;
 }

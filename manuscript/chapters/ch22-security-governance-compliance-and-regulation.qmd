@@ -164,9 +164,9 @@ duties. Article 21, requiring risk-management measures including policies, incid
 development, effectiveness assessment, cyber hygiene, cryptography, personnel security, access control and multi-factor authentication. Article 23,
 setting incident reporting stages. Supervision and penalties, which differ between essential and important entities. National variations in transposition.
 
-**Why it is needed.** NIS2 applies to many retailers through sectors such as food production and distribution, and makes management personally accountable.
+**Why it is needed.** NIS2 reaches retailers mainly as digital providers, such as online marketplaces (Annex II). For food, it covers only wholesale distribution and industrial production (Annex II); retail sale alone is out of scope. It makes management personally accountable.
 
-The reference retailer was an important entity because of its food distribution activities (Chapter 5). The Article 21 measures map closely to the
+The reference retailer was an important entity because it provides an online marketplace (Chapter 5). The Article 21 measures map closely to the
 architecture of this book; the main new work was in governance — board approval and training — and in incident reporting timelines. Mapping each
 measure to existing controls showed that most requirements were already met and evidenced.
 
@@ -196,7 +196,7 @@ framework, rather than running it as a separate programme, lets controls built f
 **Purpose.** Understanding them clarifies the organization's obligations as a buyer, seller and, sometimes, manufacturer of digital products.
 
 **What it includes.** CRA obligations for manufacturers on secure design, vulnerability handling and security updates, with reporting of actively exploited
-vulnerabilities from September 2026 and full application from December 2027. Obligations for importers and distributors to check conformity before selling
+vulnerabilities since 11 September 2026 and full application from December 2027. Obligations for importers and distributors to check conformity before selling
 products. Own-brand connected products, for which a retailer may be treated as the manufacturer. Procurement benefits as suppliers' products must comply (Chapter
 18). AI Act obligations as deployer and, where relevant, provider of AI systems (Chapter 20).
 
@@ -250,7 +250,7 @@ within set timelines.
 
 **What it includes.** [NIS2]{source=eu-directive-2022-2555} early warning within 24 hours of becoming aware of a significant incident, incident notification within 72 hours and a final report
 within one month. [GDPR]{source=eu-regulation-2016-679} notification to the supervisory authority within 72 hours of becoming aware of a personal data breach, and to individuals without undue
-delay where risk is high. Card brand and acquirer notification under [PCI DSS]{source=pci-dss-4-0-1} obligations. CRA reporting for manufacturers. Contractual notifications to partners.
+delay where risk is high. Card brand and acquirer notification under [PCI DSS]{source=pci-dss-4-0-1} obligations. CRA reporting for manufacturers since 11 September 2026, through ENISA's single reporting platform. Contractual notifications to partners.
 A single decision tree that identifies which obligations an incident triggers.
 
 The main reporting obligations differ in trigger, deadline and recipient, as the table summarizes.
@@ -263,6 +263,9 @@ The main reporting obligations differ in trigger, deadline and recipient, as the
 | GDPR notification | Personal data breach | 72 hours from awareness | Supervisory authority |
 | GDPR communication | Breach with high risk to individuals | Without undue delay | Affected individuals |
 | PCI DSS obligations | Suspected compromise of card data | As card brands and acquirer require | Card brands and acquirer |
+| CRA early warning | Actively exploited vulnerability or severe incident in an own-brand product | 24 hours from awareness | CSIRT coordinator and ENISA, through the single reporting platform |
+| CRA notification | Same | 72 hours from awareness | Same |
+| CRA final report | Same | 14 days after a corrective measure is available (vulnerability); one month after notification (incident) | Same |
 
 **Why it is needed.** A single incident can trigger several obligations with different timelines, authorities and thresholds. Working them out during the
 incident wastes the hours that the timelines allow.
@@ -383,7 +386,7 @@ automated tests without checking them can be confidently wrong.
 
 **Example.** The reference retailer expressed its control catalogue and baselines in [OSCAL]{source=nist-oscal}, and the landing zone, identity platform and service templates published
 component definitions. Policies as code covered infrastructure pipelines, container admission and cloud posture, sharing versioned packages. Continuous control monitoring
-tested 112 of its 180 controls automatically, at frequencies from hourly to weekly. Evidence flowed into an immutable evidence store with freshness indicators and
+tested 155 of its 180 controls automatically, at frequencies from hourly to weekly. Evidence flowed into an immutable evidence store with freshness indicators and
 views for the [PCI DSS]{source=pci-dss-4-0-1} assessor, the [ISO/IEC 27001]{source=iso-iec-27001} auditor and the [NIS2]{source=eu-directive-2022-2555} supervisor.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -543,8 +546,8 @@ Regulatory and audit status.
 **Why it is needed.** Reports full of operational metrics, such as numbers of blocked attacks or patched systems, do not tell directors whether the organization is safe
 enough or what to decide.
 
-Quantified scenarios help. Telling the board that the store ransomware scenario's 90th-percentile loss fell from 21 million euros to about 6 million after an investment of
-2.3 million (Chapter 4) speaks the language of business decisions. Even where full quantification is not possible, ranges and trends against agreed tolerances are more
+Quantified scenarios help. Telling the board that the store ransomware scenario's 90th-percentile loss fell from 21 million euros to a modelled 5 million, for an investment of
+2.3 million, speaks the language of business decisions. After delivery, the loss was re-estimated at about 6 million (Chapter 4). Even where full quantification is not possible, ranges and trends against agreed tolerances are more
 useful than colour ratings.
 
 ### 22.5.3 Board Metrics and Narratives

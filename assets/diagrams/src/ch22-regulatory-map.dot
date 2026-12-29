@@ -3,9 +3,10 @@ digraph G {
  op [label="As operator\nNIS2"];
  dp [label="As data controller\nGDPR"];
  pay [label="As merchant\nPCI DSS"];
- prod [label="As product seller\nCRA, AI Act"];
+ prod [label="As manufacturer, importer\nor distributor\nCRA"];
+ ai [label="As AI deployer\nor provider\nAI Act"];
  con [label="Contracts and\ninsurance"];
  ccf [class="focal", label="Control framework\none mapping"];
- inc [label="Reporting clocks\n24 h, 72 h, one month"];
- op -> ccf; dp -> ccf; pay -> ccf; prod -> ccf; con -> ccf; ccf -> inc;
+ inc [label="Reporting clocks\n24 h, 72 h, 14 days, one month"];
+ op -> ccf; dp -> ccf; pay -> ccf; prod -> ccf; ai -> ccf; con -> ccf; ccf -> inc;
 }

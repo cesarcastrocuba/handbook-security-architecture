@@ -349,8 +349,8 @@ controls intended to be selected and tailored by organizations.
 **What it includes.** [NIST SP 800-53 Revision 5]{source=nist-sp-800-53r5}, a catalogue of security and privacy controls in 20
 families, from access control to supply chain risk management, with control enhancements, and [SP 800-53B]{source=nist-sp-800-53b}
 with low, moderate and high baselines and a privacy baseline. [ISO/IEC 27001]{source=iso-iec-27001} Annex A and ISO/IEC 27002
-(Chapter 3). The [CIS Controls]{source=cis-controls-8-1} (Chapter 3). The Cloud Security Alliance's Cloud Controls Matrix version 4,
-with 17 domains and 197 control objectives for cloud computing, mapped to many standards. Sector catalogues
+(Chapter 3). The [CIS Controls]{source=cis-controls-8-1} (Chapter 3). The Cloud Security Alliance's Cloud Controls Matrix version 4.1,
+with 17 domains and 207 controls for cloud computing, mapped to many standards. Sector catalogues
 such as [PCI DSS]{source=pci-dss-4-0-1} for card data.
 
 **Why it is needed.** No organization should invent its controls from scratch. Catalogues encode decades
@@ -766,8 +766,8 @@ Choose the form in which to provide a security pattern.
 obligations at once. [PCI DSS]{source=pci-dss-4-0-1} version 4.0.1 brought requirements that became mandatory on 31 March 2025,
 including management of payment page scripts and detection of unauthorized changes to them — directly
 relevant to the card-skimming incident described in Chapter 1 — and multi-factor authentication for all
-access into the cardholder data environment. Legal counsel concluded that the retailer's food
-distribution activities brought it into the scope of the national transposition of the EU [NIS2]{source=eu-directive-2022-2555}
+access into the cardholder data environment. Legal counsel concluded that the retailer's online
+marketplace, as a digital provider under Annex II, brought it into the scope of the national transposition of the EU [NIS2]{source=eu-directive-2022-2555}
 Directive as an important entity, with its risk-management measures under Article 21 and its incident
 reporting stages under Article 23: an early warning within 24 hours, an incident notification within
 72 hours and a final report within one month. The [ISO/IEC 27001]{source=iso-iec-27001} certification of online ordering was due
