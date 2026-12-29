@@ -844,3 +844,4 @@ conversations.
 - Section 20.3 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.2, Containing Prompt Injection]({AIS:16.2}) and [Section 15.3, Action Guardrails]({AIS:15.3}); *AI Software Engineering Handbook*, [Section 8.3, Sandboxes and Permissions]({AIE:8.3}).
 - Section 20.4 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 11.1, The EU AI Act and Its Timeline]({AIG:11.1}) and [Section 10.1, ISO/IEC 42001 in Practice]({AIG:10.1}).
 - Section 20.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 20.5, AI in the Architecture Practice]({AIG:20.5}); *AI Software Engineering Handbook*, [Section 16.4, Architecture Reviews with AI]({AIE:16.4}).
+- Section 20.2 in the data trilogy: *Data Governance Handbook*, [Section 19.2, Documents Exposed to Assistants]({DG:19.2}); *Data Architecture Handbook*, [Section 21.3, Permission-Aware Retrieval]({DA:21.3}).
