@@ -68,7 +68,7 @@ Zones group systems with similar risk, function and trust, separated by enforcem
 | Staff devices | Handhelds, back-office PCs and store staff laptops | Device posture; zero trust access through the enclave gateway |
 | Building and facilities | Building management, refrigeration and energy controllers | One-way monitoring; supplier access through the gateway only |
 | Cameras and IoT | Camera recorders, sensors, signage and other connected devices | No internet reachability; default credentials replaced |
-| Distribution centre OT | Supervisory, control, safety and automation zones with an OT DMZ (distribution centres only) | Zones and conduits by IEC 62443 security level; separate management domain |
+| Distribution centre OT | Supervisory, control, safety and automation zones with an OT DMZ (distribution centres only) | Zones and conduits by [IEC 62443]{source=iec-62443} security level; separate management domain |
 | Guest and public | Guest Wi-Fi and public devices | Internet only; isolated from all other segments |
 
 : Reference site template for stores and distribution centres
@@ -96,9 +96,9 @@ A viewpoint defines what a view shows, for whom and to answer which concern. Tab
 
 ## C.5 Framework Crosswalk
 
-The frameworks the chapters use answer different questions: SABSA how to derive security from business needs, NIST CSF 2.0 which outcomes to achieve and report, ISO/IEC 27001 how to run a certifiable management system with the controls of ISO/IEC 27002, and the CIS Controls which safeguards to implement first (Chapter 3). Table C.6 relates them by architecture topic. It is an orientation aid built from the frameworks' own structure, not an official mapping; the published informative references of each framework remain the authority, and the common control framework records the mapping actually used (Section 5.3).
+The frameworks the chapters use answer different questions: SABSA how to derive security from business needs, [NIST CSF 2.0]{source=nist-csf-2} which outcomes to achieve and report, [ISO/IEC 27001]{source=iso-iec-27001} how to run a certifiable management system with the controls of ISO/IEC 27002, and the [CIS Controls]{source=cis-controls-8-1} which safeguards to implement first (Chapter 3). Table C.6 relates them by architecture topic. It is an orientation aid built from the frameworks' own structure, not an official mapping; the published informative references of each framework remain the authority, and the common control framework records the mapping actually used (Section 5.3).
 
-| Topic | NIST CSF 2.0 | ISO/IEC 27002:2022 | CIS Controls v8.1 | Chapters |
+| Topic | NIST CSF 2.0 | [ISO/IEC 27002:2022]{source=iso-iec-27002} | CIS Controls v8.1 | Chapters |
 | :--- | :--- | :--- | :--- | :--- |
 | Governance, policy and roles | GV.OC, GV.RR, GV.PO, GV.OV | 5.1–5.4 | — | 2, 22 |
 | Risk management | GV.RM, ID.RA | 5.7 (threat intelligence) and ISO/IEC 27005 | — | 4 |
@@ -129,7 +129,7 @@ A reference security architecture is a reusable design for a recurring type of s
 | :--- | :--- | :--- | :--- |
 | Internet-facing application | Web and mobile front ends, APIs and their edge | Back end for front end, gateway enforcement, content security policy, bot defence | 6, 11, 17 |
 | Cloud workload on the landing zone | Services in accounts or projects under organization policies | Workload identity, private endpoints, managed keys, admission control | 9, 12, 13 |
-| SaaS adoption | Software-as-a-service applications and their integrations | Single sign-on and SCIM, posture management, integration governance, independent backup | 12, 19 |
+| SaaS adoption | Software-as-a-service applications and their integrations | Single sign-on and [SCIM]{source=rfc-7643}, posture management, integration governance, independent backup | 12, 19 |
 | Data product and analytics | Data products, data platform zones and analytical access | Classification, purpose-based access, pseudonymization, clean rooms | 14, 16 |
 | Store and distribution-centre site | Site networks, tills, terminals, OT and devices | Site template, enclave gateway, offline trading, zones and conduits | 10, 11, 18 |
 | Partner and supplier integration | APIs, file transfers and remote access for third parties | Connection zones, partner authentication, zero trust supplier access | 7, 8, 19 |

@@ -357,7 +357,7 @@ none.
 
 **What it includes.** A crisis management structure with named decision makers. Pre-agreed positions, such as the organization's stance on ransom payment and the
 legal and sanctions constraints on it. Impact information per important service and per containment action. Insurance requirements and notification duties. Regulatory
-notification timelines, such as NIS2 early warning within 24 hours. Templates for internal and external communication. Exercises with executives.
+notification timelines, such as [NIS2]{source=eu-directive-2022-2555} early warning within 24 hours. Templates for internal and external communication. Exercises with executives.
 
 **Why it is needed.** Severe incidents force decisions under pressure with incomplete information. Preparation turns them from improvisation into execution of agreed
 policy.
@@ -552,7 +552,7 @@ defenders to improve detection and response.
 
 **Purpose.** It tests whether architecture and detection actually stop or reveal the attack paths that matter.
 
-**What it includes.** Scenarios based on threat intelligence and frameworks such as MITRE ATT&CK. Emulation of the ransomware chain from realistic initial access, such
+**What it includes.** Scenarios based on threat intelligence and frameworks such as [MITRE ATT&CK]{source=mitre-attack}. Emulation of the ransomware chain from realistic initial access, such
 as a compromised supplier laptop. Testing of privilege escalation paths, backup access and containment actions. Joint review with defenders after each step. Findings that
 feed architecture and detection improvements. Safe limits for production environments.
 
@@ -688,9 +688,19 @@ customer data product with escrowed keys (Chapter 14) became part of every exerc
 
 ## 21.8 Further Reading
 
-- Ross, R. et al. *Developing Cyber-Resilient Systems: A Systems Security Engineering Approach*. NIST Special Publication 800-160 Volume 2 Revision 1, 2021.
-- Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184, 2016.
-- ISO 22301:2019, *Security and resilience — Business continuity management systems — Requirements*.
-- Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk in the Cloud*. 2nd edition. O'Reilly, 2020.
+<!-- library:further-reading ch21 -->
+- Ross, R., Pillitteri, V., Graubart, R., Bodeau, D. and McQuaid, R. *Developing Cyber-Resilient
+  Systems: A Systems Security Engineering Approach*. NIST Special Publication 800-160 Volume 2
+  Revision 1, 2021.
+- Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184,
+  2016.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk in the
+  Cloud*. 2nd edition. O'Reilly, 2020.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
-- Section 21.2 in the data trilogy: *Data Architecture Handbook*, [Section 18.3, Immutable Backups and Ransomware]({DA:18.3}); *Data Governance Handbook*, [Section 17.3, Immutable and Isolated Copies]({DG:17.3}).
+
+<!-- /library -->
+
+- Section 21.2 in the data trilogy: *Data Architecture Handbook*, [Section 18.3, Immutable Backups
+  and Ransomware]({DA:18.3}); *Data Governance Handbook*, [Section 17.3, Immutable and Isolated
+  Copies]({DG:17.3}).

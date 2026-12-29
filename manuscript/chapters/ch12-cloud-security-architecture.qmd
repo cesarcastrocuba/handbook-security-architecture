@@ -103,8 +103,8 @@ responsibilities.
 
 **Purpose.** It lets the organization rely on the provider's controls with justified confidence.
 
-**What it includes.** Independent reports and certifications, such as SOC 2 Type 2 reports, ISO/IEC 27001
-certification with ISO/IEC 27017 for cloud services and ISO/IEC 27018 for personal data, PCI DSS attestations
+**What it includes.** Independent reports and certifications, such as SOC 2 Type 2 reports, [ISO/IEC 27001]{source=iso-iec-27001}
+certification with ISO/IEC 27017 for cloud services and ISO/IEC 27018 for personal data, [PCI DSS]{source=pci-dss-4-0-1} attestations
 for relevant services, and sector or national certifications. The Cloud Security Alliance's Security, Trust,
 Assurance and Risk registry. Provider documentation of shared responsibilities, incident notification and
 vulnerability handling. Contractual commitments on security, audit rights and notification.
@@ -152,7 +152,7 @@ providers and auditors.
 Computing version 5, organized in domains from governance to incident response. The CSA Cloud Controls
 Matrix version 4 (Chapter 5). ISO/IEC 27017, which provides cloud-specific guidance on ISO/IEC 27002 controls
 for both providers and customers. Providers' security benchmarks and well-architected frameworks, as
-labelled examples. CIS Benchmarks for cloud platforms (Chapter 3).
+labelled examples. [CIS Benchmarks]{source=cis-benchmarks} for cloud platforms (Chapter 3).
 
 The large providers publish their own security reference architectures and benchmarks. They play
 the role that well-architected frameworks play for the whole workload.
@@ -646,7 +646,7 @@ providers while respecting the differences in their services and models.
 
 **What it includes.** Common control objectives in the common control framework, implemented per provider.
 Federated workforce identity across providers from one identity provider. Workload identity that works across
-providers, such as SPIFFE (Chapter 9). Central logging and detection. Posture management covering all
+providers, such as [SPIFFE]{source=spiffe-spec} (Chapter 9). Central logging and detection. Posture management covering all
 providers. Provider-specific landing zones built from common requirements. Skills and runbooks for each
 provider in use.
 
@@ -687,7 +687,7 @@ jurisdictions, as required by data protection law.
 
 **Purpose.** They keep transfers lawful and limit exposure to foreign legal access.
 
-**What it includes.** Transfer mechanisms under the GDPR, such as adequacy decisions, including the EU–US Data
+**What it includes.** Transfer mechanisms under the [GDPR]{source=eu-regulation-2016-679}, such as adequacy decisions, including the EU–US Data
 Privacy Framework adopted in 2023, standard contractual clauses and binding corporate rules. Transfer impact
 assessments considering the laws of the destination country. Supplementary measures, such as encryption with keys
 held by the organization in the EU. Awareness of laws allowing foreign authorities to request data from providers,
@@ -737,7 +737,7 @@ provider or back on premises within an acceptable time and cost.
 Data exports in open formats, tested regularly. Portable workload packaging, such as containers, where
 appropriate. Avoidance of security designs that cannot be reproduced elsewhere, such as dependence on one
 provider's proprietary identity for workloads without an abstraction. Contractual rights, including those created
-by regulation; the EU Data Act, applicable since September 2025, includes provisions on switching between data
+by regulation; the EU [Data Act]{source=eu-regulation-2023-2854}, applicable since September 2025, includes provisions on switching between data
 processing services and the phasing out of switching charges. Testing of restoration in an alternative
 environment.
 
@@ -859,15 +859,20 @@ remediation.
 
 ## 12.8 Further Reading
 
-- Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5*. CSA,
-  2024.
-- Cloud Security Alliance. *Cloud Controls Matrix Version 4*. CSA, 2021.
-- Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd ed. Microsoft Press, 2017.
-- ISO/IEC 27017:2015, *Information technology — Security techniques — Code of practice for information security
-  controls based on ISO/IEC 27002 for cloud services*.
-- ISO/IEC 27018:2019, *Information technology — Security techniques — Code of practice for protection of
-  personally identifiable information (PII) in public clouds acting as PII processors*.
-- European Parliament and Council. *Regulation (EU) 2023/2854 (Data Act)*. Official Journal of the European Union,
-  2023.
-- Morris, K. *Infrastructure as Code*, 3rd ed. O'Reilly, 2025.
-- Cloud providers' security reference architectures and benchmarks, as labelled examples.
+<!-- library:further-reading ch12 -->
+- Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing,
+  Version 5*. CSA, 2024.
+- Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative
+  Questionnaire (CAIQ)*.
+- Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.
+- ISO/IEC 27017:2015. *Information Technology — Security Techniques — Code of Practice for
+  Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.
+- ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice
+  for Protection of PII in Public Clouds Acting as PII Processors*.
+- Regulation (EU) 2023/2854. *Data Act*. 2023.
+- Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*,
+  3rd edition. O'Reilly Media, 2025.
+- Center for Internet Security. *CIS Benchmarks*. Consulted December 2026. and the cloud providers'
+  security reference architectures, as labelled examples.
+
+<!-- /library -->

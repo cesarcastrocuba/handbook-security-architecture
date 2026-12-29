@@ -46,7 +46,7 @@ efficiency measures and impact measures.
 **What it includes.** Implementation measures, such as coverage of a control across the estate. Effectiveness measures, such as the share of
 simulated attacks a control stopped. Efficiency measures, such as review lead time or cost per assessment. Impact measures, such as losses from
 incidents or estimated exposure in risk scenarios. Leading indicators that predict risk and lagging indicators that record it. Guidance in NIST SP
-800-55 and ISO/IEC 27004.
+800-55 and [ISO/IEC 27004]{source=iso-iec-27004}.
 
 The four kinds of measure answer different questions, and a balanced set uses all of them, as the table shows.
 
@@ -164,7 +164,7 @@ investment; used badly, they become scores to chase.
 
 **Purpose.** It identifies where capabilities fall short of what the organization's risks require and tracks improvement over time.
 
-**What it includes.** Assessment against a model such as the NIST Cybersecurity Framework 2.0 tiers, a capability maturity model or sector-specific models.
+**What it includes.** Assessment against a model such as the [NIST Cybersecurity Framework 2.0]{source=nist-csf-2} tiers, a capability maturity model or sector-specific models.
 Scope by function, service or domain. Evidence-based scoring rather than self-declaration. Target levels set by risk, not by aspiration. Gaps prioritized for
 the roadmap. Reassessment at intervals.
 
@@ -175,7 +175,7 @@ online ordering (Chapter 3). Aiming for the highest level everywhere wastes mone
 
 ### 23.2.2 CSF 2.0 Profiles and Tiers
 
-**Definition.** NIST CSF 2.0 profiles describe current and target outcomes across the framework's functions and categories; tiers characterize the rigour of
+**Definition.** [NIST CSF 2.0]{source=nist-csf-2} profiles describe current and target outcomes across the framework's functions and categories; tiers characterize the rigour of
 cybersecurity risk governance and management, from partial to adaptive.
 
 **Purpose.** They provide a widely understood structure for describing current state, target state and gaps.
@@ -243,7 +243,7 @@ organizations. Comparisons of incident rates and recovery times where data exist
 Benchmarks are context, not targets. A retailer that spends less than the industry average on security may be efficient or exposed; one that spends more may be
 thorough or wasteful. Investment should be justified by risk reduction (23.3), with benchmarks used to check that conclusions are plausible.
 
-**Example.** The reference retailer assessed itself against CSF 2.0 with profiles for each important service and a shared profile, using evidence from continuous
+**Example.** The reference retailer assessed itself against [CSF 2.0]{source=nist-csf-2} with profiles for each important service and a shared profile, using evidence from continuous
 control monitoring and an independent assessor every second year. Targets were Tier 3 by default and Tier 4 for governance and detection in store payments and online
 ordering. Each gap was linked to risk scenarios and roadmap initiatives, and maturity was reported to the board risk committee alongside the eight key risk indicators.
 A sector information sharing group provided informal benchmarks on recovery times and staffing.
@@ -316,7 +316,7 @@ Measures that will show success. A one-page architecture section, as the enterpr
 
 **Why it is needed.** Security cases that rely on fear or compliance alone struggle against business cases with clear returns.
 
-Non-risk benefits often tip decisions. The reference retailer's payment segmentation programme reduced PCI DSS assessment effort by about a third (Chapter 11), and its
+Non-risk benefits often tip decisions. The reference retailer's payment segmentation programme reduced [PCI DSS]{source=pci-dss-4-0-1} assessment effort by about a third (Chapter 11), and its
 evidence model cut preparation time by more than half (Chapter 22). Including such benefits, honestly estimated, shows that security investment can also reduce cost.
 
 ### 23.3.4 Funding Models
@@ -533,7 +533,7 @@ control over technology providers.
 
 **Purpose.** Anticipating them reduces the cost of compliance and the risk of being forced into rushed changes.
 
-**What it includes.** The CRA's product security obligations and its effect on suppliers. NIS2 supervision maturing across member states. AI Act obligations phasing in. Data
+**What it includes.** The CRA's product security obligations and its effect on suppliers. [NIS2]{source=eu-directive-2022-2555} supervision maturing across member states. [AI Act]{source=eu-regulation-2024-1689} obligations phasing in. Data
 transfer and sovereignty debates affecting cloud and SaaS choices (Chapter 16). Sector-specific rules extending to adjacent industries. Simplification efforts that adjust
 dates and scopes.
 
@@ -560,7 +560,7 @@ delivery pipeline, and [*Detection and Incident Response*]({DIR:13.1}) for opera
 
 **Example.** The reference retailer's practice reviewed emerging directions yearly with the enterprise architecture board, recording each as a watch item, a design principle or a
 roadmap initiative. Post-quantum migration and AI security became roadmap initiatives; continuous access evaluation and digital identity wallets became watch items with design
-principles, such as centralized policy decisions and short sessions, that would ease adoption. The CRA and AI Act were tracked through the control framework. Platform adoption —
+principles, such as centralized policy decisions and short sessions, that would ease adoption. The CRA and [AI Act]{source=eu-regulation-2024-1689} were tracked through the control framework. Platform adoption —
 landing zone, service templates and the AI platform — was the practice's main measure of influence.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -655,10 +655,17 @@ initiative to cover cloud roles with directory rights, and added an attack path 
 
 ## 23.8 Further Reading
 
-- National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures*. NIST Special Publication 800-55
-  Volume 1, 2024.
-- National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 2: Developing an Information Security Measurement Program*. NIST Special
-  Publication 800-55 Volume 2, 2024.
-- National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.
-- ISO/IEC 27004:2016, *Information technology — Security techniques — Information security management — Monitoring, measurement, analysis and evaluation*.
-- Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*. Butterworth-Heinemann, 2014.
+<!-- library:further-reading ch23 -->
+- National Institute of Standards and Technology. *Measurement Guide for Information Security,
+  Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.
+- National Institute of Standards and Technology. *Measurement Guide for Information Security,
+  Volume 2: Developing an Information Security Measurement Program*. NIST Special Publication 800-55
+  Volume 2, 2024.
+- National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST
+  CSWP 29, 2024.
+- ISO/IEC 27004:2016, *Information technology — Security techniques — Information security
+  management — Monitoring, measurement, analysis and evaluation*.
+- Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*.
+  Butterworth-Heinemann, 2014.
+
+<!-- /library -->

@@ -54,7 +54,7 @@ standards, and the architecture's own principles.
 **What it includes.** Business attribute profiles (Chapter 3), which say what the business needs, such as
 *auditable* or *recoverable within four hours*. Risk scenarios (Chapter 4), which say what must be
 prevented, detected or survived. Obligations: laws, regulations, contracts and certifications, such as
-data protection law, sector resilience rules, the Payment Card Industry Data Security Standard (PCI DSS)
+data protection law, sector resilience rules, the [Payment Card Industry Data Security Standard]{source=pci-dss-4-0-1} (PCI DSS)
 and customer contracts. Policies and standards already adopted by the organization. Security principles,
 such as least privilege and secure by default (Chapter 1).
 
@@ -126,7 +126,7 @@ the product owner. Acceptance criteria attached to functional stories. Definitio
 security checks. Requirements implemented once in platforms and paved roads, inherited by teams. Pipeline
 checks that verify requirements automatically, such as dependency policies or infrastructure-as-code
 rules. Application security verification standards, such as the OWASP Application Security Verification
-Standard (ASVS) version 5.0, for detailed application requirements by assurance level.
+Standard ([ASVS]{source=owasp-2025-application-security-verification}) version 5.0, for detailed application requirements by assurance level.
 
 **Why it is needed.** Requirements documents are rarely read after approval. Requirements expressed in
 the tools teams already use — backlogs, pipelines, platform features — are seen every day and verified
@@ -147,7 +147,7 @@ class of systems, such as all internet-facing applications or all systems handli
 **What it includes.** Baselines by system class and risk tier, derived from the common control set.
 Each requirement with its source, verification method and the platform or pattern that usually meets it.
 A tailoring process: requirements may be added for specific risks or removed with a recorded
-justification. Versioning aligned with the control set. Examples include NIST SP 800-53B control
+justification. Versioning aligned with the control set. Examples include [NIST SP 800-53B]{source=nist-sp-800-53b} control
 baselines and the security requirements baseline in the *Solutions Architecture Handbook*'s Appendix F.
 
 **Why it is needed.** Most systems share most requirements. Deriving them each time wastes effort and
@@ -223,7 +223,7 @@ organizational or physical.
 **What it includes.** Technical controls implemented in technology, such as encryption, access control
 and logging. Organizational controls implemented through people and processes, such as segregation of
 duties, approvals, training and supplier management. Physical controls protecting sites and equipment,
-such as locks, cameras and tamper-evident seals on payment terminals. The four themes of ISO/IEC 27001
+such as locks, cameras and tamper-evident seals on payment terminals. The four themes of [ISO/IEC 27001]{source=iso-iec-27001}
 Annex A — organizational, people, physical and technological — as a related grouping.
 
 The three natures differ in how a control is implemented and in the evidence that shows it works, as the table summarizes.
@@ -274,7 +274,7 @@ controls in every system.
 
 **What it includes.** Placement options: at the edge, in shared platforms, in the application, at the
 data. Choke points identified by attack-path analysis (Chapter 4). Control inheritance in the sense of
-NIST SP 800-53: common controls provided by the organization or a platform, hybrid controls shared
+[NIST SP 800-53]{source=nist-sp-800-53r5}: common controls provided by the organization or a platform, hybrid controls shared
 between a provider and a system, and system-specific controls. Documentation of inherited controls in
 each system's security plan, with the provider responsible for evidence.
 
@@ -296,7 +296,7 @@ control when the required one cannot be implemented, because of technical or bus
 **What it includes.** A statement of the original requirement's intent. The constraint that prevents it.
 The alternative control or combination, shown to meet the intent at least as well. Validation of the
 alternative. An expiry date and a plan to implement the original control if the constraint is temporary.
-Formal processes in some frameworks, such as compensating controls and the customized approach in PCI DSS
+Formal processes in some frameworks, such as compensating controls and the customized approach in [PCI DSS]{source=pci-dss-4-0-1}
 version 4.0.
 
 **Why it is needed.** Legacy systems, operational technology and supplier constraints regularly make
@@ -346,12 +346,12 @@ controls intended to be selected and tailored by organizations.
 
 **Purpose.** They provide comprehensive, vetted starting points for control design.
 
-**What it includes.** NIST SP 800-53 Revision 5, a catalogue of security and privacy controls in 20
-families, from access control to supply chain risk management, with control enhancements, and SP 800-53B
-with low, moderate and high baselines and a privacy baseline. ISO/IEC 27001 Annex A and ISO/IEC 27002
-(Chapter 3). The CIS Controls (Chapter 3). The Cloud Security Alliance's Cloud Controls Matrix version 4,
+**What it includes.** [NIST SP 800-53 Revision 5]{source=nist-sp-800-53r5}, a catalogue of security and privacy controls in 20
+families, from access control to supply chain risk management, with control enhancements, and [SP 800-53B]{source=nist-sp-800-53b}
+with low, moderate and high baselines and a privacy baseline. [ISO/IEC 27001]{source=iso-iec-27001} Annex A and ISO/IEC 27002
+(Chapter 3). The [CIS Controls]{source=cis-controls-8-1} (Chapter 3). The Cloud Security Alliance's Cloud Controls Matrix version 4,
 with 17 domains and 197 control objectives for cloud computing, mapped to many standards. Sector catalogues
-such as PCI DSS for card data.
+such as [PCI DSS]{source=pci-dss-4-0-1} for card data.
 
 **Why it is needed.** No organization should invent its controls from scratch. Catalogues encode decades
 of experience and give a shared vocabulary with auditors, regulators and suppliers.
@@ -369,8 +369,8 @@ applies.
 
 **Purpose.** It lets one control implementation and one piece of evidence satisfy many obligations.
 
-**What it includes.** A choice of anchor framework for structure, such as ISO/IEC 27001 Annex A or NIST
-CSF 2.0. Control statements written for the organization, with owner, scope, implementation description
+**What it includes.** A choice of anchor framework for structure, such as [ISO/IEC 27001]{source=iso-iec-27001} Annex A or NIST
+[CSF 2.0]{source=nist-csf-2}. Control statements written for the organization, with owner, scope, implementation description
 and evidence. Mappings to each obligation's requirements, using published crosswalks as a starting point
 and reviewing each link. Links to the platforms, patterns and processes that implement each control. A
 data model in a tool rather than a spreadsheet once the framework grows beyond a few dozen controls.
@@ -395,7 +395,7 @@ duplicating controls.
 **What it includes.** Scope attributes on every control and on every architecture element: data
 classification, regulatory scope (such as the cardholder data environment), risk tier, location and
 business service. Rules that derive applicable controls from scope. Evidence filtered by scope, so that a
-PCI DSS assessor sees evidence for the cardholder data environment and a privacy auditor sees evidence
+[PCI DSS]{source=pci-dss-4-0-1} assessor sees evidence for the cardholder data environment and a privacy auditor sees evidence
 for personal-data systems.
 
 **Why it is needed.** A control that is fully implemented in the cloud but absent in stores is not
@@ -418,8 +418,8 @@ framework to identify what is already met, what needs strengthening and what is 
 existing controls, with a judgement of full, partial or no coverage. Gap analysis covering scope,
 strength, evidence and timing, such as a reporting deadline shorter than the current incident process
 supports. New or amended controls. Updates to baselines, patterns and evidence pipelines. Examples of
-recent obligations with architectural effect include the EU NIS2 Directive, the Digital Operational
-Resilience Act for financial entities and PCI DSS version 4.0.
+recent obligations with architectural effect include the EU [NIS2 Directive]{source=eu-directive-2022-2555}, the Digital Operational
+Resilience Act for financial entities and [PCI DSS]{source=pci-dss-4-0-1} version 4.0.
 
 **Why it is needed.** Regulations arrive faster than organizations can run separate programmes. A
 disciplined mapping, done once by people who know both the obligation and the architecture, prevents
@@ -451,11 +451,11 @@ Treating the framework as code helps. When controls, mappings and scope rules ar
 data in a repository, with reviews and change history, changes are visible and testable, and the
 framework can generate the Statement of Applicability, audit evidence lists and baselines automatically.
 
-**Example.** The reference retailer's common control framework used ISO/IEC 27001 Annex A as its
-structural anchor and NIST CSF 2.0 for reporting, with control detail drawn from NIST SP 800-53 and the
-CIS Controls. Each of its controls carried scope attributes for data class, regulatory scope, risk tier
+**Example.** The reference retailer's common control framework used [ISO/IEC 27001]{source=iso-iec-27001} Annex A as its
+structural anchor and [NIST CSF 2.0]{source=nist-csf-2} for reporting, with control detail drawn from [NIST SP 800-53]{source=nist-sp-800-53r5} and the
+[CIS Controls]{source=cis-controls-8-1}. Each of its controls carried scope attributes for data class, regulatory scope, risk tier
 and business service. The framework was stored as structured data in a repository; the Statement of
-Applicability, the PCI DSS evidence list and the three requirement baselines were generated from it.
+Applicability, the [PCI DSS]{source=pci-dss-4-0-1} evidence list and the three requirement baselines were generated from it.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Optimistic mappings. A control is marked as satisfying a requirement because the topics are similar,
@@ -587,7 +587,7 @@ controls, based on the independence and rigour of the evidence.
 
 **What it includes.** Lines of assurance: control owners' self-assessment, independent oversight by risk
 and compliance functions, and internal audit. External assurance: certifications, assessor reports such
-as PCI DSS reports on compliance, SOC 2 reports and regulatory inspections. Assurance requirements scaled
+as [PCI DSS]{source=pci-dss-4-0-1} reports on compliance, SOC 2 reports and regulatory inspections. Assurance requirements scaled
 by risk, such as independent testing for controls protecting crown jewels. Reporting that states the
 source and age of evidence behind each claim.
 
@@ -763,14 +763,14 @@ Choose the form in which to provide a security pattern.
 ## 5.6 Worked Example — A Common Control Set for PCI DSS, NIS2 and ISO 27001 {#sec-controls-worked-example}
 
 **Context and constraints.** Two years into its programme, the reference retailer faced three
-obligations at once. PCI DSS version 4.0.1 brought requirements that became mandatory on 31 March 2025,
+obligations at once. [PCI DSS]{source=pci-dss-4-0-1} version 4.0.1 brought requirements that became mandatory on 31 March 2025,
 including management of payment page scripts and detection of unauthorized changes to them — directly
 relevant to the card-skimming incident described in Chapter 1 — and multi-factor authentication for all
 access into the cardholder data environment. Legal counsel concluded that the retailer's food
-distribution activities brought it into the scope of the national transposition of the EU NIS2
+distribution activities brought it into the scope of the national transposition of the EU [NIS2]{source=eu-directive-2022-2555}
 Directive as an important entity, with its risk-management measures under Article 21 and its incident
 reporting stages under Article 23: an early warning within 24 hours, an incident notification within
-72 hours and a final report within one month. The ISO/IEC 27001 certification of online ordering was due
+72 hours and a final report within one month. The [ISO/IEC 27001]{source=iso-iec-27001} certification of online ordering was due
 for its first surveillance audit. The common control framework held 171 controls with 68% automated
 evidence, but PCI DSS evidence was still collected by a separate team with its own spreadsheets.
 
@@ -847,20 +847,24 @@ include a comparison of the control's evidence scope with the obligation's scope
    or structured data in a repository (Section 5.3)?
 4. How should a critical shared control be assured, and what does continuous monitoring add to
    independent testing (Section 5.4)?
-5. In the common control set for PCI DSS, NIS2 and ISO 27001, why did the assessor reject the log
+5. In the common control set for [PCI DSS]{source=pci-dss-4-0-1}, [NIS2]{source=eu-directive-2022-2555} and ISO 27001, why did the assessor reject the log
    review evidence, and what check was added to every mapping review (Section 5.6)?
 
 ## 5.8 Further Reading
 
+<!-- library:further-reading ch05 -->
 - Joint Task Force. *Security and Privacy Controls for Information Systems and Organizations*. NIST
   Special Publication 800-53 Revision 5, 2020.
 - Joint Task Force. *Control Baselines for Information Systems and Organizations*. NIST Special
   Publication 800-53B, 2020.
-- Cloud Security Alliance. *Cloud Controls Matrix Version 4*. CSA, 2021.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing
-  Procedures, Version 4.0.1*. PCI SSC, 2024.
-- OWASP Foundation. *Application Security Verification Standard 5.0*. OWASP, 2025.
-- Beckers, K. *Pattern and Security Requirements: Engineering-Based Establishment of Security Standards*.
-  Springer, 2015.
+- Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative
+  Questionnaire (CAIQ)*.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+- OWASP. *Application Security Verification Standard*, version 5.0. 2025.
+- Beckers, K. *Pattern and Security Requirements: Engineering-Based Establishment of Security
+  Standards*. Springer, 2015.
 - Fernandez, E. B. *Security Patterns in Practice: Designing Secure Architectures Using Software
   Patterns*. Wiley, 2013.
+
+<!-- /library -->

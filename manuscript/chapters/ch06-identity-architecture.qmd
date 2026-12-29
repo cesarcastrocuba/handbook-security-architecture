@@ -89,10 +89,10 @@ authority for each attribute.
 
 | Kind | Examples |
 | :--- | :--- |
-| Workforce identity provider | Google Cloud Identity, JumpCloud, Microsoft Entra ID, Okta Workforce Identity, Ping Identity; Keycloak (open source) |
-| Customer identity (Chapter 8) | Amazon Cognito, Auth0, Microsoft Entra External ID, Ping Identity; Keycloak, Ory (open source) |
-| Privileged access (Chapter 7) | BeyondTrust, CyberArk, Delinea, Teleport; HashiCorp Vault and OpenBao for secrets |
-| Identity governance (Chapter 7) | Omada, SailPoint, Saviynt; Evolveum midPoint (open source) |
+| Workforce identity provider | [Google Cloud Identity]{product=google-cloud-identity}, [JumpCloud]{product=jumpcloud}, [Microsoft Entra ID]{product=microsoft-entra-id}, [Okta Workforce Identity]{product=okta-workforce-identity}, [Ping Identity]{product=ping-identity}; [Keycloak]{product=keycloak} (open source) |
+| Customer identity (Chapter 8) | [Amazon Cognito]{product=amazon-cognito}, [Auth0]{product=auth0}, [Microsoft Entra External ID]{product=microsoft-entra-external-id}, Ping Identity; Keycloak, [Ory]{product=ory} (open source) |
+| Privileged access (Chapter 7) | [BeyondTrust]{product=beyondtrust}, [CyberArk]{product=cyberark}, [Delinea]{product=delinea}, [Teleport]{product=teleport}; [HashiCorp Vault]{product=hashicorp-vault} and [OpenBao]{product=openbao} for secrets |
+| Identity governance (Chapter 7) | [Omada]{product=omada}, [SailPoint]{product=sailpoint}, [Saviynt]{product=saviynt}; [Evolveum midPoint]{product=evolveum-midpoint} (open source) |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -248,7 +248,7 @@ paths must therefore be designed with the same rigour as the primary method, as 
 
 ### 6.2.2 Assurance Levels: IAL, AAL and FAL
 
-**Definition.** NIST SP 800-63-4, *Digital Identity Guidelines*, defines three dimensions of assurance:
+**Definition.** [NIST SP 800-63-4]{source=nist-sp-800-63-4}, *Digital Identity Guidelines*, defines three dimensions of assurance:
 identity assurance level (IAL) for proofing, authentication assurance level (AAL) for authentication and
 federation assurance level (FAL) for assertions, each with three levels.
 
@@ -274,8 +274,8 @@ safely that is conveyed are different questions with different controls.
 
 ### 6.2.3 FIDO2, WebAuthn and Passkeys
 
-**Definition.** FIDO2 is a set of specifications from the FIDO Alliance and the W3C — the Web
-Authentication (WebAuthn) API and the Client to Authenticator Protocol (CTAP) — for public-key
+**Definition.** [FIDO2]{source=fido2-passkeys} is a set of specifications from the FIDO Alliance and the W3C — the Web
+Authentication ([WebAuthn]{source=w3c-webauthn-level-2}) API and the Client to Authenticator Protocol (CTAP) — for public-key
 authentication bound to the website or application origin; passkeys are FIDO credentials designed for
 everyday use.
 
@@ -432,7 +432,7 @@ call a resource server; OAuth 2.1 is a draft consolidation that removes insecure
 The client credentials grant for service-to-service access. The device authorization grant (RFC 8628) for
 devices with limited input. Refresh tokens for obtaining new access tokens. Deprecated grants: the
 implicit grant and the resource owner password credentials grant, both discouraged by the OAuth 2.0
-Security Best Current Practice (RFC 9700) and omitted from OAuth 2.1. Pushed authorization requests
+Security Best Current Practice ([RFC 9700]{source=rfc-9700}) and omitted from OAuth 2.1. Pushed authorization requests
 (RFC 9126) and rich authorization requests (RFC 9396) for high-assurance and fine-grained cases.
 
 The grants serve different clients, and two of them no longer belong in new designs, as the table shows.
@@ -483,7 +483,7 @@ them. An agent acting for a customer or an employee should exchange the person's
 the agent as actor, is limited to the tools it calls and expires within minutes. Every downstream log
 then shows both the person and the agent, and a hijacked agent holds no more than one narrow delegation.
 Agents that call APIs with a shared service account, or with the person's full token, lose both
-properties; the OWASP Top 10 for Agentic Applications lists the resulting identity and privilege abuse
+properties; the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} lists the resulting identity and privilege abuse
 among the main risks of agents. Section 9.5 develops agent identity, and Section 20.3 the tool gateway
 that enforces it.
 
@@ -496,8 +496,8 @@ health data.
 **Purpose.** It provides a tested set of choices that remove optional, weaker features.
 
 **What it includes.** Pushed authorization requests, so that request parameters are not exposed in the
-browser. Authorization code with PKCE. Sender-constrained access tokens using mutual TLS (RFC 8705) or
-DPoP (RFC 9449). Strong client authentication with private-key JWTs or mutual TLS. Strict redirect URI
+browser. Authorization code with PKCE. Sender-constrained access tokens using mutual TLS ([RFC 8705]{source=rfc-8705}) or
+DPoP ([RFC 9449]{source=rfc-9449}). Strong client authentication with private-key JWTs or mutual TLS. Strict redirect URI
 handling and issuer identification in responses. An attacker model stating what the profile defends
 against. Conformance testing by the OpenID Foundation.
 
@@ -593,7 +593,7 @@ set how long each kind of token remains valid.
 **Purpose.** A profile makes tokens interoperable and predictable; short lifetimes limit the value of
 stolen tokens.
 
-**What it includes.** The JWT profile for OAuth 2.0 access tokens (RFC 9068), with a specific token type
+**What it includes.** The JWT profile for OAuth 2.0 access tokens ([RFC 9068]{source=rfc-9068}), with a specific token type
 header (`at+jwt`) and required claims including `iss`, `exp`, `aud`, `sub`, `client_id`, `iat` and `jti`.
 Scope and authorization claims. Lifetimes by risk: minutes for access tokens to sensitive resources,
 longer only where revocation is otherwise assured. Refresh token lifetimes and idle timeouts. Session
@@ -616,8 +616,8 @@ binds tokens to a key held by the client; revocation ends a token's or session's
 useless without the key, and let the organization end access quickly.
 
 **What it includes.** Refresh token rotation, issuing a new refresh token with each use and invalidating
-the old one, so that reuse of a stolen token is detected; RFC 9700 requires public clients' refresh tokens
-to be either rotated or sender-constrained. Sender-constrained tokens with mutual TLS (RFC 8705) or DPoP
+the old one, so that reuse of a stolen token is detected; [RFC 9700]{source=rfc-9700} requires public clients' refresh tokens
+to be either rotated or sender-constrained. Sender-constrained tokens with mutual TLS ([RFC 8705]{source=rfc-8705}) or [DPoP]{source=rfc-9449}
 (RFC 9449), in which the client proves possession of a private key with each request and the token
 carries a confirmation of that key. Revocation endpoints, session termination at the identity provider,
 and event-based revocation through shared security signals, such as the OpenID Shared Signals Framework
@@ -658,10 +658,10 @@ it; for low-risk public applications, in-memory tokens with short lifetimes may 
 should be recorded per application tier.
 
 **Example.** The reference retailer's token standard set access token lifetimes of 5 minutes for payment
-and administrative APIs and 15 minutes for others, refresh token rotation for all public clients, DPoP
+and administrative APIs and 15 minutes for others, refresh token rotation for all public clients, [DPoP]{source=rfc-9449}
 for the mobile application's calls to order and payment APIs, and a BFF for the web checkout and the
 store back-office web application. Gateways introspected external opaque tokens and issued internal JWTs
-following RFC 9068 to services, validated by a shared library.
+following [RFC 9068]{source=rfc-9068} to services, validated by a shared library.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Validation written by every team. Each service parses JWTs with its own code, some skipping audience
@@ -866,7 +866,7 @@ unreachable for three hours.
 that a dismissed employee could still use a merchandising planning application for up to 30 days. The
 application accepted federation from the cloud provider but kept its own long-lived sessions and refresh
 tokens, and it supported neither back-channel logout nor deprovisioning through the System for
-Cross-domain Identity Management (SCIM). The retailer added automated leaver tests to the onboarding
+Cross-domain Identity Management ([SCIM]{source=rfc-7643}). The retailer added automated leaver tests to the onboarding
 checklist for every application, required SCIM deprovisioning or shared-signals revocation for
 applications serving important services, and negotiated a session lifetime limit with the supplier as an
 interim measure until its next release supported deprovisioning.
@@ -914,14 +914,17 @@ interim measure until its next release supported deprovisioning.
 
 ## 6.8 Further Reading
 
-- National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special Publication
-  800-63-4, 2025.
+<!-- library:further-reading ch06 -->
+- National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special
+  Publication 800-63-4, 2025.
 - Richer, J. and Sanso, A. *OAuth 2 in Action*. Manning, 2017.
 - Siriwardena, P. *OpenID Connect in Action*. Manning, 2023.
-- Thorgersen, S. and Silva, P. I. *Keycloak — Identity and Access Management for Modern Applications*,
-  2nd ed. Packt, 2023. (Labelled product example.)
+- Thorgersen, S. and Silva, P. I. *Keycloak — Identity and Access Management for Modern
+  Applications*, 2nd ed. Packt, 2023. (Labelled product example.)
 - Lodderstedt, T., Bradley, J., Labunets, A. and Fett, D. *Best Current Practice for OAuth 2.0
   Security*. IETF RFC 9700, 2025.
 - Bertocci, V. *JSON Web Token (JWT) Profile for OAuth 2.0 Access Tokens*. IETF RFC 9068, 2021.
-- Fett, D., Campbell, B., Bradley, J., Lodderstedt, T., Jones, M. and Waite, D. *OAuth 2.0 Demonstrating
-  Proof of Possession (DPoP)*. IETF RFC 9449, 2023.
+- Fett, D., Campbell, B., Bradley, J., Lodderstedt, T., Jones, M. and Waite, D. *OAuth 2.0
+  Demonstrating Proof of Possession (DPoP)*. IETF RFC 9449, 2023.
+
+<!-- /library -->

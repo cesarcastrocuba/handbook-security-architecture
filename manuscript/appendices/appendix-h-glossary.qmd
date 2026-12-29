@@ -4,6 +4,7 @@ The glossary is **Table H.1**. Terms are listed alphabetically; the last column 
 
 Where a framework, standard or protocol is named, the definition gives its role in this book, not a full summary; the edition used is listed in Appendix G and the References.
 
+<!-- library:glossary terms -->
 | Term | Meaning | Defined in |
 | :--- | :--- | :--- |
 | AAL | Authenticator assurance level: the NIST SP 800-63 measure of confidence that the person authenticating controls the authenticator, from AAL1 to AAL3. | 6.2.2 |
@@ -58,7 +59,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | FAPI 2.0 | A high-assurance security profile of OAuth and OpenID Connect, originally for financial APIs. | 6.3.5 |
 | Federation | Trust between identity providers and applications so that users authenticate once and present assertions or tokens elsewhere. | 6.3 |
 | Guardrail | A preventive or detective control built into a platform, such as an organization policy in a landing zone. | 12.2.2 |
-| Harness (agent) | The software around a model that builds the context, calls tools, keeps memory and enforces permissions. | 20.3.7 |
+| Harness | The software around a model that builds the context, calls tools, keeps memory and enforces permissions. | 20.3.7 |
 | Harvest now, decrypt later | Recording encrypted traffic today to decrypt it once quantum computers can break current public-key cryptography. | 15.4.1 |
 | HSM | Hardware security module: a tamper-resistant device that generates, stores and uses keys. | 15.2.2 |
 | Hybrid key exchange | A key exchange that combines a classical and a post-quantum algorithm, secure if either holds. | 15.4.3 |
@@ -74,7 +75,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | LINDDUN | A privacy threat modelling method covering linking, identifying, non-repudiation, detecting, data disclosure, unawareness and non-compliance. | 16.1.2 |
 | Mandate (agent payment) | A signed statement of what an agent may buy for a customer, with limits and an expiry date. | 8.2.6 |
 | Microsegmentation | Fine-grained segmentation that controls traffic between individual workloads rather than between networks. | 11.1.3 |
-| Minimum viable company (MVC) | The smallest set of services, data and people the organization needs to keep operating after a severe attack. | 21.4.1 |
+| Minimum viable company | The smallest set of services, data and people the organization needs to keep operating after a severe attack. | 21.4.1 |
 | ML-KEM, ML-DSA, SLH-DSA | The post-quantum key encapsulation and signature algorithms standardized in FIPS 203, 204 and 205. | 15.4.2 |
 | Model extraction | Reconstructing the abilities or decision rules of a model from its answers, often by training another model on them. | 20.1.6 |
 | Model gateway | A component through which all calls to AI models pass, applying authentication, guardrails, logging and quotas. | 20.2.1 |
@@ -103,7 +104,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | Recovery vault | An isolated environment, with its own identity, that holds immutable copies of the data and configuration needed for recovery. | 21.2.3 |
 | Reference security architecture | A reusable design for a recurring type of system, with threats, controls and patterns. | 3.5.1 |
 | Residual risk | The risk that remains after treatment, compared with appetite and accepted by an authorized owner. | 4.5.3 |
-| Retrieval-augmented generation (RAG) | Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary. | 20.2.4 |
+| RAG | Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary. | 20.2.4 |
 | Risk appetite | The amount and type of risk an organization is willing to take, expressed in terms that guide design. | 4.1.4 |
 | SABSA | A business-driven method for security architecture that derives controls from business attributes across layers. | 3.1 |
 | SASE | Secure access service edge: networking and security services delivered together from the cloud. | 10.4.3 |
@@ -119,11 +120,11 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | Service mesh | An infrastructure layer that handles service-to-service traffic, typically with mutual TLS and authorization. | 11.2.3 |
 | Shadow SaaS | SaaS adopted without review, often discovered through network or identity logs. | 19.2.1 |
 | Shared responsibility model | The division of security responsibilities between a cloud or SaaS provider and its customer. | 12.1.1 |
-| Skill (agent) | A package of instructions, often with scripts, that an agent loads for a task. | 20.3.7 |
+| Skill | A package of instructions, often with scripts, that an agent loads for a task. | 20.3.7 |
 | SPIFFE | Secure Production Identity Framework for Everyone: a standard for workload identities across platforms. | 9.2.4 |
 | SSE | Security service edge: cloud-delivered secure web gateway, CASB and zero trust network access. | 10.4.2 |
 | SSPM | SaaS security posture management: continuous checking of SaaS configurations and integrations. | 19.2.2 |
-| Statement of Applicability (SoA) | The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why. | 3.3.2 |
+| Statement of applicability | The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why. | 3.3.2 |
 | Step-up authentication | Requiring stronger or fresher authentication for a risky action. | 6.2.4 |
 | Threat model | A structured analysis of what can go wrong with a system and what the design does about it. | 4.3 |
 | Tiering (privilege) | Separating administrative identities and devices by the control planes they manage, so that lower tiers cannot reach higher ones. | 7.4.1 |
@@ -138,3 +139,5 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | ZTNA | Zero trust network access: access to individual applications based on identity and device, without network-level access. | 10.4.1 |
 
 : Glossary of terms and acronyms
+
+<!-- /library -->

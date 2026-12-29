@@ -265,7 +265,7 @@ from unauthorized repositories and branches.
 
 ### 9.2.4 SPIFFE and Cross-Platform Identity
 
-**Definition.** The Secure Production Identity Framework for Everyone (SPIFFE), a graduated Cloud Native
+**Definition.** The Secure Production Identity Framework for Everyone ([SPIFFE]{source=spiffe-spec}), a graduated Cloud Native
 Computing Foundation project, defines a standard for workload identity across heterogeneous platforms; SPIRE
 is its reference implementation.
 
@@ -498,7 +498,7 @@ revocation.
 **Purpose.** It provides trustworthy certificates for every use case with controlled risk.
 
 **What it includes.** Public certificate authorities for internet-facing services, governed by the
-CA/Browser Forum Baseline Requirements. Private certificate authorities for internal TLS, mutual TLS,
+[CA/Browser Forum Baseline Requirements]{source=ca-browser-forum-tls-baseline-requirements}. Private certificate authorities for internal TLS, mutual TLS,
 devices and code signing. An offline root and online issuing authorities, with keys in hardware security
 modules (Chapter 15). Separate issuing authorities by purpose and risk, such as workloads, devices and
 users. Certificate policies and practice statements. Revocation through certificate revocation lists or
@@ -523,7 +523,7 @@ prevents expiry outages.
 **What it includes.** Public TLS certificate lifetimes falling under the CA/Browser Forum's ballot
 SC-081, from a maximum of 398 days to 200 days from March 2026, 100 days from March 2027 and 47 days from
 March 2029, with shorter reuse periods for domain validation. Internal workload certificates valid for
-hours to days, issued by service meshes and SPIFFE systems. Automated renewal at a fraction of the
+hours to days, issued by service meshes and [SPIFFE]{source=spiffe-spec} systems. Automated renewal at a fraction of the
 lifetime, such as half. Monitoring of upcoming expiries as a backstop. Removal of manual certificate
 handling from operations.
 
@@ -538,7 +538,7 @@ certificates, services stop. The privileged access outage in Chapter 7 and the w
 
 ### 9.4.3 ACME and Certificate Lifecycle Management
 
-**Definition.** The Automatic Certificate Management Environment (ACME), defined in RFC 8555, is a protocol
+**Definition.** The Automatic Certificate Management Environment (ACME), defined in [RFC 8555]{source=rfc-8555}, is a protocol
 for automated certificate issuance and renewal; certificate lifecycle management covers discovery,
 issuance, deployment, renewal and retirement.
 
@@ -566,8 +566,8 @@ service knows which workload or device is calling.
 
 **What it includes.** Service mesh mTLS with certificates issued and rotated automatically per workload.
 mTLS between data centres, clouds and edge sites. Device certificates for handhelds, terminals and
-gateways, provisioned at enrolment (Chapter 10). Certificate-bound access tokens (RFC 8705) linking OAuth to
-mTLS. Name and identity checks beyond chain validation, such as matching the SPIFFE ID in the certificate to
+gateways, provisioned at enrolment (Chapter 10). Certificate-bound access tokens ([RFC 8705]{source=rfc-8705}) linking OAuth to
+mTLS. Name and identity checks beyond chain validation, such as matching the [SPIFFE]{source=spiffe-spec} ID in the certificate to
 an authorization policy. Termination points and the trust implications of TLS-terminating proxies.
 
 **Why it is needed.** Network location no longer identifies callers. mTLS gives each connection a
@@ -615,7 +615,7 @@ Choose the lifetime of internal workload certificates.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| Hours | Mature automation; service mesh or SPIFFE | Minimal exposure from key theft; renewal system is critical |
+| Hours | Mature automation; service mesh or [SPIFFE]{source=spiffe-spec} | Minimal exposure from key theft; renewal system is critical |
 | Days | Mixed platforms; automation still maturing | Balanced; outage tolerance for renewal failures |
 | Months to a year | Appliances and legacy systems only | Tolerates manual renewal; long exposure and outage risk at expiry |
 :::
@@ -778,7 +778,7 @@ had not changed in four years; one cloud access key had appeared in a build log.
 | Full secretless design | Workload identity for every dependency; federation to the cloud; mTLS to services; dynamic database credentials; key-based client authentication to the payment provider | More change at once; depends on reliable identity and certificate issuance |
 | Secretless for internal dependencies only | Federation and mTLS internally; external API key vaulted | Simpler; leaves the most valuable external credential static |
 
-**Outcome.** The retailer chose the full secretless design. The service received a SPIFFE identity attested
+**Outcome.** The retailer chose the full secretless design. The service received a [SPIFFE]{source=spiffe-spec} identity attested
 by namespace, service account and signed image digest. It called the payment and customer services over
 mesh mTLS with authorization policies keyed on its identity, using token exchange to carry user context.
 Cloud storage and the message broker were accessed through workload identity federation. Database access
@@ -845,15 +845,22 @@ renewal in a test environment.
 
 ## 9.8 Further Reading
 
+<!-- library:further-reading ch09 -->
 - SPIFFE Project. *SPIFFE Specification*. Cloud Native Computing Foundation, current version.
 - Siriwardena, P. and Dias, N. *Microservices Security in Action*. Manning, 2020.
-- Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks*, 2nd ed. O'Reilly, 2024.
-- CA/Browser Forum. *Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server
-  Certificates*. Current version.
+- Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in
+  Untrusted Networks*, 2nd ed. O'Reilly, 2024.
+- CA/Browser Forum. *Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS
+  Server Certificates*. Current version.
 - Barnes, R., Hoffman-Andrews, J., McCarney, D. and Kasten, J. *Automatic Certificate Management
-  Environment (ACME)*. IETF RFC 8555, 2019.
-- Campbell, B., Bradley, J., Sakimura, N. and Lodderstedt, T. *OAuth 2.0 Mutual-TLS Client Authentication
-  and Certificate-Bound Access Tokens*. IETF RFC 8705, 2020.
-- Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*. IETF RFC
-  8693, 2020.
-- Section 9.5 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.3, Agent Identity and Delegated Access]({AIS:16.3}); *Enterprise AI Governance Handbook*, [Section 19.2, Agent Registry and Identity]({AIG:19.2}).
+  Environment (ACME)*. RFC 8555. IETF, 2019.
+- Campbell, B., Bradley, J., Sakimura, N. and Lodderstedt, T. *OAuth 2.0 Mutual-TLS Client
+  Authentication and Certificate-Bound Access Tokens*. IETF RFC 8705, 2020.
+- Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
+  IETF RFC 8693, 2020.
+
+<!-- /library -->
+
+- Section 9.5 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.3, Agent Identity
+  and Delegated Access]({AIS:16.3}); *Enterprise AI Governance Handbook*, [Section 19.2, Agent
+  Registry and Identity]({AIG:19.2}).

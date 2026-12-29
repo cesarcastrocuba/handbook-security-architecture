@@ -263,7 +263,7 @@ route into architecture.
 security domains (identity, cryptography, network, cloud, application, data), in risk and compliance,
 and in leadership. Levels from associate to principal. Entry routes from security engineering, from
 software or solutions architecture and from security operations. External frameworks used as
-references, such as the European Cybersecurity Skills Framework and the NICE Framework.
+references, such as the [European Cybersecurity Skills Framework]{source=enisa-ecsf} and the NICE Framework.
 
 **Why it is needed.** Security architects are scarce. Organizations that can grow them from their own
 engineers and architects depend less on a tight hiring market and keep knowledge of their own estate.
@@ -691,7 +691,7 @@ with a combined checklist. The acquired estate was assessed against 18 critical 
 30 days; 11 gaps became debt items with dates aligned to the integration tranches, and three received
 bridging controls on Day 1.
 
-**Costs and measures.** The change added three positions and about 2,200 hours a year of champion time.
+**Costs and measures.** The change added three positions and about 3,700 hours a year of champion time.
 After 12 months, median security review lead time was 6 working days, 64% of design questions were
 answered by champions, the share of tier 1 and 2 designs reviewed before implementation rose from 52%
 to 88%, and delivery teams rated the practice 3.9 out of 5, up from 2.6. No integration project went
@@ -745,11 +745,15 @@ new champions with experienced ones for their first three months.
 
 ## 2.8 Further Reading
 
+<!-- library:further-reading ch02 -->
 - Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise
   Architecture Management*. Springer, 2012.
-- Hohpe, G. *The Software Architect Elevator*. O'Reilly, 2020.
-- Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.
+- Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
+  Flow*, 2nd ed. IT Revolution, 2025.
 - European Union Agency for Cybersecurity. *European Cybersecurity Skills Framework (ECSF)*. ENISA,
   2022.
 - Ross, R., Winstead, M. and McEvilley, M. *Engineering Trustworthy Secure Systems*. NIST Special
   Publication 800-160 Volume 1 Revision 1, 2022.
+
+<!-- /library -->

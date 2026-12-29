@@ -75,7 +75,7 @@ attributes of the subject, the resource, the action and the environment.
 attributes, such as owner, classification and store number. Action attributes, such as read, approve or
 refund. Environmental attributes, such as time, device posture and network zone. Policies such as "a
 store manager may approve refunds up to the threshold for orders placed in their own store, from a
-managed device". NIST SP 800-162, *Guide to Attribute Based Access Control (ABAC) Definition and
+managed device". [NIST SP 800-162]{source=nist-sp-800-162}, *Guide to Attribute Based Access Control (ABAC) Definition and
 Considerations*, for concepts and design considerations.
 
 **Why it is needed.** Many real rules depend on context: the same role may act on its own store's data
@@ -122,7 +122,7 @@ fine-grained authorization decides access to individual resources and actions at
 as reading orders or initiating refunds. Fine-grained checks in the resource server, such as whether this
 user may see this order. Rich authorization requests (RFC 9396) for transaction-specific grants, such as
 approval of one payment. Object-level authorization to prevent insecure direct object references, the
-most common API vulnerability in the OWASP API Security Top 10. Enforcement points at gateways for coarse
+most common API vulnerability in the [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023}. Enforcement points at gateways for coarse
 checks and in services for fine checks.
 
 **Why it is needed.** A token with the scope "orders:read" says that a client may read orders, not which
@@ -209,7 +209,7 @@ many enforcement points.
 **What it includes.** PEPs in gateways, service meshes, application middleware or code. PDPs as central
 services, sidecars or embedded libraries. PIPs drawing on directories, governance systems, device
 management and resource metadata. PAPs with version control, review and testing. The XACML 3.0 standard,
-which defined this architecture, and NIST SP 800-207, which uses the same concepts for zero trust.
+which defined this architecture, and [NIST SP 800-207]{source=nist-sp-800-207}, which uses the same concepts for zero trust.
 
 **Why it is needed.** Embedded authorization is invisible to governance and expensive to change. A policy
 rule such as "refunds above the threshold need a second approver" may be implemented in five
@@ -445,7 +445,7 @@ the store.
 ### 7.3.5 Provisioning Standards and SCIM
 
 **Definition.** Provisioning standards define how identities and entitlements are created, updated and
-removed in target systems; the System for Cross-domain Identity Management (SCIM), defined in RFC 7643
+removed in target systems; the System for Cross-domain Identity Management (SCIM), defined in [RFC 7643]{source=rfc-7643}
 and RFC 7644, is the main open standard for this.
 
 **Purpose.** They make provisioning and deprovisioning automatic and reliable across many applications.
@@ -479,7 +479,7 @@ access, is the person who was interviewed and checked.
 **Purpose.** It closes a path in which an attacker is hired, paid and given legitimate access.
 
 **What it includes.** Identity proofing of the new hire at a higher assurance level, such as IAL2 in
-NIST SP 800-63-4, before the first credential is issued. A live check that links the person in the
+[NIST SP 800-63-4]{source=nist-sp-800-63-4}, before the first credential is issued. A live check that links the person in the
 video interview to the identity document. Equipment shipped only to the verified address, and an
 alert when it is forwarded. First sign-in from a managed device, followed by enrolment of a passkey
 in a supervised session. Early signals for the security team: remote-control tools installed in the
@@ -888,16 +888,19 @@ the same two-person rule and alerting, and added a quarterly break-glass exercis
 
 ## 7.8 Further Reading
 
-- Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone, K. *Guide to
-  Attribute Based Access Control (ABAC) Definition and Considerations*. NIST Special Publication 800-162,
-  2014.
-- Ferraiolo, D. F., Kuhn, D. R. and Chandramouli, R. *Role-Based Access Control*, 2nd ed. Artech House,
-  2007.
-- Pang, R. et al. "Zanzibar: Google's Consistent, Global Authorization System". *USENIX Annual Technical
-  Conference*, 2019.
+<!-- library:further-reading ch07 -->
+- Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone, K. *Guide
+  to Attribute Based Access Control (ABAC) Definition and Considerations*. NIST Special Publication
+  800-162, 2014.
+- Ferraiolo, D. F., Kuhn, D. R. and Chandramouli, R. *Role-Based Access Control*, 2nd ed. Artech
+  House, 2007.
+- Pang, R. et al. "Zanzibar: Google's Consistent, Global Authorization System". *USENIX Annual
+  Technical Conference*, 2019.
 - Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.
 - Madden, N. *API Security in Action*. Manning, 2020.
-- Hunt, P., Grizzle, K., Wahlstroem, E. and Mortimore, C. *System for Cross-domain Identity Management:
-  Core Schema*. IETF RFC 7643, 2015.
-- ISO/IEC 27002:2022, *Information security, cybersecurity and privacy protection — Information
-  security controls*.
+- Hunt, P., Grizzle, K., Wahlstroem, E. and Mortimore, C. *System for Cross-domain Identity
+  Management: Core Schema*. IETF RFC 7643, 2015.
+- ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Controls*.
+
+<!-- /library -->

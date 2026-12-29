@@ -27,14 +27,14 @@ software and the work with coding agents from {AIE:1.1}.
 - An assistant can read internal documents or customer records, and nobody has checked whose data it can reach.
 - Agents call internal APIs, and the only control on their actions is the system prompt.
 - Models and AI services are bought or downloaded without provenance or supplier review.
-- The board asks how the organization meets the EU AI Act and manages AI security risk.
+- The board asks how the organization meets the [EU AI Act]{source=eu-regulation-2024-1689} and manages AI security risk.
 :::
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Assume that any text an AI system reads can carry instructions, and design so that following them cannot cause harm: give models only the
 data the user may see, give agents only the tools and authority the task needs, enforce every action outside the model, isolate execution,
 keep humans in the loop for consequential actions, route all model use through a governed platform, and test continuously against the
-attacks catalogued by OWASP and MITRE ATLAS.
+attacks catalogued by OWASP and [MITRE ATLAS]{source=mitre-atlas-adversarial-threat}.
 :::
 
 ## 20.1 The AI Threat Landscape {#sec-ai-threat-landscape}
@@ -82,7 +82,7 @@ Direct and indirect injection differ in who places the instructions and in where
 | Direct | The user, in the conversation | A customer asks the assistant to ignore its rules and issue a refund | Limit what the assistant can do, whatever it is told |
 | Indirect | Anyone who can write content the system reads | Hidden instructions in a product review or customer email | Treat retrieved content as data; confirm actions with a person |
 
-**Why it is needed.** Prompt injection is first in the OWASP Top 10 for LLM Applications. Any system that combines untrusted content with
+**Why it is needed.** Prompt injection is first in the [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10}. Any system that combines untrusted content with
 access to data or tools is exposed.
 
 The architectural response is to limit what a successful injection can achieve. If an assistant can read only the current customer's orders,
@@ -114,7 +114,7 @@ system prompts and data belonging to other users.
 
 **Purpose.** It protects personal, confidential and proprietary data that AI systems process.
 
-**What it includes.** Sensitive information disclosure through responses, second in the OWASP Top 10 for LLM Applications. Leakage of system
+**What it includes.** Sensitive information disclosure through responses, second in the [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10}. Leakage of system
 prompts that contain business logic or secrets. Retrieval of documents the user should not see. Memorization and extraction of training data.
 Membership inference, which reveals whether a person's data was used. Conversation logs held by providers or the organization. Cross-user leakage
 through shared caches or memory.
@@ -257,7 +257,7 @@ audience labels carried into the index. Synchronization of permissions when sour
 Protection of vector stores and embeddings as confidential data, since embeddings can leak content. Separation of indexes by audience, such as customers,
 staff and specialists. Monitoring of retrieval patterns.
 
-**Why it is needed.** Vector and embedding weaknesses are in the OWASP Top 10 for LLM Applications. An index built by a service account with access to
+**Why it is needed.** Vector and embedding weaknesses are in the [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10}. An index built by a service account with access to
 everything gives every user of the assistant access to everything.
 
 Separate indexes per audience are often simpler and safer than fine-grained filtering. A customer assistant indexed only on customer-facing content cannot
@@ -279,7 +279,7 @@ investigation.
 **Why it is needed.** Without logs, abuse and failures cannot be investigated. With careless logs, the organization builds a new store of sensitive
 conversations.
 
-Logs are evidence for the AI Act and other obligations as well as for security. High-risk systems must keep logs that allow traceability, and customer
+Logs are evidence for the [AI Act]{source=eu-regulation-2024-1689} and other obligations as well as for security. High-risk systems must keep logs that allow traceability, and customer
 complaints about an assistant's answer can only be resolved if the answer and its sources were recorded. Designing log content and retention per use case,
 with the privacy team, avoids both extremes.
 
@@ -339,7 +339,7 @@ with the delegated identity of the user and agent (Chapter 9), so that APIs appl
 rules such as refund limits, data scopes and rate limits (Chapter 7). Read-only tools by default, with write tools added deliberately. Logging of every call
 and decision.
 
-**Why it is needed.** Excessive agency is one of the main risks in the OWASP Top 10 for LLM Applications. An agent with broad tools and authority can be
+**Why it is needed.** Excessive agency is one of the main risks in the [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10}. An agent with broad tools and authority can be
 steered into misuse by a single injection.
 
 Tools should be designed for agents, not reused from administrator interfaces. A tool that "updates any order field" invites misuse; tools such as "start a
@@ -373,7 +373,7 @@ with no harmful capabilities.
 
 **What it includes.** Approval steps for actions above risk thresholds, such as large refunds, account changes or messages to many customers. Clear
 presentation of what the agent proposes and why. Escalation paths from customer-facing assistants to staff. Monitoring dashboards for supervisors. The
-ability to pause or disable an agent quickly. Training for reviewers to avoid automation bias. Human oversight requirements of the EU AI Act for high-risk
+ability to pause or disable an agent quickly. Training for reviewers to avoid automation bias. Human oversight requirements of the [EU AI Act]{source=eu-regulation-2024-1689} for high-risk
 systems.
 
 **Why it is needed.** Agents make mistakes and can be manipulated. Human checks at the right points prevent the most damaging outcomes.
@@ -493,14 +493,14 @@ reinventing threat lists and helps demonstrate diligence.
 
 ### 20.4.1 OWASP Top 10 for LLM Applications
 
-**Definition.** The OWASP Top 10 for LLM Applications is a community list of the most critical security risks for applications built on large language models.
+**Definition.** The [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} is a community list of the most critical security risks for applications built on large language models.
 
 **Purpose.** It gives teams a common checklist of LLM risks for design, review and testing.
 
 **What it includes.** In its 2026 edition, released in August 2026: prompt injection; sensitive information disclosure; excessive agency; supply chain; data and
 model poisoning; unbounded consumption; misinformation; hidden context exposure, which broadens the earlier system prompt leakage to everything placed in the
 model's context; vector and embedding weaknesses; and improper output handling. Descriptions, examples and mitigation strategies for each. A companion list, the
-OWASP Top 10 for Agentic Applications 2026, published in December 2025, for systems in which models plan and act: agent goal hijack, tool misuse and
+[OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} 2026, published in December 2025, for systems in which models plan and act: agent goal hijack, tool misuse and
 exploitation, identity and privilege abuse, agentic supply chain vulnerabilities, unexpected code execution, memory and context poisoning, insecure inter-agent
 communication, cascading failures, human-agent trust exploitation and rogue agents.
 
@@ -519,7 +519,7 @@ than the agent's summary of it.
 
 ### 20.4.2 MITRE ATLAS and the Adversarial ML Taxonomy
 
-**Definition.** MITRE ATLAS is a knowledge base of adversary tactics and techniques against AI systems, modelled on ATT&CK; NIST AI 100-2 provides a taxonomy
+**Definition.** [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} is a knowledge base of adversary tactics and techniques against AI systems, modelled on [ATT&CK]{source=mitre-attack}; NIST AI 100-2 provides a taxonomy
 and terminology of adversarial machine learning.
 
 **Purpose.** They describe attacks in detail for threat modelling, red teaming and detection.
@@ -535,7 +535,7 @@ candour supports the architectural stance of this chapter — reduce what a succ
 
 ### 20.4.3 NIST AI Risk Management Framework and Generative AI Profile
 
-**Definition.** The NIST AI Risk Management Framework (AI RMF) organizes AI risk management into govern, map, measure and manage functions; NIST AI 600-1 is
+**Definition.** The NIST AI Risk Management Framework (AI RMF) organizes AI risk management into govern, map, measure and manage functions; [NIST AI 600-1]{source=nist-2024-artificial-intelligence-risk} is
 its profile for generative AI.
 
 **Purpose.** It gives the organization a structure for managing AI risks, including security, across the lifecycle.
@@ -549,17 +549,17 @@ confabulation and value chain integration, with suggested actions.
 The AI RMF complements the cybersecurity frameworks of Chapter 3. The organization can report AI security through its CSF profile while using the AI RMF
 and its generative AI profile to structure AI-specific assessment, keeping security architects and AI governance teams working from compatible material.
 
-NIST is also building a Cyber AI Profile of CSF 2.0, NIST IR 8596, published as a preliminary draft in December 2025. It organizes AI-related cybersecurity
+NIST is also building a Cyber AI Profile of [CSF 2.0]{source=nist-csf-2}, NIST IR 8596, published as a preliminary draft in December 2025. It organizes AI-related cybersecurity
 outcomes into three focus areas: securing AI system components, using AI for cyber defence and thwarting AI-enabled attacks. The three areas match the division
 of this trilogy: this chapter covers the first, and [*Detection and Incident Response*]({DIR:21}) covers the other two. Because the profile is still a draft,
 the retailer tracks it but reports through its existing CSF profile.
 
 ### 20.4.4 ISO/IEC 42001
 
-**Definition.** ISO/IEC 42001:2023 specifies requirements for an AI management system, covering policies, risk assessment, impact assessment, controls and
+**Definition.** [ISO/IEC 42001:2023]{source=iso-iec-42001} specifies requirements for an AI management system, covering policies, risk assessment, impact assessment, controls and
 continual improvement for AI.
 
-**Purpose.** It provides a certifiable management system for AI, compatible with ISO/IEC 27001.
+**Purpose.** It provides a certifiable management system for AI, compatible with [ISO/IEC 27001]{source=iso-iec-27001}.
 
 **What it includes.** AI policy and objectives. AI risk assessment and treatment. AI system impact assessment. Annex A controls covering data, lifecycle,
 third parties and use of AI systems. Integration with existing management systems. Internal audit and management review.
@@ -571,15 +571,15 @@ Building the AI management system on the existing ISMS shares risk methods, docu
 systems then sit in one statement of applicability with their information security counterparts, and the security architecture practice reviews AI designs
 through the same tiers as other designs.
 
-Two further standards complete the set. ISO/IEC 42005:2025 gives guidance on AI system impact assessment, which 42001 requires and which Chapter 16 combines
-with the data protection impact assessment. ETSI EN 304 223, published in December 2025, sets baseline cyber security requirements for AI models and systems as
+Two further standards complete the set. [ISO/IEC 42005:2025]{source=iso-iec-42005} gives guidance on AI system impact assessment, which 42001 requires and which Chapter 16 combines
+with the data protection impact assessment. [ETSI EN 304 223]{source=etsi-en-304-223}, published in December 2025, sets baseline cyber security requirements for AI models and systems as
 13 principles across five lifecycle phases, from secure design through development, deployment and maintenance to secure end of life, including documenting
 data, models and prompts and disposing of them properly. Its requirements are concrete enough to put in a supplier questionnaire, and the retailer uses them
 that way for AI services (Chapter 19).
 
 ### 20.4.5 The EU AI Act
 
-**Definition.** The EU AI Act, Regulation (EU) 2024/1689, regulates AI systems by risk, with prohibitions, obligations for high-risk systems and general-purpose
+**Definition.** The EU AI Act, [Regulation (EU) 2024/1689]{source=eu-regulation-2024-1689}, regulates AI systems by risk, with prohibitions, obligations for high-risk systems and general-purpose
 AI models, and transparency duties.
 
 **Purpose.** Understanding its security-relevant obligations lets architects build compliance into AI systems.
@@ -594,10 +594,10 @@ The frameworks and the regulation play different roles in an AI security archite
 
 | Instrument | Type | Use in architecture |
 | :--- | :--- | :--- |
-| OWASP Top 10 for LLM Applications (2026) | Community risk list | Checklist of application risks for design reviews |
-| MITRE ATLAS | Adversary tactics and techniques | Threat modelling and detection coverage |
-| NIST AI RMF and Generative AI Profile | Voluntary framework | Governing, mapping, measuring and managing AI risk |
-| ISO/IEC 42001 | Certifiable management system | Organizing AI risk management with the existing ISMS |
+| [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} (2026) | Community risk list | Checklist of application risks for design reviews |
+| [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} | Adversary tactics and techniques | Threat modelling and detection coverage |
+| [NIST AI RMF]{source=nist-2023-artificial-intelligence-risk} and [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk} | Voluntary framework | Governing, mapping, measuring and managing AI risk |
+| [ISO/IEC 42001]{source=iso-iec-42001} | Certifiable management system | Organizing AI risk management with the existing ISMS |
 | EU AI Act | Regulation | Cybersecurity and robustness duties for high-risk systems |
 
 **Why it is needed.** The AI Act makes cybersecurity a legal requirement for high-risk AI and creates documentation and logging duties that security architecture
@@ -608,9 +608,9 @@ management. For those, the deployer must use the system according to instruction
 architecture provides the logging, access control and monitoring that make those duties practical. For customer-facing assistants, the transparency duty
 applies, and the security measures of this chapter serve the organization's own risk management.
 
-**Example.** The reference retailer's AI management system was aligned with ISO/IEC 42001 and built on its ISO/IEC 27001 ISMS. Its two high-risk systems, both
+**Example.** The reference retailer's AI management system was aligned with ISO/IEC 42001 and built on its [ISO/IEC 27001]{source=iso-iec-27001} ISMS. Its two high-risk systems, both
 used as a deployer in HR, had logging, oversight and access controls designed by the security architects with the HR and legal teams. Every AI design was
-reviewed against the OWASP Top 10 for LLM Applications, and red team scenarios were drawn from MITRE ATLAS. AI security measures were reported through the
+reviewed against the [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10}, and red team scenarios were drawn from MITRE ATLAS. AI security measures were reported through the
 CSF profile, with AI-specific risks managed under the generative AI profile of the NIST AI RMF.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -642,7 +642,7 @@ security function that this chapter describes elsewhere.
 
 **Purpose.** They help architects cover more designs and more threat categories in less time.
 
-**What it includes.** Drafting threats from data flow diagrams and descriptions using frameworks such as STRIDE and LINDDUN. Checking designs against reference
+**What it includes.** Drafting threats from data flow diagrams and descriptions using frameworks such as STRIDE and [LINDDUN]{source=linddun}. Checking designs against reference
 architectures and patterns (Chapter 5). Summarizing long design documents and highlighting deviations. Suggesting controls from the organization's catalogue.
 Human review of every output. Use of approved models through the gateway, with design documents treated as confidential.
 
@@ -744,7 +744,7 @@ returns and offer goodwill vouchers for late deliveries within policy. It would 
 consolidated customer policy set, and tools to read the signed-in customer's orders. The contact centre's internal order assistant (Chapter 9) already ran on the
 same platform. Threats included direct and indirect prompt injection, including through order notes and customer emails attached to cases, disclosure of other
 customers' data, voucher fraud, harmful content under the retailer's brand and floods of expensive requests on sale days. The assistant was not high-risk under the
-AI Act, but the transparency duty applied, and personal data required a DPIA. The business wanted it live before the peak season.
+[AI Act]{source=eu-regulation-2024-1689}, but the transparency duty applied, and personal data required a DPIA. The business wanted it live before the peak season.
 
 **Alternatives considered.** Three approaches were compared.
 
@@ -782,7 +782,7 @@ conversations.
 - [ ] All model use goes through a governed gateway with approved models, attribution, limits and logging.
 - [ ] Retrieval uses the user's permissions or audience-specific indexes, and sources have owners and change control.
 - [ ] Agents have narrow tools, delegated identities, policy enforcement, isolation and human approval for consequential actions.
-- [ ] AI designs are reviewed against the current OWASP Top 10 for LLM Applications and, for agents, the OWASP Top 10 for Agentic Applications, and red-teamed
+- [ ] AI designs are reviewed against the current [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} and, for agents, the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10}, and red-teamed
   with ATLAS-based scenarios.
 - [ ] AI governance builds on the ISMS and covers AI Act obligations, including logs and oversight for high-risk systems.
 - [ ] Agents that use the web have their own profile, separate lists for reading and acting, and confirmation of the exact action.
@@ -820,28 +820,57 @@ conversations.
 
 ## 20.8 Further Reading
 
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
-- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
-- MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. MITRE, current version.
-- Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations*. NIST AI 100-2 E2025, 2025.
-- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
-- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.
-- ISO/IEC 42001:2023, *Information technology — Artificial intelligence — Management system*.
-- ISO/IEC 42005:2025, *Information technology — Artificial intelligence (AI) — AI system impact assessment*.
-- European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
-- National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
-- Regulation (EU) 2024/1689 (Artificial Intelligence Act). *Official Journal of the European Union*, 2024.
-- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
-- Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.
+<!-- library:further-reading ch20 -->
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
+- MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.
+- Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and
+  Mitigations*. NIST AI 100-2 E2025, 2025.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management
+  Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework
+  (AI RMF 1.0)*. NIST AI 100-1, 2023.
+- ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
+- ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact
+  Assessment*.
+- ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
+  Requirements for AI Models and Systems*. 2025.
+- National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial
+  Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
+- Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National
+  Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand
+  and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026,
+  updated December 2026.
 - OWASP Foundation. *OWASP Agentic Skills Top 10*, version 1.0 (draft under review). OWASP, 2026.
-- Zhang, H., Zhong, Z., Dai, S.-C., Sun, X. and Tao, G. "Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection". arXiv:2611.29268, 2026.
-- Wang, Z., Li, Y. et al. "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents". arXiv:2606.13385, 2026.
-- Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Web Agents". arXiv:2605.05509, 2026.
-- Parker, N. "Architecting Security for Agentic Capabilities in Chrome". Google Security Blog, 8 December 2025 (labelled example).
+- Zhang, H., Zhong, Z., Dai, S.-C., Sun, X. and Tao, G. "Benchmarking Web Agent Defenses Against
+  Adaptive Visual Prompt Injection". arXiv:2611.29268, 2026.
+- Wang, Z., Li, Y. et al. "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for
+  Real-World Web Agents". arXiv:2606.13385, 2026.
+- Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Web Agents".
+  arXiv:2605.05509, 2026.
+- Parker, N. "Architecting Security for Agentic Capabilities in Chrome". Google Security Blog, 8
+  December 2025 (labelled example).
 - Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.
-- Section 20.1 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.1, Threats to AI Systems]({AIS:16.1}); *Enterprise AI Governance Handbook*, [Section 13.1, Sources of AI Risk]({AIG:13.1}).
-- Section 20.2 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.4, Protecting Data in Prompts, Indexes and Logs]({AIS:16.4}) and [Section 6.5, Permissions, Freshness and Citations]({AIS:6.5}).
-- Section 20.3 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.2, Containing Prompt Injection]({AIS:16.2}) and [Section 15.3, Action Guardrails]({AIS:15.3}); *AI Software Engineering Handbook*, [Section 8.3, Sandboxes and Permissions]({AIE:8.3}).
-- Section 20.4 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 11.1, The EU AI Act and Its Timeline]({AIG:11.1}) and [Section 10.1, ISO/IEC 42001 in Practice]({AIG:10.1}).
-- Section 20.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 20.5, AI in the Architecture Practice]({AIG:20.5}); *AI Software Engineering Handbook*, [Section 16.4, Architecture Reviews with AI]({AIE:16.4}).
-- Section 20.2 in the data trilogy: *Data Governance Handbook*, [Section 19.2, Documents Exposed to Assistants]({DG:19.2}); *Data Architecture Handbook*, [Section 21.3, Permission-Aware Retrieval]({DA:21.3}).
+
+<!-- /library -->
+
+- Section 20.1 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.1, Threats to AI
+  Systems]({AIS:16.1}); *Enterprise AI Governance Handbook*, [Section 13.1, Sources of AI
+  Risk]({AIG:13.1}).
+- Section 20.2 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.4, Protecting Data
+  in Prompts, Indexes and Logs]({AIS:16.4}) and [Section 6.5, Permissions, Freshness and
+  Citations]({AIS:6.5}).
+- Section 20.3 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 16.2, Containing
+  Prompt Injection]({AIS:16.2}) and [Section 15.3, Action Guardrails]({AIS:15.3}); *AI Software
+  Engineering Handbook*, [Section 8.3, Sandboxes and Permissions]({AIE:8.3}).
+- Section 20.4 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 11.1, The EU AI Act
+  and Its Timeline]({AIG:11.1}) and [Section 10.1, ISO/IEC 42001 in Practice]({AIG:10.1}).
+- Section 20.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 20.5, AI in the
+  Architecture Practice]({AIG:20.5}); *AI Software Engineering Handbook*, [Section 16.4,
+  Architecture Reviews with AI]({AIE:16.4}).
+- Section 20.2 in the data trilogy: *Data Governance Handbook*, [Section 19.2, Documents Exposed to
+  Assistants]({DG:19.2}); *Data Architecture Handbook*, [Section 21.3, Permission-Aware
+  Retrieval]({DA:21.3}).

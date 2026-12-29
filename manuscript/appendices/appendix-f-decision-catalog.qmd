@@ -117,7 +117,7 @@ This catalogue lists the recurring security architecture decisions from the Deci
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Choose the trust algorithm for a class of resources. | Criteria-based, singular; Score-based, singular; Contextual, with behaviour history | 10.1 |
-| Choose the reference model for the zero trust programme. | CISA Zero Trust Maturity Model; Detailed activity model (for example the Department of Defense strategy); Provider adoption framework | 10.2 |
+| Choose the reference model for the zero trust programme. | CISA [Zero Trust Maturity Model]{source=cisa-zero-trust-maturity-model-2}; Detailed activity model (for example the Department of Defense strategy); Provider adoption framework | 10.2 |
 | Choose how to admit devices that cannot be fully managed. | Browser isolation or resource portal; Application protection without device management; Full management required | 10.3 |
 | Choose how to source network access and edge security. | Single-provider SASE; Separate SSE and SD-WAN providers; ZTNA only, existing network kept | 10.4 |
 | Choose the first wave of the migration. | Remote access for office staff; Protect surfaces for crown jewels; Operational sites first | 10.5 |
@@ -131,7 +131,7 @@ This catalogue lists the recurring security architecture decisions from the Deci
 | Choose the segmentation granularity for a zone of internal servers. | Zone boundaries only; Microsegmentation for crown jewels; Microsegmentation for every workload | 11.1 |
 | Choose how a partner integrates with internal systems. | API integration with partner credentials; Dedicated network connection zone; Site-to-site VPN into internal networks | 11.2 |
 | Choose the DDoS mitigation model for a customer-facing service. | Always-on edge mitigation; On-demand scrubbing; Own capacity only | 11.3 |
-| Choose the DMARC policy for a domain. | `p=none` (monitor); `p=quarantine`; `p=reject` | 11.4 |
+| Choose the [DMARC]{source=rfc-7489} policy for a domain. | `p=none` (monitor); `p=quarantine`; `p=reject` | 11.4 |
 | Choose the scope of TLS inspection for user traffic. | No inspection; rely on endpoints and DNS; Selective inspection of high-risk and unknown categories; Inspect everything except legal exemptions | 11.5 |
 
 : Decisions from Chapter 11
@@ -214,7 +214,7 @@ This catalogue lists the recurring security architecture decisions from the Deci
 | :--- | :--- | :--- |
 | Choose how OT assets are discovered. | Supplier and site records; Passive network discovery; Selective active queries in maintenance windows | 18.1 |
 | Choose how a critical OT zone exchanges data with IT. | Brokered two-way flows through the OT DMZ; One-way gateway for data out of OT; Manual transfer with controlled media | 18.2 |
-| Choose how card payments are integrated with the till. | Fully integrated, till handles card data; Semi-integrated with validated P2PE; Software-based acceptance on commercial devices | 18.3 |
+| Choose how card payments are integrated with the till. | Fully integrated, till handles card data; Semi-integrated with validated [P2PE]{source=pci-p2pe}; Software-based acceptance on commercial devices | 18.3 |
 | Choose how a vulnerable device that cannot be patched is handled. | Accept with compensating controls; Isolate in a restricted zone; Replace early | 18.4 |
 | Choose how an OT site responds when IT is compromised. | Keep OT connected and monitor; Isolate OT at the DMZ and run on local systems; Stop operations and switch to manual procedures | 18.5 |
 
