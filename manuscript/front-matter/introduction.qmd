@@ -40,6 +40,8 @@ The two sibling security books take over where this one stops. The *Secure Softw
 
 : The three books of the security trilogy
 
+The security trilogy is ordered by stage, not by level. The architecture and AI trilogies descend from the enterprise to the code, one level per book; the security books follow the life of a control instead: it is designed, then built and delivered, then operated while it is detected against and responded to. This book spans all three levels, enterprise, solution and system, because a control has to be placed at each of them.
+
 Where a topic appears in the architecture trilogy, this handbook treats it in more depth, from the security architect's perspective first, and then points to the section of the companion book that covers it at enterprise, solution or system level. Where a topic belongs to a sibling security book, this handbook describes what the architecture must provide and names the sibling book that continues. A cross-reference never stands in for an explanation.
 
 ## Audience and Prerequisites

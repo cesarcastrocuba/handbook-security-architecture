@@ -691,7 +691,7 @@ with a combined checklist. The acquired estate was assessed against 18 critical 
 30 days; 11 gaps became debt items with dates aligned to the integration tranches, and three received
 bridging controls on Day 1.
 
-**Costs and measures.** The change added three positions and about 2,200 hours a year of champion time.
+**Costs and measures.** The change added three positions and about 3,700 hours a year of champion time.
 After 12 months, median security review lead time was 6 working days, 64% of design questions were
 answered by champions, the share of tier 1 and 2 designs reviewed before implementation rose from 52%
 to 88%, and delivery teams rated the practice 3.9 out of 5, up from 2.6. No integration project went
