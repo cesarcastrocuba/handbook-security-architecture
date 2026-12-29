@@ -1,5 +1,5 @@
 {
-  "commit": "39812144b99086e3b345fb664cf4b456c5907fda",
+  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -202,6 +202,9 @@
       "url": "https://www.fortinet.com/products/web-application-firewall/fortiweb"
     },
     "google-cloud-armor": {
+      "aliases": [
+        "Cloud Armor"
+      ],
       "category": "web-application-firewalls",
       "licence": "proprietary service",
       "name": "Google Cloud Armor",
@@ -293,6 +296,9 @@
       "url": "https://github.com/owasp-modsecurity/ModSecurity"
     },
     "netskope-one": {
+      "aliases": [
+        "Netskope"
+      ],
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Netskope One",
@@ -851,12 +857,12 @@
       "year": 2022
     },
     "iso-iec-27017": {
-      "citation": "ISO/IEC 27017:2015. *Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.",
+      "citation": "ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.",
       "kind": "standard",
-      "label": "ISO/IEC 27017:2015",
-      "title": "Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services",
-      "url": "https://www.iso.org/standard/43757.html",
-      "year": 2015
+      "label": "ISO/IEC 27017:2026",
+      "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services",
+      "url": "https://www.iso.org/standard/27017",
+      "year": 2026
     },
     "iso-iec-27018": {
       "citation": "ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.",
@@ -1614,6 +1620,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DG": "Attribute-based access control",
+        "SA": "Attribute-based access control: authorization decided from attributes of the principal, resource and context."
+      },
       "definition": "Attribute-based access control: authorization decided by policies over attributes of the subject, resource, action and context.",
       "example": {
         "source": "book:SEC:7.1.2",
@@ -1632,7 +1642,8 @@
         "security"
       ],
       "book_definitions": {
-        "SSD": "A description of how a feature can be misused for gain or harm, used to derive limits, controls and negative tests."
+        "SSD": "A description of how a feature can be misused for gain or harm, used to derive limits, controls and negative tests.",
+        "SW": "A description of how an actor could misuse a feature to cause harm, used to derive security acceptance criteria."
       },
       "broader": [
         "threat-model"
@@ -1732,6 +1743,9 @@
         "security",
         "ai"
       ],
+      "book_definitions": {
+        "EA": "A shared platform that provides model access through a gateway, approved models, evaluation, observability and retrieval services to teams building AI features."
+      },
       "definition": "A shared platform that provides a model gateway, approved models, evaluation and curated retrieval to teams building AI features.",
       "example": {
         "source": "book:SEC:20.2.1",
@@ -1797,6 +1811,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DA": "Evidence from hardware that a trusted execution environment runs the expected code, checked before keys are released."
+      },
       "definition": "Evidence, produced by hardware or a platform, that a workload or device is what it claims to be and runs in a known state.",
       "not_confused_with": [
         "non-human-identity"
@@ -1922,6 +1939,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Customer identity and access management: identity for external customers rather than employees."
+      },
       "definition": "Customer identity and access management: the platform for customer registration, sign-in, consent and account recovery.",
       "example": {
         "source": "book:SEC:8.1",
@@ -1982,6 +2002,9 @@
         "security",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "EA": "A single set of controls mapped to several regulations and standards, so that each control is implemented and evidenced once."
+      },
       "definition": "One set of controls, held as data, mapped to every obligation the organization must meet.",
       "example": {
         "source": "book:SEC:5.3.2",
@@ -2028,6 +2051,9 @@
         "security",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "DA": "Processing data in hardware-protected memory that the operator cannot read."
+      },
       "definition": "Processing data inside hardware-based trusted execution environments that protect it from the host.",
       "example": {
         "source": "book:SEC:13.4.1",
@@ -2070,6 +2096,7 @@
         "governance-compliance"
       ],
       "book_definitions": {
+        "DG": "Continuous control monitoring is the automated, frequent testing of controls through data from systems, rather than periodic manual samples.",
         "SSD": "Automated testing of controls over complete populations on an ongoing basis."
       },
       "definition": "Automated, frequent testing of controls against their full population, replacing periodic sampling where possible.",
@@ -2087,6 +2114,7 @@
         "governance-compliance"
       ],
       "book_definitions": {
+        "DG": "A control is a measure that ensures a requirement is met, by preventing, detecting or correcting departures from it.",
         "SEC": "A safeguard with a testable statement that treats one or more risks."
       },
       "definition": "A safeguard with a testable sentence, a performer and evidence.",
@@ -2120,6 +2148,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DA": "The ability to change algorithms and keys in data systems without redesigning them.",
+        "DE": "The ability to change cryptographic algorithms by configuration instead of rewriting code."
+      },
       "definition": "The ability to replace algorithms, parameters and keys without redesigning systems.",
       "not_confused_with": [
         "cryptographic-inventory"
@@ -2133,6 +2165,11 @@
         "security",
         "data"
       ],
+      "book_definitions": {
+        "DA": "Making data unreadable by destroying the key that encrypts it.",
+        "DG": "Crypto-shredding is the deliberate destruction of the keys that protect a data set, so that every copy encrypted with them becomes unreadable.",
+        "SA": "Making data unreadable by destroying the encryption key used only for that data, so deletion reaches every copy."
+      },
       "definition": "Making data unreadable by destroying the keys that encrypt it, used for deletion in streams and backups.",
       "note": "Deletes by destroying keys, which reaches copies in streams and backups that cannot be edited.",
       "source": "book:SEC:16.4.2",
@@ -2175,6 +2212,10 @@
         "security",
         "data"
       ],
+      "book_definitions": {
+        "DA": "An environment where parties combine data for agreed analyses without seeing each other's raw records.",
+        "DG": "A data clean room is a controlled environment where two or more parties combine data for agreed analyses without seeing each other's raw records."
+      },
       "definition": "An environment in which parties analyse combined data under agreed rules without seeing each other's records.",
       "example": {
         "source": "book:SEC:13.4.1",
@@ -2193,6 +2234,9 @@
         "security",
         "data"
       ],
+      "book_definitions": {
+        "DG": "Data loss prevention detects and blocks sensitive data leaving approved places through e-mail, web, endpoints, cloud services or AI prompts."
+      },
       "definition": "Controls that detect and block the movement of sensitive data to unapproved destinations.",
       "example": {
         "source": "book:SEC:14.2.3",
@@ -2243,6 +2287,9 @@
         "security",
         "data"
       ],
+      "book_definitions": {
+        "DG": "Differential privacy is a mathematical guarantee that the output of an analysis reveals little about any single person in the data."
+      },
       "definition": "A mathematical guarantee that limits what can be learned about any individual from published statistics.",
       "example": {
         "source": "book:SEC:16.2.2",
@@ -2262,6 +2309,7 @@
         "governance-compliance"
       ],
       "book_definitions": {
+        "SA": "Data protection impact assessment: the assessment required before high-risk processing of personal data.",
         "SEC": "Data protection impact assessment: the GDPR assessment required before processing likely to result in high risk."
       },
       "definition": "Data protection impact assessment",
@@ -2299,6 +2347,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DA": "Encrypting data with a data key and the data key with a key-encryption key.",
+        "DE": "Encrypting data with a data key that is itself encrypted with a key-encryption key.",
         "SEC": "Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key management service."
       },
       "definition": "The encryption of data with a data key, which is itself encrypted with a master key held in a key service.",
@@ -2325,6 +2375,7 @@
         "governance-compliance"
       ],
       "book_definitions": {
+        "SA": "An authorized deviation from a control for a bounded scope and period, accepted by the role that policy names.",
         "SEC": "An approved, time-limited departure from a standard or control, with compensating controls."
       },
       "definition": "A limited, documented permission to deviate from a standard, with a compensating measure and an end date.",
@@ -2369,6 +2420,7 @@
         "security"
       ],
       "book_definitions": {
+        "SA": "The delegation of authentication to an identity provider, so users can reach several applications with one trusted login.",
         "SEC": "Trust between identity providers and applications so that users authenticate once and present assertions or tokens elsewhere."
       },
       "definition": "Signing in to a service with the enterprise identity, without separate user accounts in that service.",
@@ -2383,6 +2435,8 @@
       ],
       "book_definitions": {
         "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model.",
+        "EA": "A mandatory rule expressed as an automated check or constraint that keeps teams within agreed limits without a manual review.",
+        "SA": "The repeatable, usually automated, control that makes the standard observable in everyday delivery.",
         "SEC": "A preventive or detective control built into a platform, such as an organization policy in a landing zone.",
         "SSD": "A control that keeps teams within safe limits while letting them move fast, often automated."
       },
@@ -2439,6 +2493,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DA": "Hardware security module",
+        "DG": "Hardware security module"
+      },
       "definition": "Hardware security module: a tamper-resistant device that generates, stores and uses keys.",
       "example": {
         "source": "book:SEC:15.2.2",
@@ -2506,6 +2564,10 @@
         "security",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "DA": "A backup that cannot be changed or deleted before its retention ends.",
+        "DG": "An immutable backup is a copy that cannot be modified or deleted by anyone, including administrators, until its retention period ends."
+      },
       "definition": "A backup that cannot be changed or deleted before its retention ends, even by administrators.",
       "example": {
         "source": "book:SEC:21.2.2",
@@ -2525,6 +2587,7 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "EA": "The maximum level of disruption to an important business service that an organization will accept, expressed as time or volume.",
         "SEC": "The maximum tolerable disruption to an important business service, expressed as time or volume."
       },
       "definition": "The maximum disruption that an important business service can bear, set by the business.",
@@ -2536,6 +2599,9 @@
         "security",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "EA": "A service provided to external users whose disruption could cause intolerable harm to customers, the market or the firm."
+      },
       "definition": "A service whose disruption would cause intolerable harm to customers, the market or the organization.",
       "note": "Each has an impact tolerance that recovery is designed and tested against.",
       "source": "book:SEC:1.6",
@@ -2562,6 +2628,8 @@
         "security"
       ],
       "book_definitions": {
+        "EA": "A pre-configured cloud environment with identity, network, logging, security and tagging controls into which workloads are deployed.",
+        "SA": "The governed foundation for workloads: account or subscription hierarchy, identity, network, policy, logging, budgets and deployment baselines, established before workloads proliferate.",
         "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
       },
       "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
@@ -2682,6 +2750,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Mutual Transport Layer Security: TLS in which both client and server present certificates."
+      },
       "definition": "Mutual TLS: TLS in which both client and server authenticate with certificates.",
       "example": {
         "source": "book:SEC:9.4.4",
@@ -2809,6 +2880,7 @@
         "architecture"
       ],
       "book_definitions": {
+        "EA": "A supported, pre-approved way to build a common type of solution, with standards and controls built in.",
         "SSD": "A supported, opinionated path for a common engineering task that includes security controls by default."
       },
       "definition": "A supported, secure-by-default way to build or run something, offered as a platform or template.",
@@ -2891,6 +2963,8 @@
         "security"
       ],
       "book_definitions": {
+        "EA": "The expression of policies and standards as machine-readable rules that are evaluated automatically in pipelines and platforms.",
+        "SA": "Organizational rules expressed as versioned, tested code that the platform evaluates automatically.",
         "SEC": "Policies expressed in a machine-readable language, versioned, tested and enforced automatically.",
         "SSD": "Expressing rules as code that engines evaluate automatically, with tests and versioning."
       },
@@ -2914,6 +2988,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DA": "Algorithms designed to resist attacks by quantum computers, for key exchange and signatures.",
+        "DG": "Post-quantum cryptography uses algorithms designed to resist attacks by future quantum computers, replacing algorithms such as RSA and elliptic curves."
+      },
       "definition": "Public-key algorithms believed secure against quantum computers.",
       "note": "Replaces public-key algorithms; symmetric encryption mostly needs longer keys only.",
       "source": "book:SEC:15.4",
@@ -2940,7 +3018,8 @@
       ],
       "book_definitions": {
         "SEC": "Instructions placed in input or retrieved content that cause an AI model to act against its intended use.",
-        "SSD": "Instructions hidden in content an AI system processes that cause it to act against its user's intent."
+        "SSD": "Instructions hidden in content an AI system processes that cause it to act against its user's intent.",
+        "SW": "An attack in which text that reaches a model contains instructions that override the component's intended behaviour."
       },
       "definition": "The attempt to steer a model by text that it processes, written by the user (direct) or hidden in other content (indirect).",
       "example": {
@@ -2975,6 +3054,10 @@
         "security",
         "data"
       ],
+      "book_definitions": {
+        "DG": "Pseudonymization is the processing of personal data so that it can no longer be attributed to a person without additional information kept separately.",
+        "SA": "The replacement of identifiers with tokens so records can be linked without exposing identity."
+      },
       "definition": "Replacing identifiers with pseudonyms so that data cannot be attributed to a person without separately held information.",
       "not_confused_with": [
         "tokenization",
@@ -3009,7 +3092,11 @@
       ],
       "book_definitions": {
         "AIS": "Retrieval-augmented generation",
-        "SEC": "Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary."
+        "DA": "Retrieval-augmented generation",
+        "DE": "Retrieval-augmented generation",
+        "DG": "Retrieval-augmented generation",
+        "SEC": "Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary.",
+        "SW": "Supplying a model with information retrieved at request time so that its answers are grounded in the system's own data."
       },
       "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
       "full_name": "Retrieval-augmented generation",
@@ -3020,6 +3107,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Relationship-based access control: authorization decided from relationships between principals and resources."
+      },
       "definition": "Relationship-based access control: authorization decided by relationships between subjects and objects.",
       "example": {
         "source": "book:SEC:7.1.3",
@@ -3038,6 +3128,7 @@
         "security"
       ],
       "book_definitions": {
+        "DA": "An isolated store of immutable backup copies, with separate identities and keys.",
         "DIR": "An isolated, immutable store of backups that an attacker in the production environment cannot alter or delete."
       },
       "definition": "An isolated environment, with its own identity, that holds immutable copies of the data and configuration needed for recovery.",
@@ -3083,6 +3174,7 @@
         "governance-compliance"
       ],
       "book_definitions": {
+        "EA": "The amount and type of risk an organization is willing to pursue or retain to achieve its objectives.",
         "SEC": "The amount and type of risk an organization is willing to take, expressed in terms that guide design."
       },
       "definition": "The amount and type of risk that the governing body will accept in pursuit of its goals.",
@@ -3103,6 +3195,9 @@
         "security",
         "architecture"
       ],
+      "book_definitions": {
+        "EA": "Sherwood Applied Business Security Architecture: a business-driven framework for security architecture."
+      },
       "definition": "A business-driven method for security architecture that derives controls from business attributes across layers.",
       "example": {
         "source": "book:SEC:3.1",
@@ -3131,7 +3226,9 @@
       ],
       "book_definitions": {
         "DIR": "A list of the components in a piece of software, used during incidents to find what is affected.",
-        "SSD": "Software bill of materials: a formal inventory of the components of a piece of software."
+        "SA": "Software bill of materials: the inventory of components and dependencies in a build.",
+        "SSD": "Software bill of materials: a formal inventory of the components of a piece of software.",
+        "SW": "Software bill of materials: an inventory of the components and dependencies in a software artifact."
       },
       "definition": "Software bill of materials: an inventory of the components in a software product.",
       "note": "Requested from suppliers so that a new vulnerability can be traced to the products that contain it.",
@@ -3142,6 +3239,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "System for Cross-domain Identity Management: the standard protocol for provisioning users and groups between systems."
+      },
       "definition": "System for Cross-domain Identity Management: the standard API for provisioning and deprovisioning accounts.",
       "example": {
         "source": "book:SEC:7.3.5",
@@ -3186,7 +3286,8 @@
         "security"
       ],
       "book_definitions": {
-        "SSD": "An engineer in a delivery team who spends part of their time on security."
+        "SSD": "An engineer in a delivery team who spends part of their time on security.",
+        "SW": "A developer in a team who receives deeper security training and acts as first reviewer for security-relevant changes."
       },
       "definition": "A member of a delivery team who spends part of their time on security and is the first point of contact for the practice.",
       "example": {
@@ -3275,6 +3376,7 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "SA": "An infrastructure layer of proxies and a control plane applying identity, encryption, traffic policy and telemetry between services.",
         "SEC": "An infrastructure layer that handles service-to-service traffic, typically with mutual TLS and authorization."
       },
       "definition": "An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.",
@@ -3302,6 +3404,7 @@
         "security"
       ],
       "book_definitions": {
+        "SA": "The per-service split of security and operational duties between the provider and the customer.",
         "SEC": "The division of security responsibilities between a cloud or SaaS provider and its customer."
       },
       "definition": "The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.",
@@ -3380,6 +3483,7 @@
         "governance-compliance"
       ],
       "book_definitions": {
+        "SA": "Statement of Applicability: the ISO/IEC 27001 document that states which Annex A controls apply and why.",
         "SEC": "The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why."
       },
       "definition": "The document that lists the chosen controls of a management system and justifies each inclusion and exclusion.",
@@ -3403,7 +3507,8 @@
         "security"
       ],
       "book_definitions": {
-        "SSD": "A structured analysis of what can go wrong with a system or change and what to do about it."
+        "SSD": "A structured analysis of what can go wrong with a system or change and what to do about it.",
+        "SW": "A structured analysis of what can go wrong with a design from a security perspective and what is done about it."
       },
       "definition": "A structured analysis of what can go wrong with a system and what the design does about it.",
       "example": {
@@ -3435,6 +3540,9 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "Replacing a value with a token, with the original held in a vault.",
+        "DE": "Replacing a value with a token and keeping the mapping in a vault.",
+        "DG": "Tokenization replaces a sensitive value with a token that has no meaning outside a protected mapping service.",
         "DIR": "Replacing payment card numbers with tokens so that systems outside the payment provider never hold card data."
       },
       "definition": "Replacing a sensitive value with a token that has no exploitable meaning, with a controlled service to recover the value.",
@@ -3508,6 +3616,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DE": "An identity given to a running job instead of a stored secret.",
+        "SA": "The identity of a service, job or agent, authenticated without a human.",
         "SEC": "An identity issued by a platform to a running workload, used instead of static secrets.",
         "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
       },

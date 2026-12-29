@@ -868,8 +868,8 @@ remediation.
 - Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative
   Questionnaire (CAIQ)*.
 - Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.
-- ISO/IEC 27017:2015. *Information Technology — Security Techniques — Code of Practice for
-  Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.
+- ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Controls Based on ISO/IEC 27002 for Cloud Services*.
 - ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice
   for Protection of PII in Public Clouds Acting as PII Processors*.
 - Regulation (EU) 2023/2854. *Data Act*. 2023.

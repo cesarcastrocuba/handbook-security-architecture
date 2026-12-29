@@ -144,8 +144,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   Leaders*. O'Reilly Media, 2024.
 - Haigh, P. "A Major Step Change in AI's Offensive Cyber Capability Demands a Response". National
   Cyber Security Centre UK, 1 December 2026.
-- ISO/IEC 27017:2015. *Information Technology — Security Techniques — Code of Practice for
-  Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.
+- ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Controls Based on ISO/IEC 27002 for Cloud Services*.
 - ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice
   for Protection of PII in Public Clouds Acting as PII Processors*.
 - ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.
