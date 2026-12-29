@@ -19,7 +19,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   Publication 800-160 Volume 1 Revision 1, 2022.
 - Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven
   Approach*. CRC Press, 2005.
-- Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
+  Flow*, 2nd ed. IT Revolution, 2025.
 
 <!-- /library -->
 

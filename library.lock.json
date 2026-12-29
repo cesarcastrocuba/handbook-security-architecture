@@ -1522,10 +1522,10 @@
       "title": "OpenID Connect in Action",
       "year": 2023
     },
-    "skelton-2025-team-topologies": {
-      "citation": "Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.",
+    "skelton-2025-team-topologies-organizing": {
+      "citation": "Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*, 2nd ed. IT Revolution, 2025.",
       "kind": "book",
-      "title": "Team Topologies",
+      "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
       "year": 2025
     },
     "spiffe-spec": {

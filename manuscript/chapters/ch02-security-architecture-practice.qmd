@@ -749,7 +749,8 @@ new champions with experienced ones for their first three months.
 - Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise
   Architecture Management*. Springer, 2012.
 - Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.
-- Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
+  Flow*, 2nd ed. IT Revolution, 2025.
 - European Union Agency for Cybersecurity. *European Cybersecurity Skills Framework (ECSF)*. ENISA,
   2022.
 - Ross, R., Winstead, M. and McEvilley, M. *Engineering Trustworthy Secure Systems*. NIST Special

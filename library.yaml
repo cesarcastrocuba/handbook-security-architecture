@@ -11,7 +11,7 @@ references:
     - nist-csf-2
     - nist-sp-800-160v1r1
     - sherwood-2005-enterprise-security-architecture
-    - skelton-2025-team-topologies
+    - skelton-2025-team-topologies-organizing
     frameworks-risk-and-control-design:
     - beckers-2015-pattern-security-requirements
     - cis-controls-8-1
@@ -309,7 +309,7 @@ further_reading:
     ch02:
     - ahlemann-2012-strategic-enterprise-architecture
     - hohpe-2020-software-architect-elevator
-    - skelton-2025-team-topologies
+    - skelton-2025-team-topologies-organizing
     - enisa-ecsf
     - nist-sp-800-160v1r1
     ch03:
