@@ -1,5 +1,5 @@
 {
-  "commit": "ab0203927c225d5876254ef9993dbb064d42185b",
+  "commit": "11d83e7e6441098ae3ba67dff572ddfe81494ab2",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -1612,6 +1612,15 @@
         "security"
       ],
       "definition": "Attribute-based access control: authorization decided by policies over attributes of the subject, resource, action and context.",
+      "example": {
+        "source": "book:SEC:7.1.2",
+        "text": "Coarse business roles such as store manager, with attributes for store, region and device posture evaluated by policy."
+      },
+      "not_confused_with": [
+        "rebac"
+      ],
+      "note": "Usually combined with a few coarse roles rather than replacing them.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:7.1.2",
       "term": "ABAC"
     },
@@ -1619,7 +1628,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "threat-model"
+      ],
       "definition": "A description of how a feature can be misused for gain or harm, used to design limits and invariants.",
+      "example": {
+        "source": "book:SEC:17.5.2",
+        "text": "Single-use promotion codes could be redeemed in parallel; redemption was made atomic."
+      },
+      "note": "Misuse of a feature that works as designed, not exploitation of a defect.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:17.5.2",
       "term": "Abuse case"
     },
@@ -1628,6 +1646,12 @@
         "security"
       ],
       "definition": "The use of a customer's or employee's account by an attacker, usually after credential stuffing, phishing or recovery abuse.",
+      "example": {
+        "source": "book:SEC:8.2.1",
+        "text": "Bot detection, breached password screening and risk-based step-up cut successful account takeovers by 87% in a year."
+      },
+      "note": "Measured in confirmed fraud cases, not in blocked sign-ins.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:8.2.1",
       "term": "Account takeover (ATO)"
     },
@@ -1649,6 +1673,12 @@
         "cloud-infrastructure"
       ],
       "definition": "Policy evaluated when a workload is deployed to a cluster, rejecting images or configurations that break the standard.",
+      "example": {
+        "source": "book:SEC:13.2.3",
+        "text": "Admission required signed images from the internal registry and the Restricted Pod Security Standard in all application namespaces."
+      },
+      "note": "Enforces at deployment what the pipeline already checked, so a skipped pipeline does not reach production.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:13.2.3",
       "term": "Admission control"
     },
@@ -1657,7 +1687,11 @@
         "security",
         "ai"
       ],
+      "broader": [
+        "agent"
+      ],
       "definition": "Redirecting an AI agent's objective, usually through injected content, so that it pursues an attacker's goal with its own tools.",
+      "note": "The agent keeps its tools and rights but serves the attacker's objective; injected content is the usual route.",
       "source": "book:SEC:20.4.1",
       "term": "Agent goal hijack"
     },
@@ -1667,6 +1701,7 @@
         "ai"
       ],
       "definition": "A signed statement of what an agent may buy for a customer, with limits and an expiry date.",
+      "note": "Lets a merchant check what the customer actually authorized an agent to buy.",
       "source": "book:SEC:8.2.6",
       "term": "Mandate (agent payment)"
     },
@@ -1675,7 +1710,11 @@
         "security",
         "ai"
       ],
+      "broader": [
+        "agent"
+      ],
       "definition": "A browser in which an AI agent reads pages and acts for the user.",
+      "note": "Bridges the separation between sites that browsers normally keep, with one memory across pages.",
       "source": "book:SEC:20.3.6",
       "term": "Agentic browser"
     },
@@ -1685,6 +1724,12 @@
         "ai"
       ],
       "definition": "A shared platform that provides a model gateway, approved models, evaluation and curated retrieval to teams building AI features.",
+      "example": {
+        "source": "book:SEC:20.2.1",
+        "text": "The fifth shared platform provided a model gateway with three approved models, evaluation services and curated retrieval."
+      },
+      "note": "Gives AI use one controlled path; direct access to external AI services is routed through it or blocked.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:20.2.1",
       "term": "AI platform"
     },
@@ -1693,6 +1738,15 @@
         "security"
       ],
       "definition": "A design stance that asks what an attacker who controls a component can reach next, and limits it.",
+      "example": {
+        "source": "book:SEC:21.1.1",
+        "text": "Identities with a path to domain administration fell from 2,140 to 37."
+      },
+      "not_confused_with": [
+        "defence-in-depth"
+      ],
+      "note": "A design stance that limits what a compromised component reaches; not a claim that breach is certain.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:21.1.1",
       "term": "Assume breach"
     },
@@ -1701,6 +1755,15 @@
         "security"
       ],
       "definition": "A sequence of identities, permissions, hosts and weaknesses that leads an attacker from an entry point to a crown jewel.",
+      "example": {
+        "source": "book:SEC:4.4.2",
+        "text": "2,140 identities had a path to domain administrator rights, mainly through administrators logging on to ordinary machines."
+      },
+      "not_confused_with": [
+        "attack-surface-management"
+      ],
+      "note": "Chains identities and permissions as well as hosts and weaknesses.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:4.4.2",
       "term": "Attack path"
     },
@@ -1709,6 +1772,15 @@
         "security"
       ],
       "definition": "Continuous discovery and assessment of an organization's internet-facing assets and exposures.",
+      "example": {
+        "source": "book:SEC:19.4.4",
+        "text": "External attack surface monitoring covered the retailer's 60 critical suppliers."
+      },
+      "not_confused_with": [
+        "attack-path"
+      ],
+      "note": "Looks at what is exposed from outside; attack path analysis looks at what an intruder can reach inside.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:19.4.4",
       "term": "Attack surface management"
     },
@@ -1717,6 +1789,10 @@
         "security"
       ],
       "definition": "Evidence, produced by hardware or a platform, that a workload or device is what it claims to be and runs in a known state.",
+      "not_confused_with": [
+        "non-human-identity"
+      ],
+      "note": "Proves what is running and where, so that credentials are released only to the right workload or device.",
       "source": "book:SEC:9.2.2",
       "term": "Attestation"
     },
@@ -1725,6 +1801,15 @@
         "security"
       ],
       "definition": "Authenticator assurance level: the NIST SP 800-63 measure of confidence that the person authenticating controls the authenticator, from AAL1 to AAL3.",
+      "example": {
+        "source": "book:SEC:6.2.2",
+        "text": "AAL3 for administrators and payment-environment access, with device-bound passkeys on security keys; AAL2 with platform passkeys for office staff."
+      },
+      "not_confused_with": [
+        "identity-assurance-level"
+      ],
+      "note": "Measures the sign-in; how well the person was proven at enrolment is the identity assurance level.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:6.2.2",
       "term": "AAL"
     },
@@ -1733,6 +1818,12 @@
         "security"
       ],
       "definition": "A server-side component that holds tokens on behalf of a browser application, which keeps only a secure session cookie.",
+      "example": {
+        "source": "book:SEC:6.4.5",
+        "text": "A BFF for the web checkout and the store back-office web application."
+      },
+      "note": "A security pattern for browser applications; not only an API tailored to one client.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:6.4.5",
       "term": "Back end for front end (BFF)"
     },
@@ -1753,6 +1844,7 @@
         "security"
       ],
       "definition": "Broken object-level authorization: an API returns or changes objects the caller is not entitled to, because it checks only the token's scope.",
+      "note": "The most common API flaw; fixed by authorization checks on each object in the service, not at the gateway.",
       "source": "book:SEC:17.2.3",
       "term": "BOLA"
     },
@@ -1760,7 +1852,11 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "pam"
+      ],
       "definition": "Emergency access used when normal privileged access fails, with sealed credentials, a two-person rule and alerting.",
+      "note": "Tested regularly; an emergency path that nobody has used fails when it is needed.",
       "source": "book:SEC:7.4.5",
       "term": "Break-glass access"
     },
@@ -1770,6 +1866,15 @@
         "architecture"
       ],
       "definition": "A property the business needs from a service, such as available, accurate or auditable, used as a security objective in SABSA.",
+      "example": {
+        "source": "book:SEC:1.3.5",
+        "text": "Online ordering: available (impact tolerance of 4 hours), accurate (no order at a wrong price), confidential, private, auditable and recoverable."
+      },
+      "not_confused_with": [
+        "sabsa"
+      ],
+      "note": "Written in business language so that owners can rank them; controls are traced back to them.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:1.3.5",
       "term": "Business attribute"
     },
@@ -1778,7 +1883,11 @@
         "security",
         "cloud-infrastructure"
       ],
+      "broader": [
+        "sse-acronym"
+      ],
       "definition": "Cloud access security broker: a service that discovers and controls the use of cloud applications, now usually part of a security service edge.",
+      "note": "Now usually delivered as part of a security service edge.",
       "source": "book:SEC:10.4.2",
       "term": "CASB"
     },
@@ -1788,6 +1897,12 @@
         "architecture"
       ],
       "definition": "An independent partition of a system or estate, so that a failure or compromise affects only part of it.",
+      "example": {
+        "source": "book:SEC:21.1.3",
+        "text": "Each store was treated as a cell able to trade offline for 4 hours."
+      },
+      "note": "Limits the reach of a failure or a compromise to one partition.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:21.1.3",
       "term": "Cell"
     },
@@ -1796,6 +1911,15 @@
         "security"
       ],
       "definition": "Customer identity and access management: the platform for customer registration, sign-in, consent and account recovery.",
+      "example": {
+        "source": "book:SEC:8.1",
+        "text": "Separate web, app and loyalty accounts were moved to one customer identity, linked to the customer registry."
+      },
+      "not_confused_with": [
+        "identity-provider"
+      ],
+      "note": "Serves millions of customers with consent and fraud controls; workforce identity serves employees.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:8.1",
       "term": "CIAM"
     },
@@ -1804,6 +1928,10 @@
         "security"
       ],
       "definition": "An isolated recovery environment in which systems are rebuilt and checked before they return to production.",
+      "not_confused_with": [
+        "data-clean-room"
+      ],
+      "note": "Systems are rebuilt and checked there before returning, so recovery does not restore the attacker too.",
       "source": "book:SEC:21.2.4",
       "term": "Clean room (recovery)"
     },
@@ -1812,6 +1940,7 @@
         "security"
       ],
       "definition": "A lure that asks a user to paste and run a command to fix a fake error or pass a fake check, so that the user runs the attacker's code.",
+      "note": "The user runs the attacker's command, so controls that inspect downloads do not see it.",
       "source": "book:SEC:13.5.1",
       "term": "ClickFix"
     },
@@ -1821,6 +1950,12 @@
         "cloud-infrastructure"
       ],
       "definition": "Cloud-native application protection platform: a combination of posture management, workload protection and entitlement analysis for cloud estates.",
+      "example": {
+        "source": "book:SEC:12.4.4",
+        "text": "Seven recurring finding classes became pipeline checks and three became organization-wide guardrails."
+      },
+      "note": "Combines posture management, workload protection and entitlement analysis in one platform.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:12.4.4",
       "term": "CNAPP"
     },
@@ -1830,6 +1965,12 @@
         "governance-compliance"
       ],
       "definition": "One set of controls, held as data, mapped to every obligation the organization must meet.",
+      "example": {
+        "source": "book:SEC:5.3.2",
+        "text": "ISO/IEC 27001 Annex A as structural anchor, NIST CSF 2.0 for reporting, and detail from NIST SP 800-53 and the CIS Controls."
+      },
+      "note": "Held as data, so one piece of evidence serves several assessments.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:5.3.2",
       "term": "Common control framework"
     },
@@ -1838,7 +1979,11 @@
         "security",
         "governance-compliance"
       ],
+      "broader": [
+        "control"
+      ],
       "definition": "A control that reduces the risk of a requirement that cannot be met as written.",
+      "note": "Recorded with an exception and an expiry; it treats the risk, not the wording of the requirement.",
       "source": "book:SEC:5.2.5",
       "term": "Compensating control"
     },
@@ -1848,6 +1993,15 @@
         "networking"
       ],
       "definition": "In IEC 62443, the defined communication path between two zones, with its own security requirements.",
+      "example": {
+        "source": "book:SEC:18.2.1",
+        "text": "A distribution centre template with six zones behind an OT DMZ, each connection between them a conduit."
+      },
+      "not_confused_with": [
+        "security-zone"
+      ],
+      "note": "Carries its own security requirements, like the zones it connects.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:18.2.1",
       "term": "Conduit"
     },
@@ -1857,6 +2011,12 @@
         "cloud-infrastructure"
       ],
       "definition": "Processing data inside hardware-based trusted execution environments that protect it from the host.",
+      "example": {
+        "source": "book:SEC:13.4.1",
+        "text": "Partner data was encrypted under keys released only to the attested analysis workload."
+      },
+      "note": "Protects data in use from the host; it does not replace protection at rest and in transit.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:13.4.1",
       "term": "Confidential computing"
     },
@@ -1865,6 +2025,7 @@
         "security"
       ],
       "definition": "Tricking a user into granting a malicious application access through a genuine consent screen.",
+      "note": "The consent screen is genuine; the application behind it is not, so password and MFA controls do not help.",
       "source": "book:SEC:6.5.2",
       "term": "Consent phishing"
     },
@@ -1873,6 +2034,12 @@
         "security"
       ],
       "definition": "Content security policy: a browser mechanism that restricts which scripts, frames and connections a page may use.",
+      "example": {
+        "source": "book:SEC:17.3.2",
+        "text": "Nonce-based CSP ran in report-only mode across the shop and was then enforced on checkout, account and payment pages."
+      },
+      "note": "In this book CSP is the browser policy, not a cloud service provider.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:17.3.2",
       "term": "CSP"
     },
@@ -1882,6 +2049,12 @@
         "governance-compliance"
       ],
       "definition": "Automated, frequent testing of controls against their full population, replacing periodic sampling where possible.",
+      "example": {
+        "source": "book:SEC:5.4.3",
+        "text": "Monitoring was automated first for the 64 controls on the paths of the top scenarios; a year later 74% of controls had automated evidence."
+      },
+      "note": "Tests the whole population instead of a sample.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:5.4.3",
       "term": "Continuous control monitoring"
     },
@@ -1910,6 +2083,12 @@
         "security"
       ],
       "definition": "An asset whose compromise would cause the greatest harm to the organization.",
+      "example": {
+        "source": "book:SEC:4.4.1",
+        "text": "19 crown jewels, including the payment tokenization interface, the ERP, the cloud management plane and the backup system."
+      },
+      "note": "Chosen by the harm of compromise, not by the value of the hardware or the data volume.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:4.4.1",
       "term": "Crown jewel"
     },
@@ -1918,6 +2097,10 @@
         "security"
       ],
       "definition": "The ability to replace algorithms, parameters and keys without redesigning systems.",
+      "not_confused_with": [
+        "cryptographic-inventory"
+      ],
+      "note": "Depends on knowing where cryptography is used; the inventory comes first.",
       "source": "book:SEC:15.1.4",
       "term": "Crypto-agility"
     },
@@ -1927,6 +2110,7 @@
         "data"
       ],
       "definition": "Making data unreadable by destroying the keys that encrypt it, used for deletion in streams and backups.",
+      "note": "Deletes by destroying keys, which reaches copies in streams and backups that cannot be edited.",
       "source": "book:SEC:16.4.2",
       "term": "Crypto-shredding"
     },
@@ -1935,6 +2119,12 @@
         "security"
       ],
       "definition": "The record of where algorithms, keys, certificates and libraries are used, with owners and expiry.",
+      "example": {
+        "source": "book:SEC:15.1.1",
+        "text": "The first inventory found about 38,000 certificates and 1,260 keys in cloud key services."
+      },
+      "note": "Built from several sources; no single scan finds everything.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:15.1.1",
       "term": "Cryptographic inventory"
     },
@@ -1943,7 +2133,16 @@
         "security",
         "cloud-infrastructure"
       ],
+      "broader": [
+        "cnapp"
+      ],
       "definition": "Cloud security posture management: continuous checking of cloud configurations against policies.",
+      "example": {
+        "source": "book:SEC:12.4.1",
+        "text": "The first scan reported about 11,000 findings; 12 critical rules were driven to zero in eight weeks."
+      },
+      "note": "Finds misconfigurations after the fact; recurring findings become pipeline checks or organization policies.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:12.4.1",
       "term": "CSPM"
     },
@@ -1953,6 +2152,15 @@
         "data"
       ],
       "definition": "An environment in which parties analyse combined data under agreed rules without seeing each other's records.",
+      "example": {
+        "source": "book:SEC:13.4.1",
+        "text": "A joint analysis of loyalty data with a grocery partner ran in a confidential virtual machine; only aggregated results left."
+      },
+      "not_confused_with": [
+        "clean-recovery-room"
+      ],
+      "note": "A privacy-enhancing technique for partner analysis.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:14.5.5",
       "term": "Clean room (data)"
     },
@@ -1962,6 +2170,12 @@
         "data"
       ],
       "definition": "Controls that detect and block the movement of sensitive data to unapproved destinations.",
+      "example": {
+        "source": "book:SEC:14.2.3",
+        "text": "DLP started in monitoring mode on email, the security service edge and the main collaboration SaaS."
+      },
+      "note": "Starts in monitoring mode to learn real flows before blocking.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:14.2.3",
       "term": "Data loss prevention (DLP)"
     },
@@ -1971,6 +2185,15 @@
         "data"
       ],
       "definition": "Discovery and classification of data stores and their exposure across clouds and SaaS.",
+      "example": {
+        "source": "book:SEC:14.1.3",
+        "text": "About 2,300 data stores scanned; personal data in 410, of which 37 were unregistered copies of customer data."
+      },
+      "not_confused_with": [
+        "data-loss-prevention"
+      ],
+      "note": "Finds where sensitive data lives; DLP watches where it moves.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:14.1.3",
       "term": "Data security posture management"
     },
@@ -1979,6 +2202,15 @@
         "security"
       ],
       "definition": "Independent layers of controls, so that the failure of one does not expose the asset.",
+      "example": {
+        "source": "book:SEC:5.2.3",
+        "text": "Store ransomware had strong prevention, weak detection on store servers and no tested restore."
+      },
+      "not_confused_with": [
+        "assume-breach"
+      ],
+      "note": "Layers must be independent; two controls that fail together count as one.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:5.2.3",
       "term": "Defence in depth"
     },
@@ -1988,6 +2220,15 @@
         "data"
       ],
       "definition": "A mathematical guarantee that limits what can be learned about any individual from published statistics.",
+      "example": {
+        "source": "book:SEC:16.2.2",
+        "text": "A differentially private statistics service for published reports, one of five patterns in the retailer's guide."
+      },
+      "not_confused_with": [
+        "pseudonymization"
+      ],
+      "note": "A mathematical guarantee on published statistics, not a masking technique.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:16.2.2",
       "term": "Differential privacy"
     },
@@ -2009,6 +2250,12 @@
         "security"
       ],
       "definition": "Demonstrating proof of possession: an OAuth mechanism that binds tokens to a key held by the client.",
+      "example": {
+        "source": "book:SEC:6.4.4",
+        "text": "DPoP for the mobile application's calls to order and payment APIs."
+      },
+      "note": "Makes a stolen token useless without the client's key.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:6.4.4",
       "term": "DPoP"
     },
@@ -2018,6 +2265,7 @@
         "networking"
       ],
       "definition": "A policy enforcement point at a site, such as a store, that controls access to local systems and caches policy for offline operation.",
+      "note": "Keeps cached decisions, so a site can keep working when the central service is unreachable.",
       "source": "book:SEC:10.1.3",
       "term": "Enclave gateway"
     },
@@ -2039,6 +2287,12 @@
         "governance-compliance"
       ],
       "definition": "An application provided under the revised eIDAS Regulation in which a person holds and presents identity credentials with selective disclosure.",
+      "example": {
+        "source": "book:SEC:8.5.6",
+        "text": "Wallet acceptance planned for proof of age and financing checks, storing only the result, the issuer and the time."
+      },
+      "note": "The relying party stores results, not the attributes presented.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:8.5.6",
       "term": "European Digital Identity Wallet"
     },
@@ -2068,6 +2322,12 @@
         "governance-compliance"
       ],
       "definition": "Factor Analysis of Information Risk: a model for quantifying risk as the frequency and magnitude of loss.",
+      "example": {
+        "source": "book:SEC:4.2.2",
+        "text": "The eight highest-rated scenarios were quantified; two of them accounted for most of the expected annual loss."
+      },
+      "note": "Expresses risk as loss frequency and magnitude in money, with calibrated ranges.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:4.2.2",
       "term": "FAIR"
     },
@@ -2076,6 +2336,7 @@
         "security"
       ],
       "definition": "A high-assurance security profile of OAuth and OpenID Connect, originally for financial APIs.",
+      "note": "A profile of OAuth and OpenID Connect for high-value APIs, used beyond finance.",
       "source": "book:SEC:6.3.5",
       "term": "FAPI 2.0"
     },
@@ -2140,6 +2401,12 @@
         "security"
       ],
       "definition": "Recording encrypted traffic today to decrypt it once quantum computers can break current public-key cryptography.",
+      "example": {
+        "source": "book:SEC:15.4.1",
+        "text": "Customer and order data kept up to 10 years made the exposure real today."
+      },
+      "note": "Drives the urgency for data with a long shelf life, not for short-lived sessions.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:15.4.1",
       "term": "Harvest now, decrypt later"
     },
@@ -2148,6 +2415,12 @@
         "security"
       ],
       "definition": "Hardware security module: a tamper-resistant device that generates, stores and uses keys.",
+      "example": {
+        "source": "book:SEC:15.2.2",
+        "text": "A dedicated HSM cluster held the private certificate authority keys, the identity provider's signing keys and the tokenization keys."
+      },
+      "note": "Reserved for the keys whose loss would compromise everything below them.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:15.2.2",
       "term": "HSM"
     },
@@ -2155,7 +2428,11 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "post-quantum-cryptography"
+      ],
       "definition": "A key exchange that combines a classical and a post-quantum algorithm, secure if either holds.",
+      "note": "Secure if either the classical or the post-quantum algorithm holds, which eases the transition.",
       "source": "book:SEC:15.4.3",
       "term": "Hybrid key exchange"
     },
@@ -2164,6 +2441,10 @@
         "security"
       ],
       "definition": "Identity assurance level: the NIST SP 800-63 measure of confidence in identity proofing.",
+      "not_confused_with": [
+        "authenticator-assurance-level"
+      ],
+      "note": "Measures identity proofing at enrolment, not the strength of each later sign-in.",
       "source": "book:SEC:6.2.2",
       "term": "IAL"
     },
@@ -2172,6 +2453,12 @@
         "security"
       ],
       "definition": "The service that authenticates users and issues assertions or tokens to applications.",
+      "example": {
+        "source": "book:SEC:6.1.2",
+        "text": "After the acquisition the retailer ran three workforce directories, two identity providers and 11 trust relationships."
+      },
+      "note": "Authenticates and issues tokens; the directory holds the identities.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:6.1.2",
       "term": "Identity provider (IdP)"
     },
@@ -2180,6 +2467,12 @@
         "security"
       ],
       "definition": "Identity governance and administration: joiner, mover and leaver processes, access requests, reviews and separation of duties.",
+      "example": {
+        "source": "book:SEC:7.3",
+        "text": "96 applications connected to the governance system, 61 through SCIM."
+      },
+      "note": "Governs who should have access; access management enforces it at sign-in.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:7.3",
       "term": "IGA"
     },
@@ -2189,6 +2482,15 @@
         "cloud-infrastructure"
       ],
       "definition": "A backup that cannot be changed or deleted before its retention ends, even by administrators.",
+      "example": {
+        "source": "book:SEC:21.2.2",
+        "text": "Cloud backups with retention locks in compliance mode for 35 days."
+      },
+      "not_confused_with": [
+        "recovery-vault"
+      ],
+      "note": "Also called an immutable copy; useful only if it is also isolated and restorable.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:21.2.2",
       "term": "Immutable backup"
     },
@@ -2210,6 +2512,7 @@
         "governance-compliance"
       ],
       "definition": "A service whose disruption would cause intolerable harm to customers, the market or the organization.",
+      "note": "Each has an impact tolerance that recovery is designed and tested against.",
       "source": "book:SEC:1.6",
       "term": "Important business service"
     },
@@ -2219,6 +2522,12 @@
         "governance-compliance"
       ],
       "definition": "A measure that signals a change in the level of a risk, reported to executives and the board.",
+      "example": {
+        "source": "book:SEC:23.1.2",
+        "text": "Eight indicators for the board scorecard, including identities with paths to domain administration and measured recovery time."
+      },
+      "note": "Signals a change in risk; a performance indicator reports activity.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:23.1.2",
       "term": "Key risk indicator (KRI)"
     },
@@ -2250,7 +2559,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "threat-model"
+      ],
       "definition": "A privacy threat modelling method covering linking, identifying, non-repudiation, detecting, data disclosure, unawareness and non-compliance.",
+      "example": {
+        "source": "book:SEC:16.1.2",
+        "text": "LINDDUN categories were applied in the same session as the security categories."
+      },
+      "note": "Privacy threats beside security threats in one threat model.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:16.1.2",
       "term": "LINDDUN"
     },
@@ -2282,11 +2600,21 @@
         "security",
         "networking"
       ],
+      "broader": [
+        "security-zone"
+      ],
       "definition": "Fine-grained segmentation that controls traffic between individual workloads rather than between networks.",
+      "example": {
+        "source": "book:SEC:11.1.3",
+        "text": "Applied first to the 19 crown jewels."
+      },
+      "note": "Started where the harm is greatest, not across the whole estate at once.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:11.1.3",
       "term": "Microsegmentation"
     },
     "minimum-viable-company": {
+      "abbreviation": "MVC",
       "areas": [
         "security",
         "governance-compliance"
@@ -2304,6 +2632,7 @@
         "ai"
       ],
       "definition": "Reconstructing the abilities or decision rules of a model from its answers, often by training another model on them.",
+      "note": "Steals what a model can do through its answers, without access to the weights.",
       "source": "book:SEC:20.1.6",
       "term": "Model extraction"
     },
@@ -2313,6 +2642,12 @@
         "ai"
       ],
       "definition": "A component through which all calls to AI models pass, applying authentication, guardrails, logging and quotas.",
+      "example": {
+        "source": "book:SEC:20.2.1",
+        "text": "Direct access to external AI services was routed through the gateway or blocked."
+      },
+      "note": "The single path for model calls, where authentication, guardrails, logging and quotas apply.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:20.2.1",
       "term": "Model gateway"
     },
@@ -2321,6 +2656,12 @@
         "security"
       ],
       "definition": "Mutual TLS: TLS in which both client and server authenticate with certificates.",
+      "example": {
+        "source": "book:SEC:9.4.4",
+        "text": "Workload certificates lived 24 hours and renewed at half their lifetime."
+      },
+      "note": "Authenticates both sides; short-lived certificates make it manageable at scale.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:9.4.4",
       "term": "mTLS"
     },
@@ -2330,6 +2671,7 @@
         "networking"
       ],
       "definition": "Network access control: admission of devices to a network segment based on their identity and posture.",
+      "note": "Admits devices to a segment by identity and posture, which matters where users share devices.",
       "source": "book:SEC:11.6",
       "term": "NAC"
     },
@@ -2338,6 +2680,15 @@
         "security"
       ],
       "definition": "An identity used by software rather than a person: service accounts, workload identities, API keys, certificates and agents.",
+      "example": {
+        "source": "book:SEC:9.1.1",
+        "text": "About 9,400 non-human identities; 31% had no identifiable owner."
+      },
+      "not_confused_with": [
+        "workload-identity"
+      ],
+      "note": "Outnumber people; ownership is the first gap to close.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:9.1.1",
       "term": "Non-human identity (NHI)"
     },
@@ -2346,6 +2697,12 @@
         "security"
       ],
       "definition": "Operational technology: systems that monitor and control physical processes, such as warehouse automation and building management.",
+      "example": {
+        "source": "book:SEC:18.1.2",
+        "text": "About 1,150 devices per distribution centre beyond tills, terminals and handhelds."
+      },
+      "note": "Safety and availability come before confidentiality.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:18.1.2",
       "term": "OT"
     },
@@ -2355,6 +2712,12 @@
         "governance-compliance"
       ],
       "definition": "Open Security Controls Assessment Language: NIST formats for control catalogues, component definitions and assessment results.",
+      "example": {
+        "source": "book:SEC:22.3.1",
+        "text": "The control catalogue and baselines were expressed in OSCAL, and platforms published component definitions."
+      },
+      "note": "Makes controls and evidence exchangeable as data.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:22.3.1",
       "term": "OSCAL"
     },
@@ -2363,6 +2726,15 @@
         "security"
       ],
       "definition": "Point-to-point encryption: card data encrypted in a validated terminal and decrypted only by the payment provider.",
+      "example": {
+        "source": "book:SEC:18.3.2",
+        "text": "About 1,600 PTS-approved terminals with a validated P2PE solution."
+      },
+      "not_confused_with": [
+        "tokenization"
+      ],
+      "note": "Keeps card data out of store systems, which narrows PCI DSS scope.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:18.3.2",
       "term": "P2PE"
     },
@@ -2371,6 +2743,12 @@
         "security"
       ],
       "definition": "Privileged access management: vaulting, brokering, just-in-time elevation and session control for privileged accounts.",
+      "example": {
+        "source": "book:SEC:7.4.3",
+        "text": "1,900 privileged credentials vaulted after discovery found nearly three times the expected number."
+      },
+      "note": "Replaces standing rights with elevation just in time.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:7.4.3",
       "term": "PAM"
     },
@@ -2378,7 +2756,11 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "phishing-resistant-authentication"
+      ],
       "definition": "A FIDO credential that replaces passwords with a key pair bound to a site, synced or bound to a device.",
+      "note": "Bound to the site, so a fake site cannot relay it.",
       "source": "book:SEC:6.2.3",
       "term": "Passkey"
     },
@@ -2387,6 +2769,7 @@
         "security"
       ],
       "definition": "A period in which many urgent updates arrive at once.",
+      "note": "Planned for with pre-approved emergency changes, not with ordinary patch service levels.",
       "source": "book:SEC:13.1.6",
       "term": "Patch wave"
     },
@@ -2396,6 +2779,15 @@
         "architecture"
       ],
       "definition": "A supported, secure-by-default way to build or run something, offered as a platform or template.",
+      "example": {
+        "source": "book:SEC:2.3.3",
+        "text": "Tier 3 initiatives completed a checklist against the paved roads, with champions signing off."
+      },
+      "not_confused_with": [
+        "golden-path"
+      ],
+      "note": "Close to the golden path; this book stresses its secure defaults.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:2.3.3",
       "term": "Paved road"
     },
@@ -2403,7 +2795,15 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "privilege-tiering"
+      ],
       "definition": "Privileged access workstation: a dedicated, hardened device used only for administration.",
+      "example": {
+        "source": "book:SEC:7.4.2",
+        "text": "All top-tier administration moved to 42 privileged access workstations."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SEC:7.4.2",
       "term": "PAW"
     },
@@ -2412,6 +2812,12 @@
         "security"
       ],
       "definition": "Policy decision point and policy enforcement point: the components that decide and enforce access.",
+      "example": {
+        "source": "book:SEC:7.2.1",
+        "text": "The new refund policy ran in shadow mode for four weeks before enforcement."
+      },
+      "note": "Separates the decision from enforcement, so policy changes without code changes.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:7.2.1",
       "term": "PDP and PEP"
     },
@@ -2420,6 +2826,12 @@
         "security"
       ],
       "definition": "Authentication that cannot be relayed by a fake site, such as passkeys or certificate-based methods.",
+      "example": {
+        "source": "book:SEC:6.2.3",
+        "text": "After 18 months, 93% of workforce sign-ins were phishing-resistant."
+      },
+      "note": "One-time codes and push approvals are not phishing-resistant.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:6.2.3",
       "term": "Phishing-resistant authentication"
     },
@@ -2428,6 +2840,12 @@
         "security"
       ],
       "definition": "Public key infrastructure: the hierarchy of certificate authorities, policies and services that issue and revoke certificates.",
+      "example": {
+        "source": "book:SEC:15.3",
+        "text": "An offline root and three issuing authorities for workloads, devices and users, with keys in HSMs."
+      },
+      "note": "A separately rooted hierarchy keeps code signing apart from everyday certificates.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:15.3",
       "term": "PKI"
     },
@@ -2447,7 +2865,11 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "post-quantum-cryptography"
+      ],
       "definition": "The post-quantum key encapsulation and signature algorithms standardized in FIPS 203, 204 and 205.",
+      "note": "Standardized by NIST in 2024 as FIPS 203, 204 and 205.",
       "source": "book:SEC:15.4.2",
       "term": "ML-KEM, ML-DSA, SLH-DSA"
     },
@@ -2456,6 +2878,7 @@
         "security"
       ],
       "definition": "Public-key algorithms believed secure against quantum computers.",
+      "note": "Replaces public-key algorithms; symmetric encryption mostly needs longer keys only.",
       "source": "book:SEC:15.4",
       "term": "Post-quantum cryptography (PQC)"
     },
@@ -2464,6 +2887,12 @@
         "security"
       ],
       "definition": "Separating administrative identities and devices by the control planes they manage, so that lower tiers cannot reach higher ones.",
+      "example": {
+        "source": "book:SEC:7.4.1",
+        "text": "Three privilege tiers, with top-tier activation approved by a second administrator."
+      },
+      "note": "Stops a compromised lower tier from reaching the control planes above it.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:7.4.1",
       "term": "Tiering (privilege)"
     },
@@ -2494,6 +2923,12 @@
         "networking"
       ],
       "definition": "In zero trust, a small set of critical data, applications, assets and services around which controls are designed first.",
+      "example": {
+        "source": "book:SEC:10.5.1",
+        "text": "Four protect surfaces in the first year: payment and refunds, privileged administration, the customer data product and the ERP."
+      },
+      "note": "Small and critical by design; zero trust starts there rather than with the whole network.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:10.5.1",
       "term": "Protect surface"
     },
@@ -2503,6 +2938,11 @@
         "data"
       ],
       "definition": "Replacing identifiers with pseudonyms so that data cannot be attributed to a person without separately held information.",
+      "not_confused_with": [
+        "tokenization",
+        "differential-privacy"
+      ],
+      "note": "Pseudonymized data is still personal data under the GDPR.",
       "source": "book:SEC:14.4.3",
       "term": "Pseudonymization"
     },
@@ -2511,6 +2951,12 @@
         "security"
       ],
       "definition": "A joint exercise in which attackers and defenders work together to test and improve detection and controls.",
+      "example": {
+        "source": "book:SEC:21.5.3",
+        "text": "A yearly exercise emulated the ransomware chain from a supplier laptop."
+      },
+      "note": "Results update the ratings of controls directly.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:21.5.3",
       "term": "Purple team"
     },
@@ -2534,6 +2980,15 @@
         "security"
       ],
       "definition": "Relationship-based access control: authorization decided by relationships between subjects and objects.",
+      "example": {
+        "source": "book:SEC:7.1.3",
+        "text": "Household accounts and shared shopping lists in the customer application were authorized by relationships."
+      },
+      "not_confused_with": [
+        "abac"
+      ],
+      "note": "Fits objects shared between people, where roles and attributes cannot express who owns what.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:7.1.3",
       "term": "ReBAC"
     },
@@ -2542,6 +2997,12 @@
         "security"
       ],
       "definition": "An isolated environment, with its own identity, that holds immutable copies of the data and configuration needed for recovery.",
+      "example": {
+        "source": "book:SEC:21.2.3",
+        "text": "The minimum viable company's central systems were restored in about 22 hours using only vault assets."
+      },
+      "note": "Holds what is needed to rebuild, under its own identity, not only data copies.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:21.2.3",
       "term": "Recovery vault"
     },
@@ -2550,7 +3011,15 @@
         "security",
         "architecture"
       ],
+      "broader": [
+        "reference-architecture"
+      ],
       "definition": "A reusable design for a recurring type of system, with threats, controls and patterns.",
+      "example": {
+        "source": "book:SEC:3.5.1",
+        "text": "Four initiative types accounted for 70% of tier 1 and tier 2 reviews; each received one reference architecture."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SEC:3.5.1",
       "term": "Reference security architecture"
     },
@@ -2591,6 +3060,12 @@
         "architecture"
       ],
       "definition": "A business-driven method for security architecture that derives controls from business attributes across layers.",
+      "example": {
+        "source": "book:SEC:3.1",
+        "text": "SABSA was used only for the six important business services, each with an attribute profile of nine to thirteen attributes."
+      },
+      "note": "Can be applied to the services that matter most rather than to the whole estate.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:3.1",
       "term": "SABSA"
     },
@@ -2611,6 +3086,7 @@
         "security"
       ],
       "definition": "Software bill of materials: an inventory of the components in a software product.",
+      "note": "Requested from suppliers so that a new vulnerability can be traced to the products that contain it.",
       "source": "book:SEC:19.1.5",
       "term": "SBOM"
     },
@@ -2619,6 +3095,12 @@
         "security"
       ],
       "definition": "System for Cross-domain Identity Management: the standard API for provisioning and deprovisioning accounts.",
+      "example": {
+        "source": "book:SEC:7.3.5",
+        "text": "61 of the 96 governed applications were provisioned and deprovisioned through SCIM."
+      },
+      "note": "Without it, leavers stay active in applications that keep their own accounts.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:7.3.5",
       "term": "SCIM"
     },
@@ -2627,6 +3109,12 @@
         "security"
       ],
       "definition": "A service that stores, issues and rotates secrets, ideally as short-lived dynamic credentials.",
+      "example": {
+        "source": "book:SEC:9.3.2",
+        "text": "Secret scanning found 412 secrets in repositories and images, 37 of them valid production credentials."
+      },
+      "note": "The last step of the elimination hierarchy, after workload identity and dynamic credentials.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:9.3.2",
       "term": "Secrets manager"
     },
@@ -2636,6 +3124,12 @@
         "architecture"
       ],
       "definition": "The design of the controls an organization relies on: which risks they treat, where they sit, how they depend on each other and how they are assured.",
+      "example": {
+        "source": "book:SEC:1.1.1",
+        "text": "Before the programme it was a list of 27 security products and no catalogue of security services."
+      },
+      "note": "A design of controls tied to risks, not a list of products.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:1.1.1",
       "term": "Security architecture"
     },
@@ -2644,6 +3138,12 @@
         "security"
       ],
       "definition": "A member of a delivery team who spends part of their time on security and is the first point of contact for the practice.",
+      "example": {
+        "source": "book:SEC:2.2.3",
+        "text": "22 champions spent 10% of their time on the role and handled 64% of design questions."
+      },
+      "note": "Part of a delivery team, not of the security team.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:2.2.3",
       "term": "Security champion"
     },
@@ -2653,6 +3153,12 @@
         "governance-compliance"
       ],
       "definition": "Known gaps between the security architecture as built and the target, recorded with risk, interest and a repayment plan.",
+      "example": {
+        "source": "book:SEC:2.5.1",
+        "text": "63 items grouped into nine root causes; three of them accounted for 38 items."
+      },
+      "note": "Recorded with risk, interest and a repayment plan, and repaid best with change already planned.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:2.5.1",
       "term": "Security debt"
     },
@@ -2661,6 +3167,12 @@
         "security"
       ],
       "definition": "In IEC 62443, the target strength of protection of a zone or conduit against attackers of increasing capability.",
+      "example": {
+        "source": "book:SEC:18.2.2",
+        "text": "Target SL 2 and SL 3 for the control zones of automated sorting and storage."
+      },
+      "note": "Set per zone and conduit against attackers of increasing capability.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:18.2.2",
       "term": "Security level (SL)"
     },
@@ -2670,6 +3182,12 @@
         "architecture"
       ],
       "definition": "A reusable security capability, such as identity and access or key management, provided to many systems.",
+      "example": {
+        "source": "book:SEC:1.4.4",
+        "text": "A catalogue of eight shared security services, each with an owner and a service level."
+      },
+      "note": "Provided once and reused, instead of each system building its own.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:1.4.4",
       "term": "Security service"
     },
@@ -2679,6 +3197,15 @@
         "networking"
       ],
       "definition": "A group of systems with similar risk, function and trust, separated from others by enforcement points.",
+      "example": {
+        "source": "book:SEC:11.1.1",
+        "text": "Nine zones for data centres and clouds, and a site template with seven segments for stores and distribution centres."
+      },
+      "not_confused_with": [
+        "availability-zone"
+      ],
+      "note": "A trust grouping; not a cloud availability zone.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:11.1.1",
       "term": "Zone"
     },
@@ -2687,6 +3214,7 @@
         "security"
       ],
       "definition": "Dividing tasks so that no single identity can complete a sensitive action alone.",
+      "note": "Checked when access is granted and in reviews, not only by role design.",
       "source": "book:SEC:7.3.4",
       "term": "Separation of duties"
     },
@@ -2708,6 +3236,12 @@
         "cloud-infrastructure"
       ],
       "definition": "SaaS adopted without review, often discovered through network or identity logs.",
+      "example": {
+        "source": "book:SEC:19.2.1",
+        "text": "The first scan found 63 shadow SaaS services: 22 sanctioned, 29 replaced by approved services and 12 blocked."
+      },
+      "note": "Most of it is sanctioned or replaced once found; blocking is the smaller share.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:19.2.1",
       "term": "Shadow SaaS"
     },
@@ -2749,6 +3283,12 @@
         "security"
       ],
       "definition": "Secure Production Identity Framework for Everyone: a standard for workload identities across platforms.",
+      "example": {
+        "source": "book:SEC:9.2.4",
+        "text": "A SPIFFE-based identity system across the container platform, the data centre and the store enclave gateways."
+      },
+      "note": "One identity scheme for workloads across platforms.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:9.2.4",
       "term": "SPIFFE"
     },
@@ -2770,10 +3310,20 @@
         "cloud-infrastructure"
       ],
       "definition": "SaaS security posture management: continuous checking of SaaS configurations and integrations.",
+      "example": {
+        "source": "book:SEC:19.2.2",
+        "text": "SSPM covered the 12 largest SaaS services."
+      },
+      "not_confused_with": [
+        "cspm"
+      ],
+      "note": "Checks SaaS settings and connected applications; cloud posture management checks infrastructure accounts.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:19.2.2",
       "term": "SSPM"
     },
     "statement-of-applicability": {
+      "abbreviation": "SoA",
       "areas": [
         "governance-compliance"
       ],
@@ -2789,6 +3339,10 @@
         "security"
       ],
       "definition": "Requiring stronger or fresher authentication for a risky action.",
+      "not_confused_with": [
+        "step-up-confirmation"
+      ],
+      "note": "Asks for stronger or fresher proof only where the action is risky.",
       "source": "book:SEC:6.2.4",
       "term": "Step-up authentication"
     },
@@ -2797,6 +3351,12 @@
         "security"
       ],
       "definition": "A structured analysis of what can go wrong with a system and what the design does about it.",
+      "example": {
+        "source": "book:SEC:4.3",
+        "text": "Threat models of six services were composed at 14 shared components into one estate map."
+      },
+      "note": "Composing models exposes assumptions that each one makes about the others.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:4.3",
       "term": "Threat model"
     },
@@ -2805,6 +3365,12 @@
         "security"
       ],
       "definition": "An OAuth flow in which a service exchanges a token for another restricted to a new audience or delegation.",
+      "example": {
+        "source": "book:SEC:6.3.4",
+        "text": "Token exchange for calls between order, payment and customer services."
+      },
+      "note": "Each hop gets a token for its own audience, recording on whose behalf it acts.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:6.3.4",
       "term": "Token exchange"
     },
@@ -2814,6 +3380,16 @@
         "data"
       ],
       "definition": "Replacing a sensitive value with a token that has no exploitable meaning, with a controlled service to recover the value.",
+      "example": {
+        "source": "book:SEC:14.4.1",
+        "text": "Discovery still found card numbers in 9 places, including the contact centre's ticketing tool."
+      },
+      "not_confused_with": [
+        "pseudonymization",
+        "p2pe"
+      ],
+      "note": "Recovering the value requires the controlled token service.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:14.4.1",
       "term": "Tokenization"
     },
@@ -2844,6 +3420,12 @@
         "networking"
       ],
       "definition": "A point at which data or control passes between parties or components with different levels of trust.",
+      "example": {
+        "source": "book:SEC:4.3.1",
+        "text": "Three service models assumed the integration platform authenticated every caller; it did not."
+      },
+      "note": "Where controls are placed; an unmarked boundary hides an assumption.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:4.3.1",
       "term": "Trust boundary"
     },
@@ -2853,6 +3435,12 @@
         "networking"
       ],
       "definition": "Web application and API protection: edge services that combine web application firewall, API protection, bot management and DDoS protection.",
+      "example": {
+        "source": "book:SEC:11.3.2",
+        "text": "API discovery found 63 exposed endpoints not in the API catalogue; 41 were retired."
+      },
+      "note": "Combines a web application firewall, API protection, bot management and DDoS mitigation at the edge.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:11.3.2",
       "term": "WAAP"
     },
@@ -2874,6 +3462,15 @@
         "networking"
       ],
       "definition": "An architecture in which no request is trusted because of its network location; each is decided on identity, device and context.",
+      "example": {
+        "source": "book:SEC:10.1.1",
+        "text": "One logical policy decision service for workforce access, fed by eight signals."
+      },
+      "not_confused_with": [
+        "zero-trust-network-access"
+      ],
+      "note": "Decides each request on identity, device and context, not on network location.",
+      "reviewed": "2026-12-29",
       "source": "book:SEC:10.1.1",
       "term": "Zero trust architecture"
     },
