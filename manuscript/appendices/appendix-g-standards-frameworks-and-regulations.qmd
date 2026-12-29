@@ -71,9 +71,9 @@ This appendix brings together, in one place, the security frameworks, standards,
 
 | Reference | Issuer and edition | Use in security architecture | See |
 | :--- | :--- | :--- | :--- |
-| Cloud Controls Matrix | Cloud Security Alliance, version 4 (2021) | Cloud control framework and provider assessment | 5, 12 |
+| Cloud Controls Matrix | Cloud Security Alliance, version 4.1 (2026) | Cloud control framework and provider assessment | 5, 12 |
 | [CSA Security Guidance]{source=csa-security-guidance-5} | Cloud Security Alliance, version 5 (2024) | Cloud security domains | 12 |
-| ISO/IEC 27017 and 27018 | ISO/IEC, 2015 and 2019 editions | Cloud security controls and protection of personal data in public clouds | 12 |
+| ISO/IEC 27017 and 27018 | ISO/IEC, 2026 and 2025 editions | Cloud security controls and protection of personal data in public clouds | 12 |
 | [CIS Benchmarks]{source=cis-benchmarks} | Center for Internet Security, current versions | Secure configuration of operating systems, clouds and platforms | 3, 13 |
 | [Kubernetes Hardening Guide]{source=nsa-cisa-kubernetes-hardening-guide} | NSA and CISA, version 1.2 | Cluster hardening | 13 |
 | [NIST SP 800-190]{source=nist-sp-800-190} | NIST, Application Container Security Guide (2017) | Container and orchestrator security | 13 |

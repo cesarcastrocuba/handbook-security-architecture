@@ -150,7 +150,7 @@ providers and auditors.
 
 **What it includes.** The Cloud Security Alliance's Security Guidance for Critical Areas of Focus in Cloud
 Computing version 5, organized in domains from governance to incident response. The CSA Cloud Controls
-Matrix version 4 (Chapter 5). ISO/IEC 27017, which provides cloud-specific guidance on ISO/IEC 27002 controls
+Matrix version 4.1 (Chapter 5). ISO/IEC 27017:2026, which aligns its cloud guidance with ISO/IEC 27002:2022
 for both providers and customers. Providers' security benchmarks and well-architected frameworks, as
 labelled examples. [CIS Benchmarks]{source=cis-benchmarks} for cloud platforms (Chapter 3).
 
@@ -688,7 +688,9 @@ jurisdictions, as required by data protection law.
 **Purpose.** They keep transfers lawful and limit exposure to foreign legal access.
 
 **What it includes.** Transfer mechanisms under the [GDPR]{source=eu-regulation-2016-679}, such as adequacy decisions, including the EU–US Data
-Privacy Framework adopted in 2023, standard contractual clauses and binding corporate rules. Transfer impact
+Privacy Framework adopted in 2023, standard contractual clauses and binding corporate rules. The General Court
+upheld the framework in September 2025 (Latombe, T-553/23); an appeal is pending, so transfer assessments should
+plan a fallback. Transfer impact
 assessments considering the laws of the destination country. Supplementary measures, such as encryption with keys
 held by the organization in the EU. Awareness of laws allowing foreign authorities to request data from providers,
 such as the United States CLOUD Act. Contractual commitments from providers on challenging requests and notifying
@@ -738,7 +740,7 @@ Data exports in open formats, tested regularly. Portable workload packaging, suc
 appropriate. Avoidance of security designs that cannot be reproduced elsewhere, such as dependence on one
 provider's proprietary identity for workloads without an abstraction. Contractual rights, including those created
 by regulation; the EU [Data Act]{source=eu-regulation-2023-2854}, applicable since September 2025, includes provisions on switching between data
-processing services and the phasing out of switching charges. Testing of restoration in an alternative
+processing services and the phasing out of switching charges. Switching charges are prohibited from 12 January 2027. Testing of restoration in an alternative
 environment.
 
 **Why it is needed.** Concentration on one provider creates systemic dependency. Regulators of critical sectors
@@ -772,11 +774,11 @@ Choose the key control model for a sensitive data class in cloud.
 | External key management | Highest sensitivity; strong sovereignty requirements | Provider cannot decrypt without the organization; availability dependency and service limits |
 :::
 
-## 12.6 Worked Example — Security Guardrails for the First Migration Wave {#sec-cloud-worked-example}
+## 12.6 Worked Example — Security Guardrails for the Second Migration Wave {#sec-cloud-worked-example}
 
 **Context and constraints.** The reference retailer's cloud strategy targeted 75% of workloads in cloud within
-three years, up from 35%, together with the exit from its owned data centre. The first migration wave covered 31
-applications, including the ERP's reporting components, the pricing engine, the store replenishment service and
+three years, up from 35%, together with the exit from its owned data centre. The first wave had moved seven applications. The second
+migration wave covered 31 applications, including the ERP's reporting components, the pricing engine and
 several customer-facing services. The landing zone existed, with 42 accounts organized into a hierarchy, but its
 guardrails had been designed for new cloud-native development rather than for migrated applications with legacy
 dependencies. The security architecture practice had eight weeks before the first migrations, and migration teams
@@ -801,19 +803,20 @@ managed service with private endpoints — came with infrastructure-as-code temp
 pattern needed no individual review; the pricing engine and the two personal-data applications received full threat
 models.
 
-![Figure 12.5 — Guardrails for the first migration wave](../../assets/diagrams/rendered/ch12-migration-guardrails.png){#fig-12-5 width="100%"}
+![Figure 12.5 — Guardrails for the second migration wave](../../assets/diagrams/rendered/ch12-migration-guardrails.png){#fig-12-5 width="100%"}
 
 **Costs and measures.** Designing and testing the guardrails and patterns took about 120 days of effort from
 security and platform engineers. All 31 applications migrated on schedule; 27 fitted a pattern and four needed
 exceptions, each recorded with an owner and an expiry. After the wave, posture management showed no publicly
 accessible storage, no exposed management ports and encryption with customer-managed keys for all personal-data
 storage. Critical findings in migrated accounts averaged under one per account at any time, compared with 14 per
-account in the pre-landing-zone accounts. The patterns were reused for the second and third waves with minor
+account in the pre-landing-zone accounts. The patterns were reused for the later waves with minor
 changes.
 
 **Failure scenario.** In the second week, an auto-remediation rule removed public read access from a storage
 bucket that served product images to the website, because the bucket had not been tagged as designated public
-content. Product images disappeared from the website for about 25 minutes until the rule's alert was traced and
+content. The bucket sat in a shared-services account where public storage was still allowed by a recorded
+exception, so only the detective rule applied. Product images disappeared from the website for about 25 minutes until the rule's alert was traced and
 the access restored. The retailer moved public content behind the content delivery network with origin access
 control, so that no bucket needed public access, introduced a designated-public tag with approval for the rare
 remaining cases, and ran every new auto-remediation rule in notification mode for two weeks before enabling
@@ -854,7 +857,7 @@ remediation.
    production resources (Section 12.3)?
 4. What are the trade-offs of provider-native tools, a consolidated CNAPP and best-of-breed tools
    for posture and protection (Section 12.4)?
-5. In the first migration wave, why did product images disappear from the website, and how did the
+5. In the second wave, why did product images disappear from the website, and how did the
    team change public content and new remediation rules (Section 12.6)?
 
 ## 12.8 Further Reading
@@ -872,7 +875,6 @@ remediation.
 - Regulation (EU) 2023/2854. *Data Act*. 2023.
 - Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*,
   3rd edition. O'Reilly Media, 2025.
-- Center for Internet Security. *CIS Benchmarks*. Consulted December 2026. and the cloud providers'
-  security reference architectures, as labelled examples.
+- Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.
 
 <!-- /library -->

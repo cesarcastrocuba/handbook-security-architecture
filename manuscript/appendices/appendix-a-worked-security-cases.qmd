@@ -4,7 +4,7 @@ The chapters develop the reference retailer's security architecture one concern 
 
 ## A.1 The Reference Organization
 
-**Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the architecture trilogy. It sells through about 180 own stores, 40 more after the acquisition of a regional competitor, a web shop, a mobile app, a contact centre and a marketplace channel. It runs about 150 applications, four distribution centres, a primary cloud provider and a remaining data centre that it is leaving. Its online checkout, designed in the *Solutions Architecture Handbook* and built in the *Software Architecture Handbook*, takes about 500 orders per second at peak. Six important business services carry impact tolerances under an operational resilience regulation: online ordering (4 hours), store sales and payment (2 hours, with tills that trade offline), click and collect, customer refunds, store replenishment and supplier payment. As a food distributor it is an important entity under [NIS2]{source=eu-directive-2022-2555} (Section 5.6).
+**Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the architecture trilogy. It sells through about 180 own stores, 40 more after the acquisition of a regional competitor, a web shop, a mobile app, a contact centre and a marketplace channel. It runs about 150 applications, four distribution centres, a primary cloud provider and a remaining data centre that it is leaving. Its online ordering takes about 38,000 orders on a normal day and about 190,000 on Black Friday. Peaks reach 800 orders a minute. Six important business services carry impact tolerances that the board set to meet the NIS2 continuity duties (Article 21): online ordering (4 hours), store sales and payment (2 hours, with tills that trade offline), click and collect, customer refunds, store replenishment and supplier payment. As the provider of an online marketplace it is an important entity under [NIS2]{source=eu-directive-2022-2555} (Section 5.6).
 
 **Starting point.** At the start of the book the retailer owned 27 security products and no catalogue of security services. In one year it suffered a card-skimming script on a marketing page, credential stuffing against customer accounts and a failed audit of privileged access (Section 1.6). Its security team of 14 people worked mostly in operations.
 
@@ -45,7 +45,7 @@ The chapters develop the reference retailer's security architecture one concern 
 
 **Day 1.** A connection zone with nine permitted flows and a one-way trust to three acquirer applications connected the two estates. The acquired estate was measured against 18 critical standards in 30 days, giving 11 remediation items and three bridging controls (Sections 2.6 and 19.6). A privileged password reset hit an undiscovered service account of the price and promotion distribution service, and 40 acquired stores showed old prices for about four hours; service-account discovery now precedes any mass reset.
 
-**Integration.** Three workforce directories and 11 trust and synchronization relationships became one identity provider; the acquired directory was switched off in month 19 and leaver processing fell from three days to 22 minutes (Section 6.6). Of 1.4 million acquired customer accounts, 380,000 overlapped with the retailer's 6.2 million; wrapped password hashes avoided forced resets and 71% of the overlaps were linked, with 27 fraudulent link attempts found and reversed (Section 8.6). The flat networks of the acquired stores were rebuilt on the site template with network access control and validated point-to-point encryption, removing about 2,300 devices from [PCI DSS]{source=pci-dss-4-0-1} scope (Section 11.6).
+**Integration.** Three workforce directories and 11 trust and synchronization relationships became one identity provider; the acquired directory was switched off in month 23 of the integration and leaver processing fell from three days to 22 minutes (Section 6.6). Of 1.4 million acquired customer accounts, 380,000 overlapped with the retailer's 5.8 million; wrapped password hashes avoided forced resets and 71% of the overlaps were linked, with 27 fraudulent link attempts found and reversed (Section 8.6). The flat networks of the acquired stores were rebuilt on the site template with network access control and validated point-to-point encryption, removing about 2,300 devices from [PCI DSS]{source=pci-dss-4-0-1} scope (Section 11.6).
 
 **Cost.** The first six months of security integration cost about 1.3 million euros with a temporary team of eight (Section 19.6).
 
@@ -66,7 +66,7 @@ The checkout is the system that both the architecture trilogy and this book foll
 
 **Context.** In the same period, the retailer became an important entity under [NIS2]{source=eu-directive-2022-2555}, prepared for the Cyber Resilience Act as a producer of 23 own-brand products with digital elements, and deployed two high-risk AI systems in human resources under the [AI Act]{source=eu-regulation-2024-1689} (Sections 5.6, 20.4 and 22.2).
 
-**One control set.** Instead of a project per regulation, each new obligation was mapped to the common control framework (Section 5.6). The framework moved to an [OSCAL]{source=nist-oscal} catalogue with component definitions for the landing zone, the identity provider and the service templates; 112 of 180 controls are tested automatically, and evidence is stored once in an immutable evidence store with views for each audience (Section 22.3). One reporting decision tree, shared by the security operations centre and the data protection officer, decides which incident goes to which authority (Section 22.2).
+**One control set.** Instead of a project per regulation, each new obligation was mapped to the common control framework (Section 5.6). The framework moved to an [OSCAL]{source=nist-oscal} catalogue with component definitions for the landing zone, the identity provider and the service templates; 155 of 180 controls are tested automatically, and evidence is stored once in an immutable evidence store with views for each audience (Section 22.3). One reporting decision tree, shared by the security operations centre and the data protection officer, decides which incident goes to which authority (Section 22.2).
 
 **Effect.** Automated evidence rose from 74% to 86%, preparation for the [PCI DSS]{source=pci-dss-4-0-1} assessment fell from nine to four weeks, and a NIS2 supervisory questionnaire that had taken six weeks was answered in eight working days (Section 22.6). The failure scenario of the same section is a warning about populations: the multi-factor authentication test covered only federated applications and missed 11 administrator accounts in a legacy finance application that still used passwords alone. Tests now compare their population with the full inventory.
 
@@ -82,17 +82,17 @@ The chapters share the facts in Table A.1. New examples that use the reference r
 | Practice | Security architects | Chief + 3 domain architects; 22 champions at 10% of their time | 2.6 |
 | Practice | Review lead time | Tier 1 from 4 weeks to 6 days; 88% reviewed before implementation | 2.4, 2.6 |
 | Practice | Security debt | 63 items from 9 root causes → 29 after 18 months | 2.5 |
-| Frameworks | Controls | 142 (61% automated evidence) → 171 → 180; 112 tested automatically | 3.6, 5.6, 22.3 |
+| Frameworks | Controls | 142 (61% automated evidence) → 171 → 180; 155 tested automatically | 3.6, 5.6, 22.3 |
 | Frameworks | [ISO/IEC 27001]{source=iso-iec-27001} | Online ordering + platforms; certified in month 14 | 3.6 |
 | Risk | Store ransomware | P90 loss 21 M EUR → 5 M after option C (cost 2.3 M); tolerance 8 M | 4.6 |
 | Risk | Domain-admin paths | 2,140 identities → 37 in 9 months; 58 after the data-centre exit, then corrected | 4.4, 23.6 |
-| Identity | Workforce | ~16,500 identities, ~13,800 people; 108 applications federated | 6.6 |
+| Identity | Workforce | ~16,500 identities, ~13,800 people (~7,200 employees); 108 applications federated | 6.6 |
 | Identity | Phishing-resistant sign-in | 93% of sign-ins after 18 months | 6.2 |
 | Identity | Roles | 1,370 application roles → 214 business roles + 96 rules | 7.1 |
 | Identity | Privilege | 42 privileged access workstations; 1,900 credentials vaulted | 7.4 |
-| Identity | Customers | ~7.2 M customers; passkeys 34% of active customers, 46% of sign-ins | 8.6, 14.6 |
+| Identity | Customers | ~7.2 M customer accounts (5.8 M + 1.4 M acquired); passkeys 34% of active customers, 46% of sign-ins | 8.6, 14.6 |
 | Identity | Non-human identities | ~9,400 (31% unowned, 2,300 removed); workload certificates 24 h | 9.1, 9.6 |
-| Zero trust | Devices | ~2,600 laptops, 1,900 handhelds, 900 back-office PCs, ~1,600 payment terminals | 10.3 |
+| Zero trust | Devices | ~2,600 laptops, 2,900 handhelds, 900 back-office PCs, ~1,600 payment terminals | 10.3 |
 | Zero trust | Store access | Badge + PIN per shift; gateway cache 4 h; 140 test scenarios | 10.6 |
 | Network | Firewall rules | 7,400 rules; 2,800 unused removed, 340 broad rules narrowed | 11.1 |
 | Network | Cardholder data environment | 2,300 devices out of scope; 7 months; ~1.1 M EUR | 11.6 |
@@ -135,7 +135,7 @@ Each chapter ends with a worked example that applies its content to the retailer
 | 9.6 | Secretless access from the order service | An agent upgrade stopped certificate renewal; ~35 minutes of failed orders; alerts at the first missed renewal |
 | 10.6 | Zero trust access for store staff | A Saturday policy release cut stock access in 30 stores for 40 minutes; rules tested against signal freshness |
 | 11.6 | Segmenting the cardholder data environment | A signage player on a terminal port; access control on all ports, weekly terminal inventory comparison |
-| 12.6 | Guardrails for the first migration wave | Auto-remediation made product images private for 25 minutes; notify mode for new rules |
+| 12.6 | Guardrails for the second migration wave | Auto-remediation made product images private for 25 minutes; notify mode for new rules |
 | 13.6 | A hardened runtime for checkout | A root debug image passed the pipeline in warn mode and was rejected at admission on a peak day |
 | 14.6 | Protecting the customer data product | A legacy service account let ~18,000 customers without consent be emailed; consent filter in views |
 | 15.6 | A post-quantum migration plan | Hybrid key exchange broke ~300 older handhelds in 40 stores; device lab and canary stores |

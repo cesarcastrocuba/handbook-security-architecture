@@ -392,7 +392,7 @@ further_reading:
     - iso-iec-27018
     - eu-regulation-2023-2854
     - morris-infrastructure-as-code
-    - cis-benchmarks: and the cloud providers' security reference architectures, as labelled examples.
+    - cis-benchmarks
     ch13:
     - cis-benchmarks
     - nist-sp-800-190

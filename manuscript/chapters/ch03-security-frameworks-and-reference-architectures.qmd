@@ -803,7 +803,8 @@ Choose the depth of internal reference architectures.
 **Context and constraints.** After its first year of security architecture work (Chapter 1), the
 reference retailer faced three overlapping demands. The board risk committee wanted a clear statement of
 where security stood and where it should be. Two marketplace partners required [ISO/IEC 27001]{source=iso-iec-27001}
-certification for online ordering. The operational-resilience regulation required evidence that the six
+certification for online ordering. The board had set an impact tolerance per important business service for the
+NIS2 continuity duties (Article 21). Those duties required evidence that the six
 important business services could withstand and recover from severe disruption. The common control
 framework held 142 controls, 61% with automated evidence, mapped mainly to [PCI DSS]{source=pci-dss-4-0-1} and the data
 protection regulation. Engineering teams were already scanning cloud accounts against a public
@@ -821,7 +822,7 @@ four architects and a budget for one framework programme, not three.
 **Outcome.** The retailer chose the third option. For each important business service, the attribute
 profile from SABSA defined what the business needed; the CSF Target Profile expressed the outcomes and
 target tiers needed to meet those attributes; the common control framework listed the controls that
-achieved each outcome, mapped to Annex A, CIS safeguards, PCI DSS and the regulation; and the
+achieved each outcome, mapped to Annex A, CIS safeguards, PCI DSS and NIS2 Article 21; and the
 architecture repository linked controls to components. ISO/IEC 27001 scope covered online ordering and
 its platforms. CIS Implementation Groups and Benchmark levels were assigned by environment. The board
 received a one-page view per service: target outcomes, current gaps, trend and the roadmap items that
@@ -831,7 +832,7 @@ closed them.
 
 **Costs and measures.** Building the mappings took about 160 days of architect and analyst effort over
 four months, and the common control framework grew from 142 to 171 controls, mostly governance and
-recovery controls the CSF and the regulation exposed. Automated evidence rose to 68% of controls. The
+recovery controls the CSF and NIS2 exposed. Automated evidence rose to 68% of controls. The
 first assessment found 31 subcategories below target across the six services; after 12 months, 12
 remained. Certification of the online ordering scope was achieved in month 14, and the regulator's
 review of resilience evidence used the same profiles and control records without a separate collection.

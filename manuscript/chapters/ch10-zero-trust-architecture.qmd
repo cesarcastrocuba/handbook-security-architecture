@@ -155,7 +155,7 @@ audit. A labelled example of a general-purpose policy engine is Open Policy Agen
 *Policy as Code* describes the practice in cloud-native settings.
 
 **Why it is needed.** Zero trust multiplies the number of access decisions and the cost of a wrong
-policy. A rule edited directly in a console can lock 180 stores out of their tills in seconds, and
+policy. A rule edited directly in a console can lock 220 stores out of their tills in seconds, and
 nobody can show afterwards why a given request was granted.
 
 **Example.** The reference retailer's zero trust design names one logical policy decision service
@@ -409,7 +409,7 @@ opening, with a time-limited exception logged for review. Measures of refusals b
 **Why it is needed.** A posture policy that produces unexplained refusals is switched off by the
 business within weeks. Explained refusals with a quick path back keep the control in place.
 
-**Example.** The reference retailer counted about 2,600 laptops, 1,900 shared handhelds, 900 store
+**Example.** The reference retailer counted about 2,600 laptops, 2,900 shared handhelds, 900 store
 back-office PCs and several thousand headless devices, including about 1,600 payment terminals. It
 issued hardware-bound certificates to laptops and handhelds, put back-office PCs into shared-device
 mode, and placed headless devices on profiled network segments with fixed destinations.
@@ -498,7 +498,7 @@ application. Security services applied in the provider's cloud or on the edge de
 console for network and security. Options to buy both from one provider or from two integrated
 providers.
 
-**Why it is needed.** A retailer with 180 stores cannot afford a full security stack in each one,
+**Why it is needed.** A retailer with 220 stores cannot afford a full security stack in each one,
 and backhauling store traffic to a data centre makes stores depend on that data centre.
 
 ### 10.4.4 Integration with the Policy Decision Service
@@ -540,8 +540,9 @@ hours.
 
 **Example.** The reference retailer replaced its virtual private network for office staff with
 zero trust network access in year one and connected 64 internal web applications through outbound
-connectors. In year two it moved the 180 stores to a secure access service edge design with two
+connectors. In year two it moved its 180 own stores to a secure access service edge design with two
 internet links per store, keeping the enclave gateways of Section 10.6 for local enforcement.
+The 40 acquired stores followed in 2026, when they joined the group store profile.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Virtual private network semantics in a new product. The access broker is configured to give each user
@@ -684,7 +685,7 @@ Choose the first wave of the migration.
 scanners and store back-office PCs that trusted the store network: any device on the store network
 could reach the store system, the stock application and the order back office. The roadmap in
 {EA:#sec-zero-trust} had already segmented payment terminals from all other store systems. The next
-step was to apply zero trust to staff access in the 180 stores and the distribution centres without
+step was to apply zero trust to staff access in the 180 own stores and the distribution centres without
 slowing a till queue or a picking wave. Store connectivity could fail for hours; store sales had an
 impact tolerance of 2 hours with offline tills. Most staff had no corporate mailbox and no personal
 corporate device, and handhelds were shared across shifts.
@@ -710,8 +711,9 @@ before each release.
 ![Figure 10.6 — Zero trust access for store and warehouse staff](../../assets/diagrams/rendered/ch10-store-zt.png){#fig-10-6 width="100%"}
 
 **Costs and measures.** The design added one enclave gateway pair per site (two for resilience) and
-a cache service in each distribution centre. After the rollout, every staff session in stores was
-tied to a named person and a known device, broad store-network rules fell from 46 to 9, and the
+a cache service in each distribution centre. After the rollout, every staff session in the own stores was
+tied to a named person and a known device. The 40 acquired stores received the same design in
+2026, when they moved to the group store profile. Broad store-network rules fell from 46 to 9, and the
 share of store access decisions taken with device posture rose from none to 97%. Shift sign-in took
 about 6 seconds, within the 10 seconds store operations had set as the limit. In the next purple-team
 exercise, a simulated compromised back-office PC could reach only the store system's sign-in page,

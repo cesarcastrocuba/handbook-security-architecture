@@ -685,7 +685,7 @@ Choose how analysts get access to sensitive data.
 ## 14.6 Worked Example — Protecting the Customer Data Product {#sec-data-security-worked-example}
 
 **Context and constraints.** The reference retailer's customer data product combined online accounts, loyalty membership, order history and consent
-records for about 7.2 million customers, after the acquired accounts were merged (Chapter 8). It fed marketing, customer service analytics, demand
+records for about 7.2 million customer accounts, after the acquired accounts were merged (Chapter 8). It fed marketing, customer service analytics, demand
 forecasting, fraud detection and the contact centre. Discovery showed that the product's data had been copied into 37 places outside the platform,
 about 140 people could read direct identifiers such as email addresses and phone numbers, the campaign tool and two other services read the product
 through service accounts with full access, and query audit covered only administrative actions. The product was one of the 19 crown jewels (Chapter 4)

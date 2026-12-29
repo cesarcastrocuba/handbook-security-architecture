@@ -1,13 +1,11 @@
 digraph G {
- rankdir=TB;
- {rank=same; ctx risk design}
- {rank=same; build assure operate}
- ctx [label="Understand context\nbusiness services,\nobligations, threats"];
- risk [label="Assess risk\nscenarios and\nappetite"];
- design [class="focal", label="Design controls\nrequirements, patterns,\nshared services"];
- build [label="Implement\nwith delivery\nteams"];
- assure [label="Assure\ntests, evidence,\nmetrics"];
- operate [label="Operate and learn\nincidents, exceptions,\ndebt"];
- ctx -> risk -> design -> build -> assure -> operate;
- operate -> ctx [label=" feedback", style=dashed];
+ rankdir=LR;
+ strat [label="Strategy and context\nbusiness services,\nobligations, threats"];
+ design [class="focal", label="Design\nservices, patterns,\ncontrols"];
+ impl [label="Implementation\nand assurance\ntests, evidence"];
+ oper [label="Operation\nand feedback\nincidents, exceptions"];
+ evo [label="Evolution\nnew threats,\nretired controls"];
+ strat -> design -> impl -> oper -> evo;
+ oper -> strat [xlabel="feedback", style=dashed, constraint=false];
+ evo -> design [xlabel="evolution", style=dashed, constraint=false];
 }

@@ -828,7 +828,8 @@ operated three workforce directories: its own on-premises directory, the acquire
 directory and a cloud directory that served office software-as-a-service applications. Two identity
 providers issued tokens, and 11 trust and synchronization relationships connected the directories, two of
 them two-way forest trusts created to ease the first integration tranche. About 16,500 workforce
-identities existed across the three, for roughly 13,800 people; the difference was duplicates, orphaned
+identities existed across the three, for roughly 13,800 people: about 7,200 employees, the rest
+contractors, seasonal staff and supplier users. The difference was duplicates, orphaned
 accounts and service accounts used by people. The estate had about 150 applications, of which 23
 supported important business services. The consolidation had to finish within the 24-month integration
 programme, could not interrupt store trading, and had to respect the two-hour offline tolerance of store
@@ -848,12 +849,13 @@ opaque identifier. The cloud identity provider became the only provider for inte
 authentication levels of Section 6.2. Applications were migrated in waves by dependency: 108 federated to
 the cloud provider through OIDC or SAML, 24 legacy applications remained bound to the retained on-premises
 directory, now synchronized from the cloud identity, and 18 were retired. The acquired company's directory
-was decommissioned in month 19 after 30 days without authentication traffic. Both two-way trusts were
+was decommissioned in month 23, on 28 September 2026, once the last acquired store tills had stopped
+signing in to it. Both two-way trusts were
 removed by month 9; the remaining synchronization ran one way from the authoritative source.
 
 ![Figure 6.5 — Consolidating three workforce directories](../../assets/diagrams/rendered/ch06-directory-consolidation.png){#fig-6-5 width="100%"}
 
-**Costs and measures.** The programme took 20 months and about 9,000 days of effort across identity,
+**Costs and measures.** The programme took 23 months and about 9,000 days of effort across identity,
 application and store teams, much of it application testing. Workforce identities fell from about 16,500
 to about 13,900, after 2,600 duplicate and orphaned accounts were removed; 340 service accounts used by
 people were replaced with personal accounts or workload identities. Leaver deprovisioning, measured from

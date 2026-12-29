@@ -797,7 +797,7 @@ instances of one such agent exposed to the internet. A ban alone moves them to p
 to company mail. The ban therefore needs conditional access (Section 13.5.2), consent rules for connected
 applications, and an approved tool for the same work.
 
-**Example.** The reference retailer managed about 2,600 laptops, 1,900 shared handhelds and 900 back-office PCs through
+**Example.** The reference retailer managed about 2,600 laptops, 2,900 shared handhelds and 900 back-office PCs through
 unified endpoint management, with full-disk encryption at enrolment and endpoint detection on all laptops and PCs.
 Removable storage was blocked on back-office PCs; price and promotion files were delivered through a managed transfer
 service. Devices leaving service were sanitized by cryptographic erase with certificates from the disposal provider,
@@ -821,7 +821,7 @@ Choose how employees use personal phones for work.
 
 ## 13.6 Worked Example — A Hardened Runtime for the Checkout Platform {#sec-platform-worked-example}
 
-**Context and constraints.** The checkout platform described in the *Solutions Architecture Handbook* served four
+**Context and constraints.** The reference retailer's checkout platform served four
 stream-aligned teams — Checkout, Order, Payments and Inventory — on a shared production runtime with namespace
 isolation, a separate non-production runtime and a dedicated account for the Payments card-data scope. It carried
 online ordering, with a four-hour tolerance, and peaks of up to 800 orders a minute. An assessment found 41 different

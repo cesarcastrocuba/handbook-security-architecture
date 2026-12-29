@@ -556,7 +556,7 @@ security exceptions created by the acquisition, with end dates tied to tranches.
 **Why it is needed.** Integration takes years. Without bridging controls and tracked exceptions, temporary arrangements become permanent.
 
 Identity is usually on the critical path. Until the acquired directory is retired, every migration involves cross-directory access, and the acquired directory remains a route to both estates. The
-reference retailer's identity consolidation, which retired the acquired directory in month 19 (Chapter 6), unlocked several later migrations.
+reference retailer's identity consolidation, which retired the acquired directory in month 23 of the integration (Chapter 6), unlocked several later migrations.
 
 ### 19.5.5 Divestitures and Transitional Services
 

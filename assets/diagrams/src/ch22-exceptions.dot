@@ -1,9 +1,12 @@
 digraph G {
  rankdir=LR;
  req [label="Exception request"];
- comp [label="Compensating\ncontrol pattern"];
- dec [shape=diamond, label="Above exec\nthreshold?"];
- own [label="Risk owner accepts\nwith expiry"];
- board [class="focal", label="Board committee\n6-monthly"];
- req -> comp -> dec; dec -> own [label=" no"]; dec -> board [label=" yes"];
+ arch [label="Architect assessment\n(2 days)"];
+ comp [label="Compensating\ncontrol"];
+ acc [class="focal", label="Acceptance by\nauthority level"];
+ reg [label="Register with end\ndate and owner"];
+ rev [label="Review before\nexpiry"];
+ board [label="Board risk committee\nreport every six months"];
+ req -> arch -> comp -> acc -> reg -> rev;
+ acc -> board [label=" above executive\n threshold", style=dashed];
 }

@@ -848,7 +848,7 @@ Choose the recovery path for a customer account with high value.
 ## 8.6 Worked Example — Merging Customer Accounts After the Acquisition {#sec-customer-identity-worked-example}
 
 **Context and constraints.** The acquired company brought about 1.4 million customer accounts and its own
-loyalty programme. The reference retailer had about 6.2 million accounts on its customer identity platform.
+loyalty programme. The reference retailer had about 5.8 million accounts on its customer identity platform.
 About 380,000 email addresses appeared in both systems. The acquired platform stored passwords with an
 outdated, fast hashing algorithm, did not verify email addresses at registration and kept consent as
 flags without versions. Customers had to keep their loyalty balances, the merger had to be complete before

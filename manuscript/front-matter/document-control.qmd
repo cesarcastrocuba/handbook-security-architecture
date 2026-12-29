@@ -5,7 +5,7 @@
 | Title | Security Architecture Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.14.0 |
+| Version | 1.14.1 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.4.0 | December 2026 | Figures edition: 30 new figures, at least one in every chapter, drawn in the book's transparent style for sections that had none, such as the ISO/IEC 27001 management system (Chapter 3), risk treatment options (Chapter 4), email authentication (Chapter 11), confidential computing attestation (Chapter 13) and the ransomware attack chain (Chapter 21); the book now holds 122 figures, and figure numbers within each chapter follow the new order; toolkit 0.44.0: on a phone, the table of contents opens on the left |
+| 1.14.1 | December 2026 | Review corrections: the retailer's NIS2 basis is its online marketplace, its impact tolerances are the board's answer to NIS2 continuity duties, and store, device, account, offline and directory facts match the library; Chapter 22 adds CRA reporting clocks, Chapter 12 cites ISO/IEC 27017:2026 and CCM v4.1, and six figures are redrawn to match their text. |
 | 1.14.0 | December 2026 | Shared library: the references, the further reading and the glossary are generated from the shared records of the handbook library, and the standards, laws and market products named in the text are linked to those records. Every chapter was reviewed: Section 2.5 gives the champions' time as about 3,700 hours a year. The Introduction notes that the security trilogy goes by stage (design, build and deliver, detect and respond), not one level per book, and that this book spans all three levels (toolkit 0.53.0). |
 | 1.13.2 | December 2026 | Links to the data trilogy: Chapter 14 opens with a paragraph on the three data handbooks, and the Further Reading of Chapters 14, 15, 16, 20 and 21 lists the sections of the *Data Governance Handbook*, the *Data Architecture Handbook* and the *Data Engineering Handbook* that go deeper (23 links). The link lock is refreshed. No other text changes. |
 | 1.13.1 | December 2026 | Narrated videos on the web: the home page and each chapter get Watch and Listen buttons for the book's overview and chapter videos and their audio, with captions, and the home page links to the podcast feed and to Spotify (toolkit 0.52.2). No text changes. |
