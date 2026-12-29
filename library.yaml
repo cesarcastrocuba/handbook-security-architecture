@@ -1,0 +1,500 @@
+hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
+book: SEC
+references:
+  groups:
+    security-architecture-foundations-and-practice:
+    - ahlemann-2012-strategic-enterprise-architecture
+    - enisa-ecsf
+    - hohpe-2020-software-architect-elevator
+    - iso-iec-27001
+    - johnsson-2019-secure-design
+    - nist-csf-2
+    - nist-sp-800-160v1r1
+    - sherwood-2005-enterprise-security-architecture
+    - skelton-2025-team-topologies
+    frameworks-risk-and-control-design:
+    - beckers-2015-pattern-security-requirements
+    - cis-controls-8-1
+    - cloud-security-alliance-cloud-controls-matrix
+    - fernandez-2013-security-patterns-practice
+    - freund-2014-measuring-managing-information
+    - hubbard-2023-how-measure-anything
+    - iso-iec-27002
+    - iso-iec-27005
+    - nist-sp-800-53b
+    - nist-sp-800-53r5
+    - nist-sp-800-30r1
+    - mitre-attack
+    - owasp-2025-application-security-verification
+    - pci-dss-4-0-1
+    - nist-sp-800-207
+    - nist-sp-800-160v2r1
+    - shostack-2014-threat-modeling-designing
+    - tarandach-2020-threat-modeling-practical
+    identity-and-trust:
+    - agent-payments-protocol-ap2
+    - rfc-8555
+    - rfc-9068
+    - ca-browser-forum-tls-baseline-requirements
+    - rfc-8705
+    - cisa-zero-trust-maturity-model-2
+    - edpb-2020-guidelines-05-2020
+    - ferraiolo-2007-role-based-access
+    - rfc-9449
+    - fido2-passkeys
+    - nist-sp-800-162
+    - rfc-7643
+    - jones-2020-oauth-2-0
+    - rfc-9700
+    - madden-2020-api-security-action
+    - meunier-2026-http-message-signatures
+    - nist-sp-1800-35
+    - nist-sp-800-63-4
+    - owasp-automated-threats
+    - pang-2019-zanzibar-google-s
+    - rais-2024-zero-trust-networks
+    - ray-2024-policy-as-code
+    - eu-regulation-2016-679
+    - richer-2017-oauth-2-action
+    - siriwardena-2020-microservices-security-action
+    - siriwardena-2023-openid-connect-action
+    - spiffe-spec
+    - thorgersen-2023-keycloak-identity-access
+    - w3c-webauthn-level-2
+    - eu-regulation-2024-1183
+    - fbi-2025-north-korean-it-workers
+    infrastructure-data-cryptography-and-privacy:
+    - nist-sp-800-131ar2
+    - nist-sp-800-57p1
+    - briggs-2017-enterprise-cloud-strategy
+    - burns-2018-managing-kubernetes-operating
+    - cis-benchmarks
+    - csa-security-guidance-5
+    - dama-international-2017-dama-dmbok-data
+    - dwork-2014-algorithmic-foundations-differential
+    - nist-sp-800-38g
+    - eu-regulation-2023-2854
+    - enisa-2019-pseudonymisation-techniques
+    - fournier-2024-platform-engineering-technical
+    - haigh-2026-major-step-change
+    - iso-iec-27017
+    - iso-iec-27018
+    - iso-iec-27701
+    - iso-iec-31700-1
+    - rfc-7489
+    - luk-a-2018-kubernetes-action
+    - rfc-8461
+    - meyer-2026-when-malware-borrows
+    - microsoft-2026-lessons-59-linux
+    - morris-infrastructure-as-code
+    - nist-sp-800-88r2
+    - fips-204
+    - fips-203
+    - nist-2020-nist-privacy-framework
+    - fips-140-3
+    - fips-205
+    - nist-ir-8547
+    - nsa-cisa-kubernetes-hardening-guide
+    - owasp-core-rule-set
+    - pci-dss-tokenization-guidelines
+    - nist-sp-800-41r1
+    - nist-sp-800-111
+    - nist-sp-800-190
+    - stallings-2023-cryptography-network-security
+    - tranquillin-2023-architecting-data-machine
+    - whitehouse-2026-preparing-vulnerability-patch
+    - linddun
+    applications-ecosystems-and-ai:
+    - aicpa-2022-trust-services-criteria
+    - anthropic-2026-detecting-preventing-distillation
+    - australian-signals-directorate-2026-careful-adoption-agentic
+    - ball-2022-hacking-apis-breaking
+    - boyens-2022-cybersecurity-supply-chain
+    - datta-2026-waaa-web-adversaries
+    - eu-directive-2022-2555
+    - etsi-en-303-645
+    - etsi-en-304-223
+    - huyen-2025-ai-engineering-building
+    - iec-62443
+    - iso-iec-27036-series
+    - iso-iec-42001
+    - iso-iec-42005
+    - mitre-atlas-adversarial-threat
+    - nist-2023-artificial-intelligence-risk
+    - nist-2024-artificial-intelligence-risk
+    - nist-2025-cybersecurity-framework-profile
+    - owasp-masvs
+    - owasp-agentic-skills-top-10
+    - owasp-api-security-top-10-2023
+    - ogsp-2025-owasp-top-10
+    - ogsp-2026-owasp-top-10
+    - owasp-top-10-2025
+    - parker-2025-architecting-security-agentic
+    - pci-mpoc
+    - pci-pts-poi
+    - pci-p2pe
+    - php-group-2026-security-advisory-critical
+    - react-team-2025-critical-security-vulnerability
+    - eu-regulation-2022-2554
+    - eu-regulation-2024-1689
+    - eu-regulation-2024-2847
+    - nist-sp-800-82r3
+    - vassilev-2025-adversarial-machine-learning
+    - wang-2026-who-pays-price
+    - watchtowr-2026-php2shell-php-remote
+    - zalewski-2011-tangled-web-securing
+    - zhang-2026-benchmarking-web-agent
+    resilience-governance-and-measurement:
+    - atchison-2020-architecting-scale-how
+    - nist-sp-800-184
+    - iso-22301
+    - iso-iec-27004
+    - nist-2024-measurement-information-security
+    - nist-sp-800-55v2
+    - nist-oscal
+    documentation-for-the-market-examples:
+    - amazon-web-services-aws-security-reference
+    - google-cloud-enterprise-foundations-blueprint
+    - microsoft-microsoft-cybersecurity-reference
+    - market-waf-rule-engines
+    - market-security-open-source-projects
+    - market-security-vendors
+glossary:
+  groups:
+    terms:
+      columns:
+      - Term
+      - Meaning
+      - Defined in
+      terms:
+        authenticator-assurance-level: 6.2.2
+        abac: 7.1.2
+        abuse-case: 17.5.2
+        account-takeover: 8.2.1
+        acme: 9.4.3
+        admission-control: 13.2.3
+        agent-goal-hijack: 20.4.1
+        agentic-browser: 20.3.6
+        ai-platform: 20.2.1
+        assume-breach: 21.1.1
+        attack-path: 4.4.2
+        attack-surface-management: 19.4.4
+        attestation: 9.2.2, 13.4.2
+        backend-for-frontend: 6.4.5
+        blast-radius: 21.1.2
+        bola: 17.2.3
+        break-glass-access: 7.4.5
+        business-attribute: 1.3.5, 3.1.2
+        casb: 10.4.2
+        cell-partition: 21.1.3
+        ciam: '8.1'
+        data-clean-room: 14.5.5
+        clean-recovery-room: 21.2.4
+        clickfix: 13.5.1
+        cnapp: 12.4.4
+        common-control-framework: 5.3.2
+        compensating-control: 5.2.5, 22.4.2
+        conduit: 18.2.1
+        confidential-computing: 13.4.1
+        consent-phishing: 6.5.2
+        continuous-control-monitoring: 5.4.3, 22.3.3
+        control: 1.4.4
+        crown-jewel: 4.4.1
+        crypto-agility: 15.1.4
+        crypto-shredding: 16.4.2
+        cryptographic-inventory: 15.1.1
+        content-security-policy: 17.3.2
+        cspm: 12.4.1
+        data-loss-prevention: 14.2.3
+        data-security-posture-management: 14.1.3
+        defence-in-depth: 5.2.3
+        differential-privacy: 16.2.2
+        dpia-acronym: 16.1.4
+        dpop: 6.4.4
+        enclave-gateway: 10.1.3, 10.6
+        envelope-encryption: 14.3.2
+        european-digital-identity-wallet: 8.5.6
+        exception: 22.4.1
+        fair-risk-model: 4.2.2
+        fapi-2-0: 6.3.5
+        federation: '6.3'
+        guardrail: 12.2.2
+        harness: 20.3.7
+        harvest-now-decrypt-later: 15.4.1
+        hsm: 15.2.2
+        hybrid-key-exchange: 15.4.3
+        identity-assurance-level: 6.2.2
+        identity-provider: 6.1.2
+        iga: '7.3'
+        immutable-backup: 21.2.2
+        impact-tolerance: 21.4.5
+        important-business-service: 1.6, 21.4
+        key-risk-indicator: 23.1.2
+        landing-zone: '12.2'
+        least-privilege: 1.1.5, 12.3.2
+        linddun: 16.1.2
+        agent-payment-mandate: 8.2.6
+        microsegmentation: 11.1.3
+        minimum-viable-company: 21.4.1
+        post-quantum-algorithms: 15.4.2
+        model-extraction: 20.1.6
+        model-gateway: 20.2.1
+        mtls: 9.4.4
+        nac: '11.6'
+        non-human-identity: 9.1.1
+        oscal: 22.3.1
+        operational-technology: 18.1.2
+        p2pe: 18.3.2
+        pam: 7.4.3
+        passkey: 6.2.3
+        patch-wave: 13.1.6
+        paved-road: 2.3.3, 5.5.4
+        paw: 7.4.2
+        pdp-and-pep: 7.2.1, 10.1
+        phishing-resistant-authentication: 6.2.3
+        pki: '15.3'
+        policy-as-code: 10.1.5, 22.3.2
+        post-quantum-cryptography: '15.4'
+        memory-poisoning: 20.4.1
+        prompt-injection: 20.1.2
+        protect-surface: 10.5.1
+        pseudonymization: 14.4.3
+        purple-team: 21.5.3
+        rebac: 7.1.3
+        recovery-vault: 21.2.3
+        reference-security-architecture: 3.5.1
+        residual-risk: 4.5.3
+        rag-acronym: 20.2.4
+        risk-appetite: 4.1.4
+        sabsa: '3.1'
+        sase: 10.4.3
+        sbom: 19.1.5
+        scim: 7.3.5
+        secrets-manager: 9.3.2
+        security-architecture: 1.1.1
+        security-champion: 2.2.3
+        security-debt: 2.5.1
+        security-level: 18.2.2
+        security-service: 1.4.4
+        separation-of-duties: 7.3.4
+        service-mesh: 11.2.3
+        shadow-saas: 19.2.1
+        shared-responsibility-model: 12.1.1
+        skill: 20.3.7
+        spiffe: 9.2.4
+        sse-acronym: 10.4.2
+        sspm: 19.2.2
+        statement-of-applicability: 3.3.2
+        step-up-authentication: 6.2.4
+        threat-model: '4.3'
+        privilege-tiering: 7.4.1
+        token-exchange: 6.3.4
+        tokenization: 14.4.1
+        tool-gateway: 20.3.2
+        trust-boundary: 4.3.1, 11.1
+        waap: 11.3.2
+        workload-identity: 9.2.1
+        zero-trust-architecture: 10.1.1
+        security-zone: 11.1.1, 18.2.1
+        ztna-acronym: 10.4.1
+      caption: Glossary of terms and acronyms
+further_reading:
+  groups:
+    ch01:
+    - sherwood-2005-enterprise-security-architecture
+    - nist-csf-2
+    - iso-iec-27001
+    - nist-sp-800-160v1r1
+    - johnsson-2019-secure-design
+    ch02:
+    - ahlemann-2012-strategic-enterprise-architecture
+    - hohpe-2020-software-architect-elevator
+    - skelton-2025-team-topologies
+    - enisa-ecsf
+    - nist-sp-800-160v1r1
+    ch03:
+    - sherwood-2005-enterprise-security-architecture
+    - nist-csf-2
+    - iso-iec-27001
+    - iso-iec-27002
+    - cis-controls-8-1
+    - nist-sp-800-207
+    - nist-sp-800-160v2r1
+    ch04:
+    - iso-iec-27005
+    - nist-sp-800-30r1
+    - freund-2014-measuring-managing-information
+    - hubbard-2023-how-measure-anything
+    - shostack-2014-threat-modeling-designing
+    - tarandach-2020-threat-modeling-practical
+    - mitre-attack
+    ch05:
+    - nist-sp-800-53r5
+    - nist-sp-800-53b
+    - cloud-security-alliance-cloud-controls-matrix
+    - pci-dss-4-0-1
+    - owasp-2025-application-security-verification
+    - beckers-2015-pattern-security-requirements
+    - fernandez-2013-security-patterns-practice
+    ch06:
+    - nist-sp-800-63-4
+    - richer-2017-oauth-2-action
+    - siriwardena-2023-openid-connect-action
+    - thorgersen-2023-keycloak-identity-access
+    - rfc-9700
+    - rfc-9068
+    - rfc-9449
+    ch07:
+    - nist-sp-800-162
+    - ferraiolo-2007-role-based-access
+    - pang-2019-zanzibar-google-s
+    - ray-2024-policy-as-code
+    - madden-2020-api-security-action
+    - rfc-7643
+    - iso-iec-27002
+    ch08:
+    - nist-sp-800-63-4
+    - owasp-automated-threats
+    - eu-regulation-2016-679
+    - siriwardena-2023-openid-connect-action
+    - fido2-passkeys
+    - w3c-webauthn-level-2
+    - edpb-2020-guidelines-05-2020
+    - meunier-2026-http-message-signatures
+    - agent-payments-protocol-ap2
+    ch09:
+    - spiffe-spec
+    - siriwardena-2020-microservices-security-action
+    - rais-2024-zero-trust-networks
+    - ca-browser-forum-tls-baseline-requirements
+    - rfc-8555
+    - rfc-8705
+    - jones-2020-oauth-2-0
+    ch10:
+    - nist-sp-800-207
+    - nist-sp-1800-35
+    - cisa-zero-trust-maturity-model-2
+    - rais-2024-zero-trust-networks
+    - ray-2024-policy-as-code
+    ch11:
+    - stallings-2023-cryptography-network-security
+    - pci-dss-4-0-1
+    - nist-sp-800-41r1
+    - rfc-7489
+    - rfc-8461
+    - rais-2024-zero-trust-networks
+    - owasp-core-rule-set
+    ch12:
+    - csa-security-guidance-5
+    - cloud-security-alliance-cloud-controls-matrix
+    - briggs-2017-enterprise-cloud-strategy
+    - iso-iec-27017
+    - iso-iec-27018
+    - eu-regulation-2023-2854
+    - morris-infrastructure-as-code
+    - cis-benchmarks: and the cloud providers' security reference architectures, as labelled examples.
+    ch13:
+    - cis-benchmarks
+    - nist-sp-800-190
+    - luk-a-2018-kubernetes-action
+    - burns-2018-managing-kubernetes-operating
+    - nsa-cisa-kubernetes-hardening-guide
+    - nist-sp-800-88r2
+    - iso-iec-27002
+    - fournier-2024-platform-engineering-technical
+    - whitehouse-2026-preparing-vulnerability-patch
+    - haigh-2026-major-step-change
+    - microsoft-2026-lessons-59-linux
+    - meyer-2026-when-malware-borrows
+    ch14:
+    - dama-international-2017-dama-dmbok-data
+    - nist-sp-800-111
+    - nist-sp-800-38g
+    - pci-dss-4-0-1
+    - pci-dss-tokenization-guidelines
+    - enisa-2019-pseudonymisation-techniques
+    - tranquillin-2023-architecting-data-machine
+    ch15:
+    - stallings-2023-cryptography-network-security
+    - nist-sp-800-57p1
+    - fips-140-3
+    - fips-203
+    - fips-204
+    - fips-205
+    - nist-ir-8547
+    - nist-sp-800-131ar2
+    ch16:
+    - linddun
+    - iso-iec-27701
+    - iso-iec-31700-1
+    - eu-regulation-2016-679
+    - nist-2020-nist-privacy-framework
+    - nist-sp-800-88r2
+    - dwork-2014-algorithmic-foundations-differential
+    ch17:
+    - madden-2020-api-security-action
+    - ball-2022-hacking-apis-breaking
+    - zalewski-2011-tangled-web-securing
+    - owasp-top-10-2025
+    - owasp-api-security-top-10-2023
+    - owasp-2025-application-security-verification
+    - pci-dss-4-0-1
+    - react-team-2025-critical-security-vulnerability
+    - php-group-2026-security-advisory-critical
+    - watchtowr-2026-php2shell-php-remote
+    - owasp-masvs
+    ch18:
+    - iec-62443
+    - nist-sp-800-82r3
+    - pci-pts-poi
+    - pci-p2pe
+    - pci-mpoc
+    - etsi-en-303-645
+    - eu-regulation-2024-2847
+    ch19:
+    - boyens-2022-cybersecurity-supply-chain
+    - iso-iec-27036-series
+    - aicpa-2022-trust-services-criteria
+    - eu-regulation-2022-2554
+    - eu-directive-2022-2555
+    - pci-dss-4-0-1
+    ch20:
+    - ogsp-2026-owasp-top-10
+    - ogsp-2025-owasp-top-10
+    - mitre-atlas-adversarial-threat
+    - vassilev-2025-adversarial-machine-learning
+    - nist-2024-artificial-intelligence-risk
+    - nist-2023-artificial-intelligence-risk
+    - iso-iec-42001
+    - iso-iec-42005
+    - etsi-en-304-223
+    - nist-2025-cybersecurity-framework-profile
+    - eu-regulation-2024-1689
+    - huyen-2025-ai-engineering-building
+    - australian-signals-directorate-2026-careful-adoption-agentic
+    - owasp-agentic-skills-top-10
+    - zhang-2026-benchmarking-web-agent
+    - wang-2026-who-pays-price
+    - datta-2026-waaa-web-adversaries
+    - parker-2025-architecting-security-agentic
+    - anthropic-2026-detecting-preventing-distillation
+    ch21:
+    - nist-sp-800-160v2r1
+    - nist-sp-800-184
+    - iso-22301
+    - atchison-2020-architecting-scale-how
+    - mitre-attack
+    ch22:
+    - eu-directive-2022-2555
+    - eu-regulation-2022-2554
+    - eu-regulation-2024-2847
+    - eu-regulation-2016-679
+    - pci-dss-4-0-1
+    - nist-oscal
+    - ray-2024-policy-as-code
+    ch23:
+    - nist-2024-measurement-information-security
+    - nist-sp-800-55v2
+    - nist-csf-2
+    - iso-iec-27004
+    - freund-2014-measuring-managing-information

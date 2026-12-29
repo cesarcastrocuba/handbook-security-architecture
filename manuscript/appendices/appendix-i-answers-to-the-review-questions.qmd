@@ -160,7 +160,7 @@ reasoning, the decision table and the worked example. Try each question before r
    tokens at the edge with internal JWTs behind the gateway combine both, and the gateway becomes
    critical (Section 6.4).
 5. The application accepted federation but kept its own long-lived sessions and refresh tokens, and
-   supported neither back-channel logout nor SCIM deprovisioning. The retailer added automated
+   supported neither back-channel logout nor [SCIM]{source=rfc-7643} deprovisioning. The retailer added automated
    leaver tests to every application's onboarding checklist, required SCIM deprovisioning or
    shared-signals revocation for applications serving important services, and negotiated a session
    lifetime limit as an interim measure (Section 6.6).
@@ -421,7 +421,7 @@ reasoning, the decision table and the worked example. Try each question before r
 1. They differ in their adversary: in security the adversary is outside or acting outside their
    role, while in privacy the organization itself can be the source of harm, through processing as
    designed as well as through breaches. They are combined by reviewing the same data flow diagram
-   once with security categories and once with privacy categories such as LINDDUN, which most
+   once with security categories and once with privacy categories such as [LINDDUN]{source=linddun}, which most
    organizations do as one review with shared diagrams, provided reviewers have privacy training
    (Section 16.1).
 2. Aggregated reports with minimum group sizes when the partner needs only summary figures,
@@ -481,8 +481,8 @@ reasoning, the decision table and the worked example. Try each question before r
    flows through the OT DMZ are needed when operations require orders in and status out, and their
    firewall rules and brokers must be maintained (Section 18.2).
 3. In a fully integrated design the till software handles card data, which brings every till and
-   store server into full PCI DSS scope and makes them targets for memory-scraping malware. With
-   semi-integration and validated P2PE, the till sends the amount and receives the result and tokens
+   store server into full [PCI DSS]{source=pci-dss-4-0-1} scope and makes them targets for memory-scraping malware. With
+   semi-integration and validated [P2PE]{source=pci-p2pe}, the till sends the amount and receives the result and tokens
    while the terminal handles card data directly with the provider, giving the smallest scope with a
    dependency on the terminal and P2PE provider (Section 18.3).
 4. Accept it with compensating controls when exposure is low and a supplier fix is expected soon,
@@ -540,7 +540,7 @@ reasoning, the decision table and the worked example. Try each question before r
    clear rules, which depends on accurate limits and their enforcement. Full autonomy only within a
    sandbox, where actions are confined to isolated environments and effects cannot leave it
    (Section 20.3).
-4. When ISO/IEC 27001 is already in place: building on the ISMS shares risk methods, document
+4. When [ISO/IEC 27001]{source=iso-iec-27001} is already in place: building on the ISMS shares risk methods, document
    control, internal audit, management review and evidence, and puts AI controls in one statement of
    applicability with their information security counterparts. It requires AI expertise in the ISMS
    team, whereas separate AI governance duplicates risk, audit and document processes

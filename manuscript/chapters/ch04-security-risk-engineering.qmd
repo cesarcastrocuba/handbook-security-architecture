@@ -52,7 +52,7 @@ the same risks in the same terms.
 
 **What it includes.** ISO 31000 for the general principles and process of risk management. ISO/IEC
 27005:2022 for information security risk: context establishment, risk assessment (identification,
-analysis, evaluation), risk treatment, communication, monitoring and review. NIST SP 800-30 Revision 1
+analysis, evaluation), risk treatment, communication, monitoring and review. [NIST SP 800-30]{source=nist-sp-800-30r1} Revision 1
 for conducting risk assessments, with its model of threat sources, threat events, vulnerabilities and
 predisposing conditions, likelihood and impact. NIST IR 8286 and its companion reports for integrating
 cybersecurity risk into enterprise risk management. Definitions of risk appetite and tolerance taken
@@ -74,7 +74,7 @@ threat actor, using a method, against an asset or service, producing a consequen
 
 **Purpose.** Scenarios make risks concrete enough to analyse, quantify and design against.
 
-**What it includes.** ISO/IEC 27005:2022's two complementary approaches: event-based identification,
+**What it includes.** [ISO/IEC 27005:2022]{source=iso-iec-27005}'s two complementary approaches: event-based identification,
 starting from strategic scenarios and risk sources, and asset-based identification, starting from
 assets, threats and vulnerabilities. A scenario template: actor, motivation, initial access, path, asset
 affected, effect on attributes and business consequence. A short list of top scenarios per important
@@ -94,7 +94,7 @@ AI systems need scenarios of their own, written in the same form. "The assistant
 scenario; "text hidden in a customer email steers the contact-centre assistant into issuing goodwill
 vouchers it should not, at a cost that grows until someone notices" is, and it points at the controls
 that matter: tool limits enforced outside the model, budgets per session and monitoring of redemptions.
-The OWASP lists for LLM and agentic applications and MITRE ATLAS (Chapter 20) supply the methods, while
+The OWASP lists for LLM and agentic applications and [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} (Chapter 20) supply the methods, while
 the business consequence still comes from the service profile. The NIST AI Risk Management Framework
 expects AI risks to sit inside the organization's general risk process, not in a separate register, so
 the retailer's AI governance board feeds its AI scenarios into the same register, quantification and
@@ -402,7 +402,7 @@ many components and trust relationships at once.
 **What it includes.** Attack trees, introduced by Bruce Schneier, which decompose an attacker goal into
 alternative and combined sub-goals and can be annotated with cost, skill and detectability. PASTA, the
 Process for Attack Simulation and Threat Analysis, a seven-stage risk-centric method that starts from
-business objectives. LINDDUN for privacy threats: linking, identifying, non-repudiation, detecting, data
+business objectives. [LINDDUN]{source=linddun} for privacy threats: linking, identifying, non-repudiation, detecting, data
 disclosure, unawareness and non-compliance. Kill-chain and ATT&CK-based analysis that maps scenarios to
 adversary tactics and techniques. Trust-boundary and dependency analysis over the architecture
 repository.
@@ -418,7 +418,7 @@ The methods suit different questions at service and estate scale, as the table c
 | Trust-boundary and dependency analysis | The architecture repository | Shared services and trust relationships across the estate | Estate-level trust map |
 
 **Why it is needed.** No single method fits every question. Attack trees suit one high-value goal; PASTA
-suits a business service with strong risk context; ATT&CK suits detection and resilience planning;
+suits a business service with strong risk context; [ATT&CK]{source=mitre-attack} suits detection and resilience planning;
 LINDDUN suits personal data. Choosing deliberately avoids forcing every problem into STRIDE.
 
 Methods also differ in who can use them. Attack trees and ATT&CK mapping need security expertise;
@@ -428,7 +428,7 @@ through composition.
 
 ### 4.3.4 Using MITRE ATT&CK in Architecture
 
-**Definition.** MITRE ATT&CK is a publicly available knowledge base of adversary tactics and techniques
+**Definition.** [MITRE ATT&CK]{source=mitre-attack} is a publicly available knowledge base of adversary tactics and techniques
 based on real-world observations, organized into matrices for enterprise, mobile and industrial control
 systems.
 
@@ -653,7 +653,7 @@ controls, avoiding it by not doing the activity, sharing it with others, or reta
 
 **Purpose.** It ensures that every significant risk has a deliberate response.
 
-**What it includes.** ISO/IEC 27005:2022's options: risk modification, retention, avoidance and sharing.
+**What it includes.** [ISO/IEC 27005:2022]{source=iso-iec-27005}'s options: risk modification, retention, avoidance and sharing.
 Architectural modification, such as segmentation or removing an integration, versus control addition,
 such as monitoring. Avoidance, such as not storing card data at all through tokenization. Sharing through
 insurance, contracts and outsourcing, recognizing that accountability is not transferred. Retention
@@ -866,14 +866,17 @@ discovery to the quarterly exposure measurement.
 
 ## 4.8 Further Reading
 
-- ISO/IEC 27005:2022, *Information security, cybersecurity and privacy protection — Guidance on managing
-  information security risks*.
+<!-- library:further-reading ch04 -->
+- ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.
 - Joint Task Force Transformation Initiative. *Guide for Conducting Risk Assessments*. NIST Special
   Publication 800-30 Revision 1, 2012.
 - Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*.
   Butterworth-Heinemann, 2014.
-- Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed. Wiley, 2023.
+- Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed. Wiley,
+  2023.
 - Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.
-- Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*. O'Reilly,
-  2020.
-- The MITRE Corporation. *MITRE ATT&CK*. Knowledge base, current version.
+- Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*.
+  O'Reilly, 2020.
+- MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
+
+<!-- /library -->

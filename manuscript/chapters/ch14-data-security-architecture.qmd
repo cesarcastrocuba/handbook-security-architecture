@@ -455,7 +455,7 @@ exploitable meaning, while a protected service can map the token back to the ori
 **Purpose.** It removes sensitive values from systems that do not need them while keeping the ability to recover them where justified.
 
 **What it includes.** Vaulted tokenization, in which a token vault stores the mapping between tokens and values. Vaultless tokenization,
-in which tokens are derived cryptographically, for example with format-preserving encryption such as FF1 from NIST SP 800-38G. Format
+in which tokens are derived cryptographically, for example with format-preserving encryption such as FF1 from [NIST SP 800-38G]{source=nist-sp-800-38g}. Format
 choices: tokens that preserve length, character set or the last four digits so that existing systems accept them. Single-use and
 multi-use tokens. Deterministic tokens that allow joins and counting, and randomized tokens that do not.
 
@@ -470,7 +470,7 @@ per data category and use, and recorded as a pattern (Chapter 5).
 **Definition.** Payment tokenization replaces primary account numbers with tokens issued by a payment service provider, a card network or
 an internal token service, so that merchant systems never store or process the card number.
 
-**Purpose.** It reduces the systems in scope for PCI DSS and the impact of a breach of merchant systems.
+**Purpose.** It reduces the systems in scope for [PCI DSS]{source=pci-dss-4-0-1} and the impact of a breach of merchant systems.
 
 **What it includes.** Card data captured directly by the payment provider through hosted payment fields, payment pages or point-to-point
 encrypted terminals (Chapter 11). Provider tokens stored by the merchant for refunds, recurring payments and customer wallets. Network
@@ -500,7 +500,7 @@ consented. Assessment of indirect identifiers that remain in the data.
 **Why it is needed.** Analysts need to follow a customer's purchases over time, not to know who the customer is. Pseudonymization gives them
 the first without the second.
 
-Pseudonymized data is still personal data under the GDPR, because re-identification is possible with additional information. It reduces
+Pseudonymized data is still personal data under the [GDPR]{source=eu-regulation-2016-679}, because re-identification is possible with additional information. It reduces
 risk and is recognized as a safeguard, but it does not remove obligations. Simple unkeyed hashes of email addresses or phone numbers are
 weak pseudonyms, because they can be reversed by hashing candidate values. Keys, domain separation and governance of re-identification are
 what make pseudonymization meaningful. Chapter 16 develops the privacy side of this technique.
@@ -689,7 +689,7 @@ records for about 7.2 million customers, after the acquired accounts were merged
 forecasting, fraud detection and the contact centre. Discovery showed that the product's data had been copied into 37 places outside the platform,
 about 140 people could read direct identifiers such as email addresses and phone numbers, the campaign tool and two other services read the product
 through service accounts with full access, and query audit covered only administrative actions. The product was one of the 19 crown jewels (Chapter 4)
-and fell under the GDPR and the consent rules of Chapter 8. The data domain owner wanted protection in place within nine months without stopping
+and fell under the [GDPR]{source=eu-regulation-2016-679} and the consent rules of Chapter 8. The data domain owner wanted protection in place within nine months without stopping
 marketing campaigns or forecasting work.
 
 **Alternatives considered.** Three approaches were compared.
@@ -764,17 +764,33 @@ re-identification interface, and added an egress check that blocked exports of c
 
 ## 14.8 Further Reading
 
-- DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. 2nd edition. Technics Publications, 2017.
-- Scarfone, K., Souppaya, M. and Sexton, M. *Guide to Storage Encryption Technologies for End User Devices*. NIST Special Publication 800-111,
-  2007.
-- Dworkin, M. *Recommendation for Block Cipher Modes of Operation: Methods for Format-Preserving Encryption*. NIST Special Publication 800-38G,
-  2016.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI SSC, 2024.
-- PCI Security Standards Council. *Information Supplement: PCI DSS Tokenization Guidelines*. PCI SSC, 2011.
-- European Union Agency for Cybersecurity. *Pseudonymisation Techniques and Best Practices*. ENISA, 2019.
-- Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly, 2023.
-- Section 14.1 in the data trilogy: *Data Governance Handbook*, [Section 6.1, Classification Schemes]({DG:6.1}) and [Section 6.3, Automated Discovery and Labelling]({DG:6.3}).
-- Section 14.2 in the data trilogy: *Data Architecture Handbook*, [Section 16.2, Row, Column and Attribute Security]({DA:16.2}).
-- Section 14.3 in the data trilogy: *Data Architecture Handbook*, [Section 17.1, Encryption at Rest, Layer by Layer]({DA:17.1}); *Data Governance Handbook*, [Section 12.2, Encryption Policy at Rest, in Transit and in Use]({DG:12.2}).
-- Section 14.4 in the data trilogy: *Data Architecture Handbook*, [Section 16.3, Masking and Tokenization Services]({DA:16.3}); *Data Engineering Handbook*, [Section 16.2, Masking and Tokenization Implemented]({DE:16.2}).
-- Section 14.5 in the data trilogy: *Data Architecture Handbook*, [Section 16.5, Securing the Analytics Platform]({DA:16.5}).
+<!-- library:further-reading ch14 -->
+- DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd
+  edition, 2017.
+- Scarfone, K., Souppaya, M. and Sexton, M. *Guide to Storage Encryption Technologies for End User
+  Devices*. NIST Special Publication 800-111, 2007.
+- Dworkin, M. *Recommendation for Block Cipher Modes of Operation: Methods for Format-Preserving
+  Encryption*. NIST Special Publication 800-38G, 2016.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+- PCI Security Standards Council. *Information Supplement: PCI DSS Tokenization Guidelines*. PCI
+  SSC, 2011.
+- European Union Agency for Cybersecurity. *Pseudonymisation Techniques and Best Practices*. ENISA,
+  2019.
+- Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning
+  Platforms*. O'Reilly Media, 2023.
+
+<!-- /library -->
+
+- Section 14.1 in the data trilogy: *Data Governance Handbook*, [Section 6.1, Classification
+  Schemes]({DG:6.1}) and [Section 6.3, Automated Discovery and Labelling]({DG:6.3}).
+- Section 14.2 in the data trilogy: *Data Architecture Handbook*, [Section 16.2, Row, Column and
+  Attribute Security]({DA:16.2}).
+- Section 14.3 in the data trilogy: *Data Architecture Handbook*, [Section 17.1, Encryption at Rest,
+  Layer by Layer]({DA:17.1}); *Data Governance Handbook*, [Section 12.2, Encryption Policy at Rest,
+  in Transit and in Use]({DG:12.2}).
+- Section 14.4 in the data trilogy: *Data Architecture Handbook*, [Section 16.3, Masking and
+  Tokenization Services]({DA:16.3}); *Data Engineering Handbook*, [Section 16.2, Masking and
+  Tokenization Implemented]({DE:16.2}).
+- Section 14.5 in the data trilogy: *Data Architecture Handbook*, [Section 16.5, Securing the
+  Analytics Platform]({DA:16.5}).

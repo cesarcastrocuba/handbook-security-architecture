@@ -52,7 +52,7 @@ These items check how people, customers, partners, workloads and agents authenti
 | Federation uses current protocols and profiles; tokens are validated fully | Protocol choice; token validation rules | 6.3, 6.4.2 |
 | Token lifetimes, refresh and revocation follow the standard; browser apps use a back end for front end | Token profile; session design | 6.4.3–6.4.5 |
 | Authorization is enforced on every object and function, preferably by an externalized policy | Authorization model; policy tests | 7.2, 17.2.3 |
-| Joiners, movers and leavers are provisioned automatically, with leaver revocation tested | SCIM or connector; leaver test result | 7.3.1, 7.3.5 |
+| Joiners, movers and leavers are provisioned automatically, with leaver revocation tested | [SCIM]{source=rfc-7643} or connector; leaver test result | 7.3.1, 7.3.5 |
 | Privileged access is tiered, just-in-time and from privileged access workstations, with break-glass tested | Privilege design; break-glass test | 7.4 |
 | Supplier and partner access uses the approved patterns, with sponsors and expiry | Access pattern; sponsor and expiry records | 7.5, 8.4 |
 | Workloads use platform-issued identities; no long-lived secrets in code or pipelines | Workload identity design; secret scan result | 9.2, 9.3 |
@@ -111,7 +111,7 @@ These items check the code the business exposes and the logic it implements (Cha
 
 | Item | Evidence | Section |
 | :--- | :--- | :--- |
-| A verification level from OWASP ASVS is set for the application | Level per application | 17.1.2 |
+| A verification level from OWASP [ASVS]{source=owasp-2025-application-security-verification} is set for the application | Level per application | 17.1.2 |
 | The application uses the shared security components and service templates | Template use; component list | 17.1.3 |
 | APIs are inventoried with their exposure class and go through the gateway | API catalogue entry; gateway configuration | 17.2.1, 17.2.2 |
 | Object-level and function-level authorization are tested for every API | Authorization test results | 17.2.3 |
@@ -135,12 +135,12 @@ These items check the domains where security architecture meets different owners
 | Safety functions are independent of security controls and fail safe | Safety analysis | 18.5 |
 | Devices are procured against the security annex, with updates supported for their life | Procurement record | 18.4.1 |
 | The supplier is tiered and assessed proportionately, with contract clauses for its tier | Supplier record; clauses | 19.1, 19.4.1 |
-| SaaS uses single sign-on and SCIM and is covered by posture management where high tier | SaaS configuration | 19.2.2, 19.2.4 |
+| SaaS uses single sign-on and [SCIM]{source=rfc-7643} and is covered by posture management where high tier | SaaS configuration | 19.2.2, 19.2.4 |
 | Concentration and fourth-party dependencies of important services are recorded, with exit plans | Dependency map; exit plan | 19.3 |
 | AI systems are inventoried and use the AI platform, the model gateway and curated retrieval | Inventory entry; platform use | 20.2 |
 | Agent tools are permitted by policy with delegated tokens and human approval for risky actions | Tool policy; approval rules | 20.3.2, 20.3.4 |
 | AI-specific threats such as prompt injection and excessive agency are in the threat model | Threat model record | 20.1 |
-| Agent designs are reviewed against the OWASP Top 10 for Agentic Applications, including memory poisoning and cascading failures | Review record | 20.4.1 |
+| Agent designs are reviewed against the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10}, including memory poisoning and cascading failures | Review record | 20.4.1 |
 | Model providers and AI features in SaaS are assessed as suppliers, with terms on retention, training use and incident notice | Supplier record; contract | 19.2.3 |
 | AI services have a tested degraded mode and can be switched off without a release | Runbook; test record | 21.4.3 |
 | Limits against model extraction apply to groups of accounts | Limit configuration | 20.1.6 |
@@ -206,7 +206,7 @@ The *Solutions Architecture Handbook*'s Appendix F consolidates the security req
 | F.2-1 | Security programme aligned with standards, owned and reviewed annually | 2.1.1, 3.3.1, 22.1.1 | Charter; ISMS scope; policy approval record |
 | F.2-2 | Risk assessment at least annually | 4.1.5, 4.5.5 | Risk register with treatment decisions and review dates |
 | F.2-3 | Independent assurance for restricted data | 3.3.4, 19.4.3 | Certificate or attestation report whose scope includes the service |
-| F.2-4 | PCI DSS evidence when handling cardholder data | 11.1.4, 14.4.2, 18.3.2 | Attestation of compliance; validated scope and segmentation tests |
+| F.2-4 | [PCI DSS]{source=pci-dss-4-0-1} evidence when handling cardholder data | 11.1.4, 14.4.2, 18.3.2 | Attestation of compliance; validated scope and segmentation tests |
 | F.2-5 | Permit audits and share findings | 19.4.2, 22.3.5 | Audit clause; evidence store views for auditors |
 | F.2-6 | Tamper-evident audit trail of privileged actions and data access | 7.4.3, 22.3.4 | Session records; immutable log archive |
 
@@ -262,7 +262,7 @@ The *Solutions Architecture Handbook*'s Appendix F consolidates the security req
 | Req. | Requirement (short form) | Unit | Evidence |
 | :--- | :--- | :--- | :--- |
 | F.7-1 | Developer training and secure coding standards | 17.1.1, 22.1.5 | Training records; [*Secure Software Delivery Handbook*]({SSD:5.5}) for coding standards |
-| F.7-2 | Agreed OWASP ASVS level | 17.1.2 | Level per application; verification results |
+| F.7-2 | Agreed OWASP [ASVS]{source=owasp-2025-application-security-verification} level | 17.1.2 | Level per application; verification results |
 | F.7-3 | Threat-model applications and systems | 4.3.1, 2.3.2 | Threat model records |
 | F.7-4 | Static source code analysis | 17.1.5 | Pipeline results; [*Secure Software Delivery Handbook*]({SSD:7.1}) |
 | F.7-5 | Software composition analysis | 17.1.5, 19.1.5 | Dependency and SBOM results; [*Secure Software Delivery Handbook*]({SSD:7.2}) |

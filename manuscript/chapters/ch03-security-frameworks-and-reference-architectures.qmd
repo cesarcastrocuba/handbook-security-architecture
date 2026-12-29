@@ -8,9 +8,9 @@ profile: standard
 No security architect starts from a blank page. Decades of practice have been distilled into
 methods, outcome frameworks, management-system standards, prioritized control sets and published
 reference architectures. Each answers a different question. SABSA answers *how do we derive security
-from business needs and trace it back?* The NIST Cybersecurity Framework answers *which outcomes
-should a cybersecurity programme achieve, and how far along are we?* ISO/IEC 27001 answers *how do we
-run information security as a managed, auditable system?* The CIS Controls answer *which technical
+from business needs and trace it back?* The [NIST Cybersecurity Framework]{source=nist-csf-2} answers *which outcomes
+should a cybersecurity programme achieve, and how far along are we?* [ISO/IEC 27001]{source=iso-iec-27001} answers *how do we
+run information security as a managed, auditable system?* The [CIS Controls]{source=cis-controls-8-1} answer *which technical
 safeguards come first?* Reference architectures answer *what does a good design for this kind of
 problem look like?* Used together, with clear roles, they save effort and give the organization a
 shared language with auditors, regulators and suppliers. Used as competing checklists, they multiply
@@ -189,7 +189,7 @@ Choose how widely to apply SABSA traceability.
 
 ## 3.2 NIST Cybersecurity Framework 2.0 and Profiles {#sec-nist-csf}
 
-The NIST Cybersecurity Framework (CSF) 2.0, published in February 2024, is an outcome framework: it
+The [NIST Cybersecurity Framework]{source=nist-csf-2} (CSF) 2.0, published in February 2024, is an outcome framework: it
 states what a cybersecurity programme should achieve, not how. Its strength is a structure that boards,
 regulators and suppliers understand, and a profile mechanism that expresses where the organization is
 and where it wants to be. Its weakness, if used alone, is that outcomes do not design anything.
@@ -232,7 +232,7 @@ crosswalks. The stability of the six functions makes this a relabelling more tha
 
 ### 3.2.2 The Govern Function
 
-**Definition.** Govern, new in CSF 2.0, establishes and monitors the organization's cybersecurity risk
+**Definition.** Govern, new in [CSF 2.0]{source=nist-csf-2}, establishes and monitors the organization's cybersecurity risk
 management strategy, expectations and policy.
 
 **Purpose.** It places cybersecurity within enterprise risk management and makes governance an explicit
@@ -347,7 +347,7 @@ Choose the scope of CSF profiles.
 
 ## 3.3 ISO/IEC 27001 and 27002 {#sec-iso-27001}
 
-ISO/IEC 27001 specifies requirements for an information security management system (ISMS); ISO/IEC
+[ISO/IEC 27001]{source=iso-iec-27001} specifies requirements for an information security management system (ISMS); ISO/IEC
 27002 gives guidance on the controls listed in 27001's Annex A. Together they are the international
 reference for running information security as a managed, audited system. For the architect, the ISMS
 is the organizational machine within which architecture decisions are made, risks are treated and
@@ -357,7 +357,7 @@ controls are evidenced.
 
 ### 3.3.1 The Management System Clauses
 
-**Definition.** Clauses 4 to 10 of ISO/IEC 27001:2022 are the mandatory requirements of an ISMS:
+**Definition.** Clauses 4 to 10 of [ISO/IEC 27001:2022]{source=iso-iec-27001} are the mandatory requirements of an ISMS:
 context, leadership, planning, support, operation, performance evaluation and improvement.
 
 **Purpose.** They ensure information security is planned, resourced, operated, measured and improved as
@@ -382,7 +382,7 @@ debt and exceptions should be presented.
 
 ### 3.3.2 Annex A and the Statement of Applicability
 
-**Definition.** Annex A of ISO/IEC 27001:2022 lists 93 reference controls in four themes —
+**Definition.** Annex A of [ISO/IEC 27001:2022]{source=iso-iec-27001} lists 93 reference controls in four themes —
 organizational (37), people (8), physical (14) and technological (34); the Statement of Applicability
 (SoA) records, for each, whether it is applied, why and how.
 
@@ -406,7 +406,7 @@ their own right and appear throughout this book.
 
 ### 3.3.3 ISO/IEC 27002 Attributes and Guidance
 
-**Definition.** ISO/IEC 27002:2022 provides implementation guidance for each Annex A control and tags
+**Definition.** [ISO/IEC 27002:2022]{source=iso-iec-27002} provides implementation guidance for each Annex A control and tags
 every control with five attributes: control type, information security properties, cybersecurity
 concepts, operational capabilities and security domains.
 
@@ -433,7 +433,7 @@ containment tier?"
 
 **Definition.** The ISMS scope defines the organizational units, locations, processes, assets and
 technologies to which the management system applies; certification is the independent verification by
-an accredited body that the ISMS conforms to ISO/IEC 27001.
+an accredited body that the ISMS conforms to [ISO/IEC 27001]{source=iso-iec-27001}.
 
 **Purpose.** Scope determines the effort and the credibility of certification; certification provides
 external assurance to customers, partners and regulators.
@@ -476,7 +476,7 @@ This integration needs an agreed owner for each artefact. If both the ISMS team 
 practice can edit the asset register, neither trusts it; if architecture owns the register and the ISMS
 team owns the risk treatment plan that draws on it, each side has a clear contribution.
 
-**Example.** The reference retailer chose ISO/IEC 27001 certification for online ordering and its
+**Example.** The reference retailer chose [ISO/IEC 27001]{source=iso-iec-27001} certification for online ordering and its
 supporting platforms first, because two marketplace partners required it. The scope included the
 order, customer and payment-interface services, the cloud landing zone and the identity platform, with
 documented interfaces to stores and the ERP. The SoA was generated from the common control framework:
@@ -502,16 +502,16 @@ Choose the initial ISMS scope.
 
 ## 3.4 CIS Controls and Benchmarks {#sec-cis-controls}
 
-The CIS Critical Security Controls and the CIS Benchmarks come from the Center for Internet Security, a
+The [CIS Critical Security Controls]{source=cis-controls-8-1} and the [CIS Benchmarks]{source=cis-benchmarks} come from the Center for Internet Security, a
 non-profit organization, and are built by communities of practitioners. They are prescriptive where
-the CSF and ISO/IEC 27001 are not: they say which safeguards to implement first and how to configure
+the CSF and [ISO/IEC 27001]{source=iso-iec-27001} are not: they say which safeguards to implement first and how to configure
 specific technologies securely.
 
 ![Figure 3.4 — CIS Controls implementation groups and benchmarks feeding the common control framework](../../assets/diagrams/rendered/ch03-cis-groups.png){#fig-3-4 width="100%"}
 
 ### 3.4.1 The CIS Controls Version 8.1
 
-**Definition.** The CIS Controls version 8.1, published in 2024, are a prioritized set of 18 controls
+**Definition.** The [CIS Controls]{source=cis-controls-8-1} version 8.1, published in 2024, are a prioritized set of 18 controls
 containing 153 safeguards that defend against the most common attacks.
 
 **Purpose.** They give a concrete, ordered list of technical and operational safeguards, grounded in
@@ -524,7 +524,7 @@ email and web browser protections; malware defences; data recovery; network infr
 network monitoring and defence; security awareness and skills training; service provider management;
 application software security; incident response management; penetration testing. Each safeguard
 names an asset type and a security function, and version 8.1 added a governance function to align with
-CSF 2.0.
+[CSF 2.0]{source=nist-csf-2}.
 
 **Why it is needed.** Outcome frameworks leave the order of work open. The CIS Controls start with
 knowing what you have — hardware, software, data, accounts — because nothing else can be protected
@@ -567,7 +567,7 @@ payment systems underprotected. The asset tiers of Chapter 4 decide which group 
 
 ### 3.4.3 CIS Benchmarks and Secure Configuration
 
-**Definition.** CIS Benchmarks are consensus-developed secure configuration guides for specific
+**Definition.** [CIS Benchmarks]{source=cis-benchmarks} are consensus-developed secure configuration guides for specific
 operating systems, cloud platforms, databases, network devices, containers and applications.
 
 **Purpose.** They provide a ready-made, testable baseline for the safeguards on secure configuration.
@@ -613,9 +613,9 @@ questionnaire.
 ### 3.4.5 Mapping CIS to Other Frameworks
 
 **Definition.** Mapping relates each CIS safeguard to the corresponding outcomes and controls of other
-frameworks, such as CSF 2.0, ISO/IEC 27001 and NIST SP 800-53.
+frameworks, such as [CSF 2.0]{source=nist-csf-2}, [ISO/IEC 27001]{source=iso-iec-27001} and [NIST SP 800-53]{source=nist-sp-800-53r5}.
 
-**Purpose.** It lets the CIS Controls serve as the technical layer under outcome and management-system
+**Purpose.** It lets the [CIS Controls]{source=cis-controls-8-1} serve as the technical layer under outcome and management-system
 frameworks.
 
 **What it includes.** Published mappings from CIS to CSF 2.0 subcategories, ISO/IEC 27001 Annex A and
@@ -694,10 +694,10 @@ agencies and industry groups for common security problems.
 
 **Purpose.** They provide authoritative, vendor-neutral starting points.
 
-**What it includes.** NIST SP 800-207 for zero trust architecture, with its logical components and
-deployment models. NIST SP 1800-35, from the National Cybersecurity Center of Excellence, which builds
+**What it includes.** [NIST SP 800-207]{source=nist-sp-800-207} for zero trust architecture, with its logical components and
+deployment models. [NIST SP 1800-35]{source=nist-sp-1800-35}, from the National Cybersecurity Center of Excellence, which builds
 and documents several example zero trust implementations with commercial products. The CISA Zero Trust
-Maturity Model for staged adoption. NIST SP 800-160 Volume 1 for systems security engineering and
+Maturity Model for staged adoption. [NIST SP 800-160 Volume 1]{source=nist-sp-800-160v1r1} for systems security engineering and
 Volume 2 for cyber resiliency techniques. Sector architectures, such as those published by payment
 industry bodies or operational technology standards like the ISA/IEC 62443 series with its zones and
 conduits.
@@ -777,7 +777,7 @@ whether the case is special. Tracking departures turns reviews into a learning l
 **Example.** The reference retailer analysed 18 months of design reviews and found that four initiative
 types — customer-facing web application, supplier integration, store deployment and data product —
 accounted for 70% of tier 1 and tier 2 reviews. It published one internal reference architecture for
-each, derived from NIST SP 800-207, the cloud provider's security reference architecture and its own
+each, derived from [NIST SP 800-207]{source=nist-sp-800-207}, the cloud provider's security reference architecture and its own
 decisions, with paved-road templates for the first two. In the following year, 46 initiatives used a
 reference; 12 departures were recorded, and three recurring departures led to version 2 of the supplier
 integration reference.
@@ -802,10 +802,10 @@ Choose the depth of internal reference architectures.
 
 **Context and constraints.** After its first year of security architecture work (Chapter 1), the
 reference retailer faced three overlapping demands. The board risk committee wanted a clear statement of
-where security stood and where it should be. Two marketplace partners required ISO/IEC 27001
+where security stood and where it should be. Two marketplace partners required [ISO/IEC 27001]{source=iso-iec-27001}
 certification for online ordering. The operational-resilience regulation required evidence that the six
 important business services could withstand and recover from severe disruption. The common control
-framework held 142 controls, 61% with automated evidence, mapped mainly to PCI DSS and the data
+framework held 142 controls, 61% with automated evidence, mapped mainly to [PCI DSS]{source=pci-dss-4-0-1} and the data
 protection regulation. Engineering teams were already scanning cloud accounts against a public
 benchmark, but no one had decided which level applied where. The security architecture practice had
 four architects and a budget for one framework programme, not three.
@@ -866,11 +866,11 @@ in view.
 
 - SABSA's value lies in business attribute profiling, layer-by-layer derivation of controls and
   two-way traceability, more than in its matrix.
-- NIST CSF 2.0 is an outcome framework: it states what a programme should achieve, not how, and its
+- [NIST CSF 2.0]{source=nist-csf-2} is an outcome framework: it states what a programme should achieve, not how, and its
   profiles express current and target states.
-- ISO/IEC 27001 sets the requirements of an information security management system and ISO/IEC 27002
+- [ISO/IEC 27001]{source=iso-iec-27001} sets the requirements of an information security management system and ISO/IEC 27002
   gives guidance on the Annex A controls.
-- CIS Controls and Benchmarks are prescriptive where CSF and ISO/IEC 27001 are not: they say which
+- [CIS Controls]{source=cis-controls-8-1} and Benchmarks are prescriptive where CSF and ISO/IEC 27001 are not: they say which
   safeguards to implement first and how to harden systems.
 - Reference security architectures capture proven designs for recurring problems and are one of the
   most effective ways to scale a practice.
@@ -879,8 +879,8 @@ in view.
 
 1. Why is full SABSA traceability for the whole estate not the usual choice, and what do most
    enterprises do instead (Section 3.1)?
-2. What do CSF 2.0 profiles and tiers express, and how should their scope be chosen (Section 3.2)?
-3. What role does the Statement of Applicability play in an ISO/IEC 27001 management system, and how
+2. What do [CSF 2.0]{source=nist-csf-2} profiles and tiers express, and how should their scope be chosen (Section 3.2)?
+3. What role does the Statement of Applicability play in an [ISO/IEC 27001]{source=iso-iec-27001} management system, and how
    should its initial scope be chosen (Section 3.3)?
 4. When should an organization adopt public hardening benchmarks with a deviation register rather
    than write its own standards (Section 3.4)?
@@ -889,17 +889,20 @@ in view.
 
 ## 3.8 Further Reading
 
-- Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven Approach*.
-  CRC Press, 2005.
+<!-- library:further-reading ch03 -->
+- Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven
+  Approach*. CRC Press, 2005.
 - National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST
   CSWP 29, 2024.
-- ISO/IEC 27001:2022, *Information security, cybersecurity and privacy protection — Information
-  security management systems — Requirements*.
-- ISO/IEC 27002:2022, *Information security, cybersecurity and privacy protection — Information
-  security controls*.
+- ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Management Systems — Requirements*.
+- ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Controls*.
 - Center for Internet Security. *CIS Critical Security Controls Version 8.1*. CIS, 2024.
 - Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special
-  Publication 800-207, 2020.
+  Publication 800-207. National Institute of Standards and Technology, 2020.
 - Ross, R., Pillitteri, V., Graubart, R., Bodeau, D. and McQuaid, R. *Developing Cyber-Resilient
   Systems: A Systems Security Engineering Approach*. NIST Special Publication 800-160 Volume 2
   Revision 1, 2021.
+
+<!-- /library -->

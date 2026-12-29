@@ -70,7 +70,7 @@ purpose, and which are deprecated or disallowed.
 **What it includes.** Approved choices per purpose: symmetric encryption such as AES with 256-bit keys in authenticated modes such as
 GCM; hashing with SHA-2 or SHA-3; key exchange and signatures with elliptic curves or RSA of adequate size, and their post-quantum
 successors as they become available; password hashing with memory-hard functions. Deprecated and disallowed algorithms, such as SHA-1
-for signatures, 3DES and RSA keys below 2,048 bits, with dates. Alignment with NIST SP 800-131A and national guidance. Review at least
+for signatures, 3DES and RSA keys below 2,048 bits, with dates. Alignment with [NIST SP 800-131A]{source=nist-sp-800-131ar2} and national guidance. Review at least
 yearly.
 
 An approved list states one choice per purpose and names what is no longer allowed, as the table shows.
@@ -130,7 +130,7 @@ check size assumptions in formats and protocols now, as part of normal design re
 ### 15.1.5 Libraries and Validated Modules
 
 **Definition.** Cryptographic libraries and modules are the software and hardware components that implement algorithms; validated modules
-have been tested against a standard such as FIPS 140-3.
+have been tested against a standard such as [FIPS 140-3]{source=fips-140-3}.
 
 **Purpose.** They ensure that cryptography is implemented correctly and that the organization can demonstrate it.
 
@@ -222,7 +222,7 @@ cryptoperiod is the time a key may be used for a purpose.
 **Purpose.** It limits the amount of data and the time exposed if a key is compromised.
 
 **What it includes.** Generation with approved random sources, inside the key service where possible. Distribution without exposing key material.
-Activation and expiry dates. Cryptoperiods per key type, following NIST SP 800-57 Part 1. Automatic rotation for keys that support it, with old
+Activation and expiry dates. Cryptoperiods per key type, following [NIST SP 800-57 Part 1]{source=nist-sp-800-57p1}. Automatic rotation for keys that support it, with old
 versions kept for decryption only. Re-encryption or re-wrapping strategies. Suspension and revocation on suspected compromise. Records of state
 changes.
 
@@ -438,8 +438,8 @@ has published the first standards for them.
 
 **Purpose.** Standard algorithms give suppliers and organizations a common target for migration.
 
-**What it includes.** FIPS 203, ML-KEM, a lattice-based key encapsulation mechanism for key establishment. FIPS 204, ML-DSA, a lattice-based signature
-scheme for general use. FIPS 205, SLH-DSA, a hash-based signature scheme with conservative security assumptions and large signatures. FN-DSA, a compact
+**What it includes.** [FIPS 203]{source=fips-203}, ML-KEM, a lattice-based key encapsulation mechanism for key establishment. [FIPS 204]{source=fips-204}, ML-DSA, a lattice-based signature
+scheme for general use. [FIPS 205]{source=fips-205}, SLH-DSA, a hash-based signature scheme with conservative security assumptions and large signatures. FN-DSA, a compact
 lattice signature being standardized as FIPS 206, and HQC, a code-based key encapsulation mechanism selected in 2025 as a backup to ML-KEM. Stateful
 hash-based signatures for firmware signing. Protocol specifications from the IETF for TLS, certificates and other uses.
 
@@ -620,9 +620,9 @@ standards and customer contracts.
 
 **Purpose.** They make sure the cryptographic architecture satisfies external obligations without each team interpreting them separately.
 
-**What it includes.** PCI DSS v4.0.1 requirements for protecting stored account data and keys, including key management procedures, and an inventory of
-cipher suites and protocols reviewed at least every 12 months. NIS2 Article 21, which requires policies and procedures on the use of cryptography and,
-where appropriate, encryption. GDPR, which names encryption among appropriate technical measures. Requirements for validated modules in certain contracts.
+**What it includes.** [PCI DSS]{source=pci-dss-4-0-1} v4.0.1 requirements for protecting stored account data and keys, including key management procedures, and an inventory of
+cipher suites and protocols reviewed at least every 12 months. [NIS2]{source=eu-directive-2022-2555} Article 21, which requires policies and procedures on the use of cryptography and,
+where appropriate, encryption. [GDPR]{source=eu-regulation-2016-679}, which names encryption among appropriate technical measures. Requirements for validated modules in certain contracts.
 Post-quantum timelines from authorities (15.4.5).
 
 **Why it is needed.** Requirements overlap and are worded differently. Mapping them once into the cryptographic standards avoids duplicated work and
@@ -730,12 +730,25 @@ population with canary stores, and kept a classical-only listener for the remain
 
 ## 15.8 Further Reading
 
+<!-- library:further-reading ch15 -->
 - Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson, 2023.
-- Barker, E. *Recommendation for Key Management: Part 1 — General*. NIST Special Publication 800-57 Part 1 Revision 5, 2020.
-- National Institute of Standards and Technology. *Security Requirements for Cryptographic Modules*. FIPS 140-3, 2019.
-- National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation Mechanism Standard*. FIPS 203, 2024.
-- National Institute of Standards and Technology. *Module-Lattice-Based Digital Signature Standard*. FIPS 204, 2024.
-- National Institute of Standards and Technology. *Stateless Hash-Based Digital Signature Standard*. FIPS 205, 2024.
-- National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography Standards*. NIST IR 8547, 2026.
-- Barker, E. and Roginsky, A. *Transitioning the Use of Cryptographic Algorithms and Key Lengths*. NIST Special Publication 800-131A Revision 2, 2019.
-- Section 15.2 in the data trilogy: *Data Architecture Handbook*, [Section 17.3, Customer-Managed Keys and Hardware Security Modules]({DA:17.3}); *Data Engineering Handbook*, [Section 17.2, Envelope Encryption with Key Services]({DE:17.2}).
+- Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*.
+  NIST, May 2020.
+- National Institute of Standards and Technology. *Security Requirements for Cryptographic Modules*.
+  FIPS 140-3, 2019.
+- National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation Mechanism
+  Standard*. FIPS 203, 2024.
+- National Institute of Standards and Technology. *Module-Lattice-Based Digital Signature Standard*.
+  FIPS 204, 2024.
+- National Institute of Standards and Technology. *Stateless Hash-Based Digital Signature Standard*.
+  FIPS 205, 2024.
+- National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography
+  Standards*. NIST IR 8547, 2026.
+- Barker, E. and Roginsky, A. *Transitioning the Use of Cryptographic Algorithms and Key Lengths*.
+  NIST Special Publication 800-131A Revision 2, 2019.
+
+<!-- /library -->
+
+- Section 15.2 in the data trilogy: *Data Architecture Handbook*, [Section 17.3, Customer-Managed
+  Keys and Hardware Security Modules]({DA:17.3}); *Data Engineering Handbook*, [Section 17.2,
+  Envelope Encryption with Key Services]({DE:17.2}).

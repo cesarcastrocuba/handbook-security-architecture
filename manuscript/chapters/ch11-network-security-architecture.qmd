@@ -20,7 +20,7 @@ the network layer underneath both.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Ransomware or an intruder could reach most systems from any compromised device.
-- The scope of a regulation such as PCI DSS covers far more of the network than necessary.
+- The scope of a regulation such as [PCI DSS]{source=pci-dss-4-0-1} covers far more of the network than necessary.
 - Internet-facing services have suffered application attacks or denial of service.
 - The organization's domains are spoofed in phishing emails, or forgotten DNS records point to nothing.
 - Servers can reach any internet destination, and nobody would notice data leaving.
@@ -83,10 +83,10 @@ groups them by where they stand.
 
 | Kind | Examples | What it inspects |
 | :--- | :--- | :--- |
-| Next-generation firewall, appliance or virtual | Check Point Quantum, Cisco Secure Firewall, Fortinet FortiGate, Juniper SRX, Palo Alto Networks | Applications, users and threats at zone boundaries |
-| Native to a cloud platform | AWS Network Firewall, Azure Firewall, Google Cloud Next Generation Firewall | Traffic between networks of that cloud |
-| Inside clusters and hosts | Kubernetes network policies with Calico or Cilium; host firewalls such as nftables | Flows between workloads (Section 11.1.3) |
-| Open source for sites | OPNsense, pfSense Community Edition | Small sites and laboratories |
+| Next-generation firewall, appliance or virtual | [Check Point Quantum]{product=check-point-quantum}, [Cisco Secure Firewall]{product=cisco-secure-firewall}, [Fortinet FortiGate]{product=fortinet-fortigate}, [Juniper SRX]{product=juniper-srx}, [Palo Alto Networks]{product=palo-alto-networks-ngfw} | Applications, users and threats at zone boundaries |
+| Native to a cloud platform | [AWS Network Firewall]{product=aws-network-firewall}, [Azure Firewall]{product=azure-firewall}, [Google Cloud Next Generation Firewall]{product=google-cloud-ngfw} | Traffic between networks of that cloud |
+| Inside clusters and hosts | Kubernetes network policies with [Calico]{product=calico} or [Cilium]{product=cilium}; host firewalls such as [nftables]{product=nftables} | Flows between workloads (Section 11.1.3) |
+| Open source for sites | [OPNsense]{product=opnsense}, [pfSense Community Edition]{product=pfsense-ce} | Small sites and laboratories |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -137,7 +137,7 @@ other systems, so that the obligation applies to as few systems as possible.
 **Purpose.** It reduces compliance cost and concentrates the strictest controls where they are needed.
 
 **What it includes.** Identification of the regulated environment, such as the cardholder data
-environment under PCI DSS. Segmentation that prevents other systems from communicating with it except
+environment under [PCI DSS]{source=pci-dss-4-0-1}. Segmentation that prevents other systems from communicating with it except
 through controlled, documented connections. Classification of connected systems, which may themselves fall
 into scope. Validation of segmentation by penetration testing; PCI DSS version 4.0.1 requires segmentation
 controls to be tested at least annually, and every six months for service providers. Documentation of
@@ -352,7 +352,7 @@ patterns or violate policies, protecting web applications and APIs from common a
 patches.
 
 **What it includes.** Rule sets for common attacks such as injection and cross-site scripting, for example the
-OWASP Core Rule Set as a vendor-neutral reference. Positive security models that allow only expected
+[OWASP Core Rule Set]{source=owasp-core-rule-set} as a vendor-neutral reference. Positive security models that allow only expected
 requests, often generated from API specifications. Virtual patching: temporary rules that block exploitation of
 a known vulnerability until the application is fixed. Deployment in front of applications, at a content
 delivery network, a cloud load balancer or an API gateway. Tuning to reduce false positives, and logging for
@@ -365,10 +365,10 @@ more than the rule set does.
 
 | Form | Examples | Fits when |
 | :--- | :--- | :--- |
-| At a content delivery network | Akamai App and API Protector, Cloudflare WAF, Fastly Next-Gen WAF | Public sites with global traffic and denial-of-service exposure |
-| Native to a cloud platform | AWS WAF, Azure Web Application Firewall, Google Cloud Armor | Applications behind that cloud's load balancers |
-| Appliance or software | F5 BIG-IP Advanced WAF, Fortinet FortiWeb, Imperva Web Application Firewall | On premises, or one policy across clouds |
-| Open source | Coraza, ModSecurity, each with the OWASP Core Rule Set | Own operation, full control of rules |
+| At a content delivery network | [Akamai App and API Protector]{product=akamai-app-api-protector}, [Cloudflare WAF]{product=cloudflare-waf}, [Fastly Next-Gen WAF]{product=fastly-next-gen-waf} | Public sites with global traffic and denial-of-service exposure |
+| Native to a cloud platform | [AWS WAF]{product=aws-waf}, [Azure Web Application Firewall]{product=azure-web-application-firewall}, [Google Cloud Armor]{product=google-cloud-armor} | Applications behind that cloud's load balancers |
+| Appliance or software | [F5 BIG-IP Advanced WAF]{product=f5-big-ip-advanced-waf}, [Fortinet FortiWeb]{product=fortinet-fortiweb}, [Imperva Web Application Firewall]{product=imperva-waf} | On premises, or one policy across clouds |
+| Open source | [Coraza]{product=coraza}, [ModSecurity]{product=modsecurity}, each with the OWASP Core Rule Set | Own operation, full control of rules |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -559,7 +559,7 @@ with existing resources catch these before attackers do.
 ### 11.4.3 Email Authentication: SPF, DKIM and DMARC
 
 **Definition.** Email authentication uses Sender Policy Framework (SPF, RFC 7208), DomainKeys Identified Mail
-(DKIM, RFC 6376) and Domain-based Message Authentication, Reporting and Conformance (DMARC, RFC 7489) to let
+(DKIM, RFC 6376) and Domain-based Message Authentication, Reporting and Conformance (DMARC, [RFC 7489]{source=rfc-7489}) to let
 receivers verify that email claiming to come from a domain is authorized by its owner.
 
 **Purpose.** It prevents attackers from sending email that appears to come from the organization's domains.
@@ -593,7 +593,7 @@ inspects inbound mail for phishing, malware and fraud.
 
 **Purpose.** It protects the confidentiality of email and keeps malicious messages from users.
 
-**What it includes.** TLS between mail servers, enforced through MTA Strict Transport Security (MTA-STS,
+**What it includes.** TLS between mail servers, enforced through MTA Strict Transport Security ([MTA-STS]{source=rfc-8461},
 RFC 8461) and monitored with TLS reporting (RFC 8460). Inbound filtering for malware, malicious links and
 attachments, with sandboxing. Detection of business email compromise patterns, such as payment change requests
 from look-alike domains. Marking of external email. Reporting buttons for users and automated handling of
@@ -630,7 +630,7 @@ without giving up the privacy benefits of encrypted DNS to the organization's ow
 
 **Example.** The reference retailer consolidated 640 domains, 210 of them from the acquisition and old
 campaigns, to two registrars with registry locks on its 12 primary domains. Automated checks found 38 dangling DNS
-records, three of which pointed to deleted cloud resources that could have been claimed. DMARC moved from
+records, three of which pointed to deleted cloud resources that could have been claimed. [DMARC]{source=rfc-7489} moved from
 monitoring to reject over nine months after aggregate reports identified 27 legitimate sending services; reported
 spoofing of the retailer's brand in customer phishing fell sharply in the following quarter.
 
@@ -697,8 +697,8 @@ access and cloud access controls as one service:
 
 | Kind | Examples | Note |
 | :--- | :--- | :--- |
-| Security service edge offered by a security vendor | Cato Networks, Cisco Secure Access, Cloudflare One, Netskope One, Palo Alto Networks Prisma Access, Zscaler | Usually with software-defined WAN for a full SASE |
-| Open source building blocks | Squid as a forward proxy | For servers; no user-facing service edge |
+| Security service edge offered by a security vendor | [Cato Networks]{product=cato-networks-sase}, [Cisco Secure Access]{product=cisco-secure-access}, [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Palo Alto Networks Prisma Access]{product=prisma-access}, [Zscaler]{product=zscaler-zero-trust-exchange} | Usually with software-defined WAN for a full SASE |
+| Open source building blocks | [Squid]{product=squid} as a forward proxy | For servers; no user-facing service edge |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -806,7 +806,7 @@ Choose the scope of TLS inspection for user traffic.
 ## 11.6 Worked Example — Segmenting the Cardholder Data Environment {#sec-network-worked-example}
 
 **Context and constraints.** Tokenization at the payment provider kept the reference retailer's order services
-out of most PCI DSS scope; the cardholder data environment (CDE) consisted mainly of about 1,600 payment
+out of most [PCI DSS]{source=pci-dss-4-0-1} scope; the cardholder data environment (CDE) consisted mainly of about 1,600 payment
 terminals in stores, the terminal management segment and the tokenization interface. In the original stores,
 terminals sat on a dedicated segment behind the store firewall, a role the enclave gateway of Chapter 10
 takes over where it is installed. In the 40 acquired stores, they shared a flat
@@ -853,7 +853,7 @@ weekly automated comparison of devices seen on terminal segments with the termin
 - [ ] All links, including private circuits, are encrypted and authenticated; partners integrate by API where
   possible.
 - [ ] Internet-facing services are behind WAAP and DDoS protection, with authenticated origins.
-- [ ] Domains are inventoried and locked, dangling records are detected, and DMARC is at reject.
+- [ ] Domains are inventoried and locked, dangling records are detected, and [DMARC]{source=rfc-7489} is at reject.
 - [ ] Server egress is denied by default, TLS inspection scope is documented, and outbound volumes are baselined.
 :::
 
@@ -867,7 +867,7 @@ weekly automated comparison of devices seen on terminal segments with the termin
   protect.
 - Edge protection, through WAF, WAAP and DDoS mitigation, filters malicious traffic before it
   reaches applications and APIs.
-- Domains, DNS and email are part of the organization's identity on the internet, and DMARC, DNS and
+- Domains, DNS and email are part of the organization's identity on the internet, and [DMARC]{source=rfc-7489}, DNS and
   domain controls protect them from spoofing and hijacking.
 - Egress control and inspection limit how malware receives commands and how stolen data leaves.
 
@@ -879,21 +879,25 @@ weekly automated comparison of devices seen on terminal segments with the termin
    internal networks (Section 11.2)?
 3. What are the trade-offs between always-on edge mitigation, on-demand scrubbing and own capacity
    for DDoS protection (Section 11.3)?
-4. What does each DMARC policy, from `p=none` to `p=reject`, assume about a domain's legitimate
+4. What does each [DMARC]{source=rfc-7489} policy, from `p=none` to `p=reject`, assume about a domain's legitimate
    senders (Section 11.4)?
 5. In segmenting the cardholder data environment, how did a signage player end up on the terminal
    segment, and which controls stopped it recurring (Section 11.6)?
 
 ## 11.8 Further Reading
 
+<!-- library:further-reading ch11 -->
 - Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson, 2023.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing
-  Procedures, Version 4.0.1*. PCI SSC, 2024.
-- Scarfone, K. and Hoffman, P. *Guidelines on Firewalls and Firewall Policy*. NIST Special Publication 800-41
-  Revision 1, 2009.
-- Kucherawy, M. and Zwicky, E. (eds.). *Domain-based Message Authentication, Reporting, and Conformance
-  (DMARC)*. IETF RFC 7489, 2015.
-- Margolis, D., Risher, M., Ramakrishnan, B., Brotman, A. and Jones, J. *SMTP MTA Strict Transport Security
-  (MTA-STS)*. IETF RFC 8461, 2018.
-- Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks*, 2nd ed. O'Reilly, 2024.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+- Scarfone, K. and Hoffman, P. *Guidelines on Firewalls and Firewall Policy*. NIST Special
+  Publication 800-41 Revision 1, 2009.
+- Kucherawy, M. and Zwicky, E. (eds.). *Domain-based Message Authentication, Reporting, and
+  Conformance (DMARC)*. IETF RFC 7489, 2015.
+- Margolis, D., Risher, M., Ramakrishnan, B., Brotman, A. and Jones, J. *SMTP MTA Strict Transport
+  Security (MTA-STS)*. IETF RFC 8461, 2018.
+- Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in
+  Untrusted Networks*, 2nd ed. O'Reilly, 2024.
 - OWASP Foundation. *OWASP Core Rule Set*. OWASP, current version.
+
+<!-- /library -->

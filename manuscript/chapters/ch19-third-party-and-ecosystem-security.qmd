@@ -231,7 +231,7 @@ rather than after. Shadow AI, staff pasting data into unapproved tools, is handl
 **Purpose.** They keep SaaS from becoming a weaker copy of the organization's own controls.
 
 **What it includes.** Single sign-on through the workforce identity provider, with phishing-resistant authentication (Chapter 6). Automated provisioning and
-deprovisioning through SCIM (Chapter 7). Disabled local accounts except break-glass. Conditional access based on device posture (Chapter 10). Data loss prevention
+deprovisioning through [SCIM]{source=rfc-7643} (Chapter 7). Disabled local accounts except break-glass. Conditional access based on device posture (Chapter 10). Data loss prevention
 and labelling for SaaS content (Chapter 14). Customer-managed keys where justified. Audit logs exported to the detection platform.
 
 **Why it is needed.** A SaaS service with local passwords, no deprovisioning and no logs is outside the organization's security model, whatever the provider's own
@@ -248,7 +248,7 @@ sometimes called the "SSO tax", should be weighed in selection on the full cost,
 
 **What it includes.** Contract terms for data export in usable formats, assistance during transition and deletion with confirmation. Regular test exports for important
 services. Backups of critical SaaS data held independently of the provider where the risk justifies it. Exit plans for SaaS services that support important business
-services (19.3.5). Rights under the EU Data Act to switch data processing services.
+services (19.3.5). Rights under the EU [Data Act]{source=eu-regulation-2023-2854} to switch data processing services.
 
 **Why it is needed.** Providers fail, are acquired, change terms or suffer prolonged outages. Data that cannot be retrieved is lost or held hostage.
 
@@ -258,7 +258,7 @@ services, cover both.
 
 **Example.** The reference retailer's discovery found 63 shadow SaaS services in its first scan, in line with the enterprise portfolio review; 22 were sanctioned, 29
 replaced by approved services and 12 blocked. SSPM covered its 12 largest SaaS services. A review of connected applications revoked 96 of 140 user-approved integrations
-(Chapter 12), and approval of integrations with broad scopes was restricted to administrators. Single sign-on and SCIM became mandatory for high-tier SaaS contracts, and
+(Chapter 12), and approval of integrations with broad scopes was restricted to administrators. Single sign-on and [SCIM]{source=rfc-7643} became mandatory for high-tier SaaS contracts, and
 independent backups were introduced for the collaboration suite and the HR platform.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -395,7 +395,7 @@ its third parties.
 
 **What it includes.** Security requirements by tier, referencing standards rather than restating them. Incident notification within defined hours, with cooperation in investigation.
 Vulnerability notification and remediation timelines. Use of standard access patterns. Subcontractor disclosure and flow-down. Data location, return and deletion. Right to audit and to
-receive assurance reports. Personnel security for staff with access. Termination rights for material breaches. Data processing terms under Article 28 of the GDPR.
+receive assurance reports. Personnel security for staff with access. Termination rights for material breaches. Data processing terms under Article 28 of the [GDPR]{source=eu-regulation-2016-679}.
 
 **Why it is needed.** Without contractual obligations, a supplier that suffers an incident may notify late or not at all, and the organization has little leverage to require improvement.
 
@@ -419,7 +419,7 @@ answers questions more completely, and after an incident, the right to investiga
 
 ### 19.4.3 Assurance Reports and Certifications
 
-**Definition.** Assurance reports and certifications are independent attestations of a third party's controls, such as SOC 2 reports, ISO/IEC 27001 certificates and PCI DSS attestations
+**Definition.** Assurance reports and certifications are independent attestations of a third party's controls, such as SOC 2 reports, [ISO/IEC 27001]{source=iso-iec-27001} certificates and [PCI DSS]{source=pci-dss-4-0-1} attestations
 of compliance.
 
 **Purpose.** They let the organization rely on independent auditors instead of assessing every supplier itself.
@@ -464,9 +464,9 @@ new locations indicate a problem at the supplier, whatever its rating. Detection
 
 **Purpose.** They ensure that third-party risk architecture meets external expectations.
 
-**What it includes.** NIS2 Article 21, which requires supply chain security measures, including the security of relationships with direct suppliers and service providers, and which applied to the
-reference retailer as an important entity (Chapter 5). PCI DSS requirement 12.8 on managing third-party service providers. GDPR Article 28 on processors. DORA, Regulation (EU) 2022/2554, which
-applies to financial entities but offers a detailed model for registers of ICT third parties, contracts and exit strategies. Guidance such as NIST SP 800-161 and ISO/IEC 27036.
+**What it includes.** [NIS2]{source=eu-directive-2022-2555} Article 21, which requires supply chain security measures, including the security of relationships with direct suppliers and service providers, and which applied to the
+reference retailer as an important entity (Chapter 5). [PCI DSS]{source=pci-dss-4-0-1} requirement 12.8 on managing third-party service providers. [GDPR]{source=eu-regulation-2016-679} Article 28 on processors. DORA, [Regulation (EU) 2022/2554]{source=eu-regulation-2022-2554}, which
+applies to financial entities but offers a detailed model for registers of ICT third parties, contracts and exit strategies. Guidance such as NIST SP 800-161 and [ISO/IEC 27036]{source=iso-iec-27036-series}.
 
 **Why it is needed.** Regulators increasingly hold organizations responsible for incidents at their suppliers. A documented, risk-based third-party programme is expected evidence.
 
@@ -504,7 +504,7 @@ under time pressure and with limited information before the deal closes.
 **Purpose.** It informs the deal — price, conditions and integration plan — and prepares the security plan for Day 1.
 
 **What it includes.** Questionnaires and document reviews through the deal's data room. Interviews with the target's technology and security leaders. External attack surface assessment, which
-needs no access to the target. Searches for leaked credentials and evidence of past compromise. Review of regulatory status, such as PCI DSS compliance and data protection incidents. Estimates of
+needs no access to the target. Searches for leaked credentials and evidence of past compromise. Review of regulatory status, such as [PCI DSS]{source=pci-dss-4-0-1} compliance and data protection incidents. Estimates of
 remediation cost and timeline. Findings that feed deal conditions and the Day-1 plan.
 
 **Why it is needed.** An acquired organization may already be compromised, carry undisclosed incidents or require large investment to meet the acquirer's standards.
@@ -667,9 +667,16 @@ any credential reset, staged resets with named application owners, and added the
 
 ## 19.8 Further Reading
 
-- Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations*. NIST Special Publication 800-161 Revision 1, 2022.
-- ISO/IEC 27036 (series), *Cybersecurity — Supplier relationships*.
-- AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy*. AICPA, 2017 (revised points of focus 2022).
-- Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA). *Official Journal of the European Union*, 2022.
-- Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2). *Official Journal of the European Union*, 2022.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI SSC, 2024.
+<!-- library:further-reading ch19 -->
+- Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
+  Organizations*. NIST SP 800-161 Revision 1, 2022.
+- ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.
+- AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality,
+  and Privacy*. 2017, revised points of focus 2022.
+- Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
+- Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
+  (NIS2).
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+
+<!-- /library -->

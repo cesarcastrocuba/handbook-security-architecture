@@ -154,7 +154,7 @@ data it processes. Mapping that landscape once into the control framework is the
 
 ### 22.2.1 NIS2
 
-**Definition.** The NIS2 Directive, Directive (EU) 2022/2555, sets cybersecurity obligations for essential and important entities in specified sectors,
+**Definition.** The NIS2 Directive, [Directive (EU) 2022/2555]{source=eu-directive-2022-2555}, sets cybersecurity obligations for essential and important entities in specified sectors,
 transposed into national law by each member state.
 
 **Purpose.** Understanding its requirements lets the organization design governance, controls and reporting that satisfy supervisors.
@@ -172,7 +172,7 @@ measure to existing controls showed that most requirements were already met and 
 
 ### 22.2.2 Data Protection and Payment Obligations
 
-**Definition.** Data protection and payment obligations are the requirements of the GDPR and of PCI DSS that govern the security of personal data and
+**Definition.** Data protection and payment obligations are the requirements of the [GDPR]{source=eu-regulation-2016-679} and of [PCI DSS]{source=pci-dss-4-0-1} that govern the security of personal data and
 payment card data.
 
 **Purpose.** They are long-standing obligations that the control framework must satisfy alongside newer regulation.
@@ -186,12 +186,12 @@ authorities and assessors as different audiences for overlapping evidence.
 serves customers.
 
 PCI DSS is the most prescriptive of the retailer's obligations and often the most useful source of concrete requirements. Mapping it into the common control
-framework, rather than running it as a separate programme, lets controls built for PCI DSS also serve NIS2 and the GDPR, and vice versa.
+framework, rather than running it as a separate programme, lets controls built for PCI DSS also serve [NIS2]{source=eu-directive-2022-2555} and the GDPR, and vice versa.
 
 ### 22.2.3 Product Regulation: the Cyber Resilience Act and the AI Act
 
 **Definition.** Product regulation sets security requirements for products placed on the EU market, notably the Cyber Resilience Act (CRA), Regulation
-(EU) 2024/2847, for products with digital elements, and the AI Act, Regulation (EU) 2024/1689, for AI systems.
+(EU) 2024/2847, for products with digital elements, and the AI Act, [Regulation (EU) 2024/1689]{source=eu-regulation-2024-1689}, for AI systems.
 
 **Purpose.** Understanding them clarifies the organization's obligations as a buyer, seller and, sometimes, manufacturer of digital products.
 
@@ -204,9 +204,9 @@ Each regulation reaches the retailer in a different role, as the table summarize
 
 | Regulation | Retailer's role | Main security duties |
 | :--- | :--- | :--- |
-| NIS2 | Important entity | Risk-management measures, management accountability, incident reporting |
-| GDPR | Controller of personal data | Security of processing, breach notification, data protection by design |
-| PCI DSS v4.0.1 | Merchant, by contract | Protection of card data and the systems in scope |
+| [NIS2]{source=eu-directive-2022-2555} | Important entity | Risk-management measures, management accountability, incident reporting |
+| [GDPR]{source=eu-regulation-2016-679} | Controller of personal data | Security of processing, breach notification, data protection by design |
+| [PCI DSS]{source=pci-dss-4-0-1} v4.0.1 | Merchant, by contract | Protection of card data and the systems in scope |
 | Cyber Resilience Act | Manufacturer of own-brand connected products; importer or distributor of others | Secure design, vulnerability handling, updates, conformity checks |
 | AI Act | Deployer and sometimes provider of AI systems | Duties by risk tier, including robustness and cybersecurity for high-risk systems |
 
@@ -219,7 +219,7 @@ with the actual producers to meet those obligations, is a governance task that f
 
 The AI Act's timetable changed in 2026: the amendments adopted through the digital omnibus moved the obligations for Annex III high-risk systems to 2 December 2027,
 while the prohibitions and the obligations for general-purpose AI models already apply (Section 20.4.5). The retailer manages both acts through one structure. Its AI
-management system, built on ISO/IEC 42001 alongside the ISMS, holds the AI inventory and records for each system whether the retailer is provider, deployer or
+management system, built on [ISO/IEC 42001]{source=iso-iec-42001} alongside the ISMS, holds the AI inventory and records for each system whether the retailer is provider, deployer or
 neither, and the control framework maps the AI Act's cybersecurity and logging duties to the same controls that serve the CRA and NIS2, so that one piece of evidence
 answers all three.
 
@@ -230,8 +230,8 @@ that apply to parts of the business.
 
 **Purpose.** They complete the picture of external obligations beyond law.
 
-**What it includes.** Requirements from marketplace partners, such as ISO/IEC 27001 certification for the scope that serves them (Chapter 3). Requirements
-from financial partners for co-branded cards or consumer credit, which may pass on expectations derived from DORA. Cyber insurance conditions. Requirements
+**What it includes.** Requirements from marketplace partners, such as [ISO/IEC 27001]{source=iso-iec-27001} certification for the scope that serves them (Chapter 3). Requirements
+from financial partners for co-branded cards or consumer credit, which may pass on expectations derived from [DORA]{source=eu-regulation-2022-2554}. Cyber insurance conditions. Requirements
 from business customers and public-sector buyers. Data sharing agreements with loyalty and advertising partners. Tracking of each requirement in the control
 framework.
 
@@ -248,9 +248,9 @@ within set timelines.
 
 **Purpose.** Mapping them in advance ensures that the organization can notify correctly and on time during an incident.
 
-**What it includes.** NIS2 early warning within 24 hours of becoming aware of a significant incident, incident notification within 72 hours and a final report
-within one month. GDPR notification to the supervisory authority within 72 hours of becoming aware of a personal data breach, and to individuals without undue
-delay where risk is high. Card brand and acquirer notification under PCI DSS obligations. CRA reporting for manufacturers. Contractual notifications to partners.
+**What it includes.** [NIS2]{source=eu-directive-2022-2555} early warning within 24 hours of becoming aware of a significant incident, incident notification within 72 hours and a final report
+within one month. [GDPR]{source=eu-regulation-2016-679} notification to the supervisory authority within 72 hours of becoming aware of a personal data breach, and to individuals without undue
+delay where risk is high. Card brand and acquirer notification under [PCI DSS]{source=pci-dss-4-0-1} obligations. CRA reporting for manufacturers. Contractual notifications to partners.
 A single decision tree that identifies which obligations an incident triggers.
 
 The main reporting obligations differ in trigger, deadline and recipient, as the table summarizes.
@@ -271,7 +271,7 @@ The decision tree belongs in the incident response playbooks of [*Detection and 
 a system holds, which services it supports and which suppliers are involved. The data inventory, service mapping and supplier mapping of earlier chapters
 are what let responders decide within hours whether a 24-hour early warning is due.
 
-**Example.** The reference retailer mapped NIS2, the GDPR, PCI DSS, the CRA, the AI Act and 14 contractual and insurance requirements into its control framework.
+**Example.** The reference retailer mapped NIS2, the GDPR, PCI DSS, the CRA, the [AI Act]{source=eu-regulation-2024-1689} and 14 contractual and insurance requirements into its control framework.
 The CRA analysis found 23 own-brand products with digital elements, mostly small appliances and toys, for which contracts with producers were updated to cover
 vulnerability handling and support periods. A single reporting decision tree, owned by the security operations centre and the data protection officer, covered
 NIS2, GDPR, card brand, insurer and partner notifications.
@@ -300,7 +300,7 @@ them continuously and collects evidence automatically, so that the organization 
 
 ### 22.3.1 Controls as Data with OSCAL
 
-**Definition.** The Open Security Controls Assessment Language (OSCAL), developed by NIST, is a set of machine-readable formats for control catalogues,
+**Definition.** The Open Security Controls Assessment Language ([OSCAL]{source=nist-oscal}), developed by NIST, is a set of machine-readable formats for control catalogues,
 baselines, system security plans, assessment plans and results.
 
 **Purpose.** It lets controls, their implementations and their assessments be exchanged and processed by tools instead of documents.
@@ -356,7 +356,7 @@ supervisors.
 
 **What it includes.** An evidence store holding automated test results, configuration snapshots, logs, reports and attestations. Links from each evidence item to
 controls, systems, regulations and periods. Retention aligned with audit cycles. Integrity protection, so evidence cannot be altered after collection. Freshness
-indicators. Views per audience, such as a PCI DSS assessor or an NIS2 supervisor. Access controls, since evidence can reveal weaknesses.
+indicators. Views per audience, such as a [PCI DSS]{source=pci-dss-4-0-1} assessor or an [NIS2]{source=eu-directive-2022-2555} supervisor. Access controls, since evidence can reveal weaknesses.
 
 **Why it is needed.** Evidence gathered manually for each audit consumes engineering time and differs between audits, undermining confidence.
 
@@ -381,10 +381,10 @@ Continuous monitoring changes the work of each line. The first line sees failure
 challenge; internal audit tests whether the monitoring itself is complete and reliable. That last role is crucial, because an organization that trusts its
 automated tests without checking them can be confidently wrong.
 
-**Example.** The reference retailer expressed its control catalogue and baselines in OSCAL, and the landing zone, identity platform and service templates published
+**Example.** The reference retailer expressed its control catalogue and baselines in [OSCAL]{source=nist-oscal}, and the landing zone, identity platform and service templates published
 component definitions. Policies as code covered infrastructure pipelines, container admission and cloud posture, sharing versioned packages. Continuous control monitoring
 tested 112 of its 180 controls automatically, at frequencies from hourly to weekly. Evidence flowed into an immutable evidence store with freshness indicators and
-views for the PCI DSS assessor, the ISO/IEC 27001 auditor and the NIS2 supervisor.
+views for the [PCI DSS]{source=pci-dss-4-0-1} assessor, the [ISO/IEC 27001]{source=iso-iec-27001} auditor and the [NIS2]{source=eu-directive-2022-2555} supervisor.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Trusting green dashboards. Automated tests report all controls passing, but some tests check only a subset of systems, and others have stopped receiving data. Test
@@ -431,7 +431,7 @@ open, where they can be managed. The reference retailer's practice set a two-day
 **Purpose.** They allow necessary exceptions while limiting their risk.
 
 **What it includes.** Controls that address the same risk as the requirement they replace, such as network isolation for a system that cannot be patched or additional
-monitoring for a system without multi-factor authentication. Evidence that the compensating control operates. PCI DSS's defined approach to compensating controls and
+monitoring for a system without multi-factor authentication. Evidence that the compensating control operates. [PCI DSS]{source=pci-dss-4-0-1}'s defined approach to compensating controls and
 its customized approach for meeting requirement objectives differently. Review of compensating controls as conditions of the exception.
 
 **Why it is needed.** An exception without compensating controls simply accepts the full risk. Compensating controls make most exceptions tolerable.
@@ -509,7 +509,7 @@ Choose who accepts a residual security risk.
 
 ## 22.5 Reporting to the Board {#sec-board-reporting}
 
-The board is accountable for the organization's cybersecurity risk, and under NIS2 its members can be held personally responsible. Board reporting must help directors
+The board is accountable for the organization's cybersecurity risk, and under [NIS2]{source=eu-directive-2022-2555} its members can be held personally responsible. Board reporting must help directors
 understand risk, make decisions and oversee management, in the limited time they have.
 
 ![Figure 22.5 — Reporting security risk to the board](../../assets/diagrams/rendered/ch22-board-reporting.png){#fig-22-5 width="100%"}
@@ -522,7 +522,7 @@ competence.
 **Purpose.** Understanding them shapes what the board needs from security architecture and reporting.
 
 **What it includes.** Setting cybersecurity risk appetite and tolerances (Chapter 4). Approving the security strategy, policy and major investments. Overseeing
-implementation of risk-management measures, as NIS2 Article 20 requires of management bodies. Receiving reports on incidents, risks and compliance. Training to gain
+implementation of risk-management measures, as [NIS2]{source=eu-directive-2022-2555} Article 20 requires of management bodies. Receiving reports on incidents, risks and compliance. Training to gain
 sufficient knowledge to identify risks and assess practices. Delegation to a committee, such as a risk or audit committee, with reporting to the full board.
 
 **Why it is needed.** Directors who do not understand their responsibilities either disengage or micromanage. Both weaken governance.
@@ -571,7 +571,7 @@ board's oversight of them.
 
 **Purpose.** It ensures that external reporting is accurate, consistent and overseen.
 
-**What it includes.** NIS2 supervisory questionnaires, inspections and incident reports. PCI DSS reports on compliance and attestations. ISO/IEC 27001 certification audits.
+**What it includes.** [NIS2]{source=eu-directive-2022-2555} supervisory questionnaires, inspections and incident reports. [PCI DSS]{source=pci-dss-4-0-1} reports on compliance and attestations. [ISO/IEC 27001]{source=iso-iec-27001} certification audits.
 Internal audit reports to the audit committee. Data protection authority interactions. Consistency between what the organization tells regulators and what it tells the board.
 Tracking of findings and commitments.
 
@@ -597,8 +597,8 @@ Exercises reveal governance gaps that reports hide. In the reference retailer's 
 isolation of all stores, or who would speak to the press. Both were resolved before they were needed.
 
 **Example.** The reference retailer's board risk committee received a security report every six months (Chapter 1), with a one-page scorecard of eight key risk indicators,
-top scenarios with quantified exposure, significant acceptances and decisions requested. The full board received annual training combined with a ransomware exercise. NIS2,
-PCI DSS and ISO/IEC 27001 reporting drew on the shared evidence store, and commitments to supervisors were tracked in the findings register. The chief information security
+top scenarios with quantified exposure, significant acceptances and decisions requested. The full board received annual training combined with a ransomware exercise. [NIS2]{source=eu-directive-2022-2555},
+[PCI DSS]{source=pci-dss-4-0-1} and [ISO/IEC 27001]{source=iso-iec-27001} reporting drew on the shared evidence store, and commitments to supervisors were tracked in the findings register. The chief information security
 officer and chief architect presented jointly, linking risk to architecture decisions.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -619,8 +619,8 @@ Choose how security risk is presented to the board.
 ## 22.6 Worked Example — One Evidence Model for NIS2, DORA-Style Suppliers and PCI DSS {#sec-governance-worked-example}
 
 **Context and constraints.** The common control framework of Chapter 5 had reduced duplicated controls, but evidence was still assembled largely by hand. Automated evidence covered
-74% of controls, yet each request — the annual PCI DSS assessment, the ISO/IEC 27001 surveillance audit, the first NIS2 supervisory questionnaire and the supplier register modelled on
-DORA (Chapter 19) — still needed weeks of coordination. Preparing for the PCI DSS assessment took about nine weeks, and answering the NIS2 questionnaire took about six. Evidence was spread
+74% of controls, yet each request — the annual [PCI DSS]{source=pci-dss-4-0-1} assessment, the [ISO/IEC 27001]{source=iso-iec-27001} surveillance audit, the first [NIS2]{source=eu-directive-2022-2555} supervisory questionnaire and the supplier register modelled on
+[DORA]{source=eu-regulation-2022-2554} (Chapter 19) — still needed weeks of coordination. Preparing for the PCI DSS assessment took about nine weeks, and answering the NIS2 questionnaire took about six. Evidence was spread
 across tools, spreadsheets and shared folders, with no consistent link to controls or periods. The compliance lead wanted one evidence model that served all audiences, within a year, without
 adding work for engineering teams.
 
@@ -630,7 +630,7 @@ adding work for engineering teams.
 | :--- | :--- | :--- |
 | Governance, risk and compliance platform with manual uploads | Central platform where owners upload evidence per request | Centralizes storage but keeps manual collection |
 | Separate automation per regulation | Automate evidence for PCI DSS first, then NIS2 and others separately | Duplicated pipelines and inconsistent results across audiences |
-| One evidence model on controls as data | OSCAL catalogue and component definitions, continuous tests, immutable evidence store, audience views | Initial modelling effort and dependence on inventory quality |
+| One evidence model on controls as data | [OSCAL]{source=nist-oscal} catalogue and component definitions, continuous tests, immutable evidence store, audience views | Initial modelling effort and dependence on inventory quality |
 
 **Outcome.** The compliance lead chose one evidence model on controls as data. The control catalogue, with mappings to PCI DSS, NIS2 Article 21, ISO/IEC 27001 Annex A and the supplier
 register requirements, was expressed in OSCAL. The landing zone, identity platform, service templates, endpoint platform and store site template published component definitions declaring the
@@ -651,7 +651,7 @@ flagging systems outside the population as failures. Internal audit added a year
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Security Governance, Compliance and Regulation"}
 - [ ] Policies are short and board-approved; standards are testable, owned, versioned and linked to controls and checks.
 - [ ] Personnel security covers screening, role changes and timely revocation, and awareness measures behaviour and reporting.
-- [ ] NIS2, the GDPR, PCI DSS, the CRA, the AI Act and contractual requirements are mapped into one control framework.
+- [ ] NIS2, the [GDPR]{source=eu-regulation-2016-679}, PCI DSS, the CRA, the [AI Act]{source=eu-regulation-2024-1689} and contractual requirements are mapped into one control framework.
 - [ ] A single decision tree covers all incident reporting obligations and their timelines.
 - [ ] Controls are expressed as data, policies as code, and evidence is collected automatically with coverage and freshness checks.
 - [ ] Exceptions have owners, end dates, compensating controls and acceptance by accountable business owners.
@@ -670,7 +670,7 @@ flagging systems outside the population as failures. Internal audit added a year
   produces evidence as a by-product.
 - Exceptions acknowledge that no organization meets every standard everywhere; risk acceptance makes
   them deliberate decisions by someone with authority.
-- Board reporting must help directors understand risk, decide and oversee, and under NIS2 they can
+- Board reporting must help directors understand risk, decide and oversee, and under [NIS2]{source=eu-directive-2022-2555} they can
   be held personally responsible.
 
 ### 22.7.2 Review Questions
@@ -688,10 +688,17 @@ flagging systems outside the population as failures. Internal audit added a year
 
 ## 22.8 Further Reading
 
-- Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2). *Official Journal of the European Union*, 2022.
-- Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA). *Official Journal of the European Union*, 2022.
-- Regulation (EU) 2024/2847 (Cyber Resilience Act). *Official Journal of the European Union*, 2024.
-- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European Union*, 2016.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI SSC, 2024.
-- National Institute of Standards and Technology. *Open Security Controls Assessment Language (OSCAL)*. NIST, current version.
+<!-- library:further-reading ch22 -->
+- Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
+  (NIS2).
+- Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act).
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+- National Institute of Standards and Technology. *Open Security Controls Assessment Language
+  (OSCAL)*. NIST, current version.
 - Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.
+
+<!-- /library -->

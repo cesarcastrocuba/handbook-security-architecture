@@ -52,7 +52,7 @@ A threat model record documents what can go wrong with a system or service and w
 | :--- | :--- | :--- |
 | Scope and version | System or composition modelled, model version and date | Version matches the design reviewed |
 | Model of the system | Data-flow diagram or equivalent with trust boundaries | All flows in the design appear in the model |
-| Threats | Threats found with the method used, such as STRIDE, LINDDUN or attack trees, and relevant ATT&CK techniques | Threats name the asset, actor and boundary |
+| Threats | Threats found with the method used, such as STRIDE, [LINDDUN]{source=linddun} or attack trees, and relevant [ATT&CK]{source=mitre-attack} techniques | Threats name the asset, actor and boundary |
 | Assume-breach questions | What an attacker who controls a component can reach next | Blast radius is stated for privileged components |
 | Mitigations | Controls or design changes for each threat, with status | Each mitigation is traceable to a requirement or backlog item |
 | Accepted threats | Threats not mitigated, with the acceptance reference | Acceptance by an authorized owner |

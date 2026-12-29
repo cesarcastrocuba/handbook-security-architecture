@@ -59,7 +59,7 @@ data necessary, would customers expect this use, what could be inferred, and cou
 
 ### 16.1.2 LINDDUN
 
-**Definition.** LINDDUN is a privacy threat modelling framework whose categories — linking, identifying, non-repudiation, detecting, data
+**Definition.** [LINDDUN]{source=linddun} is a privacy threat modelling framework whose categories — linking, identifying, non-repudiation, detecting, data
 disclosure, unawareness and non-compliance — describe the main kinds of privacy threats.
 
 **Purpose.** It gives architects a structured way to find privacy threats, comparable to STRIDE for security.
@@ -99,7 +99,7 @@ catalogue, shared with the purpose-based access of Chapter 14. Legal bases, such
 Data categories, including special categories. Recipients, processors and transfers. Retention per purpose. Flows derived from integration and
 lineage metadata where possible.
 
-**Why it is needed.** The GDPR requires records of processing activities, but more importantly, every privacy mechanism — from consent
+**Why it is needed.** The [GDPR]{source=eu-regulation-2016-679} requires records of processing activities, but more importantly, every privacy mechanism — from consent
 enforcement to deletion — depends on knowing which systems process which personal data for which purpose.
 
 Maintaining the map is the challenge. A record of processing written for compliance and never updated is useless for engineering. Generating as
@@ -109,7 +109,7 @@ owners only to confirm purposes and legal bases keeps it current.
 ### 16.1.4 Privacy Impact Assessments
 
 **Definition.** A privacy impact assessment evaluates the privacy risks of a processing activity and the measures to address them; a data
-protection impact assessment (DPIA) is the form required by the GDPR for processing likely to result in a high risk.
+protection impact assessment (DPIA) is the form required by the [GDPR]{source=eu-regulation-2016-679} for processing likely to result in a high risk.
 
 **Purpose.** It ensures that high-risk processing is examined, mitigated and approved before it starts.
 
@@ -126,8 +126,8 @@ or "retain location data for 30 days" should become a requirement in the design 
 security reviews into one design authority step, with shared templates, avoids two late reviews of the same design.
 
 AI systems are a frequent trigger for assessment. Using personal data to train, fine-tune or ground a model, or using a model to profile customers or
-monitor staff, is likely to need a data protection impact assessment, and the AI Act adds a fundamental rights impact assessment for some deployers of
-high-risk systems. ISO/IEC 42005:2025 gives guidance on AI system impact assessment that covers effects on individuals and groups more broadly. One
+monitor staff, is likely to need a data protection impact assessment, and the [AI Act]{source=eu-regulation-2024-1689} adds a fundamental rights impact assessment for some deployers of
+high-risk systems. [ISO/IEC 42005:2025]{source=iso-iec-42005} gives guidance on AI system impact assessment that covers effects on individuals and groups more broadly. One
 assessment with privacy, security and AI questions, rather than three, keeps the findings consistent. The questions that matter most for architecture
 are which personal data reaches the model or its context, whether it can be extracted or memorized, how long prompts and outputs are logged, and how an
 erasure request reaches indexes, logs and fine-tuned models (Section 16.3).
@@ -139,7 +139,7 @@ the individual, only the personal data necessary for each purpose is processed.
 
 **Purpose.** They make privacy a property of the architecture rather than a correction applied afterwards.
 
-**What it includes.** Article 25 of the GDPR, which requires both. ISO/IEC 31700-1 for consumer products and services. Defaults that collect the
+**What it includes.** Article 25 of the [GDPR]{source=eu-regulation-2016-679}, which requires both. [ISO/IEC 31700-1]{source=iso-iec-31700-1} for consumer products and services. Defaults that collect the
 minimum, share nothing optional and keep data for the shortest period. Privacy patterns such as minimization at collection, pseudonymization,
 aggregation, local processing and user dashboards. Paved-road components for consent, deletion and access requests. Privacy requirements in the
 baselines of Chapter 5.
@@ -151,7 +151,7 @@ Defaults are the strongest lever. Most customers never change settings, so whate
 loyalty programme that defaults to personalized offers without explicit consent, or a mobile app that collects precise location when approximate
 location would do, sets the privacy outcome for millions of people with one design choice.
 
-**Example.** The reference retailer added LINDDUN categories to its threat modelling template, applying them in the same session as the security
+**Example.** The reference retailer added [LINDDUN]{source=linddun} categories to its threat modelling template, applying them in the same session as the security
 categories. Screening questions were added to tier 1 and tier 2 architecture briefs, so that the design authority reviewed privacy and security
 together. In the first year, 34 designs went through screening, 9 required a full DPIA, and 3 changed significantly as a result: a store footfall
 analysis moved from device identifiers to aggregated counts, a workforce scheduling tool dropped performance profiling, and a personalization
@@ -314,7 +314,7 @@ deadlines.
 
 **Purpose.** Understanding them precisely lets architects design services that meet obligations without over- or under-delivering.
 
-**What it includes.** Under the GDPR, the rights of access, rectification, erasure, restriction, portability and objection, and rights related to
+**What it includes.** Under the [GDPR]{source=eu-regulation-2016-679}, the rights of access, rectification, erasure, restriction, portability and objection, and rights related to
 automated decision-making. Response within one month, extendable by two further months for complex or numerous requests. Exceptions, such as legal
 obligations to retain records. Expected volumes by right and by population, such as customers, employees and job applicants. Channels through which
 requests arrive. Measures of timeliness and completeness.
@@ -504,7 +504,7 @@ result.
 
 **Purpose.** They provide assurance that deleted data is actually gone.
 
-**What it includes.** Sanitization methods for media at end of life, following NIST SP 800-88 Revision 2: clear, purge and destroy (Chapter 13).
+**What it includes.** Sanitization methods for media at end of life, following [NIST SP 800-88]{source=nist-sp-800-88r2} Revision 2: clear, purge and destroy (Chapter 13).
 Cryptographic erase for encrypted media. Certificates of sanitization from disposal providers. Verification of deletion in systems through sampling
 and automated checks, such as searching for deleted identifiers in live stores and the data platform. Evidence attached to data subject requests and
 retention reports.
@@ -634,7 +634,7 @@ ability to move data and processing away from a provider.
 
 **What it includes.** Assessment of exposure to foreign laws that can compel providers to disclose data. Sovereign or regionally operated cloud offerings
 where required. Encryption and key custody that keep data unreadable without the organization. Portability of data in standard formats. Exit plans for
-critical providers, aligned with enterprise exit planning. Rights under the EU Data Act to switch between data processing services.
+critical providers, aligned with enterprise exit planning. Rights under the EU [Data Act]{source=eu-regulation-2023-2854} to switch between data processing services.
 
 **Why it is needed.** Legal conditions for transfers have changed several times in a decade, and may change again. An architecture that can adapt —
 by moving data, changing keys or switching providers — reduces the cost of each change.
@@ -703,7 +703,7 @@ changed matching to require verified account identifiers, sent requests with mul
 period with soft deletion in high-impact systems before irreversible deletion, still within the deadline.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Privacy Engineering Architecture"}
-- [ ] Privacy threat modelling with LINDDUN runs alongside security threat modelling, and screening happens at the brief stage.
+- [ ] Privacy threat modelling with [LINDDUN]{source=linddun} runs alongside security threat modelling, and screening happens at the brief stage.
 - [ ] Processing activities, purposes and legal bases are mapped from system metadata and kept current.
 - [ ] A PET decision guide favours the simplest adequate technique, and anonymity claims rest on re-identification assessments.
 - [ ] Data subject requests are orchestrated across all systems holding personal data, with verified requesters and reviewed matches.
@@ -741,14 +741,27 @@ period with soft deletion in high-impact systems before irreversible deletion, s
 
 ## 16.8 Further Reading
 
-- Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: Privacy Threat Modeling Framework*. DistriNet, KU Leuven, current version.
-- ISO/IEC 27701:2025, *Information security, cybersecurity and privacy protection — Privacy information management systems — Requirements and guidance*.
-- ISO/IEC 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services — Part 1: High-level requirements*.
-- Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal of the European Union*, 2016.
-- National Institute of Standards and Technology. *NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management*, version 1.0. 2020.
-- National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special Publication 800-88 Revision 2, 2025.
-- Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Foundations and Trends in Theoretical Computer Science, 2014.
-- Section 16.2 in the data trilogy: *Data Governance Handbook*, [Section 11.5, Privacy-Enhancing Technologies]({DG:11.5}).
-- Section 16.3 in the data trilogy: *Data Governance Handbook*, [Section 10.4, Data Subject Rights at Scale]({DG:10.4}).
-- Section 16.4 in the data trilogy: *Data Governance Handbook*, [Section 15.4, Disposal and Defensible Deletion]({DG:15.4}) and [Section 16.5, Proving Deletion]({DG:16.5}).
-- Section 16.5 in the data trilogy: *Data Governance Handbook*, [Section 13.1, Residency and Sovereignty]({DG:13.1}) and [Section 13.2, International Transfers]({DG:13.2}).
+<!-- library:further-reading ch16 -->
+- Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: Privacy Threat Modeling Framework*. DistriNet, KU
+  Leuven, current version.
+- ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.
+- ISO/IEC 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services —
+  Part 1: High-level requirements*.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
+- National Institute of Standards and Technology. *NIST Privacy Framework: A Tool for Improving
+  Privacy through Enterprise Risk Management*, version 1.0. 2020.
+- National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special
+  Publication 800-88 Revision 2, 2025.
+- Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Foundations and
+  Trends in Theoretical Computer Science, 2014.
+
+<!-- /library -->
+
+- Section 16.2 in the data trilogy: *Data Governance Handbook*, [Section 11.5, Privacy-Enhancing
+  Technologies]({DG:11.5}).
+- Section 16.3 in the data trilogy: *Data Governance Handbook*, [Section 10.4, Data Subject Rights
+  at Scale]({DG:10.4}).
+- Section 16.4 in the data trilogy: *Data Governance Handbook*, [Section 15.4, Disposal and
+  Defensible Deletion]({DG:15.4}) and [Section 16.5, Proving Deletion]({DG:16.5}).
+- Section 16.5 in the data trilogy: *Data Governance Handbook*, [Section 13.1, Residency and
+  Sovereignty]({DG:13.1}) and [Section 13.2, International Transfers]({DG:13.2}).

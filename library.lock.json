@@ -1,0 +1,2893 @@
+{
+  "commit": "ab0203927c225d5876254ef9993dbb064d42185b",
+  "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
+  "products": {
+    "akamai-app-api-protector": {
+      "category": "web-application-firewalls",
+      "licence": "proprietary service",
+      "name": "Akamai App and API Protector",
+      "status": "active",
+      "url": "https://www.akamai.com/products/app-and-api-protector"
+    },
+    "amazon-cognito": {
+      "category": "customer-identity",
+      "licence": "proprietary service",
+      "name": "Amazon Cognito",
+      "status": "active",
+      "url": "https://aws.amazon.com/cognito/"
+    },
+    "auth0": {
+      "category": "customer-identity",
+      "licence": "proprietary service",
+      "name": "Auth0",
+      "status": "active",
+      "url": "https://auth0.com/"
+    },
+    "aws-network-firewall": {
+      "category": "network-firewalls",
+      "licence": "proprietary service",
+      "name": "AWS Network Firewall",
+      "status": "active",
+      "url": "https://aws.amazon.com/network-firewall/"
+    },
+    "aws-waf": {
+      "category": "web-application-firewalls",
+      "licence": "proprietary service",
+      "name": "AWS WAF",
+      "status": "active",
+      "url": "https://aws.amazon.com/waf/"
+    },
+    "azure-firewall": {
+      "category": "network-firewalls",
+      "licence": "proprietary service",
+      "name": "Azure Firewall",
+      "status": "active",
+      "url": "https://azure.microsoft.com/en-us/products/azure-firewall"
+    },
+    "azure-web-application-firewall": {
+      "category": "web-application-firewalls",
+      "licence": "proprietary service",
+      "name": "Azure Web Application Firewall",
+      "status": "active",
+      "url": "https://azure.microsoft.com/en-us/products/web-application-firewall"
+    },
+    "beyondtrust": {
+      "category": "privileged-access",
+      "licence": "proprietary",
+      "name": "BeyondTrust",
+      "status": "active",
+      "url": "https://www.beyondtrust.com/"
+    },
+    "calico": {
+      "category": "network-plugin",
+      "licence": "Apache-2.0; enterprise editions are commercial",
+      "name": "Calico",
+      "status": "active",
+      "url": "https://docs.tigera.io/calico/latest/about/"
+    },
+    "cato-networks-sase": {
+      "aliases": [
+        "Cato Networks"
+      ],
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Cato SASE Cloud",
+      "status": "active",
+      "url": "https://www.catonetworks.com/"
+    },
+    "check-point-quantum": {
+      "category": "network-firewalls",
+      "licence": "proprietary",
+      "name": "Check Point Quantum",
+      "status": "active",
+      "url": "https://www.checkpoint.com/quantum/"
+    },
+    "cilium": {
+      "category": "network-plugin",
+      "licence": "Apache-2.0",
+      "name": "Cilium",
+      "status": "active",
+      "url": "https://cilium.io/"
+    },
+    "cisco-secure-access": {
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Cisco Secure Access",
+      "status": "active",
+      "url": "https://www.cisco.com/site/us/en/products/security/secure-access/index.html"
+    },
+    "cisco-secure-firewall": {
+      "category": "network-firewalls",
+      "licence": "proprietary",
+      "name": "Cisco Secure Firewall",
+      "status": "active",
+      "url": "https://www.cisco.com/site/us/en/products/security/firewalls/index.html"
+    },
+    "cloud-hypervisor": {
+      "category": "microvm",
+      "licence": "Apache-2.0 or BSD-3-Clause",
+      "name": "Cloud Hypervisor",
+      "status": "active",
+      "url": "https://www.cloudhypervisor.org/"
+    },
+    "cloudflare-one": {
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Cloudflare One",
+      "status": "active",
+      "url": "https://www.cloudflare.com/zero-trust/"
+    },
+    "cloudflare-waf": {
+      "category": "web-application-firewalls",
+      "licence": "proprietary service",
+      "name": "Cloudflare WAF",
+      "status": "active",
+      "url": "https://www.cloudflare.com/application-services/products/waf/"
+    },
+    "containerd": {
+      "category": "container-runtimes",
+      "licence": "Apache-2.0",
+      "name": "containerd",
+      "status": "active",
+      "url": "https://containerd.io/"
+    },
+    "coraza": {
+      "category": "web-application-firewalls",
+      "licence": "Apache-2.0",
+      "name": "Coraza",
+      "status": "active",
+      "url": "https://coraza.io/"
+    },
+    "cyberark": {
+      "category": "privileged-access",
+      "licence": "proprietary",
+      "name": "CyberArk",
+      "status": "active",
+      "url": "https://www.cyberark.com/"
+    },
+    "delinea": {
+      "category": "privileged-access",
+      "licence": "proprietary",
+      "name": "Delinea",
+      "status": "active",
+      "url": "https://delinea.com/"
+    },
+    "docker": {
+      "category": "container-runtime",
+      "licence": "Apache-2.0 (Moby engine); Docker Desktop under its own terms",
+      "name": "Docker",
+      "status": "active",
+      "url": "https://www.docker.com/"
+    },
+    "evolveum-midpoint": {
+      "category": "identity-governance",
+      "licence": "EUPL-1.2",
+      "name": "Evolveum midPoint",
+      "status": "active",
+      "url": "https://evolveum.com/midpoint/"
+    },
+    "f5-big-ip-advanced-waf": {
+      "category": "web-application-firewalls",
+      "licence": "proprietary",
+      "name": "F5 BIG-IP Advanced WAF",
+      "status": "active",
+      "url": "https://www.f5.com/products/big-ip-services/advanced-waf"
+    },
+    "fastly-next-gen-waf": {
+      "category": "web-application-firewalls",
+      "licence": "proprietary service",
+      "name": "Fastly Next-Gen WAF",
+      "status": "active",
+      "url": "https://www.fastly.com/products/web-application-api-protection"
+    },
+    "firecracker": {
+      "category": "microvm",
+      "licence": "Apache-2.0",
+      "name": "Firecracker",
+      "status": "active",
+      "url": "https://firecracker-microvm.github.io/"
+    },
+    "fortinet-fortigate": {
+      "category": "network-firewalls",
+      "licence": "proprietary",
+      "name": "Fortinet FortiGate",
+      "status": "active",
+      "url": "https://www.fortinet.com/products/next-generation-firewall"
+    },
+    "fortinet-fortiweb": {
+      "category": "web-application-firewalls",
+      "licence": "proprietary",
+      "name": "Fortinet FortiWeb",
+      "status": "active",
+      "url": "https://www.fortinet.com/products/web-application-firewall/fortiweb"
+    },
+    "google-cloud-armor": {
+      "category": "web-application-firewalls",
+      "licence": "proprietary service",
+      "name": "Google Cloud Armor",
+      "status": "active",
+      "url": "https://cloud.google.com/security/products/armor"
+    },
+    "google-cloud-identity": {
+      "category": "workforce-identity-providers",
+      "licence": "proprietary service",
+      "name": "Google Cloud Identity",
+      "status": "active",
+      "url": "https://cloud.google.com/identity"
+    },
+    "google-cloud-ngfw": {
+      "category": "network-firewalls",
+      "licence": "proprietary service",
+      "name": "Google Cloud Next Generation Firewall",
+      "status": "active",
+      "url": "https://cloud.google.com/firewall"
+    },
+    "gvisor": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "gVisor",
+      "status": "active",
+      "url": "https://gvisor.dev/"
+    },
+    "hashicorp-vault": {
+      "category": "secrets",
+      "licence": "BUSL-1.1; enterprise editions are commercial",
+      "name": "HashiCorp Vault",
+      "status": "active",
+      "url": "https://developer.hashicorp.com/vault"
+    },
+    "imperva-waf": {
+      "category": "web-application-firewalls",
+      "licence": "proprietary",
+      "name": "Imperva Web Application Firewall",
+      "status": "active",
+      "url": "https://www.imperva.com/products/web-application-firewall-waf/"
+    },
+    "jumpcloud": {
+      "category": "workforce-identity-providers",
+      "licence": "proprietary service",
+      "name": "JumpCloud",
+      "status": "active",
+      "url": "https://jumpcloud.com/"
+    },
+    "juniper-srx": {
+      "category": "network-firewalls",
+      "licence": "proprietary",
+      "name": "Juniper SRX",
+      "status": "active",
+      "url": "https://www.juniper.net/us/en/products/security/srx-series.html"
+    },
+    "kata-containers": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "Kata Containers",
+      "status": "active",
+      "url": "https://katacontainers.io/"
+    },
+    "keycloak": {
+      "category": "workforce-identity-providers",
+      "licence": "Apache-2.0",
+      "name": "Keycloak",
+      "status": "active",
+      "url": "https://www.keycloak.org/"
+    },
+    "microsoft-entra-external-id": {
+      "category": "customer-identity",
+      "licence": "proprietary service",
+      "name": "Microsoft Entra External ID",
+      "status": "active",
+      "url": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id"
+    },
+    "microsoft-entra-id": {
+      "category": "workforce-identity-providers",
+      "licence": "proprietary service",
+      "name": "Microsoft Entra ID",
+      "status": "active",
+      "url": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id"
+    },
+    "modsecurity": {
+      "category": "web-application-firewalls",
+      "licence": "Apache-2.0",
+      "name": "ModSecurity",
+      "status": "active",
+      "url": "https://github.com/owasp-modsecurity/ModSecurity"
+    },
+    "netskope-one": {
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Netskope One",
+      "status": "active",
+      "url": "https://www.netskope.com/netskope-one"
+    },
+    "nftables": {
+      "category": "network-firewalls",
+      "licence": "GPL-2.0",
+      "name": "nftables",
+      "status": "active",
+      "url": "https://netfilter.org/projects/nftables/"
+    },
+    "okta-workforce-identity": {
+      "category": "workforce-identity-providers",
+      "licence": "proprietary service",
+      "name": "Okta Workforce Identity",
+      "status": "active",
+      "url": "https://www.okta.com/workforce-identity/"
+    },
+    "omada": {
+      "category": "identity-governance",
+      "licence": "proprietary",
+      "name": "Omada",
+      "status": "active",
+      "url": "https://omadaidentity.com/"
+    },
+    "openbao": {
+      "category": "secrets",
+      "licence": "MPL-2.0",
+      "name": "OpenBao",
+      "status": "active",
+      "url": "https://openbao.org/"
+    },
+    "opnsense": {
+      "category": "network-firewalls",
+      "licence": "BSD-2-Clause",
+      "name": "OPNsense",
+      "status": "active",
+      "url": "https://opnsense.org/"
+    },
+    "ory": {
+      "category": "customer-identity",
+      "licence": "Apache-2.0; hosted service commercial",
+      "name": "Ory",
+      "status": "active",
+      "url": "https://www.ory.sh/"
+    },
+    "palo-alto-networks-ngfw": {
+      "aliases": [
+        "Palo Alto Networks"
+      ],
+      "category": "network-firewalls",
+      "licence": "proprietary",
+      "name": "Palo Alto Networks next-generation firewalls",
+      "status": "active",
+      "url": "https://www.paloaltonetworks.com/network-security/next-generation-firewall"
+    },
+    "pfsense-ce": {
+      "category": "network-firewalls",
+      "licence": "Apache-2.0",
+      "name": "pfSense Community Edition",
+      "status": "active",
+      "url": "https://www.pfsense.org/"
+    },
+    "ping-identity": {
+      "category": "workforce-identity-providers",
+      "licence": "proprietary",
+      "name": "Ping Identity",
+      "status": "active",
+      "url": "https://www.pingidentity.com/"
+    },
+    "podman": {
+      "category": "container-runtime",
+      "licence": "Apache-2.0",
+      "name": "Podman",
+      "status": "active",
+      "url": "https://github.com/containers/podman"
+    },
+    "prisma-access": {
+      "aliases": [
+        "Palo Alto Networks Prisma Access"
+      ],
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Prisma Access",
+      "status": "active",
+      "url": "https://www.paloaltonetworks.com/sase/access"
+    },
+    "sailpoint": {
+      "category": "identity-governance",
+      "licence": "proprietary",
+      "name": "SailPoint",
+      "status": "active",
+      "url": "https://www.sailpoint.com/"
+    },
+    "saviynt": {
+      "category": "identity-governance",
+      "licence": "proprietary service",
+      "name": "Saviynt",
+      "status": "active",
+      "url": "https://saviynt.com/"
+    },
+    "squid": {
+      "category": "forward-proxy",
+      "licence": "GPL-2.0-or-later",
+      "name": "Squid",
+      "status": "active",
+      "url": "https://www.squid-cache.org/"
+    },
+    "teleport": {
+      "category": "access-platforms",
+      "licence": "AGPL-3.0 community edition and commercial",
+      "name": "Teleport",
+      "status": "active",
+      "url": "https://goteleport.com/"
+    },
+    "wasmedge": {
+      "category": "webassembly",
+      "licence": "Apache-2.0",
+      "name": "WasmEdge",
+      "status": "active",
+      "url": "https://wasmedge.org/"
+    },
+    "wasmtime": {
+      "category": "webassembly",
+      "licence": "Apache-2.0 with LLVM exception",
+      "name": "Wasmtime",
+      "status": "active",
+      "url": "https://wasmtime.dev/"
+    },
+    "zscaler-zero-trust-exchange": {
+      "aliases": [
+        "Zscaler"
+      ],
+      "category": "security-service-edge-and-sase-platforms",
+      "licence": "proprietary service",
+      "name": "Zscaler Zero Trust Exchange",
+      "status": "active",
+      "url": "https://www.zscaler.com/products-and-solutions/zero-trust-exchange-zte"
+    }
+  },
+  "schema_version": "1.0",
+  "sources": {
+    "agent-payments-protocol-ap2": {
+      "aliases": [
+        "AP2"
+      ],
+      "citation": "Agent Payments Protocol (AP2). Specification, FIDO Alliance (from Google).",
+      "kind": "specification",
+      "label": "Agent Payments Protocol (AP2)"
+    },
+    "ahlemann-2012-strategic-enterprise-architecture": {
+      "citation": "Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise Architecture Management*. Springer, 2012.",
+      "kind": "book",
+      "title": "Strategic Enterprise Architecture Management",
+      "year": 2012
+    },
+    "aicpa-2022-trust-services-criteria": {
+      "citation": "AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy*. 2017, revised points of focus 2022.",
+      "kind": "web",
+      "title": "Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy",
+      "year": 2022
+    },
+    "amazon-web-services-aws-security-reference": {
+      "citation": "Amazon Web Services. *AWS Security Reference Architecture*; *AWS Foundational Security Best Practices*; documentation of AWS WAF and AWS Network Firewall.",
+      "kind": "documentation",
+      "title": "AWS Security Reference Architecture"
+    },
+    "anthropic-2026-detecting-preventing-distillation": {
+      "citation": "Anthropic. \"Detecting and Preventing Distillation Attacks\". 23 February 2026.",
+      "kind": "article",
+      "title": "Detecting and Preventing Distillation Attacks",
+      "year": 2026
+    },
+    "atchison-2020-architecting-scale-how": {
+      "citation": "Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk in the Cloud*. 2nd edition. O'Reilly, 2020.",
+      "kind": "book",
+      "title": "Architecting for Scale: How to Maintain High Availability and Manage Risk in the Cloud",
+      "year": 2020
+    },
+    "australian-signals-directorate-2026-careful-adoption-agentic": {
+      "citation": "Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.",
+      "kind": "web",
+      "title": "Careful Adoption of Agentic AI Services",
+      "year": 2026
+    },
+    "ball-2022-hacking-apis-breaking": {
+      "citation": "Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press, 2022.",
+      "kind": "book",
+      "title": "Hacking APIs: Breaking Web Application Programming Interfaces",
+      "year": 2022
+    },
+    "beckers-2015-pattern-security-requirements": {
+      "citation": "Beckers, K. *Pattern and Security Requirements: Engineering-Based Establishment of Security Standards*. Springer, 2015.",
+      "kind": "book",
+      "title": "Pattern and Security Requirements: Engineering-Based Establishment of Security Standards",
+      "year": 2015
+    },
+    "boyens-2022-cybersecurity-supply-chain": {
+      "citation": "Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations*. NIST SP 800-161 Revision 1, 2022.",
+      "kind": "report",
+      "title": "Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations",
+      "year": 2022
+    },
+    "briggs-2017-enterprise-cloud-strategy": {
+      "aliases": [
+        "*Enterprise Cloud Strategy*"
+      ],
+      "citation": "Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.",
+      "kind": "book",
+      "title": "Enterprise Cloud Strategy",
+      "year": 2017
+    },
+    "burns-2018-managing-kubernetes-operating": {
+      "citation": "Burns, B. and Tracey, C. *Managing Kubernetes: Operating Kubernetes Clusters in the Real World*. O'Reilly, 2018.",
+      "kind": "book",
+      "title": "Managing Kubernetes: Operating Kubernetes Clusters in the Real World",
+      "year": 2018
+    },
+    "ca-browser-forum-tls-baseline-requirements": {
+      "citation": "CA/Browser Forum. *Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates*. Current version.",
+      "kind": "standard",
+      "label": "CA/Browser Forum Baseline Requirements",
+      "title": "Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates"
+    },
+    "cis-benchmarks": {
+      "citation": "Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.",
+      "kind": "guideline",
+      "label": "CIS Benchmarks",
+      "title": "CIS Benchmarks",
+      "url": "https://www.cisecurity.org/cis-benchmarks",
+      "year": 2026
+    },
+    "cis-controls-8-1": {
+      "aliases": [
+        "CIS Controls"
+      ],
+      "citation": "Center for Internet Security. *CIS Critical Security Controls Version 8.1*. CIS, 2024.",
+      "kind": "framework",
+      "label": "CIS Critical Security Controls",
+      "title": "CIS Critical Security Controls Version 8.1",
+      "year": 2024
+    },
+    "cisa-zero-trust-maturity-model-2": {
+      "citation": "Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0, 2023.",
+      "kind": "framework",
+      "label": "Zero Trust Maturity Model",
+      "title": "Zero Trust Maturity Model",
+      "year": 2023
+    },
+    "cloud-security-alliance-cloud-controls-matrix": {
+      "aliases": [
+        "Cloud Controls Matrix",
+        "CCM"
+      ],
+      "citation": "Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative Questionnaire (CAIQ)*.",
+      "kind": "web",
+      "title": "Cloud Controls Matrix (CCM)"
+    },
+    "csa-security-guidance-5": {
+      "citation": "Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5*. CSA, 2024.",
+      "kind": "guideline",
+      "label": "CSA Security Guidance",
+      "title": "Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5",
+      "year": 2024
+    },
+    "dama-international-2017-dama-dmbok-data": {
+      "citation": "DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd edition, 2017.",
+      "kind": "web",
+      "title": "DAMA-DMBOK: Data Management Body of Knowledge",
+      "year": 2017
+    },
+    "datta-2026-waaa-web-adversaries": {
+      "citation": "Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. \"WAAA! Web Adversaries Against Web Agents\". arXiv:2605.05509, 2026.",
+      "kind": "article",
+      "title": "WAAA! Web Adversaries Against Web Agents",
+      "year": 2026
+    },
+    "dwork-2014-algorithmic-foundations-differential": {
+      "citation": "Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Foundations and Trends in Theoretical Computer Science, 2014.",
+      "kind": "book",
+      "title": "The Algorithmic Foundations of Differential Privacy",
+      "year": 2014
+    },
+    "edpb-2020-guidelines-05-2020": {
+      "citation": "European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*. 2020.",
+      "kind": "guideline",
+      "title": "Guidelines 05/2020 on Consent under Regulation 2016/679",
+      "year": 2020
+    },
+    "enisa-2019-pseudonymisation-techniques": {
+      "citation": "European Union Agency for Cybersecurity. *Pseudonymisation Techniques and Best Practices*. ENISA, 2019.",
+      "kind": "guideline",
+      "title": "Pseudonymisation Techniques and Best Practices",
+      "year": 2019
+    },
+    "enisa-ecsf": {
+      "aliases": [
+        "ECSF"
+      ],
+      "citation": "European Union Agency for Cybersecurity. *European Cybersecurity Skills Framework (ECSF)*. ENISA, 2022.",
+      "kind": "framework",
+      "label": "European Cybersecurity Skills Framework",
+      "title": "European Cybersecurity Skills Framework (ECSF)",
+      "year": 2022
+    },
+    "etsi-en-303-645": {
+      "citation": "European Telecommunications Standards Institute. *ETSI EN 303 645: Cyber Security for Consumer Internet of Things — Baseline Requirements*. ETSI, current version.",
+      "kind": "standard",
+      "label": "ETSI EN 303 645",
+      "title": "ETSI EN 303 645: Cyber Security for Consumer Internet of Things — Baseline Requirements"
+    },
+    "etsi-en-304-223": {
+      "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
+      "kind": "standard",
+      "label": "ETSI EN 304 223",
+      "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
+      "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
+      "year": 2025
+    },
+    "eu-directive-2022-2555": {
+      "aliases": [
+        "NIS2",
+        "NIS2 Directive"
+      ],
+      "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
+      "kind": "law",
+      "label": "Directive (EU) 2022/2555",
+      "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
+      "year": 2022
+    },
+    "eu-regulation-2016-679": {
+      "aliases": [
+        "GDPR"
+      ],
+      "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
+      "kind": "law",
+      "label": "Regulation (EU) 2016/679",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "year": 2016
+    },
+    "eu-regulation-2022-2554": {
+      "aliases": [
+        "Digital Operational Resilience Act",
+        "DORA"
+      ],
+      "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
+      "kind": "law",
+      "label": "Regulation (EU) 2022/2554",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "year": 2022
+    },
+    "eu-regulation-2023-2854": {
+      "aliases": [
+        "Data Act"
+      ],
+      "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
+      "kind": "law",
+      "label": "Regulation (EU) 2023/2854",
+      "title": "Data Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
+      "year": 2023
+    },
+    "eu-regulation-2024-1183": {
+      "aliases": [
+        "eIDAS 2.0"
+      ],
+      "citation": "European Union. *Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework*. 2024.",
+      "kind": "law",
+      "label": "Regulation (EU) 2024/1183",
+      "title": "Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework",
+      "year": 2024
+    },
+    "eu-regulation-2024-1689": {
+      "aliases": [
+        "EU AI Act",
+        "Artificial Intelligence Act",
+        "Regulation (EU) 2024/1689"
+      ],
+      "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
+      "kind": "law",
+      "label": "AI Act",
+      "status": "current",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "year": 2026
+    },
+    "eu-regulation-2024-2847": {
+      "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
+      "kind": "law",
+      "label": "Regulation (EU) 2024/2847",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+      "year": 2024
+    },
+    "fbi-2025-north-korean-it-workers": {
+      "citation": "Federal Bureau of Investigation and partners. Public service announcements on North Korean IT workers posing as remote employees. 2022–2025.",
+      "kind": "web",
+      "year": 2025
+    },
+    "fernandez-2013-security-patterns-practice": {
+      "citation": "Fernandez, E. B. *Security Patterns in Practice: Designing Secure Architectures Using Software Patterns*. Wiley, 2013.",
+      "kind": "book",
+      "title": "Security Patterns in Practice: Designing Secure Architectures Using Software Patterns",
+      "year": 2013
+    },
+    "ferraiolo-2007-role-based-access": {
+      "citation": "Ferraiolo, D. F., Kuhn, D. R. and Chandramouli, R. *Role-Based Access Control*, 2nd ed. Artech House, 2007.",
+      "kind": "book",
+      "title": "Role-Based Access Control",
+      "year": 2007
+    },
+    "fido2-passkeys": {
+      "aliases": [
+        "passkeys"
+      ],
+      "citation": "FIDO Alliance. *Passkeys and FIDO2 specifications*. FIDO Alliance, current versions.",
+      "kind": "specification",
+      "label": "FIDO2",
+      "title": "Passkeys and FIDO2 specifications"
+    },
+    "fips-140-3": {
+      "citation": "National Institute of Standards and Technology. *Security Requirements for Cryptographic Modules*. FIPS 140-3, 2019.",
+      "kind": "standard",
+      "label": "FIPS 140-3",
+      "title": "Security Requirements for Cryptographic Modules",
+      "year": 2019
+    },
+    "fips-203": {
+      "aliases": [
+        "ML-KEM"
+      ],
+      "citation": "National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation Mechanism Standard*. FIPS 203, 2024.",
+      "kind": "standard",
+      "label": "FIPS 203",
+      "title": "Module-Lattice-Based Key-Encapsulation Mechanism Standard",
+      "year": 2024
+    },
+    "fips-204": {
+      "aliases": [
+        "ML-DSA"
+      ],
+      "citation": "National Institute of Standards and Technology. *Module-Lattice-Based Digital Signature Standard*. FIPS 204, 2024.",
+      "kind": "standard",
+      "label": "FIPS 204",
+      "title": "Module-Lattice-Based Digital Signature Standard",
+      "year": 2024
+    },
+    "fips-205": {
+      "aliases": [
+        "SLH-DSA"
+      ],
+      "citation": "National Institute of Standards and Technology. *Stateless Hash-Based Digital Signature Standard*. FIPS 205, 2024.",
+      "kind": "standard",
+      "label": "FIPS 205",
+      "title": "Stateless Hash-Based Digital Signature Standard",
+      "year": 2024
+    },
+    "fournier-2024-platform-engineering-technical": {
+      "citation": "Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly Media, 2024.",
+      "kind": "book",
+      "title": "Platform Engineering: A Guide for Technical, Product, and People Leaders",
+      "year": 2024
+    },
+    "freund-2014-measuring-managing-information": {
+      "citation": "Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*. Butterworth-Heinemann, 2014.",
+      "kind": "web",
+      "title": "Measuring and Managing Information Risk: A FAIR Approach",
+      "year": 2014
+    },
+    "google-cloud-enterprise-foundations-blueprint": {
+      "citation": "Google Cloud. *Enterprise foundations blueprint*; documentation of Google Cloud Armor, Cloud Next Generation Firewall and Security Command Center.",
+      "kind": "documentation",
+      "title": "Enterprise foundations blueprint"
+    },
+    "haigh-2026-major-step-change": {
+      "citation": "Haigh, P. \"A Major Step Change in AI's Offensive Cyber Capability Demands a Response\". National Cyber Security Centre UK, 1 December 2026.",
+      "kind": "article",
+      "title": "A Major Step Change in AI's Offensive Cyber Capability Demands a Response",
+      "year": 2026
+    },
+    "hohpe-2020-software-architect-elevator": {
+      "citation": "Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.",
+      "kind": "book",
+      "title": "The Software Architect Elevator",
+      "year": 2020
+    },
+    "hubbard-2023-how-measure-anything": {
+      "citation": "Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed. Wiley, 2023.",
+      "kind": "book",
+      "title": "How to Measure Anything in Cybersecurity Risk",
+      "year": 2023
+    },
+    "huyen-2025-ai-engineering-building": {
+      "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "AI Engineering: Building Applications with Foundation Models",
+      "year": 2025
+    },
+    "iec-62443": {
+      "citation": "International Electrotechnical Commission. *IEC 62443, Security for industrial automation and control systems* (series). IEC, current parts.",
+      "kind": "standard",
+      "label": "IEC 62443",
+      "title": "IEC 62443, Security for industrial automation and control systems"
+    },
+    "iso-22301": {
+      "aliases": [
+        "ISO 22301"
+      ],
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "edition": "2019",
+      "kind": "standard",
+      "label": "ISO 22301:2019",
+      "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
+      "url": "https://www.iso.org/standard/22301",
+      "year": 2019
+    },
+    "iso-iec-27001": {
+      "aliases": [
+        "ISO/IEC 27001"
+      ],
+      "citation": "ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 27001:2022",
+      "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
+      "url": "https://www.iso.org/standard/27001",
+      "year": 2022
+    },
+    "iso-iec-27002": {
+      "citation": "ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 27002:2022",
+      "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Controls",
+      "url": "https://www.iso.org/standard/75652.html",
+      "year": 2022
+    },
+    "iso-iec-27004": {
+      "citation": "ISO/IEC 27004:2016, *Information technology — Security techniques — Information security management — Monitoring, measurement, analysis and evaluation*.",
+      "edition": "2016",
+      "kind": "standard",
+      "label": "ISO/IEC 27004",
+      "title": "Information technology — Security techniques — Information security management — Monitoring, measurement, analysis and evaluation",
+      "year": 2016
+    },
+    "iso-iec-27005": {
+      "citation": "ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.",
+      "edition": "2022",
+      "kind": "standard",
+      "label": "ISO/IEC 27005:2022",
+      "title": "Guidance on Managing Information Security Risks",
+      "url": "https://www.iso.org/standard/80585.html",
+      "year": 2022
+    },
+    "iso-iec-27017": {
+      "citation": "ISO/IEC 27017:2015. *Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.",
+      "kind": "standard",
+      "label": "ISO/IEC 27017:2015",
+      "title": "Information Technology — Security Techniques — Code of Practice for Information Security Controls Based on ISO/IEC 27002 for Cloud Services",
+      "url": "https://www.iso.org/standard/43757.html",
+      "year": 2015
+    },
+    "iso-iec-27018": {
+      "citation": "ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.",
+      "kind": "standard",
+      "label": "ISO/IEC 27018:2025",
+      "title": "Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors",
+      "url": "https://www.iso.org/standard/27018",
+      "year": 2025
+    },
+    "iso-iec-27036-series": {
+      "aliases": [
+        "ISO/IEC 27036"
+      ],
+      "citation": "ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.",
+      "kind": "standard",
+      "label": "ISO/IEC 27036 series",
+      "title": "Cybersecurity — Supplier Relationships"
+    },
+    "iso-iec-27701": {
+      "citation": "ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC 27701:2025",
+      "title": "Privacy Information Management Systems — Requirements and Guidance",
+      "year": 2025
+    },
+    "iso-iec-31700-1": {
+      "citation": "ISO/IEC 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services — Part 1: High-level requirements*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 31700-1",
+      "title": "Consumer protection — Privacy by design for consumer goods and services — Part 1: High-level requirements",
+      "year": 2023
+    },
+    "iso-iec-42001": {
+      "aliases": [
+        "ISO/IEC 42001"
+      ],
+      "citation": "ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 42001:2023",
+      "title": "Information Technology — Artificial Intelligence — Management System",
+      "url": "https://www.iso.org/standard/42001",
+      "year": 2023
+    },
+    "iso-iec-42005": {
+      "aliases": [
+        "ISO/IEC 42005"
+      ],
+      "citation": "ISO/IEC 42005:2025. *Information Technology — Artificial Intelligence — AI System Impact Assessment*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC 42005:2025",
+      "title": "Information Technology — Artificial Intelligence — AI System Impact Assessment",
+      "url": "https://www.iso.org/standard/42005",
+      "year": 2025
+    },
+    "johnsson-2019-secure-design": {
+      "citation": "Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.",
+      "kind": "book",
+      "title": "Secure by Design",
+      "year": 2019
+    },
+    "jones-2020-oauth-2-0": {
+      "citation": "Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*. IETF RFC 8693, 2020.",
+      "kind": "web",
+      "title": "OAuth 2.0 Token Exchange",
+      "year": 2020
+    },
+    "linddun": {
+      "citation": "Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: Privacy Threat Modeling Framework*. DistriNet, KU Leuven, current version.",
+      "kind": "framework",
+      "label": "LINDDUN",
+      "title": "LINDDUN: Privacy Threat Modeling Framework"
+    },
+    "luk-a-2018-kubernetes-action": {
+      "citation": "Lukša, M. *Kubernetes in Action*. Manning, 2018.",
+      "kind": "book",
+      "title": "Kubernetes in Action",
+      "year": 2018
+    },
+    "madden-2020-api-security-action": {
+      "citation": "Madden, N. *API Security in Action*. Manning, 2020.",
+      "kind": "book",
+      "title": "API Security in Action",
+      "year": 2020
+    },
+    "market-security-open-source-projects": {
+      "citation": "Open-source projects, from their repositories: Calico, Cilium, Cloud Hypervisor, containerd, Docker, Evolveum midPoint, Firecracker, gVisor, Kata Containers, Keycloak, nftables, OpenBao, OPNsense, Ory, pfSense Community Edition, Podman, Squid, WasmEdge, Wasmtime.",
+      "kind": "documentation"
+    },
+    "market-security-vendors": {
+      "citation": "Vendors, from their product documentation: Akamai, Amazon Cognito, Auth0, BeyondTrust, Cato Networks, Check Point, Cisco, Cloudflare, CyberArk, Delinea, F5, Fastly, Fortinet, HashiCorp Vault, Imperva, JumpCloud, Juniper Networks, Netskope, Okta, Omada, Palo Alto Networks, Ping Identity, SailPoint, Saviynt, Teleport, Zscaler.",
+      "kind": "documentation"
+    },
+    "market-waf-rule-engines": {
+      "citation": "OWASP Foundation. *OWASP Core Rule Set*; Coraza and ModSecurity projects.",
+      "kind": "documentation",
+      "title": "OWASP Core Rule Set"
+    },
+    "meunier-2026-http-message-signatures": {
+      "citation": "Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft draft-ietf-webbotauth-httpsig-protocol-01, October 2026.",
+      "kind": "web",
+      "title": "HTTP Message Signatures for Automated Traffic",
+      "year": 2026
+    },
+    "meyer-2026-when-malware-borrows": {
+      "citation": "Meyer, D. \"When Malware Borrows Your AI Coding Agent to Find Your Secrets\". Checkmarx Zero, 29 October 2026.",
+      "kind": "article",
+      "title": "When Malware Borrows Your AI Coding Agent to Find Your Secrets",
+      "year": 2026
+    },
+    "microsoft-2026-lessons-59-linux": {
+      "citation": "Microsoft. \"Lessons from 59 Linux Kernel Bug Reports\". Microsoft Security Blog, 11 November 2026.",
+      "kind": "article",
+      "title": "Lessons from 59 Linux Kernel Bug Reports",
+      "year": 2026
+    },
+    "microsoft-microsoft-cybersecurity-reference": {
+      "citation": "Microsoft. *Microsoft Cybersecurity Reference Architectures*; *Microsoft cloud security benchmark*; documentation of Azure Web Application Firewall, Azure Firewall, Microsoft Entra ID and Microsoft Entra External ID.",
+      "kind": "documentation",
+      "title": "Microsoft Cybersecurity Reference Architectures"
+    },
+    "mitre-atlas-adversarial-threat": {
+      "aliases": [
+        "ATLAS"
+      ],
+      "citation": "MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.",
+      "kind": "framework",
+      "label": "MITRE ATLAS",
+      "title": "ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems"
+    },
+    "mitre-attack": {
+      "aliases": [
+        "ATT&CK"
+      ],
+      "citation": "MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.",
+      "kind": "framework",
+      "label": "MITRE ATT&CK",
+      "title": "ATT&CK: Adversarial Tactics, Techniques and Common Knowledge"
+    },
+    "morris-infrastructure-as-code": {
+      "citation": "Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*, 3rd edition. O'Reilly Media, 2025.",
+      "kind": "book",
+      "label": "Kief Morris",
+      "title": "Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age",
+      "url": "https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed",
+      "year": 2025
+    },
+    "nist-2020-nist-privacy-framework": {
+      "citation": "National Institute of Standards and Technology. *NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management*, version 1.0. 2020.",
+      "kind": "framework",
+      "label": "NIST Privacy Framework 1.0",
+      "title": "NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management",
+      "year": 2020
+    },
+    "nist-2023-artificial-intelligence-risk": {
+      "aliases": [
+        "NIST AI RMF 1.0",
+        "NIST's AI Risk Management Framework",
+        "AI RMF 1.0"
+      ],
+      "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.",
+      "kind": "framework",
+      "label": "NIST AI RMF",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "year": 2023
+    },
+    "nist-2024-artificial-intelligence-risk": {
+      "aliases": [
+        "Generative AI Profile"
+      ],
+      "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
+      "kind": "framework",
+      "label": "NIST AI 600-1",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+      "year": 2024
+    },
+    "nist-2024-measurement-information-security": {
+      "citation": "National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.",
+      "kind": "report",
+      "title": "Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures",
+      "year": 2024
+    },
+    "nist-2025-cybersecurity-framework-profile": {
+      "citation": "National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.",
+      "kind": "report",
+      "title": "Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)",
+      "year": 2025
+    },
+    "nist-csf-2": {
+      "aliases": [
+        "CSF 2.0",
+        "NIST CSF 2.0",
+        "NIST Cybersecurity Framework"
+      ],
+      "citation": "National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.",
+      "kind": "framework",
+      "label": "NIST Cybersecurity Framework 2.0",
+      "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "year": 2024
+    },
+    "nist-ir-8547": {
+      "citation": "National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography Standards*. NIST IR 8547, 2026.",
+      "kind": "report",
+      "label": "NIST IR 8547",
+      "title": "Transition to Post-Quantum Cryptography Standards",
+      "year": 2026
+    },
+    "nist-oscal": {
+      "citation": "National Institute of Standards and Technology. *Open Security Controls Assessment Language (OSCAL)*. NIST, current version.",
+      "kind": "specification",
+      "label": "OSCAL",
+      "title": "Open Security Controls Assessment Language (OSCAL)"
+    },
+    "nist-sp-1800-35": {
+      "aliases": [
+        "SP 1800-35"
+      ],
+      "citation": "National Cybersecurity Center of Excellence. *Implementing a Zero Trust Architecture*. NIST Special Publication 1800-35.",
+      "kind": "guideline",
+      "label": "NIST SP 1800-35",
+      "title": "Implementing a Zero Trust Architecture"
+    },
+    "nist-sp-800-111": {
+      "aliases": [
+        "SP 800-111"
+      ],
+      "citation": "Scarfone, K., Souppaya, M. and Sexton, M. *Guide to Storage Encryption Technologies for End User Devices*. NIST Special Publication 800-111, 2007.",
+      "kind": "guideline",
+      "label": "NIST SP 800-111",
+      "title": "Guide to Storage Encryption Technologies for End User Devices",
+      "year": 2007
+    },
+    "nist-sp-800-131ar2": {
+      "aliases": [
+        "SP 800-131A"
+      ],
+      "citation": "Barker, E. and Roginsky, A. *Transitioning the Use of Cryptographic Algorithms and Key Lengths*. NIST Special Publication 800-131A Revision 2, 2019.",
+      "kind": "guideline",
+      "label": "NIST SP 800-131A",
+      "title": "Transitioning the Use of Cryptographic Algorithms and Key Lengths",
+      "year": 2019
+    },
+    "nist-sp-800-160v1r1": {
+      "aliases": [
+        "SP 800-160"
+      ],
+      "citation": "Ross, R., Winstead, M. and McEvilley, M. *Engineering Trustworthy Secure Systems*. NIST Special Publication 800-160 Volume 1 Revision 1, 2022.",
+      "kind": "guideline",
+      "label": "NIST SP 800-160 Volume 1",
+      "title": "Engineering Trustworthy Secure Systems",
+      "year": 2022
+    },
+    "nist-sp-800-160v2r1": {
+      "aliases": [
+        "SP 800-160 Volume 2"
+      ],
+      "citation": "Ross, R., Pillitteri, V., Graubart, R., Bodeau, D. and McQuaid, R. *Developing Cyber-Resilient Systems: A Systems Security Engineering Approach*. NIST Special Publication 800-160 Volume 2 Revision 1, 2021.",
+      "kind": "guideline",
+      "label": "NIST SP 800-160 Volume 2",
+      "title": "Developing Cyber-Resilient Systems: A Systems Security Engineering Approach",
+      "year": 2021
+    },
+    "nist-sp-800-162": {
+      "aliases": [
+        "SP 800-162"
+      ],
+      "citation": "Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone, K. *Guide to Attribute Based Access Control (ABAC) Definition and Considerations*. NIST Special Publication 800-162, 2014.",
+      "kind": "guideline",
+      "label": "NIST SP 800-162",
+      "title": "Guide to Attribute Based Access Control (ABAC) Definition and Considerations",
+      "year": 2014
+    },
+    "nist-sp-800-184": {
+      "aliases": [
+        "SP 800-184"
+      ],
+      "citation": "Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184, 2016.",
+      "kind": "guideline",
+      "label": "NIST SP 800-184",
+      "title": "Guide for Cybersecurity Event Recovery",
+      "year": 2016
+    },
+    "nist-sp-800-190": {
+      "citation": "NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and Technology, 2017.",
+      "kind": "guideline",
+      "label": "NIST SP 800-190",
+      "title": "Application Container Security Guide",
+      "url": "https://csrc.nist.gov/pubs/sp/800/190/final",
+      "year": 2017
+    },
+    "nist-sp-800-207": {
+      "citation": "Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.",
+      "kind": "standard",
+      "label": "NIST SP 800-207",
+      "title": "Zero Trust Architecture",
+      "url": "https://doi.org/10.6028/NIST.SP.800-207",
+      "year": 2020
+    },
+    "nist-sp-800-30r1": {
+      "aliases": [
+        "SP 800-30"
+      ],
+      "citation": "Joint Task Force Transformation Initiative. *Guide for Conducting Risk Assessments*. NIST Special Publication 800-30 Revision 1, 2012.",
+      "kind": "guideline",
+      "label": "NIST SP 800-30",
+      "title": "Guide for Conducting Risk Assessments",
+      "year": 2012
+    },
+    "nist-sp-800-38g": {
+      "aliases": [
+        "SP 800-38G"
+      ],
+      "citation": "Dworkin, M. *Recommendation for Block Cipher Modes of Operation: Methods for Format-Preserving Encryption*. NIST Special Publication 800-38G, 2016.",
+      "kind": "guideline",
+      "label": "NIST SP 800-38G",
+      "title": "Recommendation for Block Cipher Modes of Operation: Methods for Format-Preserving Encryption",
+      "year": 2016
+    },
+    "nist-sp-800-41r1": {
+      "aliases": [
+        "SP 800-41"
+      ],
+      "citation": "Scarfone, K. and Hoffman, P. *Guidelines on Firewalls and Firewall Policy*. NIST Special Publication 800-41 Revision 1, 2009.",
+      "kind": "guideline",
+      "label": "NIST SP 800-41",
+      "title": "Guidelines on Firewalls and Firewall Policy",
+      "year": 2009
+    },
+    "nist-sp-800-53b": {
+      "aliases": [
+        "SP 800-53B"
+      ],
+      "citation": "Joint Task Force. *Control Baselines for Information Systems and Organizations*. NIST Special Publication 800-53B, 2020.",
+      "kind": "guideline",
+      "label": "NIST SP 800-53B",
+      "title": "Control Baselines for Information Systems and Organizations",
+      "year": 2020
+    },
+    "nist-sp-800-53r5": {
+      "aliases": [
+        "SP 800-53",
+        "NIST SP 800-53 Revision 5"
+      ],
+      "citation": "Joint Task Force. *Security and Privacy Controls for Information Systems and Organizations*. NIST Special Publication 800-53 Revision 5, 2020.",
+      "kind": "guideline",
+      "label": "NIST SP 800-53",
+      "title": "Security and Privacy Controls for Information Systems and Organizations",
+      "year": 2020
+    },
+    "nist-sp-800-55v2": {
+      "citation": "National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 2: Developing an Information Security Measurement Program*. NIST Special Publication 800-55 Volume 2, 2024.",
+      "kind": "guideline",
+      "label": "NIST SP 800-55 Volume 2",
+      "title": "Measurement Guide for Information Security, Volume 2: Developing an Information Security Measurement Program",
+      "year": 2024
+    },
+    "nist-sp-800-57p1": {
+      "citation": "Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*. NIST, May 2020.",
+      "kind": "standard",
+      "label": "NIST SP 800-57 Part 1",
+      "title": "NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General",
+      "url": "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final",
+      "year": 2020
+    },
+    "nist-sp-800-63-4": {
+      "aliases": [
+        "SP 800-63-4",
+        "SP 800-63",
+        "NIST SP 800-63"
+      ],
+      "citation": "National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special Publication 800-63-4, 2025.",
+      "kind": "guideline",
+      "label": "NIST SP 800-63-4",
+      "title": "Digital Identity Guidelines",
+      "year": 2025
+    },
+    "nist-sp-800-82r3": {
+      "aliases": [
+        "SP 800-82"
+      ],
+      "citation": "Stouffer, K. et al. *Guide to Operational Technology (OT) Security*. NIST Special Publication 800-82 Revision 3, 2023.",
+      "kind": "guideline",
+      "label": "NIST SP 800-82",
+      "title": "Guide to Operational Technology (OT) Security",
+      "year": 2023
+    },
+    "nist-sp-800-88r2": {
+      "aliases": [
+        "SP 800-88"
+      ],
+      "citation": "National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special Publication 800-88 Revision 2, 2025.",
+      "kind": "guideline",
+      "label": "NIST SP 800-88",
+      "title": "Guidelines for Media Sanitization",
+      "year": 2025
+    },
+    "nsa-cisa-kubernetes-hardening-guide": {
+      "citation": "National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes Hardening Guide*, version 1.2. 2022.",
+      "kind": "guideline",
+      "label": "Kubernetes Hardening Guide",
+      "title": "Kubernetes Hardening Guide",
+      "year": 2022
+    },
+    "ogsp-2025-owasp-top-10": {
+      "aliases": [
+        "Top 10 for Agentic Applications"
+      ],
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for Agentic Applications",
+      "title": "OWASP Top 10 for Agentic Applications for 2026",
+      "year": 2025
+    },
+    "ogsp-2026-owasp-top-10": {
+      "aliases": [
+        "Top 10 for LLM Applications"
+      ],
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for LLM Applications",
+      "title": "OWASP Top 10 for LLM Applications 2026",
+      "year": 2026
+    },
+    "owasp-2025-application-security-verification": {
+      "aliases": [
+        "ASVS"
+      ],
+      "citation": "OWASP. *Application Security Verification Standard*, version 5.0. 2025.",
+      "kind": "standard",
+      "label": "Application Security Verification Standard",
+      "title": "Application Security Verification Standard",
+      "year": 2025
+    },
+    "owasp-agentic-skills-top-10": {
+      "citation": "OWASP Foundation. *OWASP Agentic Skills Top 10*, version 1.0 (draft under review). OWASP, 2026.",
+      "kind": "guideline",
+      "label": "OWASP Agentic Skills Top 10",
+      "title": "OWASP Agentic Skills Top 10",
+      "year": 2026
+    },
+    "owasp-api-security-top-10-2023": {
+      "aliases": [
+        "API Security Top 10"
+      ],
+      "citation": "OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.",
+      "kind": "guideline",
+      "label": "OWASP API Security Top 10",
+      "title": "OWASP API Security Top 10 2023",
+      "year": 2023
+    },
+    "owasp-automated-threats": {
+      "citation": "OWASP Foundation. *OWASP Automated Threats to Web Applications*. OWASP, current version.",
+      "kind": "guideline",
+      "label": "OWASP Automated Threats to Web Applications",
+      "title": "OWASP Automated Threats to Web Applications"
+    },
+    "owasp-core-rule-set": {
+      "aliases": [
+        "Core Rule Set"
+      ],
+      "citation": "OWASP Foundation. *OWASP Core Rule Set*. OWASP, current version.",
+      "kind": "specification",
+      "label": "OWASP Core Rule Set",
+      "title": "OWASP Core Rule Set"
+    },
+    "owasp-masvs": {
+      "aliases": [
+        "Mobile Application Security Verification Standard"
+      ],
+      "citation": "OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE. OWASP, current version.",
+      "kind": "standard",
+      "label": "MASVS",
+      "title": "Mobile Application Security Verification Standard (MASVS)"
+    },
+    "owasp-top-10-2025": {
+      "aliases": [
+        "OWASP Top 10"
+      ],
+      "citation": "OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.",
+      "kind": "guideline",
+      "label": "OWASP Top 10:2025",
+      "title": "OWASP Top 10:2025",
+      "year": 2025
+    },
+    "pang-2019-zanzibar-google-s": {
+      "citation": "Pang, R. et al. \"Zanzibar: Google's Consistent, Global Authorization System\". *USENIX Annual Technical Conference*, 2019.",
+      "kind": "article",
+      "title": "Zanzibar: Google's Consistent, Global Authorization System",
+      "year": 2019
+    },
+    "parker-2025-architecting-security-agentic": {
+      "citation": "Parker, N. \"Architecting Security for Agentic Capabilities in Chrome\". Google Security Blog, 8 December 2025 (labelled example).",
+      "kind": "article",
+      "title": "Architecting Security for Agentic Capabilities in Chrome",
+      "year": 2025
+    },
+    "pci-dss-4-0-1": {
+      "aliases": [
+        "PCI DSS 4.0.1",
+        "Payment Card Industry Data Security Standard"
+      ],
+      "citation": "PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1*. PCI SSC, 2024.",
+      "kind": "standard",
+      "label": "PCI DSS",
+      "title": "Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1",
+      "year": 2024
+    },
+    "pci-dss-tokenization-guidelines": {
+      "citation": "PCI Security Standards Council. *Information Supplement: PCI DSS Tokenization Guidelines*. PCI SSC, 2011.",
+      "kind": "guideline",
+      "label": "PCI DSS Tokenization Guidelines",
+      "title": "Information Supplement: PCI DSS Tokenization Guidelines",
+      "year": 2011
+    },
+    "pci-mpoc": {
+      "aliases": [
+        "PCI MPoC"
+      ],
+      "citation": "PCI Security Standards Council. *Mobile Payments on COTS (MPoC) Standard*. PCI SSC, current version.",
+      "kind": "standard",
+      "label": "MPoC",
+      "title": "Mobile Payments on COTS (MPoC) Standard"
+    },
+    "pci-p2pe": {
+      "aliases": [
+        "PCI P2PE"
+      ],
+      "citation": "PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. PCI SSC, current version.",
+      "kind": "standard",
+      "label": "P2PE",
+      "title": "Point-to-Point Encryption (P2PE) Standard"
+    },
+    "pci-pts-poi": {
+      "aliases": [
+        "PTS POI"
+      ],
+      "citation": "PCI Security Standards Council. *PIN Transaction Security (PTS) Point of Interaction (POI) Modular Security Requirements*. PCI SSC, current version.",
+      "kind": "standard",
+      "label": "PCI PTS POI",
+      "title": "PIN Transaction Security (PTS) Point of Interaction (POI) Modular Security Requirements"
+    },
+    "php-group-2026-security-advisory-critical": {
+      "citation": "PHP Group. \"Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now\". php.net, 21 October 2026.",
+      "kind": "article",
+      "title": "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now",
+      "year": 2026
+    },
+    "rais-2024-zero-trust-networks": {
+      "citation": "Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in Untrusted Networks*, 2nd ed. O'Reilly, 2024.",
+      "kind": "book",
+      "title": "Zero Trust Networks: Building Secure Systems in Untrusted Networks",
+      "year": 2024
+    },
+    "ray-2024-policy-as-code": {
+      "citation": "Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.",
+      "kind": "book",
+      "title": "Policy as Code: Improving Cloud Native Security",
+      "year": 2024
+    },
+    "react-team-2025-critical-security-vulnerability": {
+      "citation": "React Team. \"Critical Security Vulnerability in React Server Components\". React Blog, 3 December 2025.",
+      "kind": "article",
+      "title": "Critical Security Vulnerability in React Server Components",
+      "year": 2025
+    },
+    "rfc-7489": {
+      "aliases": [
+        "DMARC"
+      ],
+      "citation": "Kucherawy, M. and Zwicky, E. (eds.). *Domain-based Message Authentication, Reporting, and Conformance (DMARC)*. IETF RFC 7489, 2015.",
+      "kind": "standard",
+      "label": "RFC 7489",
+      "title": "Domain-based Message Authentication, Reporting, and Conformance (DMARC)",
+      "year": 2015
+    },
+    "rfc-7643": {
+      "aliases": [
+        "SCIM"
+      ],
+      "citation": "Hunt, P., Grizzle, K., Wahlstroem, E. and Mortimore, C. *System for Cross-domain Identity Management: Core Schema*. IETF RFC 7643, 2015.",
+      "kind": "standard",
+      "label": "RFC 7643",
+      "title": "System for Cross-domain Identity Management: Core Schema",
+      "year": 2015
+    },
+    "rfc-8461": {
+      "aliases": [
+        "MTA-STS"
+      ],
+      "citation": "Margolis, D., Risher, M., Ramakrishnan, B., Brotman, A. and Jones, J. *SMTP MTA Strict Transport Security (MTA-STS)*. IETF RFC 8461, 2018.",
+      "kind": "standard",
+      "label": "RFC 8461",
+      "title": "SMTP MTA Strict Transport Security (MTA-STS)",
+      "year": 2018
+    },
+    "rfc-8555": {
+      "citation": "Barnes, R., Hoffman-Andrews, J., McCarney, D. and Kasten, J. *Automatic Certificate Management Environment (ACME)*. RFC 8555. IETF, 2019.",
+      "kind": "standard",
+      "label": "RFC 8555",
+      "title": "Automatic Certificate Management Environment (ACME)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8555",
+      "year": 2019
+    },
+    "rfc-8705": {
+      "citation": "Campbell, B., Bradley, J., Sakimura, N. and Lodderstedt, T. *OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens*. IETF RFC 8705, 2020.",
+      "kind": "standard",
+      "label": "RFC 8705",
+      "title": "OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens",
+      "year": 2020
+    },
+    "rfc-9068": {
+      "citation": "Bertocci, V. *JSON Web Token (JWT) Profile for OAuth 2.0 Access Tokens*. IETF RFC 9068, 2021.",
+      "kind": "standard",
+      "label": "RFC 9068",
+      "title": "JSON Web Token (JWT) Profile for OAuth 2.0 Access Tokens",
+      "year": 2021
+    },
+    "rfc-9449": {
+      "aliases": [
+        "DPoP"
+      ],
+      "citation": "Fett, D., Campbell, B., Bradley, J., Lodderstedt, T., Jones, M. and Waite, D. *OAuth 2.0 Demonstrating Proof of Possession (DPoP)*. IETF RFC 9449, 2023.",
+      "kind": "standard",
+      "label": "RFC 9449",
+      "title": "OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+      "year": 2023
+    },
+    "rfc-9700": {
+      "citation": "Lodderstedt, T., Bradley, J., Labunets, A. and Fett, D. *Best Current Practice for OAuth 2.0 Security*. IETF RFC 9700, 2025.",
+      "kind": "standard",
+      "label": "RFC 9700",
+      "title": "Best Current Practice for OAuth 2.0 Security",
+      "year": 2025
+    },
+    "richer-2017-oauth-2-action": {
+      "citation": "Richer, J. and Sanso, A. *OAuth 2 in Action*. Manning, 2017.",
+      "kind": "book",
+      "title": "OAuth 2 in Action",
+      "year": 2017
+    },
+    "sherwood-2005-enterprise-security-architecture": {
+      "citation": "Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven Approach*. CRC Press, 2005.",
+      "kind": "book",
+      "title": "Enterprise Security Architecture: A Business-Driven Approach",
+      "year": 2005
+    },
+    "shostack-2014-threat-modeling-designing": {
+      "citation": "Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.",
+      "kind": "book",
+      "title": "Threat Modeling: Designing for Security",
+      "year": 2014
+    },
+    "siriwardena-2020-microservices-security-action": {
+      "citation": "Siriwardena, P. and Dias, N. *Microservices Security in Action*. Manning, 2020.",
+      "kind": "book",
+      "title": "Microservices Security in Action",
+      "year": 2020
+    },
+    "siriwardena-2023-openid-connect-action": {
+      "citation": "Siriwardena, P. *OpenID Connect in Action*. Manning, 2023.",
+      "kind": "book",
+      "title": "OpenID Connect in Action",
+      "year": 2023
+    },
+    "skelton-2025-team-topologies": {
+      "citation": "Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.",
+      "kind": "book",
+      "title": "Team Topologies",
+      "year": 2025
+    },
+    "spiffe-spec": {
+      "citation": "SPIFFE Project. *SPIFFE Specification*. Cloud Native Computing Foundation, current version.",
+      "kind": "specification",
+      "label": "SPIFFE",
+      "title": "SPIFFE Specification"
+    },
+    "stallings-2023-cryptography-network-security": {
+      "citation": "Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson, 2023.",
+      "kind": "book",
+      "title": "Cryptography and Network Security: Principles and Practice",
+      "year": 2023
+    },
+    "tarandach-2020-threat-modeling-practical": {
+      "citation": "Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*. O'Reilly, 2020.",
+      "kind": "book",
+      "title": "Threat Modeling: A Practical Guide for Development Teams",
+      "year": 2020
+    },
+    "thorgersen-2023-keycloak-identity-access": {
+      "citation": "Thorgersen, S. and Silva, P. I. *Keycloak — Identity and Access Management for Modern Applications*, 2nd ed. Packt, 2023. (Labelled product example.)",
+      "kind": "book",
+      "title": "Keycloak — Identity and Access Management for Modern Applications",
+      "year": 2023
+    },
+    "tranquillin-2023-architecting-data-machine": {
+      "citation": "Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2023.",
+      "kind": "book",
+      "title": "Architecting Data and Machine Learning Platforms",
+      "year": 2023
+    },
+    "vassilev-2025-adversarial-machine-learning": {
+      "citation": "Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations*. NIST AI 100-2 E2025, 2025.",
+      "kind": "report",
+      "label": "NIST AI 100-2",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
+      "year": 2025
+    },
+    "w3c-webauthn-level-2": {
+      "aliases": [
+        "Web Authentication"
+      ],
+      "citation": "W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 2*. W3C Recommendation, 2021.",
+      "kind": "standard",
+      "label": "WebAuthn",
+      "title": "Web Authentication: An API for accessing Public Key Credentials, Level 2",
+      "year": 2021
+    },
+    "wang-2026-who-pays-price": {
+      "citation": "Wang, Z., Li, Y. et al. \"Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents\". arXiv:2606.13385, 2026.",
+      "kind": "article",
+      "title": "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents",
+      "year": 2026
+    },
+    "watchtowr-2026-php2shell-php-remote": {
+      "citation": "watchTowr. \"PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)\". 2026.",
+      "kind": "article",
+      "title": "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)",
+      "year": 2026
+    },
+    "whitehouse-2026-preparing-vulnerability-patch": {
+      "citation": "Whitehouse, O. \"Preparing for a 'Vulnerability Patch Wave'\". National Cyber Security Centre UK, 1 May 2026.",
+      "kind": "article",
+      "title": "Preparing for a 'Vulnerability Patch Wave'",
+      "year": 2026
+    },
+    "zalewski-2011-tangled-web-securing": {
+      "citation": "Zalewski, M. *The Tangled Web: A Guide to Securing Modern Web Applications*. No Starch Press, 2011.",
+      "kind": "book",
+      "title": "The Tangled Web: A Guide to Securing Modern Web Applications",
+      "year": 2011
+    },
+    "zhang-2026-benchmarking-web-agent": {
+      "citation": "Zhang, H., Zhong, Z., Dai, S.-C., Sun, X. and Tao, G. \"Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection\". arXiv:2611.29268, 2026.",
+      "kind": "article",
+      "title": "Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection",
+      "year": 2026
+    }
+  },
+  "terms": {
+    "abac": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Attribute-based access control: authorization decided by policies over attributes of the subject, resource, action and context.",
+      "source": "book:SEC:7.1.2",
+      "term": "ABAC"
+    },
+    "abuse-case": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A description of how a feature can be misused for gain or harm, used to design limits and invariants.",
+      "source": "book:SEC:17.5.2",
+      "term": "Abuse case"
+    },
+    "account-takeover": {
+      "areas": [
+        "security"
+      ],
+      "definition": "The use of a customer's or employee's account by an attacker, usually after credential stuffing, phishing or recovery abuse.",
+      "source": "book:SEC:8.2.1",
+      "term": "Account takeover (ATO)"
+    },
+    "acme": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "book_definitions": {
+        "SEC": "Automatic Certificate Management Environment: the protocol for automated issuance and renewal of certificates."
+      },
+      "definition": "Automatic Certificate Management Environment: protocol that automates issuing and renewing certificates by proving control of names.",
+      "source": "book:INE:17.4.2",
+      "term": "ACME"
+    },
+    "admission-control": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "Policy evaluated when a workload is deployed to a cluster, rejecting images or configurations that break the standard.",
+      "source": "book:SEC:13.2.3",
+      "term": "Admission control"
+    },
+    "agent-goal-hijack": {
+      "areas": [
+        "security",
+        "ai"
+      ],
+      "definition": "Redirecting an AI agent's objective, usually through injected content, so that it pursues an attacker's goal with its own tools.",
+      "source": "book:SEC:20.4.1",
+      "term": "Agent goal hijack"
+    },
+    "agent-payment-mandate": {
+      "areas": [
+        "security",
+        "ai"
+      ],
+      "definition": "A signed statement of what an agent may buy for a customer, with limits and an expiry date.",
+      "source": "book:SEC:8.2.6",
+      "term": "Mandate (agent payment)"
+    },
+    "agentic-browser": {
+      "areas": [
+        "security",
+        "ai"
+      ],
+      "definition": "A browser in which an AI agent reads pages and acts for the user.",
+      "source": "book:SEC:20.3.6",
+      "term": "Agentic browser"
+    },
+    "ai-platform": {
+      "areas": [
+        "security",
+        "ai"
+      ],
+      "definition": "A shared platform that provides a model gateway, approved models, evaluation and curated retrieval to teams building AI features.",
+      "source": "book:SEC:20.2.1",
+      "term": "AI platform"
+    },
+    "assume-breach": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A design stance that asks what an attacker who controls a component can reach next, and limits it.",
+      "source": "book:SEC:21.1.1",
+      "term": "Assume breach"
+    },
+    "attack-path": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A sequence of identities, permissions, hosts and weaknesses that leads an attacker from an entry point to a crown jewel.",
+      "source": "book:SEC:4.4.2",
+      "term": "Attack path"
+    },
+    "attack-surface-management": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Continuous discovery and assessment of an organization's internet-facing assets and exposures.",
+      "source": "book:SEC:19.4.4",
+      "term": "Attack surface management"
+    },
+    "attestation": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Evidence, produced by hardware or a platform, that a workload or device is what it claims to be and runs in a known state.",
+      "source": "book:SEC:9.2.2",
+      "term": "Attestation"
+    },
+    "authenticator-assurance-level": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Authenticator assurance level: the NIST SP 800-63 measure of confidence that the person authenticating controls the authenticator, from AAL1 to AAL3.",
+      "source": "book:SEC:6.2.2",
+      "term": "AAL"
+    },
+    "backend-for-frontend": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A server-side component that holds tokens on behalf of a browser application, which keeps only a secure session cookie.",
+      "source": "book:SEC:6.4.5",
+      "term": "Back end for front end (BFF)"
+    },
+    "blast-radius": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "book_definitions": {
+        "SEC": "The set of systems, data and identities affected when one component or credential is compromised."
+      },
+      "definition": "The share of users, services or data affected when a component fails.",
+      "source": "book:CNA:15.1.4",
+      "term": "Blast radius"
+    },
+    "bola": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Broken object-level authorization: an API returns or changes objects the caller is not entitled to, because it checks only the token's scope.",
+      "source": "book:SEC:17.2.3",
+      "term": "BOLA"
+    },
+    "break-glass-access": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Emergency access used when normal privileged access fails, with sealed credentials, a two-person rule and alerting.",
+      "source": "book:SEC:7.4.5",
+      "term": "Break-glass access"
+    },
+    "business-attribute": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "definition": "A property the business needs from a service, such as available, accurate or auditable, used as a security objective in SABSA.",
+      "source": "book:SEC:1.3.5",
+      "term": "Business attribute"
+    },
+    "casb": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "Cloud access security broker: a service that discovers and controls the use of cloud applications, now usually part of a security service edge.",
+      "source": "book:SEC:10.4.2",
+      "term": "CASB"
+    },
+    "cell-partition": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "definition": "An independent partition of a system or estate, so that a failure or compromise affects only part of it.",
+      "source": "book:SEC:21.1.3",
+      "term": "Cell"
+    },
+    "ciam": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Customer identity and access management: the platform for customer registration, sign-in, consent and account recovery.",
+      "source": "book:SEC:8.1",
+      "term": "CIAM"
+    },
+    "clean-recovery-room": {
+      "areas": [
+        "security"
+      ],
+      "definition": "An isolated recovery environment in which systems are rebuilt and checked before they return to production.",
+      "source": "book:SEC:21.2.4",
+      "term": "Clean room (recovery)"
+    },
+    "clickfix": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A lure that asks a user to paste and run a command to fix a fake error or pass a fake check, so that the user runs the attacker's code.",
+      "source": "book:SEC:13.5.1",
+      "term": "ClickFix"
+    },
+    "cnapp": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "Cloud-native application protection platform: a combination of posture management, workload protection and entitlement analysis for cloud estates.",
+      "source": "book:SEC:12.4.4",
+      "term": "CNAPP"
+    },
+    "common-control-framework": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "One set of controls, held as data, mapped to every obligation the organization must meet.",
+      "source": "book:SEC:5.3.2",
+      "term": "Common control framework"
+    },
+    "compensating-control": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "A control that reduces the risk of a requirement that cannot be met as written.",
+      "source": "book:SEC:5.2.5",
+      "term": "Compensating control"
+    },
+    "conduit": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "In IEC 62443, the defined communication path between two zones, with its own security requirements.",
+      "source": "book:SEC:18.2.1",
+      "term": "Conduit"
+    },
+    "confidential-computing": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "Processing data inside hardware-based trusted execution environments that protect it from the host.",
+      "source": "book:SEC:13.4.1",
+      "term": "Confidential computing"
+    },
+    "consent-phishing": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Tricking a user into granting a malicious application access through a genuine consent screen.",
+      "source": "book:SEC:6.5.2",
+      "term": "Consent phishing"
+    },
+    "content-security-policy": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Content security policy: a browser mechanism that restricts which scripts, frames and connections a page may use.",
+      "source": "book:SEC:17.3.2",
+      "term": "CSP"
+    },
+    "continuous-control-monitoring": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "Automated, frequent testing of controls against their full population, replacing periodic sampling where possible.",
+      "source": "book:SEC:5.4.3",
+      "term": "Continuous control monitoring"
+    },
+    "control": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SEC": "A safeguard with a testable statement that treats one or more risks."
+      },
+      "definition": "A safeguard with a testable sentence, a performer and evidence.",
+      "example": {
+        "source": "dictionary",
+        "text": "A principle such as fairness becomes a requirement, the requirement a control with a test, and the control produces evidence that a named person checks."
+      },
+      "not_confused_with": [
+        "guardrail"
+      ],
+      "note": "Not a principle or a policy: a control is testable and has a performer and evidence.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:14.1.2",
+      "term": "Control"
+    },
+    "crown-jewel": {
+      "areas": [
+        "security"
+      ],
+      "definition": "An asset whose compromise would cause the greatest harm to the organization.",
+      "source": "book:SEC:4.4.1",
+      "term": "Crown jewel"
+    },
+    "crypto-agility": {
+      "areas": [
+        "security"
+      ],
+      "definition": "The ability to replace algorithms, parameters and keys without redesigning systems.",
+      "source": "book:SEC:15.1.4",
+      "term": "Crypto-agility"
+    },
+    "crypto-shredding": {
+      "areas": [
+        "security",
+        "data"
+      ],
+      "definition": "Making data unreadable by destroying the keys that encrypt it, used for deletion in streams and backups.",
+      "source": "book:SEC:16.4.2",
+      "term": "Crypto-shredding"
+    },
+    "cryptographic-inventory": {
+      "areas": [
+        "security"
+      ],
+      "definition": "The record of where algorithms, keys, certificates and libraries are used, with owners and expiry.",
+      "source": "book:SEC:15.1.1",
+      "term": "Cryptographic inventory"
+    },
+    "cspm": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "Cloud security posture management: continuous checking of cloud configurations against policies.",
+      "source": "book:SEC:12.4.1",
+      "term": "CSPM"
+    },
+    "data-clean-room": {
+      "areas": [
+        "security",
+        "data"
+      ],
+      "definition": "An environment in which parties analyse combined data under agreed rules without seeing each other's records.",
+      "source": "book:SEC:14.5.5",
+      "term": "Clean room (data)"
+    },
+    "data-loss-prevention": {
+      "areas": [
+        "security",
+        "data"
+      ],
+      "definition": "Controls that detect and block the movement of sensitive data to unapproved destinations.",
+      "source": "book:SEC:14.2.3",
+      "term": "Data loss prevention (DLP)"
+    },
+    "data-security-posture-management": {
+      "areas": [
+        "security",
+        "data"
+      ],
+      "definition": "Discovery and classification of data stores and their exposure across clouds and SaaS.",
+      "source": "book:SEC:14.1.3",
+      "term": "Data security posture management"
+    },
+    "defence-in-depth": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Independent layers of controls, so that the failure of one does not expose the asset.",
+      "source": "book:SEC:5.2.3",
+      "term": "Defence in depth"
+    },
+    "differential-privacy": {
+      "areas": [
+        "security",
+        "data"
+      ],
+      "definition": "A mathematical guarantee that limits what can be learned about any individual from published statistics.",
+      "source": "book:SEC:16.2.2",
+      "term": "Differential privacy"
+    },
+    "dpia-acronym": {
+      "areas": [
+        "data",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SEC": "Data protection impact assessment: the GDPR assessment required before processing likely to result in high risk."
+      },
+      "definition": "Data protection impact assessment",
+      "full_name": "Data protection impact assessment",
+      "source": "book:AIG:13.4.1",
+      "term": "DPIA"
+    },
+    "dpop": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Demonstrating proof of possession: an OAuth mechanism that binds tokens to a key held by the client.",
+      "source": "book:SEC:6.4.4",
+      "term": "DPoP"
+    },
+    "enclave-gateway": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "A policy enforcement point at a site, such as a store, that controls access to local systems and caches policy for offline operation.",
+      "source": "book:SEC:10.1.3",
+      "term": "Enclave gateway"
+    },
+    "envelope-encryption": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "SEC": "Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key management service."
+      },
+      "definition": "The encryption of data with a data key, which is itself encrypted with a master key held in a key service.",
+      "source": "book:CNA:19.4.3",
+      "term": "Envelope encryption"
+    },
+    "european-digital-identity-wallet": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "An application provided under the revised eIDAS Regulation in which a person holds and presents identity credentials with selective disclosure.",
+      "source": "book:SEC:8.5.6",
+      "term": "European Digital Identity Wallet"
+    },
+    "exception": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SEC": "An approved, time-limited departure from a standard or control, with compensating controls."
+      },
+      "definition": "A limited, documented permission to deviate from a standard, with a compensating measure and an end date.",
+      "example": {
+        "source": "book:AIG:20.4.1",
+        "text": "Maximum duration of six months, with one extension."
+      },
+      "not_confused_with": [
+        "red-line"
+      ],
+      "note": "Not possible for legal duties or for red lines; a request that shows the standard to be wrong leads to its change.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:20.4.1",
+      "term": "Exception"
+    },
+    "fair-risk-model": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "Factor Analysis of Information Risk: a model for quantifying risk as the frequency and magnitude of loss.",
+      "source": "book:SEC:4.2.2",
+      "term": "FAIR"
+    },
+    "fapi-2-0": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A high-assurance security profile of OAuth and OpenID Connect, originally for financial APIs.",
+      "source": "book:SEC:6.3.5",
+      "term": "FAPI 2.0"
+    },
+    "federation": {
+      "areas": [
+        "security"
+      ],
+      "book_definitions": {
+        "SEC": "Trust between identity providers and applications so that users authenticate once and present assertions or tokens elsewhere."
+      },
+      "definition": "Signing in to a service with the enterprise identity, without separate user accounts in that service.",
+      "source": "book:ECS:16.3.1",
+      "term": "Federation"
+    },
+    "guardrail": {
+      "areas": [
+        "security",
+        "ai",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model.",
+        "SEC": "A preventive or detective control built into a platform, such as an organization policy in a landing zone."
+      },
+      "definition": "A limit within which teams may decide freely; technically, a check that enforces such a limit.",
+      "example": {
+        "source": "book:AIG:2.5.2",
+        "text": "Guardrails on data, autonomy, spending, transparency and suppliers."
+      },
+      "not_confused_with": [
+        "red-line",
+        "control"
+      ],
+      "note": "A guardrail leaves room to decide inside it; a red line excludes a use altogether.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:2.5.2",
+      "term": "Guardrail"
+    },
+    "harness": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIE": "Everything around a model that turns it into a working agent, such as loop, tools, context and checks.",
+        "SEC": "The software around a model that builds the context, calls tools, keeps memory and enforces permissions."
+      },
+      "definition": "The frame of ordinary software around a model in an agent: control loop, tools, state, limits and checks.",
+      "example": {
+        "source": "book:AIS:10.1.3",
+        "text": "Two teams use the same model and get different results; the difference lies in the frame."
+      },
+      "not_confused_with": [
+        "control-loop"
+      ],
+      "note": "Everything except the model, which is ordinary software.",
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:10.1.3",
+      "term": "Harness"
+    },
+    "harvest-now-decrypt-later": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Recording encrypted traffic today to decrypt it once quantum computers can break current public-key cryptography.",
+      "source": "book:SEC:15.4.1",
+      "term": "Harvest now, decrypt later"
+    },
+    "hsm": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Hardware security module: a tamper-resistant device that generates, stores and uses keys.",
+      "source": "book:SEC:15.2.2",
+      "term": "HSM"
+    },
+    "hybrid-key-exchange": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A key exchange that combines a classical and a post-quantum algorithm, secure if either holds.",
+      "source": "book:SEC:15.4.3",
+      "term": "Hybrid key exchange"
+    },
+    "identity-assurance-level": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Identity assurance level: the NIST SP 800-63 measure of confidence in identity proofing.",
+      "source": "book:SEC:6.2.2",
+      "term": "IAL"
+    },
+    "identity-provider": {
+      "areas": [
+        "security"
+      ],
+      "definition": "The service that authenticates users and issues assertions or tokens to applications.",
+      "source": "book:SEC:6.1.2",
+      "term": "Identity provider (IdP)"
+    },
+    "iga": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Identity governance and administration: joiner, mover and leaver processes, access requests, reviews and separation of duties.",
+      "source": "book:SEC:7.3",
+      "term": "IGA"
+    },
+    "immutable-backup": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "A backup that cannot be changed or deleted before its retention ends, even by administrators.",
+      "source": "book:SEC:21.2.2",
+      "term": "Immutable backup"
+    },
+    "impact-tolerance": {
+      "areas": [
+        "governance-compliance",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "SEC": "The maximum tolerable disruption to an important business service, expressed as time or volume."
+      },
+      "definition": "The maximum disruption that an important business service can bear, set by the business.",
+      "source": "book:ECS:19.1.1",
+      "term": "Impact tolerance"
+    },
+    "important-business-service": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "A service whose disruption would cause intolerable harm to customers, the market or the organization.",
+      "source": "book:SEC:1.6",
+      "term": "Important business service"
+    },
+    "key-risk-indicator": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "A measure that signals a change in the level of a risk, reported to executives and the board.",
+      "source": "book:SEC:23.1.2",
+      "term": "Key risk indicator (KRI)"
+    },
+    "landing-zone": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "book_definitions": {
+        "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
+      },
+      "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "source": "book:ECS:16.1.1",
+      "term": "Landing zone"
+    },
+    "least-privilege": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "SEC": "Granting each identity only the permissions needed for its task, for only as long as needed."
+      },
+      "definition": "The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.",
+      "source": "book:CNA:19.2.1",
+      "term": "Least privilege"
+    },
+    "linddun": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A privacy threat modelling method covering linking, identifying, non-repudiation, detecting, data disclosure, unawareness and non-compliance.",
+      "source": "book:SEC:16.1.2",
+      "term": "LINDDUN"
+    },
+    "memory-poisoning": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "book_definitions": {
+        "SEC": "Planting false or malicious content in an AI agent's stored memory or context so that it shapes later actions."
+      },
+      "broader": [
+        "prompt-injection"
+      ],
+      "definition": "The deliberate insertion of false or harmful content into the memory of a system so that it takes effect later.",
+      "example": {
+        "source": "book:AIS:12.5.3",
+        "text": "An injected sentence in memory is read again every day, long after the attacker has gone."
+      },
+      "not_confused_with": [
+        "context-leakage"
+      ],
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:12.5.3",
+      "term": "Memory poisoning"
+    },
+    "microsegmentation": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "Fine-grained segmentation that controls traffic between individual workloads rather than between networks.",
+      "source": "book:SEC:11.1.3",
+      "term": "Microsegmentation"
+    },
+    "minimum-viable-company": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SEC": "The smallest set of services, data and people the organization needs to keep operating after a severe attack."
+      },
+      "definition": "The smallest set of services and infrastructure the enterprise needs to keep trading after a destructive attack.",
+      "source": "book:ECS:19.3.4",
+      "term": "Minimum viable company"
+    },
+    "model-extraction": {
+      "areas": [
+        "security",
+        "ai"
+      ],
+      "definition": "Reconstructing the abilities or decision rules of a model from its answers, often by training another model on them.",
+      "source": "book:SEC:20.1.6",
+      "term": "Model extraction"
+    },
+    "model-gateway": {
+      "areas": [
+        "security",
+        "ai"
+      ],
+      "definition": "A component through which all calls to AI models pass, applying authentication, guardrails, logging and quotas.",
+      "source": "book:SEC:20.2.1",
+      "term": "Model gateway"
+    },
+    "mtls": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Mutual TLS: TLS in which both client and server authenticate with certificates.",
+      "source": "book:SEC:9.4.4",
+      "term": "mTLS"
+    },
+    "nac": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "Network access control: admission of devices to a network segment based on their identity and posture.",
+      "source": "book:SEC:11.6",
+      "term": "NAC"
+    },
+    "non-human-identity": {
+      "areas": [
+        "security"
+      ],
+      "definition": "An identity used by software rather than a person: service accounts, workload identities, API keys, certificates and agents.",
+      "source": "book:SEC:9.1.1",
+      "term": "Non-human identity (NHI)"
+    },
+    "operational-technology": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Operational technology: systems that monitor and control physical processes, such as warehouse automation and building management.",
+      "source": "book:SEC:18.1.2",
+      "term": "OT"
+    },
+    "oscal": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "Open Security Controls Assessment Language: NIST formats for control catalogues, component definitions and assessment results.",
+      "source": "book:SEC:22.3.1",
+      "term": "OSCAL"
+    },
+    "p2pe": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Point-to-point encryption: card data encrypted in a validated terminal and decrypted only by the payment provider.",
+      "source": "book:SEC:18.3.2",
+      "term": "P2PE"
+    },
+    "pam": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Privileged access management: vaulting, brokering, just-in-time elevation and session control for privileged accounts.",
+      "source": "book:SEC:7.4.3",
+      "term": "PAM"
+    },
+    "passkey": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A FIDO credential that replaces passwords with a key pair bound to a site, synced or bound to a device.",
+      "source": "book:SEC:6.2.3",
+      "term": "Passkey"
+    },
+    "patch-wave": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A period in which many urgent updates arrive at once.",
+      "source": "book:SEC:13.1.6",
+      "term": "Patch wave"
+    },
+    "paved-road": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "definition": "A supported, secure-by-default way to build or run something, offered as a platform or template.",
+      "source": "book:SEC:2.3.3",
+      "term": "Paved road"
+    },
+    "paw": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Privileged access workstation: a dedicated, hardened device used only for administration.",
+      "source": "book:SEC:7.4.2",
+      "term": "PAW"
+    },
+    "pdp-and-pep": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Policy decision point and policy enforcement point: the components that decide and enforce access.",
+      "source": "book:SEC:7.2.1",
+      "term": "PDP and PEP"
+    },
+    "phishing-resistant-authentication": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Authentication that cannot be relayed by a fake site, such as passkeys or certificate-based methods.",
+      "source": "book:SEC:6.2.3",
+      "term": "Phishing-resistant authentication"
+    },
+    "pki": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Public key infrastructure: the hierarchy of certificate authorities, policies and services that issue and revoke certificates.",
+      "source": "book:SEC:15.3",
+      "term": "PKI"
+    },
+    "policy-as-code": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "book_definitions": {
+        "SEC": "Policies expressed in a machine-readable language, versioned, tested and enforced automatically."
+      },
+      "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
+      "source": "book:ECS:16.4.4",
+      "term": "Policy as code"
+    },
+    "post-quantum-algorithms": {
+      "areas": [
+        "security"
+      ],
+      "definition": "The post-quantum key encapsulation and signature algorithms standardized in FIPS 203, 204 and 205.",
+      "source": "book:SEC:15.4.2",
+      "term": "ML-KEM, ML-DSA, SLH-DSA"
+    },
+    "post-quantum-cryptography": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Public-key algorithms believed secure against quantum computers.",
+      "source": "book:SEC:15.4",
+      "term": "Post-quantum cryptography (PQC)"
+    },
+    "privilege-tiering": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Separating administrative identities and devices by the control planes they manage, so that lower tiers cannot reach higher ones.",
+      "source": "book:SEC:7.4.1",
+      "term": "Tiering (privilege)"
+    },
+    "prompt-injection": {
+      "areas": [
+        "ai",
+        "security"
+      ],
+      "book_definitions": {
+        "SEC": "Instructions placed in input or retrieved content that cause an AI model to act against its intended use."
+      },
+      "definition": "The attempt to steer a model by text that it processes, written by the user (direct) or hidden in other content (indirect).",
+      "example": {
+        "source": "book:AIS:16.2.1",
+        "text": "EchoLeak, a 2025 weakness in a widely used office assistant, was an indirect injection."
+      },
+      "not_confused_with": [
+        "memory-poisoning"
+      ],
+      "note": "Direct injection comes from the user; indirect injection hides in content the model processes.",
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:16.2.1",
+      "term": "Prompt injection"
+    },
+    "protect-surface": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "In zero trust, a small set of critical data, applications, assets and services around which controls are designed first.",
+      "source": "book:SEC:10.5.1",
+      "term": "Protect surface"
+    },
+    "pseudonymization": {
+      "areas": [
+        "security",
+        "data"
+      ],
+      "definition": "Replacing identifiers with pseudonyms so that data cannot be attributed to a person without separately held information.",
+      "source": "book:SEC:14.4.3",
+      "term": "Pseudonymization"
+    },
+    "purple-team": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A joint exercise in which attackers and defenders work together to test and improve detection and controls.",
+      "source": "book:SEC:21.5.3",
+      "term": "Purple team"
+    },
+    "rag-acronym": {
+      "areas": [
+        "architecture",
+        "ai",
+        "data"
+      ],
+      "book_definitions": {
+        "AIS": "Retrieval-augmented generation",
+        "SEC": "Supplying an AI model with documents retrieved at query time, which makes retrieval a security boundary."
+      },
+      "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
+      "full_name": "Retrieval-augmented generation",
+      "source": "book:AIG:15.1.2",
+      "term": "RAG"
+    },
+    "rebac": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Relationship-based access control: authorization decided by relationships between subjects and objects.",
+      "source": "book:SEC:7.1.3",
+      "term": "ReBAC"
+    },
+    "recovery-vault": {
+      "areas": [
+        "security"
+      ],
+      "definition": "An isolated environment, with its own identity, that holds immutable copies of the data and configuration needed for recovery.",
+      "source": "book:SEC:21.2.3",
+      "term": "Recovery vault"
+    },
+    "reference-security-architecture": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "definition": "A reusable design for a recurring type of system, with threats, controls and patterns.",
+      "source": "book:SEC:3.5.1",
+      "term": "Reference security architecture"
+    },
+    "residual-risk": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SEC": "The risk that remains after treatment, compared with appetite and accepted by an authorized owner."
+      },
+      "definition": "The risk that remains after all measures.",
+      "source": "book:AIG:13.5",
+      "term": "Residual risk"
+    },
+    "risk-appetite": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SEC": "The amount and type of risk an organization is willing to take, expressed in terms that guide design."
+      },
+      "definition": "The amount and type of risk that the governing body will accept in pursuit of its goals.",
+      "example": {
+        "source": "book:AIG:2.2.3",
+        "text": "No AI system decides alone on hiring, dismissal or access to credit."
+      },
+      "not_confused_with": [
+        "residual-risk"
+      ],
+      "note": "Risk appetite is set by the governing body; residual risk is what remains for one use after its controls.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:2.2.3",
+      "term": "Risk appetite"
+    },
+    "sabsa": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "definition": "A business-driven method for security architecture that derives controls from business attributes across layers.",
+      "source": "book:SEC:3.1",
+      "term": "SABSA"
+    },
+    "sase": {
+      "areas": [
+        "networking",
+        "security"
+      ],
+      "book_definitions": {
+        "SEC": "Secure access service edge: networking and security services delivered together from the cloud."
+      },
+      "definition": "Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.",
+      "source": "book:ECS:11.4.1",
+      "term": "SASE"
+    },
+    "sbom": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Software bill of materials: an inventory of the components in a software product.",
+      "source": "book:SEC:19.1.5",
+      "term": "SBOM"
+    },
+    "scim": {
+      "areas": [
+        "security"
+      ],
+      "definition": "System for Cross-domain Identity Management: the standard API for provisioning and deprovisioning accounts.",
+      "source": "book:SEC:7.3.5",
+      "term": "SCIM"
+    },
+    "secrets-manager": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A service that stores, issues and rotates secrets, ideally as short-lived dynamic credentials.",
+      "source": "book:SEC:9.3.2",
+      "term": "Secrets manager"
+    },
+    "security-architecture": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "definition": "The design of the controls an organization relies on: which risks they treat, where they sit, how they depend on each other and how they are assured.",
+      "source": "book:SEC:1.1.1",
+      "term": "Security architecture"
+    },
+    "security-champion": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A member of a delivery team who spends part of their time on security and is the first point of contact for the practice.",
+      "source": "book:SEC:2.2.3",
+      "term": "Security champion"
+    },
+    "security-debt": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "definition": "Known gaps between the security architecture as built and the target, recorded with risk, interest and a repayment plan.",
+      "source": "book:SEC:2.5.1",
+      "term": "Security debt"
+    },
+    "security-level": {
+      "areas": [
+        "security"
+      ],
+      "definition": "In IEC 62443, the target strength of protection of a zone or conduit against attackers of increasing capability.",
+      "source": "book:SEC:18.2.2",
+      "term": "Security level (SL)"
+    },
+    "security-service": {
+      "areas": [
+        "security",
+        "architecture"
+      ],
+      "definition": "A reusable security capability, such as identity and access or key management, provided to many systems.",
+      "source": "book:SEC:1.4.4",
+      "term": "Security service"
+    },
+    "security-zone": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "A group of systems with similar risk, function and trust, separated from others by enforcement points.",
+      "source": "book:SEC:11.1.1",
+      "term": "Zone"
+    },
+    "separation-of-duties": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Dividing tasks so that no single identity can complete a sensitive action alone.",
+      "source": "book:SEC:7.3.4",
+      "term": "Separation of duties"
+    },
+    "service-mesh": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "SEC": "An infrastructure layer that handles service-to-service traffic, typically with mutual TLS and authorization."
+      },
+      "definition": "An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.",
+      "source": "book:CNA:14.2.1",
+      "term": "Service mesh"
+    },
+    "shadow-saas": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "SaaS adopted without review, often discovered through network or identity logs.",
+      "source": "book:SEC:19.2.1",
+      "term": "Shadow SaaS"
+    },
+    "shared-responsibility-model": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "book_definitions": {
+        "SEC": "The division of security responsibilities between a cloud or SaaS provider and its customer."
+      },
+      "definition": "The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.",
+      "source": "book:CNA:3.3.1",
+      "term": "Shared responsibility model"
+    },
+    "skill": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIE": "A described procedure that an agent loads when a task requires it.",
+        "SEC": "A package of instructions, often with scripts, that an agent loads for a task."
+      },
+      "definition": "A described procedure stored outside the instruction and loaded only when a case requires it.",
+      "example": {
+        "source": "book:AIS:7.3.6",
+        "text": "The base instruction lists names with one sentence each; the full procedure loads only when a case fits."
+      },
+      "not_confused_with": [
+        "instruction",
+        "tool"
+      ],
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:7.3.6",
+      "term": "Skill"
+    },
+    "spiffe": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Secure Production Identity Framework for Everyone: a standard for workload identities across platforms.",
+      "source": "book:SEC:9.2.4",
+      "term": "SPIFFE"
+    },
+    "sse-acronym": {
+      "areas": [
+        "networking"
+      ],
+      "book_definitions": {
+        "SEC": "Security service edge: cloud-delivered secure web gateway, CASB and zero trust network access."
+      },
+      "definition": "Security service edge",
+      "full_name": "Security service edge",
+      "source": "book:ECS:11.4.1",
+      "term": "SSE"
+    },
+    "sspm": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "SaaS security posture management: continuous checking of SaaS configurations and integrations.",
+      "source": "book:SEC:19.2.2",
+      "term": "SSPM"
+    },
+    "statement-of-applicability": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "SEC": "The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why."
+      },
+      "definition": "The document that lists the chosen controls of a management system and justifies each inclusion and exclusion.",
+      "source": "book:AIG:10.3.2",
+      "term": "Statement of applicability"
+    },
+    "step-up-authentication": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Requiring stronger or fresher authentication for a risky action.",
+      "source": "book:SEC:6.2.4",
+      "term": "Step-up authentication"
+    },
+    "threat-model": {
+      "areas": [
+        "security"
+      ],
+      "definition": "A structured analysis of what can go wrong with a system and what the design does about it.",
+      "source": "book:SEC:4.3",
+      "term": "Threat model"
+    },
+    "token-exchange": {
+      "areas": [
+        "security"
+      ],
+      "definition": "An OAuth flow in which a service exchanges a token for another restricted to a new audience or delegation.",
+      "source": "book:SEC:6.3.4",
+      "term": "Token exchange"
+    },
+    "tokenization": {
+      "areas": [
+        "security",
+        "data"
+      ],
+      "definition": "Replacing a sensitive value with a token that has no exploitable meaning, with a controlled service to recover the value.",
+      "source": "book:SEC:14.4.1",
+      "term": "Tokenization"
+    },
+    "tool-gateway": {
+      "areas": [
+        "ai",
+        "security",
+        "architecture"
+      ],
+      "book_definitions": {
+        "SEC": "A component that mediates an AI agent's use of tools, applying policy and delegated credentials."
+      },
+      "broader": [
+        "gateway"
+      ],
+      "definition": "A component through which all tool calls of AI applications pass.",
+      "example": {
+        "source": "book:AIS:8.3.1",
+        "text": "Which assistants use a tool with wrong prices, and how is it switched off? Without a gateway, seven telephone calls."
+      },
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:8.3.1",
+      "term": "Tool gateway"
+    },
+    "trust-boundary": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "A point at which data or control passes between parties or components with different levels of trust.",
+      "source": "book:SEC:4.3.1",
+      "term": "Trust boundary"
+    },
+    "waap": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "Web application and API protection: edge services that combine web application firewall, API protection, bot management and DDoS protection.",
+      "source": "book:SEC:11.3.2",
+      "term": "WAAP"
+    },
+    "workload-identity": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "SEC": "An identity issued by a platform to a running workload, used instead of static secrets."
+      },
+      "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
+      "source": "book:ECS:16.3.4",
+      "term": "Workload identity"
+    },
+    "zero-trust-architecture": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "An architecture in which no request is trusted because of its network location; each is decided on identity, device and context.",
+      "source": "book:SEC:10.1.1",
+      "term": "Zero trust architecture"
+    },
+    "ztna-acronym": {
+      "areas": [
+        "networking"
+      ],
+      "book_definitions": {
+        "SEC": "Zero trust network access: access to individual applications based on identity and device, without network-level access."
+      },
+      "definition": "Zero trust network access",
+      "full_name": "Zero trust network access",
+      "source": "book:ECS:11.4.3",
+      "term": "ZTNA"
+    }
+  }
+}

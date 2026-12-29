@@ -58,7 +58,7 @@ designs from different teams and vendors can be compared and combined.
 (Chapter 9). The resource: an application, an API, a data set or a device. The policy engine, the
 policy administrator and the policy enforcement point. The supporting systems that feed the engine
 with signals, described in Section 10.1.4. A trust boundary drawn around each enforcement point and
-the resource behind it, which NIST SP 800-207 calls an implicit trust zone and which the design
+the resource behind it, which [NIST SP 800-207]{source=nist-sp-800-207} calls an implicit trust zone and which the design
 keeps as small as possible.
 
 **Why it is needed.** Without the model, zero trust designs describe products rather than
@@ -102,7 +102,7 @@ to the subject and the resource.
 **Purpose.** Enforcement as close to the resource as possible keeps the implicit trust zone small,
 so that a subject who passes one enforcement point does not gain access to everything behind it.
 
-**What it includes.** The deployment models described in NIST SP 800-207: a device agent with a
+**What it includes.** The deployment models described in [NIST SP 800-207]{source=nist-sp-800-207}: a device agent with a
 gateway in front of each resource; an enclave gateway in front of a group of resources, such as all
 systems of one store; a resource portal that subjects reach without an agent; and application
 sandboxing on the device. Enforcement in the application itself, through an authorization library or
@@ -195,7 +195,7 @@ components of Section 10.1 and to show progress in terms that executives and aud
 
 ### 10.2.1 The CISA Zero Trust Maturity Model
 
-**Definition.** The Zero Trust Maturity Model of the Cybersecurity and Infrastructure Security
+**Definition.** The [Zero Trust Maturity Model]{source=cisa-zero-trust-maturity-model-2} of the Cybersecurity and Infrastructure Security
 Agency (CISA), Version 2.0 of 2023, describes zero trust across five pillars — identity, devices,
 networks, applications and workloads, and data — and three cross-cutting capabilities — visibility
 and analytics, automation and orchestration, and governance — each at one of four stages:
@@ -217,7 +217,7 @@ network. The model separates the pillars and makes the gaps visible.
 
 **Definition.** Other maturity models and reference architectures structure the same journey with
 different pillars, activities or levels of detail, such as the Department of Defense Zero Trust
-Strategy and Reference Architecture, the practice builds of NIST SP 1800-35 and the published
+Strategy and Reference Architecture, the practice builds of [NIST SP 1800-35]{source=nist-sp-1800-35} and the published
 adoption frameworks of cloud providers.
 
 **Purpose.** They supply detail that the CISA model leaves open: lists of activities, example
@@ -298,7 +298,7 @@ Choose the reference model for the zero trust programme.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| CISA Zero Trust Maturity Model | Most organizations; executive reporting | Simple and widely known; leaves activities open |
+| CISA [Zero Trust Maturity Model]{source=cisa-zero-trust-maturity-model-2} | Most organizations; executive reporting | Simple and widely known; leaves activities open |
 | Detailed activity model (for example the Department of Defense strategy) | Large, regulated or defence-related estates | Precise and auditable; heavy for a mid-size organization |
 | Provider adoption framework | Estate concentrated on one cloud provider | Concrete steps; ties the plan to one stack |
 :::
@@ -757,7 +757,7 @@ require the store operations owner's approval.
 
 1. How do criteria-based, score-based and contextual trust algorithms differ, and which resources
    suit each (Section 10.1)?
-2. What does a maturity model such as the CISA Zero Trust Maturity Model give a programme, and what
+2. What does a maturity model such as the CISA [Zero Trust Maturity Model]{source=cisa-zero-trust-maturity-model-2} give a programme, and what
    are its limits (Section 10.2)?
 3. How can devices that cannot be fully managed be admitted without weakening device trust
    (Section 10.3)?
@@ -768,11 +768,14 @@ require the store operations owner's approval.
 
 ## 10.8 Further Reading
 
+<!-- library:further-reading ch10 -->
 - Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special
-  Publication 800-207, 2020.
-- National Cybersecurity Center of Excellence. *Implementing a Zero Trust Architecture*. NIST Special
-  Publication 1800-35.
+  Publication 800-207. National Institute of Standards and Technology, 2020.
+- National Cybersecurity Center of Excellence. *Implementing a Zero Trust Architecture*. NIST
+  Special Publication 1800-35.
 - Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0, 2023.
 - Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in
   Untrusted Networks*, 2nd ed. O'Reilly, 2024.
-- Ray, J. *Policy as Code: Improving Cloud-Native Security*. O'Reilly, 2024.
+- Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.
+
+<!-- /library -->

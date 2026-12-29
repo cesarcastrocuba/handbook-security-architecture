@@ -26,7 +26,7 @@ the cardholder data environment; this chapter covers the devices and control sys
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Treat cyber-physical systems as a distinct estate with their own inventory, owners and risks; separate them into zones joined by
-narrow, monitored conduits following IEC 62443; keep payment on validated terminals with point-to-point encryption; buy devices
+narrow, monitored conduits following [IEC 62443]{source=iec-62443}; keep payment on validated terminals with point-to-point encryption; buy devices
 that can be identified, updated and retired securely; and design for safety and manual operation, so that a cyber incident becomes
 an inconvenience rather than a hazard.
 :::
@@ -158,14 +158,14 @@ Choose how OT assets are discovered.
 
 ## 18.2 Zones and Conduits {#sec-zones-conduits}
 
-The central architectural control for cyber-physical systems is separation. IEC 62443 formalizes it as zones — groups of assets with common security
+The central architectural control for cyber-physical systems is separation. [IEC 62443]{source=iec-62443} formalizes it as zones — groups of assets with common security
 requirements — joined by conduits, the controlled communication paths between them.
 
 ![Figure 18.2 — Zones and conduits in a distribution centre](../../assets/diagrams/rendered/ch18-zones-conduits.png){#fig-18-2 width="100%"}
 
 ### 18.2.1 IEC 62443 Zones and Conduits
 
-**Definition.** In IEC 62443, a zone is a grouping of assets that share security requirements, and a conduit is a grouping of communication channels
+**Definition.** In [IEC 62443]{source=iec-62443}, a zone is a grouping of assets that share security requirements, and a conduit is a grouping of communication channels
 between zones, with its own security requirements.
 
 **Purpose.** The model structures OT networks so that a compromise in one zone does not spread freely to others.
@@ -184,7 +184,7 @@ with conduits only for the flows that operations require.
 
 ### 18.2.2 Security Levels
 
-**Definition.** Security levels in IEC 62443 express the strength of protection a zone or conduit needs, from SL 1, protection against casual or
+**Definition.** Security levels in [IEC 62443]{source=iec-62443} express the strength of protection a zone or conduit needs, from SL 1, protection against casual or
 coincidental violation, to SL 4, protection against sophisticated attackers with extensive resources.
 
 **Purpose.** They let the organization specify protection in a common language for designers, integrators and suppliers.
@@ -298,11 +298,11 @@ payments.
 **Purpose.** It keeps card data out of point-of-sale systems and store networks wherever possible.
 
 **What it includes.** Semi-integrated terminals, in which the till sends the amount and receives the result while the terminal handles card data directly with the
-payment provider. Point-to-point encryption (P2PE) from the card reader to the provider. Tokens returned to the till for refunds and receipts. Separate network
+payment provider. Point-to-point encryption ([P2PE]{source=pci-p2pe}) from the card reader to the provider. Tokens returned to the till for refunds and receipts. Separate network
 segments and certificates for terminals (Chapter 11). Terminal management by the provider or acquirer. Contactless, wallet and mobile payments through the same
 terminals.
 
-**Why it is needed.** Fully integrated designs, in which the till software handles card data, bring every till and store server into PCI DSS scope and make them
+**Why it is needed.** Fully integrated designs, in which the till software handles card data, bring every till and store server into [PCI DSS]{source=pci-dss-4-0-1} scope and make them
 targets for memory-scraping malware, the cause of several large retail breaches.
 
 Semi-integration with validated P2PE is now the standard architecture for retail. It reduces the till to a system that handles amounts and tokens, and moves the
@@ -310,14 +310,14 @@ sensitive functions into hardware designed and certified for them. The remaining
 
 ### 18.3.2 PCI PTS and P2PE
 
-**Definition.** PCI PIN Transaction Security (PTS) Point of Interaction requirements govern the security of payment terminal hardware, and PCI P2PE requirements
+**Definition.** PCI PIN Transaction Security (PTS) Point of Interaction requirements govern the security of payment terminal hardware, and [PCI P2PE]{source=pci-p2pe} requirements
 govern point-to-point encryption solutions that protect card data from the terminal to the decryption environment.
 
 **Purpose.** They give retailers assurance that terminals and encryption solutions resist tampering and protect card data.
 
 **What it includes.** PTS-approved terminals with tamper detection and response. Validated P2PE solutions listed by the PCI Security Standards Council, with their
 instruction manuals. Secure key injection at facilities approved for the purpose. Chain of custody from manufacturer to store. Inventory and inspection of terminals.
-Procedures for tampered or failed devices. Reduced PCI DSS validation for merchants using validated P2PE as instructed.
+Procedures for tampered or failed devices. Reduced [PCI DSS]{source=pci-dss-4-0-1} validation for merchants using validated P2PE as instructed.
 
 **Why it is needed.** Terminals are physical devices in public spaces. Attackers replace or modify them to skim cards and capture PINs.
 
@@ -348,8 +348,8 @@ The ability to reimage a store's tills remotely in hours, from a known good imag
 **Purpose.** Securing them keeps new checkout channels from reopening risks that the main till architecture has closed.
 
 **What it includes.** Self-checkouts treated as tills with additional physical exposure: locked enclosures, tamper detection and camera coverage. Validated terminals or
-P2PE readers in self-checkouts. Mobile point of sale using PTS-approved readers attached to handhelds, or software-based acceptance on commercial phones under the PCI
-Mobile Payments on COTS (MPoC) standard. Device management and attestation for mobile acceptance. Fraud controls for unscanned items and weight mismatches, which are
+[P2PE]{source=pci-p2pe} readers in self-checkouts. Mobile point of sale using PTS-approved readers attached to handhelds, or software-based acceptance on commercial phones under the PCI
+Mobile Payments on COTS ([MPoC]{source=pci-mpoc}) standard. Device management and attestation for mobile acceptance. Fraud controls for unscanned items and weight mismatches, which are
 business logic abuse (Chapter 17).
 
 **Why it is needed.** Customer-operated and mobile devices are more exposed to tampering and loss than fixed tills, and software-based acceptance moves security
@@ -376,7 +376,7 @@ Offline capability is a security feature. During an incident, the ability to cut
 without forcing a choice between security and revenue. That capability must be tested regularly, because caches, credentials and certificates that expire unnoticed turn
 an offline mode into a store closure.
 
-**Example.** The reference retailer's stores used semi-integrated, PTS-approved terminals with a validated P2PE solution, about 1,600 terminals in total, inspected weekly
+**Example.** The reference retailer's stores used semi-integrated, PTS-approved terminals with a validated [P2PE]{source=pci-p2pe} solution, about 1,600 terminals in total, inspected weekly
 and compared with inventory (Chapter 11). Tills ran from a single locked-down image with allow-listing, and a remote reimaging test rebuilt all tills of a store in 3 hours.
 Self-checkouts used the same terminals in tamper-detecting enclosures. Mobile acceptance for queue-busting used PTS-approved readers on managed handhelds. Stores could trade
 offline for up to 4 hours, a margin over the two-hour impact tolerance of store sales, with offline authorization limits agreed with the acquirer, and refunds and price overrides failed closed offline.
@@ -391,7 +391,7 @@ Choose how card payments are integrated with the till.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| Fully integrated, till handles card data | Rarely justified today; legacy constraints | Full control of flows; tills and store servers in full PCI DSS scope |
+| Fully integrated, till handles card data | Rarely justified today; legacy constraints | Full control of flows; tills and store servers in full [PCI DSS]{source=pci-dss-4-0-1} scope |
 | Semi-integrated with validated P2PE | Most store estates | Smallest scope; dependency on terminal and P2PE provider |
 | Software-based acceptance on commercial devices | Queue-busting, pop-ups and low-volume points | No dedicated hardware; assurance depends on validation and device management |
 :::
@@ -409,7 +409,7 @@ are decided when the device is bought.
 
 **Purpose.** It prevents insecure devices from entering the estate and secures commitments for support over their lifetime.
 
-**What it includes.** Requirements derived from standards: ETSI EN 303 645 for consumer-grade IoT, IEC 62443-4-2 for industrial components and IEC 62443-2-4 for
+**What it includes.** Requirements derived from standards: [ETSI EN 303 645]{source=etsi-en-303-645} for consumer-grade IoT, IEC 62443-4-2 for industrial components and IEC 62443-2-4 for
 integrators. Obligations from the EU Cyber Resilience Act, under which manufacturers of products with digital elements must handle vulnerabilities and provide security
 updates, with full application from December 2027. No default passwords, secure update mechanisms, vulnerability disclosure and a defined support period. Software bills
 of materials. Security questionnaires and testing for critical devices. Contractual remedies when support ends early.
@@ -495,7 +495,7 @@ Replacement planning must start years ahead, because OT replacements are tied to
 end of support needs a funded project, not a security exception renewed annually. Reporting unsupported devices by site and business service to operational leaders makes
 the case for that funding.
 
-**Example.** The reference retailer added a security annex to facilities and logistics tenders, based on ETSI EN 303 645 and IEC 62443-4-2 and requiring a support period of at
+**Example.** The reference retailer added a security annex to facilities and logistics tenders, based on [ETSI EN 303 645]{source=etsi-en-303-645} and IEC 62443-4-2 and requiring a support period of at
 least seven years, signed updates and no default credentials. New store devices received certificates from the device issuing authority through zero-touch enrolment.
 Default credentials were found on 340 store and distribution centre devices in the first year, all replaced with vaulted unique credentials. Controller programs in the
 distribution centres were backed up offline and compared weekly with approved versions.
@@ -531,7 +531,7 @@ action, support or conflict with each other in cyber-physical systems.
 
 **What it includes.** Safety analyses that consider cyber attacks as initiating events, not only random failures. Security controls reviewed for safety impact, such as
 locking accounts on an HMI used in emergencies. Shared terminology and joint reviews between safety engineers and security architects. Standards that address both, such as
-IEC 62443 alongside functional safety standards. Clear priority for safety when the two conflict.
+[IEC 62443]{source=iec-62443} alongside functional safety standards. Clear priority for safety when the two conflict.
 
 **Why it is needed.** Safety and security engineering developed separately. Without deliberate integration, each can weaken the other.
 
@@ -641,7 +641,7 @@ outside peak season.
 | :--- | :--- | :--- |
 | Bring automation under IT standards | Join OT systems to the corporate domain, endpoint tools and IT patching | Unsafe for controllers; voids integrator support; IT incidents reach OT |
 | Air-gap the automation | Disconnect automation from all other networks, with manual data transfer | Operations need continuous order flow; manual transfer is impractical |
-| Zones and conduits with target security levels | IEC 62443 zones, OT DMZ, brokered flows, sanctioned supplier access, monitoring, offline backups and manual fallback | Requires integrator cooperation, staged migration and ongoing conduit governance |
+| Zones and conduits with target security levels | [IEC 62443]{source=iec-62443} zones, OT DMZ, brokered flows, sanctioned supplier access, monitoring, offline backups and manual fallback | Requires integrator cooperation, staged migration and ongoing conduit governance |
 
 **Outcome.** The retailer chose zones and conduits, with target SL 2 for supervisory and robot fleet zones and SL 3 for the sorter and storage control zones. The integrator was
 contracted to implement the design under IEC 62443-2-4 obligations. The site template's six zones were built behind an OT DMZ: orders from the warehouse management system passed
@@ -665,7 +665,7 @@ required integrator validation and an agreed window for every OT update, and add
 - [ ] Cyber-physical devices in stores and distribution centres are inventoried through passive discovery, with owners and suppliers.
 - [ ] OT zones and conduits follow IEC 62443, with target security levels, an OT DMZ and no direct IT-to-control paths.
 - [ ] Supplier remote access uses one sanctioned, approved and recorded path, and shadow access tools are removed.
-- [ ] Store payments use semi-integrated, PTS-approved terminals with validated P2PE, operated as the instruction manual requires.
+- [ ] Store payments use semi-integrated, PTS-approved terminals with validated [P2PE]{source=pci-p2pe}, operated as the instruction manual requires.
 - [ ] Device tenders require identity, signed updates, no default credentials and a declared support period.
 - [ ] Safety systems are independent of networks, and failure states are designed with safety and operations.
 - [ ] OT playbooks, offline backups and manual procedures are agreed with operations and exercised.
@@ -678,7 +678,7 @@ required integrator validation and an agreed window for every OT update, and add
 - Retail OT and IoT are present in every store, distribution centre and vehicle, and knowing what
   the estate contains is the starting point.
 - The central control for cyber-physical systems is separation into zones joined by controlled
-  conduits, as IEC 62443 formalizes.
+  conduits, as [IEC 62443]{source=iec-62443} formalizes.
 - The checkout carries the strictest compliance obligations of any store system, and payment
   integration choices decide how much of it is in scope.
 - Connected devices are secure only if they can be identified, configured, updated and retired over
@@ -692,7 +692,7 @@ required integrator validation and an agreed window for every OT update, and add
    discovering OT assets (Section 18.1)?
 2. When should a critical OT zone use a one-way gateway rather than brokered two-way flows through
    the OT DMZ (Section 18.2)?
-3. How does semi-integrated payment with validated P2PE change the scope of the till compared with
+3. How does semi-integrated payment with validated [P2PE]{source=pci-p2pe} change the scope of the till compared with
    full integration (Section 18.3)?
 4. How should a vulnerable device that cannot be patched be handled (Section 18.4)?
 5. In securing warehouse automation, how did an IT update policy stop the sorter, and which
@@ -700,10 +700,20 @@ required integrator validation and an agreed window for every OT update, and add
 
 ## 18.8 Further Reading
 
-- International Electrotechnical Commission. *IEC 62443, Security for industrial automation and control systems* (series). IEC, current parts.
-- Stouffer, K. et al. *Guide to Operational Technology (OT) Security*. NIST Special Publication 800-82 Revision 3, 2023.
-- PCI Security Standards Council. *PIN Transaction Security (PTS) Point of Interaction (POI) Modular Security Requirements*. PCI SSC, current version.
-- PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. PCI SSC, current version.
-- PCI Security Standards Council. *Mobile Payments on COTS (MPoC) Standard*. PCI SSC, current version.
-- European Telecommunications Standards Institute. *ETSI EN 303 645: Cyber Security for Consumer Internet of Things — Baseline Requirements*. ETSI, current version.
-- Regulation (EU) 2024/2847 (Cyber Resilience Act). *Official Journal of the European Union*, 2024.
+<!-- library:further-reading ch18 -->
+- International Electrotechnical Commission. *IEC 62443, Security for industrial automation and
+  control systems* (series). IEC, current parts.
+- Stouffer, K. et al. *Guide to Operational Technology (OT) Security*. NIST Special Publication
+  800-82 Revision 3, 2023.
+- PCI Security Standards Council. *PIN Transaction Security (PTS) Point of Interaction (POI) Modular
+  Security Requirements*. PCI SSC, current version.
+- PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. PCI SSC, current
+  version.
+- PCI Security Standards Council. *Mobile Payments on COTS (MPoC) Standard*. PCI SSC, current
+  version.
+- European Telecommunications Standards Institute. *ETSI EN 303 645: Cyber Security for Consumer
+  Internet of Things — Baseline Requirements*. ETSI, current version.
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act).
+
+<!-- /library -->

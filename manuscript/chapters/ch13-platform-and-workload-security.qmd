@@ -48,7 +48,7 @@ as an operating system, database, network device or container image.
 
 **Purpose.** It makes hardening consistent and verifiable across the estate.
 
-**What it includes.** Baselines derived from public benchmarks, such as CIS Benchmarks at the level chosen for
+**What it includes.** Baselines derived from public benchmarks, such as [CIS Benchmarks]{source=cis-benchmarks} at the level chosen for
 each environment (Chapter 3). Removal of unnecessary services, packages, accounts and network listeners. Secure
 settings for authentication, logging, file permissions and cryptography. Deviations recorded with owners and
 justification. Machine-readable checks for each baseline item. Versioning aligned with benchmark updates.
@@ -205,7 +205,7 @@ Choose how a class of servers receives patches.
 
 Containers and Kubernetes have become the standard runtime for many applications. They bring strong tools for
 consistency and isolation, but default configurations are permissive, and the orchestrator itself is a powerful
-control plane. NIST SP 800-190, *Application Container Security Guide*, organizes the risks into images,
+control plane. [NIST SP 800-190]{source=nist-sp-800-190}, *Application Container Security Guide*, organizes the risks into images,
 registries, orchestrators, containers and host operating systems; this section follows the same layers.
 
 ![Figure 13.2 — Layers of Kubernetes security](../../assets/diagrams/rendered/ch13-kubernetes-layers.png){#fig-13-2 width="100%"}
@@ -244,7 +244,7 @@ through the organization's identity provider with short-lived credentials. Role-
 privilege and no broad cluster-administrator bindings for people. Audit logging of API activity to the security
 operations platform. Encryption of secrets in the data store using an external key management service. Managed
 control planes where possible, shifting responsibility to the provider. Hardening guidance such as the CIS
-Kubernetes Benchmark and the NSA and CISA Kubernetes Hardening Guide.
+Kubernetes Benchmark and the NSA and CISA [Kubernetes Hardening Guide]{source=nsa-cisa-kubernetes-hardening-guide}.
 
 **Why it is needed.** The Kubernetes API can create privileged workloads, read secrets and change network
 policies. An exposed or weakly protected API server is equivalent to administrator access to every node.
@@ -464,10 +464,10 @@ strongest boundary.
 
 | Level | Examples | What an attacker must break |
 | :--- | :--- | :--- |
-| Process on a shared host | Containers with Docker, Podman or containerd | The shared kernel |
-| User-space kernel | gVisor | The interception layer, then the kernel |
-| WebAssembly runtime | WasmEdge, Wasmtime | The runtime and the capabilities it grants |
-| Micro-virtual machine | Cloud Hypervisor, Firecracker, Kata Containers | The minimal hypervisor |
+| Process on a shared host | Containers with [Docker]{product=docker}, [Podman]{product=podman} or [containerd]{product=containerd} | The shared kernel |
+| User-space kernel | [gVisor]{product=gvisor} | The interception layer, then the kernel |
+| WebAssembly runtime | [WasmEdge]{product=wasmedge}, [Wasmtime]{product=wasmtime} | The runtime and the capabilities it grants |
+| Micro-virtual machine | [Cloud Hypervisor]{product=cloud-hypervisor}, [Firecracker]{product=firecracker}, [Kata Containers]{product=kata-containers} | The minimal hypervisor |
 | Full virtual machine or separate host | Hypervisors of the cloud platforms; dedicated hosts | The hypervisor or the physical separation |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
@@ -747,11 +747,11 @@ interference.
 
 **Purpose.** It prevents physical access from undermining logical controls.
 
-**What it includes.** ISO/IEC 27002:2022's physical controls, including physical perimeters, entry controls, securing
+**What it includes.** [ISO/IEC 27002:2022]{source=iso-iec-27002}'s physical controls, including physical perimeters, entry controls, securing
 offices and facilities, physical security monitoring, protection against environmental threats, clear desk and screen,
 equipment siting, storage media handling, supporting utilities, cabling security and secure disposal. Data centre and
 colocation controls. Store-specific measures: locked network cabinets, protection of back-office servers, tamper
-inspection of payment terminals as required by PCI DSS, and camera coverage of sensitive areas. Visitor and contractor
+inspection of payment terminals as required by [PCI DSS]{source=pci-dss-4-0-1}, and camera coverage of sensitive areas. Visitor and contractor
 management. Integration of physical access logs with security monitoring.
 
 **Why it is needed.** An attacker with physical access to a network cabinet, an unattended back-office PC or a payment
@@ -851,7 +851,7 @@ detection was deployed on all nodes.
 service teams. Critical vulnerabilities in running images fell from 312 to 9, all with exceptions and dates. All application
 pods ran as non-root with read-only root file systems; three platform components, including the observability agent, held
 documented exceptions. Every namespace enforced default-deny network policies. Mean node age stayed under 14 days. Weekly
-release frequency did not change, and the next PCI DSS assessment of the Payments cluster found no runtime findings.
+release frequency did not change, and the next [PCI DSS]{source=pci-dss-4-0-1} assessment of the Payments cluster found no runtime findings.
 
 **Failure scenario.** On a peak trading day, the Checkout team tried to deploy an urgent fix for a basket calculation error.
 The fix had been built with a debugging base image that ran as root, and the pipeline's policy check, still in warning mode
@@ -905,19 +905,27 @@ for emergency fixes that still met the policies.
 
 ## 13.8 Further Reading
 
-- Center for Internet Security. *CIS Benchmarks*. CIS, current versions.
-- Souppaya, M., Morello, J. and Scarfone, K. *Application Container Security Guide*. NIST Special Publication 800-190, 2017.
+<!-- library:further-reading ch13 -->
+- Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.
+- NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and
+  Technology, 2017.
 - Lukša, M. *Kubernetes in Action*. Manning, 2018.
-- Burns, B. and Tracey, C. *Managing Kubernetes: Operating Kubernetes Clusters in the Real World*. O'Reilly, 2018.
-- National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes Hardening Guide*, version 1.2.
-  2022.
-- National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special Publication 800-88
-  Revision 2, 2025.
-- ISO/IEC 27002:2022, *Information security, cybersecurity and privacy protection — Information security controls*.
-- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*.
-  O'Reilly, 2024.
-- Whitehouse, O. "Preparing for a 'Vulnerability Patch Wave'". National Cyber Security Centre UK, 1 May 2026.
-- Haigh, P. "A Major Step Change in AI's Offensive Cyber Capability Demands a Response". National Cyber Security
-  Centre UK, 1 December 2026.
+- Burns, B. and Tracey, C. *Managing Kubernetes: Operating Kubernetes Clusters in the Real World*.
+  O'Reilly, 2018.
+- National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes
+  Hardening Guide*, version 1.2. 2022.
+- National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special
+  Publication 800-88 Revision 2, 2025.
+- ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Controls*.
+- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
+  Leaders*. O'Reilly Media, 2024.
+- Whitehouse, O. "Preparing for a 'Vulnerability Patch Wave'". National Cyber Security Centre UK, 1
+  May 2026.
+- Haigh, P. "A Major Step Change in AI's Offensive Cyber Capability Demands a Response". National
+  Cyber Security Centre UK, 1 December 2026.
 - Microsoft. "Lessons from 59 Linux Kernel Bug Reports". Microsoft Security Blog, 11 November 2026.
-- Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29 October 2026.
+- Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29
+  October 2026.
+
+<!-- /library -->

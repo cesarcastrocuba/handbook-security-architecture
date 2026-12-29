@@ -59,7 +59,7 @@ that rely on the gateway for such decisions leave the service exposed to any cal
 
 ### 17.1.2 Requirements with OWASP ASVS
 
-**Definition.** The OWASP Application Security Verification Standard (ASVS) is a catalogue of security requirements for applications,
+**Definition.** The OWASP [Application Security Verification Standard]{source=owasp-2025-application-security-verification} (ASVS) is a catalogue of security requirements for applications,
 organized by area and by level of assurance.
 
 **Purpose.** It gives the organization a common, testable baseline of application security requirements.
@@ -98,7 +98,7 @@ dependencies.
 
 ### 17.1.4 Application Weakness Classes
 
-**Definition.** Application weakness classes are categories of vulnerabilities, such as those in the OWASP Top 10:2025, that recur across
+**Definition.** Application weakness classes are categories of vulnerabilities, such as those in the [OWASP Top 10:2025]{source=owasp-top-10-2025}, that recur across
 applications and should be prevented by design.
 
 **Purpose.** They focus the reference architecture on the weaknesses most likely to be exploited.
@@ -171,7 +171,7 @@ second, they stated that there was no complete mitigation, only the update. A se
 preserve logs, look for new files, accounts and jobs, rebuild it from a clean image and replace the secrets that the process could read. The [*Secure Software
 Delivery Handbook*]({SSD:20.4}) describes the emergency update itself.
 
-**Example.** The reference retailer adopted ASVS 5.0 at level 2 for all customer-facing and internal applications and level 3 for payment, refund
+**Example.** The reference retailer adopted [ASVS]{source=owasp-2025-application-security-verification} 5.0 at level 2 for all customer-facing and internal applications and level 3 for payment, refund
 and privileged administration applications. The platform team published service templates for its two main languages with authentication,
 authorization clients, headers, redacting logs and secret access built in. After a year, 71% of services had been created from or migrated to the
 templates. An automated authorization test suite, run against every API in pre-production with three test customers, found 14 object-level
@@ -220,7 +220,7 @@ The exposure classes differ in who calls the API and in the controls each needs,
 | Internal | Other services of the organization | Workload identity, mutual TLS | Lateral movement, implicit trust |
 | Administrative | Operators and support tools | Phishing-resistant authentication, privileged paths | Privilege abuse, exposure to the internet |
 
-**Why it is needed.** Unknown APIs are unprotected APIs. Improper inventory management is one of the OWASP API Security Top 10 risks, and old
+**Why it is needed.** Unknown APIs are unprotected APIs. Improper inventory management is one of the [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023} risks, and old
 versions left running are a common route for attackers.
 
 Exposure class drives the control set. A public API used by the mobile app needs bot management, strict rate limits and token binding; a partner API
@@ -257,7 +257,7 @@ relationship to it. Function-level checks for administrative and privileged oper
 supplementary measure, not a control. Property-level filtering so that responses include only fields the caller may see. Policies externalized for
 complex rules (Chapter 7). Automated tests with multiple identities (17.1.5).
 
-**Why it is needed.** Broken object-level authorization has been the top risk in every edition of the OWASP API Security Top 10, because APIs expose
+**Why it is needed.** Broken object-level authorization has been the top risk in every edition of the [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023}, because APIs expose
 identifiers directly and each endpoint must check them.
 
 The pattern that prevents it is simple to state and easy to forget: never trust an identifier from the caller without checking ownership. Data access
@@ -282,7 +282,7 @@ premium-rate numbers, costing the organization money directly. Limits per phone 
 such abuse. Data extraction through legitimate endpoints, such as paging through a product or store catalogue, needs limits sized to genuine use.
 
 Endpoints backed by large language models change the cost equation. Each request can consume thousands of tokens of paid inference, one prompt can trigger a
-chain of tool calls, and an attacker can use a public assistant as free compute or drive its bill up on purpose; the OWASP Top 10 for LLM Applications 2026
+chain of tool calls, and an attacker can use a public assistant as free compute or drive its bill up on purpose; the [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} 2026
 ranks this unbounded consumption sixth. Limits should therefore count tokens and tool calls as well as requests, per user, per session and in total, with daily
 budgets that degrade the service gracefully when reached, as the retailer's customer assistant does (Section 20.6). Tool servers exposed to agents, such as
 Model Context Protocol servers, are APIs in their own right: they belong in the API inventory, behind the gateway, with the same authentication, object-level
@@ -300,7 +300,7 @@ responses as untrusted input, timeouts, and protection against redirects and ser
 when partnerships end (Chapter 19).
 
 **Why it is needed.** Partners are a route into the organization, and data received from partner APIs can carry attacks. Unsafe consumption of APIs is
-one of the OWASP API Security Top 10 risks.
+one of the [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023} risks.
 
 Data from partners deserves the same suspicion as data from customers. A carrier's tracking API that returns a field rendered in the customer's order
 page can carry a script if the carrier is compromised. Validating and encoding partner data, and treating partner URLs as untrusted, prevent a
@@ -381,7 +381,7 @@ chat, consent and personalization services.
 
 **What it includes.** An inventory of scripts per page with owner, purpose and justification. Approval before a script is added. Tag managers restricted in
 who can publish and which pages they can affect. Removal of non-essential scripts from sensitive pages such as checkout and account settings. Sandboxed
-iframes for third-party widgets where possible. Monitoring of script changes and new destinations. PCI DSS requirements 6.4.3 and 11.6.1 for payment pages.
+iframes for third-party widgets where possible. Monitoring of script changes and new destinations. [PCI DSS]{source=pci-dss-4-0-1} requirements 6.4.3 and 11.6.1 for payment pages.
 
 **Why it is needed.** Every third-party script runs with the full privileges of the page. Skimming attacks, which inject code into checkout pages to steal card
 data, typically arrive through compromised third-party scripts or tag managers.
@@ -414,8 +414,8 @@ server component per front end, which most commerce sites already have.
 
 **Purpose.** It keeps mobile channels, which often carry most customer traffic, as secure as the web.
 
-**What it includes.** Requirements from the OWASP Mobile Application Security Verification Standard (MASVS). Secure storage using platform key stores. Use of
-system browsers for sign-in, with PKCE (Chapter 6). Proof-of-possession tokens such as DPoP. App attestation services to distinguish genuine apps from scripts
+**What it includes.** Requirements from the OWASP [Mobile Application Security Verification Standard]{source=owasp-masvs} (MASVS). Secure storage using platform key stores. Use of
+system browsers for sign-in, with PKCE (Chapter 6). Proof-of-possession tokens such as [DPoP]{source=rfc-9449}. App attestation services to distinguish genuine apps from scripts
 and modified clients. Certificate validation, with pinning only where its operational risk is accepted. No secrets embedded in app code. Protection of deep
 links.
 
@@ -442,7 +442,7 @@ another name.
 | Requests to the API | No | Authorize each one on the server |
 | Name, logo, texts and layout | Legally, not technically | Register the brand and monitor for copies |
 
-The Mobile Application Security Verification Standard groups the measures that raise the effort under resilience: checking the platform, detecting changes,
+The [Mobile Application Security Verification Standard]{source=owasp-masvs} groups the measures that raise the effort under resilience: checking the platform, detecting changes,
 and making static and dynamic analysis harder. They are an addition for applications with a real reason, such as payment or paid content. They do not replace
 the other controls.
 
@@ -605,7 +605,7 @@ click-and-collect and delivery processes.
 **Why it is needed.** Scanners and firewalls do not detect business logic abuse because every request is valid. Losses appear in margins, stock and customer
 complaints.
 
-The OWASP API Security Top 10 recognizes this as unrestricted access to sensitive business flows. Its defence is architectural: identifying which flows are
+The [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023} recognizes this as unrestricted access to sensitive business flows. Its defence is architectural: identifying which flows are
 sensitive, what normal use looks like, and which limits and signals separate customers from abusers.
 
 ### 17.5.2 Abuse Case Modelling
@@ -697,7 +697,7 @@ Choose how to protect a high-demand product release.
 
 ## 17.6 Worked Example — Controlling Payment-Page Scripts {#sec-appsec-worked-example}
 
-**Context and constraints.** The card-skimming script found on a marketing page in the trigger year (Chapter 1) made the payment page a priority. PCI DSS v4.0.1
+**Context and constraints.** The card-skimming script found on a marketing page in the trigger year (Chapter 1) made the payment page a priority. [PCI DSS]{source=pci-dss-4-0-1} v4.0.1
 requirement 6.4.3 required the retailer to inventory, authorize and assure the integrity of every script on its payment pages, and requirement 11.6.1 required a
 mechanism to detect unauthorized changes to those pages and their security headers at least weekly. Card details were entered in the payment provider's hosted
 fields, embedded as iframes, but scripts on the surrounding page could still overlay or replace them. The checkout and payment pages loaded 47 scripts, including
@@ -733,7 +733,7 @@ reports were correlated with payment failures and the policy was adjusted. The t
 added synthetic tests for challenge flows with test cards from several issuers, and required report-only periods for any new or tightened directive.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Application and API Security Architecture"}
-- [ ] Applications meet an ASVS level chosen by tier, mostly through shared components and service templates.
+- [ ] Applications meet an [ASVS]{source=owasp-2025-application-security-verification} level chosen by tier, mostly through shared components and service templates.
 - [ ] Every API is inventoried with owner, exposure class and data sensitivity, and old versions are retired.
 - [ ] Object- and function-level authorization is enforced in services and tested with several identities.
 - [ ] Payment and account pages run a minimal, inventoried set of scripts under a strict, nonce-based CSP with change detection.
@@ -774,14 +774,22 @@ added synthetic tests for challenge flows with test cards from several issuers, 
 
 ## 17.8 Further Reading
 
+<!-- library:further-reading ch17 -->
 - Madden, N. *API Security in Action*. Manning, 2020.
 - Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press, 2022.
-- Zalewski, M. *The Tangled Web: A Guide to Securing Modern Web Applications*. No Starch Press, 2011.
+- Zalewski, M. *The Tangled Web: A Guide to Securing Modern Web Applications*. No Starch Press,
+  2011.
 - OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.
 - OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.
-- OWASP Foundation. *Application Security Verification Standard*, version 5.0. OWASP, 2025.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1. PCI SSC, 2024.
-- React Team. "Critical Security Vulnerability in React Server Components". React Blog, 3 December 2025.
-- PHP Group. "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now". php.net, 21 October 2026.
+- OWASP. *Application Security Verification Standard*, version 5.0. 2025.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+- React Team. "Critical Security Vulnerability in React Server Components". React Blog, 3 December
+  2025.
+- PHP Group. "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now".
+  php.net, 21 October 2026.
 - watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
-- OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE. OWASP, current version.
+- OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE.
+  OWASP, current version.
+
+<!-- /library -->

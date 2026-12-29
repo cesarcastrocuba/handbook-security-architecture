@@ -299,7 +299,7 @@ parties; integrity, that it is not altered in an unauthorized or undetected way;
 it is accessible and usable when needed by authorized parties.
 
 **Purpose.** These three properties remain the backbone of security requirements and of most control
-frameworks, including ISO/IEC 27001.
+frameworks, including [ISO/IEC 27001]{source=iso-iec-27001}.
 
 **What it includes.** Precise definitions per asset, because "integrity" of a price list, of an order
 and of an audit log require different controls. Targets: classification levels for confidentiality,
@@ -351,7 +351,7 @@ Privacy objectives often change the architecture more than confidentiality does:
 
 **Definition.** Cyber resilience is the ability to anticipate, withstand, recover from and adapt to
 adverse conditions, stresses and attacks on systems that depend on cyber resources, as defined in
-NIST SP 800-160 Volume 2. Safety is freedom from unacceptable risk of physical harm.
+[NIST SP 800-160 Volume 2]{source=nist-sp-800-160v2r1}. Safety is freedom from unacceptable risk of physical harm.
 
 **Purpose.** Resilience accepts that some attacks will succeed and designs for continued operation and
 recovery; safety matters wherever digital systems control physical processes.
@@ -452,7 +452,7 @@ group or system that may cause it, with a capability, motivation and opportunity
 than for all conceivable ones.
 
 **What it includes.** Threat actor profiles relevant to the sector, such as financially motivated
-groups running ransomware and card fraud for retail. Threat techniques catalogued in MITRE ATT&CK.
+groups running ransomware and card fraud for retail. Threat techniques catalogued in [MITRE ATT&CK]{source=mitre-attack}.
 Non-malicious threats: errors, failures and natural events. Threat intelligence from the *Detection
 and Incident Response Handbook*.
 
@@ -672,7 +672,7 @@ team had 14 people, mostly in operations; there was no security architect.
 
 | Option | Scope | Main drawback |
 | :--- | :--- | :--- |
-| Framework gap assessment | All ISO/IEC 27001 controls across the estate | Months of assessment before any design; no business priority |
+| Framework gap assessment | All [ISO/IEC 27001]{source=iso-iec-27001} controls across the estate | Months of assessment before any design; no business priority |
 | Project-by-project security reviews | Only new projects | Leaves the existing estate, where the incidents happened, untouched |
 | Business-service-driven scoping | The six important business services and their supporting assets first | Uneven coverage of less important systems in year one |
 
@@ -681,7 +681,7 @@ into the architecture practice, with a dotted line to the chief information secu
 the first quarter they profiled the six important business services with business attributes,
 traced 412 supporting assets in the enterprise repository, and ran threat models for online
 ordering and store sales. The result was a catalogue of eight shared security services, nine
-principles, a first common control set mapped to PCI DSS, ISO/IEC 27001 and the expected NIS2
+principles, a first common control set mapped to [PCI DSS]{source=pci-dss-4-0-1}, ISO/IEC 27001 and the expected [NIS2]{source=eu-directive-2022-2555}
 obligations, and a two-year roadmap whose first items were tokenization, phishing-resistant
 authentication and payment-page script control. The architecture was reviewed by the board's risk
 committee every six months.
@@ -744,12 +744,15 @@ criterion beside business criticality, which brought 23 additional applications 
 
 ## 1.8 Further Reading
 
+<!-- library:further-reading ch01 -->
 - Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven
   Approach*. CRC Press, 2005.
 - National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST
   CSWP 29, 2024.
-- ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information
-  security management systems — Requirements*.
+- ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Management Systems — Requirements*.
 - Ross, R., Winstead, M. and McEvilley, M. *Engineering Trustworthy Secure Systems*. NIST Special
   Publication 800-160 Volume 1 Revision 1, 2022.
 - Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
+
+<!-- /library -->
