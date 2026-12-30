@@ -1,0 +1,20 @@
+type: mindmap
+title: The five themes of the three-year roadmap
+alt: A three-year roadmap of 14 initiatives in five themes, resilience, exposure, cryptography, emerging domains and consolidation, with their main initiatives.
+nodes:
+  - {id: road, label: "3-year roadmap, 14 initiatives"}
+  - {id: res, label: Resilience, parent: road}
+  - {id: res1, label: Vault scope extended, parent: res}
+  - {id: res2, label: Recovery automation for 24 h, parent: res}
+  - {id: exp, label: Exposure, parent: road}
+  - {id: exp1, label: Attack surface and patch automation, parent: exp}
+  - {id: exp2, label: Legacy directory protocols retired, parent: exp}
+  - {id: cry, label: Cryptography, parent: road}
+  - {id: cry1, label: Post-quantum phase 2, parent: cry}
+  - {id: emg, label: Emerging domains, parent: road}
+  - {id: emg1, label: AI platform security, parent: emg}
+  - {id: emg2, label: CRA readiness, parent: emg}
+  - {id: emg3, label: OT zones in three DCs, parent: emg}
+  - {id: con, label: Consolidation, parent: road}
+  - {id: con1, label: Tools from 27 to 16, parent: con}
+  - {id: con2, label: One detection platform, parent: con}

@@ -1,0 +1,21 @@
+type: dataflow
+title: Reducing the cardholder data environment with P2PE and tokenization
+alt: Card data is encrypted at the 1,600 P2PE terminals and only the terminals, their management segment and the tokenization interface stay in the cardholder data environment; tills and central services handle tokens only.
+elements:
+  - {id: cust, kind: external, label: Customer, at: [1, 0]}
+  - {id: term, kind: process, label: "1,600 P2PE terminals", at: [0, 1]}
+  - {id: prov, kind: external, label: Payment provider, at: [0, 2]}
+  - {id: tok, kind: process, label: Tokenization interface, at: [1, 1]}
+  - {id: till, kind: process, label: Tills and back-office PCs, at: [2, 1]}
+  - {id: core, kind: process, label: Central services, at: [2, 2]}
+  - {id: ord, kind: store, label: Order records, at: [2, 3]}
+boundaries:
+  - {id: cde, label: "Cardholder data environment (plus terminal management segment)", contains: [term, tok]}
+relations:
+  - {from: cust, to: term, label: card}
+  - {from: cust, to: till, label: basket}
+  - {from: term, to: prov, label: card data encrypted at the terminal}
+  - {from: prov, to: tok, label: token}
+  - {from: tok, to: core, label: tokens only}
+  - {from: till, to: core, label: "sales, no card data"}
+  - {from: core, to: ord, label: tokens only}

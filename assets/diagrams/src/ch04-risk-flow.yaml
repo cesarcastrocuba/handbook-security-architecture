@@ -1,0 +1,9 @@
+type: steps
+title: From important business service to residual risk decision
+alt: Five steps from an important business service to loss scenarios, quantification, treatment options and the owner's residual risk decision.
+items:
+  - {label: Important business service}
+  - {label: Loss scenarios, text: "threat, asset, effect"}
+  - {label: Quantify, text: frequency and loss ranges}
+  - {label: Treatment options, text: cost against reduction}
+  - {label: Residual risk, text: owner decision}

@@ -1,0 +1,8 @@
+type: steps
+title: From discovery to controls by label
+alt: Four steps from discovery to classification, labels on data and stores, and controls chosen by label.
+items:
+  - {label: Discovery, text: "scanners, catalogue"}
+  - {label: Classification, text: "public, internal, confidential, restricted"}
+  - {label: Labels, text: on data and stores}
+  - {label: Controls by label, text: "encryption, access, DLP"}

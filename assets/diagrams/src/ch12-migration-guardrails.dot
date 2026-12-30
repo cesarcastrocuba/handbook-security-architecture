@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  app [label="Wave-2 application\n31 in the wave"];
  pre [label="Preventive guardrails\n21 inherited + 3 policies"];
  det [label="Detective guardrails\n52 rules, 18 auto-remediated"];

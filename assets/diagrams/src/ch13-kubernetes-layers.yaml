@@ -1,0 +1,9 @@
+type: bands
+title: Layers of Kubernetes security
+alt: Four layers from the cluster to admission control, namespaces and pods, with runtime detection across them.
+across: Runtime detection
+items:
+  - {label: Cluster, text: "private API, workload identity"}
+  - {label: Admission control, text: "signed images, restricted pods"}
+  - {label: Namespaces, text: "per team, network policy"}
+  - {label: Pods, text: "non-root, read-only file system"}

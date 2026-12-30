@@ -1,0 +1,10 @@
+type: timeline
+title: The order of a post-quantum migration
+alt: Phase 1 in the first two years, phase 2 to 2029 and phase 3 to 2031, from inventory and hybrid key exchange at the edge to post-quantum signatures, a new PKI root and retirement of the legacy profile.
+items:
+  - label: "Phase 1: first two years"
+    text: "Inventory; hybrid key exchange at the edge; readiness in procurement and new devices."
+  - label: "Phase 2: to 2029"
+    text: "Hybrid key exchange in the mesh, SASE and backups; dual firmware signatures."
+  - label: "Phase 3: to 2031"
+    text: "Post-quantum PKI root; token signing; legacy profile retired."

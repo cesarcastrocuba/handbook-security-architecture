@@ -1,0 +1,8 @@
+type: steps
+title: From a designed control to an effective one
+alt: Four stages of a control, designed, implemented, operating and effective.
+items:
+  - {label: Designed, text: exists on paper}
+  - {label: Implemented, text: configured}
+  - {label: Operating, text: works over time}
+  - {label: Effective, text: reduces the risk}

@@ -1,0 +1,10 @@
+type: pyramid
+title: Authentication methods by resistance to phishing
+alt: Phishing-resistant methods at the top, password with one-time code or push in the middle and password only at the base.
+items:
+  - label: Phishing-resistant
+    text: "FIDO2 and passkeys, smart cards: resist relay and push fatigue."
+  - label: Password + OTP or push
+    text: "Phishable by real-time proxies and push fatigue."
+  - label: Password only
+    text: "Phishable."

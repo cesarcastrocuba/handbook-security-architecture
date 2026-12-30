@@ -1,0 +1,8 @@
+type: steps
+title: Compliance as code from catalogue to evidence
+alt: Four steps from an OSCAL catalogue of mapped obligations to component definitions, automated control tests and an immutable evidence store.
+items:
+  - {label: OSCAL catalogue, text: mapped obligations}
+  - {label: Component definitions, text: "landing zone, identity provider"}
+  - {label: Automated control tests}
+  - {label: Immutable evidence store, text: audience views}

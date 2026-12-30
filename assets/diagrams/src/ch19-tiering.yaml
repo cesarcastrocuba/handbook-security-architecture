@@ -1,0 +1,8 @@
+type: funnel
+title: Third-party tiers and the controls each receives
+alt: About 2,400 active third parties; about 60 are critical and 210 high; the rest are moderate or low.
+items:
+  - {label: All active third parties, value: "~2,400", text: "one inventory from procurement, contract and identity data"}
+  - {label: Moderate and low, text: "questionnaires (moderate) or standard terms (low)"}
+  - {label: High, value: "210", text: "SSO, SCIM, assurance reports"}
+  - {label: Critical, value: "~60", text: "contracts, attack surface monitoring, exercises"}

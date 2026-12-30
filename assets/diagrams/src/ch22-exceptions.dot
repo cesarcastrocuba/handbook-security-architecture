@@ -1,5 +1,7 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; req; arch; comp;}
+ {rank=same; acc; reg; rev;}
  req [label="Exception request"];
  arch [label="Architect assessment\n(2 days)"];
  comp [label="Compensating\ncontrol"];

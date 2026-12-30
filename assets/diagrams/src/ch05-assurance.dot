@@ -1,8 +1,0 @@
-digraph G {
- rankdir=LR;
- design [label="Designed\nexists on paper"];
- impl [label="Implemented\nconfigured"];
- oper [label="Operating\nworks over time"];
- eff [class="focal", label="Effective\nreduces the risk"];
- design -> impl -> oper -> eff;
-}

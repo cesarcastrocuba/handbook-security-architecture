@@ -1,0 +1,8 @@
+type: steps
+title: From policy to tested controls
+alt: A six-page security policy approved by the board risk committee, 31 standards, controls and patterns, and automated tests with evidence.
+items:
+  - {label: Security policy, text: "6 pages, board risk committee"}
+  - {label: 31 standards, text: control-framework repository}
+  - {label: Controls and patterns}
+  - {label: Automated tests, text: and evidence}

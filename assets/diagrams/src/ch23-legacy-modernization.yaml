@@ -1,0 +1,8 @@
+type: bars
+title: Consolidating legacy security tools
+alt: Twenty-seven security tools consolidated on platform services to 16 over three years, saving about 1.1 million euros a year once complete.
+unit: tools
+note: "Savings once complete: about 1.1 M€ a year"
+bars:
+  - {label: Today, text: bought for threats and networks that have changed, value: 27}
+  - {label: After three years, text: consolidated on platform services, value: 16, highlight: true}

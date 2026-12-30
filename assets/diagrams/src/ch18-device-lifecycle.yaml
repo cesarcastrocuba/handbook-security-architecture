@@ -1,0 +1,9 @@
+type: steps
+title: The security lifecycle of a connected device
+alt: Five stages of a connected device, procurement, onboarding, baselines and unique credentials, signed updates and end of life.
+items:
+  - {label: Procurement, text: "ETSI EN 303 645, IEC 62443-4-2"}
+  - {label: Onboarding, text: "device certificate, segment by identity"}
+  - {label: Baselines, text: and unique credentials}
+  - {label: Signed updates, text: through the management platform}
+  - {label: End of life, text: "isolate, wipe, remove credentials"}

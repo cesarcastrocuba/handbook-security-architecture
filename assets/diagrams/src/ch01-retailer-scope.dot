@@ -1,5 +1,5 @@
 digraph G {
- rankdir=TB;
+ rankdir=LR;
  subgraph cluster_svc { label="Six important business services";
   s1 [label="Online ordering"]; s2 [label="Store sales\nand payment"]; s3 [label="Click and collect"];
   s4 [label="Customer refunds"]; s5 [label="Store replenishment"]; s6 [label="Supplier payment"]; }

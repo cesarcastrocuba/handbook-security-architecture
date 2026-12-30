@@ -1,5 +1,5 @@
 digraph G {
- rankdir=TB;
+ rankdir=LR;
  sabsa [label="SABSA\nbusiness-driven design method"];
  csf [label="NIST CSF 2.0\noutcomes and profiles"];
  iso [label="ISO/IEC 27001 / 27002\nmanagement system and controls"];

@@ -1,0 +1,9 @@
+type: bars
+title: One common control set mapped to several obligations
+alt: PCI DSS mapped to 96 existing controls and NIS2 to 118; nine controls were added and 21 strengthened, bringing the common framework from 171 to 180 controls.
+unit: controls
+bars:
+  - {label: PCI DSS, text: "mapped to existing controls, 14 links partial", value: 96}
+  - {label: NIS2 Article 21, text: mapped to existing controls, value: 118}
+  - {label: Common framework before, text: 68% automated evidence, value: 171}
+  - {label: Common framework after, text: "9 added, 21 strengthened; 74% automated evidence", value: 180, highlight: true}

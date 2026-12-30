@@ -1,0 +1,15 @@
+type: sequence
+title: Tokens kept server-side by a back end for front end
+alt: The browser holds only a session cookie; the back end for front end runs the authorization code flow and calls the API with short-lived access tokens, so no token reaches the browser.
+participants:
+  - {id: br, kind: person, label: Browser}
+  - {id: bff, kind: container, label: Back end for front end}
+  - {id: as, kind: system, label: Authorization server}
+  - {id: api, kind: container, label: API}
+messages:
+  - {from: br, to: bff, label: "Request with session cookie (Secure, HttpOnly)"}
+  - {from: bff, to: as, label: "Authorization code flow, confidential client"}
+  - {from: as, to: bff, label: "Access token 5-15 min, rotated refresh token", kind: reply}
+  - {from: bff, to: api, label: "Call with access token (iss, aud, exp checked)"}
+  - {from: api, to: bff, label: Data, kind: reply}
+  - {from: bff, to: br, label: "Response; no token reaches the browser", kind: reply}

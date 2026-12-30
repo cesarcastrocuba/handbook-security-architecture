@@ -1,0 +1,11 @@
+type: bars
+title: Treatment options for store ransomware and their modelled loss
+alt: Only option C brings the 90th-percentile annual loss, about 5 million euros, under the board's tolerance of 8 million; the baseline is 21, option A 14 and option B 11.
+unit: M€
+markers:
+  - {at: 8, label: Board tolerance 8 M€}
+bars:
+  - {label: Baseline, text: no change, value: 21}
+  - {label: A, text: "EDR + managed 24×7, cost 1.6 M€", value: 14}
+  - {label: B, text: "Immutable store backups, tested restore, cost 1.2 M€", value: 11}
+  - {label: C (approved), text: "Supplier gateway, server tiering, backup identity domain + B, cost 2.3 M€", value: 5, highlight: true}
