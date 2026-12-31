@@ -66,7 +66,7 @@
       "styled_source_sha256": "d8ef8aedd0ef3e8ec13eb982a7b4f9c3484fb003ffeacb6f1883bc1ad27292e8"
     },
     "ch03-isms-cycle": {
-      "png_sha256": "361d53e26606a617f07b4e0f1ae31cde1d0bcf85fadc7b3388fe4f7f3c8968bf",
+      "png_sha256": "cf52e2f78adc38c9a7c8be9b294ed85ba70d91148d30b4782e1bb4237a205fbe",
       "source_sha256": "987c959fef57f103cba9bd848858029a0a491464dc7dff15624fe15418a66c48",
       "styled_source_sha256": "c999e0991375a0327beeb715de0a4c2e81ee3ce9b68cab9008b4e7bebf3dc865"
     },
@@ -101,7 +101,7 @@
       "styled_source_sha256": "dbcf728f0a3bf345fcb815610db90b4fa669ba607520ed8fe082ead3ed130827"
     },
     "ch04-risk-flow": {
-      "png_sha256": "354955f57dcc685fd0ad16a6bdccf22c61a54e57dfe2d630eaf74416181899b5",
+      "png_sha256": "f50d40f0d1234713fec5807986343dd560be2f00a8c9b1b1e6bb16fa1d238877",
       "source_sha256": "e81b94763ab012f9a4a141f561b779daa5a3e1c9b546f1d7e6b6ae160bfc006e",
       "styled_source_sha256": "328e5b43ddc42d1640dd3c156a3051cc36a78561e2a0bcc5793923270e78639f"
     },
@@ -246,7 +246,7 @@
       "styled_source_sha256": "23617fbcf9eaca68c9f7ec50790d79bfeb2982f3017fbae6f2699f763ad4f0e0"
     },
     "ch10-perimeter-migration": {
-      "png_sha256": "55cf247afa6b3f4c065e29e34fb77930d02ba4234ec5b26f2e89cd1f2f33f58a",
+      "png_sha256": "8dc4184e35cc273a3e28e7738f4ea2d558a86ba8850ddb01807f3bcd87c2e08f",
       "source_sha256": "d30f47113155c349b2a275772a9b288efd552ed328faff05250fddca7fca16ea",
       "styled_source_sha256": "ec3ee1ef5681f0b90c4754878aca97644ecb3e01dfe82afa74618907fbf011f3"
     },
@@ -461,7 +461,7 @@
       "styled_source_sha256": "b56467d610accc4d381685e4f37b129623116618539175a2253f188feed764ec"
     },
     "ch18-device-lifecycle": {
-      "png_sha256": "897c6c74a4851e70d433b797abb3139d90d8a72470acfc50f439a893fc9ae865",
+      "png_sha256": "50e6835c5a86fc2ac57351e493137bbd5ebd54ea51a969a17dac5d12289adcea",
       "source_sha256": "c3a803645777682e11f119069c1bdf352706ab7b4815f2080964ea4bfbc1296a",
       "styled_source_sha256": "bcd2eb35dd63eca66a31f0a4fa9844ce6420f2312dacda804582ce110c82a57c"
     },
