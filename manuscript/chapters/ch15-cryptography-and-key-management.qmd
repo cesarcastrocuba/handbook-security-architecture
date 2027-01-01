@@ -272,7 +272,7 @@ Escrow belongs to keys protecting data the organization must be able to read for
 protection as the originals.
 
 **Example.** The reference retailer kept general keys in its primary cloud provider's key service, with separate hierarchies for production,
-non-production, backup and the payment-related accounts. A dedicated HSM cluster held the private certificate authority keys, the identity provider's
+non-production and backup; the payment-related accounts used a hierarchy in dedicated hardware. A dedicated HSM cluster held the private certificate authority keys, the identity provider's
 signing keys and the keys of the tokenization interface. Customer-managed keys rotated yearly, and data keys were re-wrapped automatically. Root key
 shares were split among five custodians, any three of whom could act, and a recovery ceremony was rehearsed every year.
 

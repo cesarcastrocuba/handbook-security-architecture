@@ -4,7 +4,7 @@ digraph G {
  cj [shape=diamond, label="Crown jewel or\npersonal data\nat scale?"];
  tm [class="titled", label="Full threat model\npricing engine and two\npersonal-data applications"];
  fit [shape=diamond, label="Fits one of\nthree patterns?"];
- pat [class="focal titled", label="Pattern template\n27 applications,\nno individual review"];
+ pat [class="focal titled", label="Pattern template\n27 applications; no review\nbeyond the threat models"];
  exc [class="titled", label="Exception\n4 applications, each\nwith owner and expiry"];
  {rank=same; pre; lz; det;}
  pre [class="titled", label="Preventive guardrails\n21 inherited\n+ 3 policies"];

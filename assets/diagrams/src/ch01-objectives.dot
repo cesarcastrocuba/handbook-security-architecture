@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=LR; compound=true;
  cia [class="titled", label="Confidentiality, integrity,\navailability\nrated high, high, high"];
  ext [class="titled", label="Authenticity, accountability,\nprivacy, resilience"];
  subgraph cluster_prof { label="Online ordering: six business attributes";
@@ -11,6 +11,6 @@ digraph G {
   rec [class="focal titled", label="Recoverable\nknown good state within\nthe tolerance"];
  }
  ctl [class="titled", label="Missing controls\ndriven mostly by accuracy\nand recoverability"];
- cia -> con; ext -> aud;
+ cia -> con [lhead=cluster_prof]; ext -> aud [lhead=cluster_prof];
  acc -> ctl; rec -> ctl;
 }

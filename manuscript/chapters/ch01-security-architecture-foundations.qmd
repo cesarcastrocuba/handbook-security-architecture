@@ -688,7 +688,7 @@ the first quarter they profiled the six important business services with busines
 traced 412 supporting assets in the enterprise repository, and ran threat models for online
 ordering and store sales. The result was a catalogue of eight shared security services, nine
 principles, a first common control set mapped to [PCI DSS]{source=pci-dss-4-0-1}, ISO/IEC 27001 and the [NIS2]{source=eu-directive-2022-2555}
-obligations of an important entity, and a two-year roadmap whose first items were tokenization, phishing-resistant
+obligations of an important entity, and a three-year roadmap whose first items were tokenization, phishing-resistant
 authentication and payment-page script control. The architecture was reviewed by the board's risk
 committee every six months. Figure 1.5 shows the reference retailer's security architecture scope.
 

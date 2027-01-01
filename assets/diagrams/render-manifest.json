@@ -6,9 +6,9 @@
       "styled_source_sha256": "8daf6232d997d5dd9c749dccc1fbd3b97f59709ea2e2a5f937f3c2eea588af3f"
     },
     "ch01-objectives": {
-      "png_sha256": "2414fc44df053b2c4471e59653f0919bfd8549a51a984af4d75dc99485069065",
-      "source_sha256": "96f83c1e47da0ba7bbad79ee0c297011b824613cfbe2d5dd93a6ebf1e22b8662",
-      "styled_source_sha256": "3f4f3eb7e52cebf36dcaca8b54448365c8b67ef28aa32a3bd97e342f1a4311ce"
+      "png_sha256": "75e0df3ef2ccbad58a8d3eba3b57c4807c2bfd91bbba06449fb1611a816bc454",
+      "source_sha256": "df1dfc8a13897f77cf21af942e971ffb7dce804d3eb6a04641898539e603a52d",
+      "styled_source_sha256": "5f0b300c9c14743309a61e10a59581ccfc465698d65169f2d6de9cf6051f26f2"
     },
     "ch01-retailer-scope": {
       "png_sha256": "740d5d85d070f127dddc796611672d0f5c49a1a03f5f205469c9f1b63f748336",
@@ -66,9 +66,9 @@
       "styled_source_sha256": "2d9fe27cb72020a33fbd859165169de11a248d4a3299e502bd71eae9377ad22c"
     },
     "ch03-isms-cycle": {
-      "png_sha256": "79ef45ee0823ba81063a5d0dadd3fcc0813441e93f6891cd95dc956f1ae5a8a0",
-      "source_sha256": "b27ccfb55b8cdfcf7aaee478651b3b13a1a563599534be0993497f01322dc97a",
-      "styled_source_sha256": "cbb01d822b27a877fdc4de2626b9c669fc3cd352399f30a7ae092136a0909abe"
+      "png_sha256": "a4aa881e870322c22d2ae5da44646b4ae3226cf2e0fe97a8e177e80618070169",
+      "source_sha256": "d7b79745c8d52f390477bd00ae10c20e16d9cab4c97837141389db839082e044",
+      "styled_source_sha256": "6b06f6872d36825e8837e7846559424c904837febc65dcd126741dcd92591b9f"
     },
     "ch03-reference-architectures": {
       "png_sha256": "d9b2ade013551f1f3b264fab714d5ad6434696253b11dd827b554b7381876514",
@@ -296,9 +296,9 @@
       "styled_source_sha256": "86d48be8fb9a15f02e253b2f5b1d7cbd1ddf3852b1d4a18b72e6ac8d23245fef"
     },
     "ch11-zone-model": {
-      "png_sha256": "fe1db9b6adf90304bd5827422f73f832cc3e8c26e38b5e7ec09bc8fe9ea331d5",
-      "source_sha256": "a36029d5d2c60246ddb104ad0bbd6f43cacb7223913f6654f981aea62225e39b",
-      "styled_source_sha256": "5d900e2390635a1000db2818431dece1f9860d04e66c8b40f7011373e8c39c09"
+      "png_sha256": "f20b7890e24252892f7d6a157800bff5876daae2ec7366b94fb651bd4e469beb",
+      "source_sha256": "489cb6b7dd2ce98488432b4b74eaf2b07d19b0325281ba36b5cbb34ba71d8b81",
+      "styled_source_sha256": "abeda7e256d5d9e9cc49da280244138771d59ee23ceea01f51dbac718cc876db"
     },
     "ch12-entitlements": {
       "png_sha256": "c4ed557736653033d29aca84f84725b3b11f2ac1257415ff3beaf43851b4d2e4",
@@ -311,9 +311,9 @@
       "styled_source_sha256": "362e580a2e17185506ce490c132f68b9469e1fb9a415c32a8ecf5961757d39a5"
     },
     "ch12-migration-guardrails": {
-      "png_sha256": "c688942ce4fd5b63be1ab192e01568000097a5423f65992388064f89797437d9",
-      "source_sha256": "6b0043bd70de26eab9e20e418b8a748ad3c1d38397ce0355d67c6d4b4b3fdb59",
-      "styled_source_sha256": "fb364d1767374dc4d2c25e46bbda4b7d6120ec7812e79c0a116356569caef7de"
+      "png_sha256": "2f0947623257988acb5848807ca5e6be3d3bba0d6895bf545d96cb9f0313f9f9",
+      "source_sha256": "190536bae0c3b1fdcacb6bbccda7eab6d10e48147f8427904423620bdd5795bf",
+      "styled_source_sha256": "01d089a9973560e8d4ee14a711ece1d964233c84eab094c140cb441b675e7d66"
     },
     "ch12-posture": {
       "png_sha256": "c4b733da103260e1ff94299426bf4c4c6914b0d40a1a5e167aba4b1fe4f126b6",
@@ -566,9 +566,9 @@
       "styled_source_sha256": "b544ca32be048f2bc8d310f5d8b46ff8e15c0b74b165c96ba7685f1160ac7da8"
     },
     "ch22-board-reporting": {
-      "png_sha256": "b2d600d9e14f88a16d37fd37d930c6a78c424de2ed2c5c296ad4ddd32f5af3d9",
-      "source_sha256": "d593930d59bcaf829abcdc252342fb12ec3c7bbd1540bad53fbe2fb82acd8587",
-      "styled_source_sha256": "3e2d544ffcfb4765234bfb6a598479e583d5c549d72493a8aeb105f63b93d559"
+      "png_sha256": "516b109786d3302a4f6f253d5b07d8e706e806e6016f732916fe3fde3c5b128a",
+      "source_sha256": "3205d3aac5b0f099f1077cb865ccbcfaa71824b6057bc93be43df9d7af5f8a4e",
+      "styled_source_sha256": "44863946e39bab0aaf1424fb9b31adc0f1d44ea730ee5b04c79a3f29bfc5e01f"
     },
     "ch22-compliance-as-code": {
       "png_sha256": "9997de871f7c30335e06b8159cf639722ab71704a70c26b0c4cee2fa3cbe8c0f",
