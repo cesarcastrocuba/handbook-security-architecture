@@ -1,5 +1,5 @@
 {
-  "commit": "76965b15a666e49d4c8d014fd3fdbccd66a2f173",
+  "commit": "3af83f6c6aa05dcf32f347377eb494172c34ed03",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -1843,17 +1843,20 @@
       "url": "https://www.w3.org/TR/webauthn-3/",
       "year": 2026
     },
+    "walker-2026-php2shell-disclosure-unravels": {
+      "accessed": "2027-01-01",
+      "citation": "Walker, James. \"PHP2Shell disclosure unravels after leaks forced early patch drop\". TechTarget, 22 October 2026.",
+      "kind": "article",
+      "reviewed": "2027-01-01",
+      "title": "PHP2Shell disclosure unravels after leaks forced early patch drop",
+      "url": "https://www.techtarget.com/cybersecurity/news/366652613/PHP2Shell-disclosure-unravels-after-leaks-forced-early-patch-drop",
+      "year": 2026
+    },
     "wang-2026-who-pays-price": {
       "citation": "Wang, Z., Li, Y. et al. \"Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents\". arXiv:2606.13385, 2026.",
       "kind": "article",
       "reviewed": "2027-01-01",
       "title": "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents",
-      "year": 2026
-    },
-    "watchtowr-2026-php2shell-php-remote": {
-      "citation": "watchTowr. \"PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)\". 2026.",
-      "kind": "article",
-      "title": "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)",
       "year": 2026
     },
     "whitehouse-2026-preparing-vulnerability-patch": {

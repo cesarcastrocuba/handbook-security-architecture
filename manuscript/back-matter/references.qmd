@@ -264,9 +264,10 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   800-82 Revision 3, 2023.
 - Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and
   Mitigations*. NIST AI 100-2 E2025, 2025.
+- Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget, 22
+  October 2026.
 - Wang, Z., Li, Y. et al. "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for
   Real-World Web Agents". arXiv:2606.13385, 2026.
-- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
 - Zalewski, M. *The Tangled Web: A Guide to Securing Modern Web Applications*. No Starch Press,
   2011.
 - Zhang, H., Zhong, Z., Dai, S.-C., Sun, X. and Tao, G. "Benchmarking Web Agent Defenses Against

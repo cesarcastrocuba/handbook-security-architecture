@@ -143,8 +143,8 @@ references:
     - eu-regulation-2024-2847
     - nist-sp-800-82r3
     - vassilev-2025-adversarial-machine-learning
+    - walker-2026-php2shell-disclosure-unravels
     - wang-2026-who-pays-price
-    - watchtowr-2026-php2shell-php-remote
     - zalewski-2011-tangled-web-securing
     - zhang-2026-benchmarking-web-agent
     resilience-governance-and-measurement:
@@ -444,7 +444,7 @@ further_reading:
     - pci-dss-4-0-1
     - react-team-2025-critical-security-vulnerability
     - php-group-2026-security-advisory-critical
-    - watchtowr-2026-php2shell-php-remote
+    - walker-2026-php2shell-disclosure-unravels
     - owasp-masvs
     ch18:
     - iec-62443

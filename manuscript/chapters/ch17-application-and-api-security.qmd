@@ -798,7 +798,8 @@ added synthetic tests for challenge flows with test cards from several issuers, 
   2025.
 - PHP Group. "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now".
   php.net, 21 October 2026.
-- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
+- Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget, 22
+  October 2026.
 - OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE.
   OWASP, current version.
 
