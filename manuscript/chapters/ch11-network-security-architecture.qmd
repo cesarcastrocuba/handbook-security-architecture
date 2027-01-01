@@ -83,7 +83,7 @@ groups them by where they stand.
 
 | Kind | Examples | What it inspects |
 | :--- | :--- | :--- |
-| Next-generation firewall, appliance or virtual | [Check Point Quantum]{product=check-point-quantum}, [Cisco Secure Firewall]{product=cisco-secure-firewall}, [Fortinet FortiGate]{product=fortinet-fortigate}, [Juniper SRX]{product=juniper-srx}, [Palo Alto Networks]{product=palo-alto-networks-ngfw} | Applications, users and threats at zone boundaries |
+| Next-generation firewall, appliance or virtual | [Check Point Network Security]{product=check-point-quantum}, [Cisco Secure Firewall]{product=cisco-secure-firewall}, [Fortinet FortiGate]{product=fortinet-fortigate}, [Juniper SRX]{product=juniper-srx}, [Palo Alto Networks]{product=palo-alto-networks-ngfw} | Applications, users and threats at zone boundaries |
 | Native to a cloud platform | [AWS Network Firewall]{product=aws-network-firewall}, [Azure Firewall]{product=azure-firewall}, [Google Cloud Next Generation Firewall]{product=google-cloud-ngfw} | Traffic between networks of that cloud |
 | Inside clusters and hosts | Kubernetes network policies with [Calico]{product=calico} or [Cilium]{product=cilium}; host firewalls such as [nftables]{product=nftables} | Flows between workloads (Section 11.1.3) |
 | Open source for sites | [OPNsense]{product=opnsense}, [pfSense Community Edition]{product=pfsense-ce} | Small sites and laboratories |

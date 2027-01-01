@@ -87,6 +87,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   Management: Core Schema*. IETF RFC 7643, 2015.
 - Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
   IETF RFC 8693, 2020.
+- OpenID Foundation. *OpenID Connect Core 1.0*.
+- OASIS. *Security Assertion Markup Language (SAML) 2.0*. 2005.
 - Lodderstedt, T., Bradley, J., Labunets, A. and Fett, D. *Best Current Practice for OAuth 2.0
   Security*. IETF RFC 9700, 2025.
 - Madden, N. *API Security in Action*. Manning, 2020.
@@ -167,8 +169,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   FIPS 204, 2024.
 - National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation Mechanism
   Standard*. FIPS 203, 2024.
-- National Institute of Standards and Technology. *NIST Privacy Framework: A Tool for Improving
-  Privacy through Enterprise Risk Management*, version 1.0. 2020.
+- National Institute of Standards and Technology. *NIST Privacy Framework*, Version 1.1. NIST CSWP
+  40, December 2026 (Version 1.0, January 2020, archived).
 - National Institute of Standards and Technology. *Security Requirements for Cryptographic Modules*.
   FIPS 140-3, 2019.
 - National Institute of Standards and Technology. *Stateless Hash-Based Digital Signature Standard*.

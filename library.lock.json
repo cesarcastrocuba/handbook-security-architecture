@@ -1,11 +1,12 @@
 {
-  "commit": "64e5eb8a378cecd6d465a676801ddcae630a57cb",
+  "commit": "e99938850452318a2b60348cc94dc8cb2cfdc5eb",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
       "category": "web-application-firewalls",
       "licence": "proprietary service",
       "name": "Akamai App and API Protector",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.akamai.com/products/app-and-api-protector"
     },
@@ -13,6 +14,7 @@
       "category": "customer-identity",
       "licence": "proprietary service",
       "name": "Amazon Cognito",
+      "reviewed": "2026-12-14",
       "status": "active",
       "url": "https://aws.amazon.com/cognito/"
     },
@@ -20,6 +22,7 @@
       "category": "customer-identity",
       "licence": "proprietary service",
       "name": "Auth0",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://auth0.com/"
     },
@@ -27,6 +30,7 @@
       "category": "network-firewalls",
       "licence": "proprietary service",
       "name": "AWS Network Firewall",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/network-firewall/"
     },
@@ -34,6 +38,7 @@
       "category": "web-application-firewalls",
       "licence": "proprietary service",
       "name": "AWS WAF",
+      "reviewed": "2026-12-03",
       "status": "active",
       "url": "https://aws.amazon.com/waf/"
     },
@@ -41,6 +46,7 @@
       "category": "network-firewalls",
       "licence": "proprietary service",
       "name": "Azure Firewall",
+      "reviewed": "2026-10-15",
       "status": "active",
       "url": "https://azure.microsoft.com/en-us/products/azure-firewall"
     },
@@ -48,6 +54,7 @@
       "category": "web-application-firewalls",
       "licence": "proprietary service",
       "name": "Azure Web Application Firewall",
+      "reviewed": "2026-10-19",
       "status": "active",
       "url": "https://azure.microsoft.com/en-us/products/web-application-firewall"
     },
@@ -55,6 +62,7 @@
       "category": "privileged-access",
       "licence": "proprietary",
       "name": "BeyondTrust",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.beyondtrust.com/"
     },
@@ -62,6 +70,7 @@
       "category": "network-plugin",
       "licence": "Apache-2.0; enterprise editions are commercial",
       "name": "Calico",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.tigera.io/calico/latest/about/"
     },
@@ -72,13 +81,19 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Cato SASE Cloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.catonetworks.com/"
     },
     "check-point-quantum": {
+      "aliases": [
+        "Check Point Quantum"
+      ],
       "category": "network-firewalls",
       "licence": "proprietary",
-      "name": "Check Point Quantum",
+      "name": "Check Point Network Security",
+      "notes": "Check Point renamed the Quantum line to Network Security Services (formerly Quantum) by December 2026.",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.checkpoint.com/quantum/"
     },
@@ -86,6 +101,7 @@
       "category": "network-plugin",
       "licence": "Apache-2.0",
       "name": "Cilium",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cilium.io/"
     },
@@ -93,6 +109,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Cisco Secure Access",
+      "reviewed": "2026-10-27",
       "status": "active",
       "url": "https://www.cisco.com/site/us/en/products/security/secure-access/index.html"
     },
@@ -100,6 +117,7 @@
       "category": "network-firewalls",
       "licence": "proprietary",
       "name": "Cisco Secure Firewall",
+      "reviewed": "2026-10-24",
       "status": "active",
       "url": "https://www.cisco.com/site/us/en/products/security/firewalls/index.html"
     },
@@ -107,6 +125,7 @@
       "category": "microvm",
       "licence": "Apache-2.0 or BSD-3-Clause",
       "name": "Cloud Hypervisor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudhypervisor.org/"
     },
@@ -114,6 +133,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Cloudflare One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudflare.com/zero-trust/"
     },
@@ -121,6 +141,7 @@
       "category": "web-application-firewalls",
       "licence": "proprietary service",
       "name": "Cloudflare WAF",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudflare.com/application-services/products/waf/"
     },
@@ -128,6 +149,7 @@
       "category": "container-runtimes",
       "licence": "Apache-2.0",
       "name": "containerd",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://containerd.io/"
     },
@@ -135,6 +157,7 @@
       "category": "web-application-firewalls",
       "licence": "Apache-2.0",
       "name": "Coraza",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://coraza.io/"
     },
@@ -149,6 +172,7 @@
       "category": "privileged-access",
       "licence": "proprietary",
       "name": "Delinea",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://delinea.com/"
     },
@@ -156,6 +180,7 @@
       "category": "container-runtime",
       "licence": "Apache-2.0 (Moby engine); Docker Desktop under its own terms",
       "name": "Docker",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.docker.com/"
     },
@@ -170,6 +195,7 @@
       "category": "web-application-firewalls",
       "licence": "proprietary",
       "name": "F5 BIG-IP Advanced WAF",
+      "reviewed": "2026-12-30",
       "status": "active",
       "url": "https://www.f5.com/products/big-ip-services/advanced-waf"
     },
@@ -177,6 +203,7 @@
       "category": "web-application-firewalls",
       "licence": "proprietary service",
       "name": "Fastly Next-Gen WAF",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.fastly.com/products/web-application-api-protection"
     },
@@ -184,6 +211,7 @@
       "category": "microvm",
       "licence": "Apache-2.0",
       "name": "Firecracker",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://firecracker-microvm.github.io/"
     },
@@ -191,6 +219,7 @@
       "category": "network-firewalls",
       "licence": "proprietary",
       "name": "Fortinet FortiGate",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.fortinet.com/products/next-generation-firewall"
     },
@@ -198,6 +227,7 @@
       "category": "web-application-firewalls",
       "licence": "proprietary",
       "name": "Fortinet FortiWeb",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.fortinet.com/products/web-application-firewall/fortiweb"
     },
@@ -208,6 +238,7 @@
       "category": "web-application-firewalls",
       "licence": "proprietary service",
       "name": "Google Cloud Armor",
+      "reviewed": "2026-10-17",
       "status": "active",
       "url": "https://cloud.google.com/security/products/armor"
     },
@@ -215,6 +246,7 @@
       "category": "workforce-identity-providers",
       "licence": "proprietary service",
       "name": "Google Cloud Identity",
+      "reviewed": "2026-12-15",
       "status": "active",
       "url": "https://cloud.google.com/identity"
     },
@@ -222,6 +254,7 @@
       "category": "network-firewalls",
       "licence": "proprietary service",
       "name": "Google Cloud Next Generation Firewall",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cloud.google.com/firewall"
     },
@@ -229,6 +262,7 @@
       "category": "cloud-threat-detection",
       "licence": "proprietary service",
       "name": "Security Command Center",
+      "reviewed": "2026-10-25",
       "status": "active",
       "url": "https://cloud.google.com/security/products/security-command-center"
     },
@@ -236,6 +270,7 @@
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
       "name": "gVisor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://gvisor.dev/"
     },
@@ -243,6 +278,7 @@
       "category": "secrets",
       "licence": "BUSL-1.1; enterprise editions are commercial",
       "name": "HashiCorp Vault",
+      "reviewed": "2026-12-23",
       "status": "active",
       "url": "https://developer.hashicorp.com/vault"
     },
@@ -250,6 +286,7 @@
       "category": "web-application-firewalls",
       "licence": "proprietary",
       "name": "Imperva Web Application Firewall",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.imperva.com/products/web-application-firewall-waf/"
     },
@@ -257,6 +294,7 @@
       "category": "workforce-identity-providers",
       "licence": "proprietary service",
       "name": "JumpCloud",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://jumpcloud.com/"
     },
@@ -271,6 +309,7 @@
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
       "name": "Kata Containers",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://katacontainers.io/"
     },
@@ -278,6 +317,7 @@
       "category": "workforce-identity-providers",
       "licence": "Apache-2.0",
       "name": "Keycloak",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.keycloak.org/"
     },
@@ -285,6 +325,7 @@
       "category": "customer-identity",
       "licence": "proprietary service",
       "name": "Microsoft Entra External ID",
+      "reviewed": "2026-10-19",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id"
     },
@@ -292,6 +333,7 @@
       "category": "workforce-identity-providers",
       "licence": "proprietary service",
       "name": "Microsoft Entra ID",
+      "reviewed": "2026-10-26",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id"
     },
@@ -299,6 +341,7 @@
       "category": "web-application-firewalls",
       "licence": "Apache-2.0",
       "name": "ModSecurity",
+      "reviewed": "2026-10-29",
       "status": "active",
       "url": "https://github.com/owasp-modsecurity/ModSecurity"
     },
@@ -309,6 +352,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Netskope One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.netskope.com/netskope-one"
     },
@@ -316,6 +360,7 @@
       "category": "network-firewalls",
       "licence": "GPL-2.0",
       "name": "nftables",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://netfilter.org/projects/nftables/"
     },
@@ -330,6 +375,7 @@
       "category": "identity-governance",
       "licence": "proprietary",
       "name": "Omada",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://omadaidentity.com/"
     },
@@ -337,6 +383,7 @@
       "category": "secrets",
       "licence": "MPL-2.0",
       "name": "OpenBao",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://openbao.org/"
     },
@@ -344,6 +391,7 @@
       "category": "network-firewalls",
       "licence": "BSD-2-Clause",
       "name": "OPNsense",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opnsense.org/"
     },
@@ -351,6 +399,7 @@
       "category": "customer-identity",
       "licence": "Apache-2.0; hosted service commercial",
       "name": "Ory",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.ory.sh/"
     },
@@ -361,6 +410,7 @@
       "category": "network-firewalls",
       "licence": "proprietary",
       "name": "Palo Alto Networks next-generation firewalls",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/network-security/next-generation-firewall"
     },
@@ -368,6 +418,8 @@
       "category": "network-firewalls",
       "licence": "Apache-2.0",
       "name": "pfSense Community Edition",
+      "notes": "Netgate announced that pfSense CE and pfSense Plus merge into one product, pfSense Software, from release 26.10.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.pfsense.org/"
     },
@@ -375,6 +427,7 @@
       "category": "workforce-identity-providers",
       "licence": "proprietary",
       "name": "Ping Identity",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.pingidentity.com/"
     },
@@ -382,6 +435,7 @@
       "category": "container-runtime",
       "licence": "Apache-2.0",
       "name": "Podman",
+      "reviewed": "2026-10-27",
       "status": "active",
       "url": "https://github.com/containers/podman"
     },
@@ -392,6 +446,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Prisma Access",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/sase/access"
     },
@@ -399,6 +454,7 @@
       "category": "identity-governance",
       "licence": "proprietary",
       "name": "SailPoint",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.sailpoint.com/"
     },
@@ -406,6 +462,7 @@
       "category": "identity-governance",
       "licence": "proprietary service",
       "name": "Saviynt",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://saviynt.com/"
     },
@@ -413,6 +470,7 @@
       "category": "forward-proxy",
       "licence": "GPL-2.0-or-later",
       "name": "Squid",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.squid-cache.org/"
     },
@@ -420,6 +478,7 @@
       "category": "access-platforms",
       "licence": "AGPL-3.0 community edition and commercial",
       "name": "Teleport",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://goteleport.com/"
     },
@@ -427,6 +486,7 @@
       "category": "webassembly",
       "licence": "Apache-2.0",
       "name": "WasmEdge",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://wasmedge.org/"
     },
@@ -434,6 +494,7 @@
       "category": "webassembly",
       "licence": "Apache-2.0 with LLVM exception",
       "name": "Wasmtime",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://wasmtime.dev/"
     },
@@ -444,6 +505,7 @@
       "category": "security-service-edge-and-sase-platforms",
       "licence": "proprietary service",
       "name": "Zscaler Zero Trust Exchange",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://www.zscaler.com/products-and-solutions/zero-trust-exchange-zte"
     }
@@ -508,6 +570,7 @@
     "boyens-2022-cybersecurity-supply-chain": {
       "citation": "Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations*. NIST SP 800-161 Revision 1, 2022.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations",
       "year": 2022
     },
@@ -635,6 +698,7 @@
       "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
       "kind": "law",
       "label": "Directive (EU) 2022/2555",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
     },
@@ -645,6 +709,7 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
@@ -656,6 +721,7 @@
       "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
       "kind": "law",
       "label": "Regulation (EU) 2022/2554",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "year": 2022
     },
@@ -666,6 +732,7 @@
       "citation": "Regulation (EU) 2023/2854. *Data Act*. 2023.",
       "kind": "law",
       "label": "Regulation (EU) 2023/2854",
+      "reviewed": "2026-12-31",
       "title": "Data Act",
       "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
       "year": 2023
@@ -677,6 +744,7 @@
       "citation": "European Union. *Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework*. 2024.",
       "kind": "law",
       "label": "Regulation (EU) 2024/1183",
+      "reviewed": "2026-10-18",
       "title": "Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework",
       "year": 2024
     },
@@ -689,6 +757,7 @@
       "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
       "kind": "law",
       "label": "AI Act",
+      "reviewed": "2027-01-01",
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
@@ -700,6 +769,7 @@
       "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
       "kind": "law",
       "label": "Regulation (EU) 2024/2847",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
       "year": 2024
     },
@@ -733,6 +803,7 @@
       "citation": "National Institute of Standards and Technology. *Security Requirements for Cryptographic Modules*. FIPS 140-3, 2019.",
       "kind": "standard",
       "label": "FIPS 140-3",
+      "reviewed": "2026-12-30",
       "title": "Security Requirements for Cryptographic Modules",
       "year": 2019
     },
@@ -743,6 +814,7 @@
       "citation": "National Institute of Standards and Technology. *Module-Lattice-Based Key-Encapsulation Mechanism Standard*. FIPS 203, 2024.",
       "kind": "standard",
       "label": "FIPS 203",
+      "reviewed": "2027-01-01",
       "title": "Module-Lattice-Based Key-Encapsulation Mechanism Standard",
       "year": 2024
     },
@@ -753,6 +825,7 @@
       "citation": "National Institute of Standards and Technology. *Module-Lattice-Based Digital Signature Standard*. FIPS 204, 2024.",
       "kind": "standard",
       "label": "FIPS 204",
+      "reviewed": "2026-12-31",
       "title": "Module-Lattice-Based Digital Signature Standard",
       "year": 2024
     },
@@ -763,6 +836,7 @@
       "citation": "National Institute of Standards and Technology. *Stateless Hash-Based Digital Signature Standard*. FIPS 205, 2024.",
       "kind": "standard",
       "label": "FIPS 205",
+      "reviewed": "2027-01-01",
       "title": "Stateless Hash-Based Digital Signature Standard",
       "year": 2024
     },
@@ -833,15 +907,20 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27001:2022",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Management Systems — Requirements",
       "url": "https://www.iso.org/standard/27001",
       "year": 2022
     },
     "iso-iec-27002": {
+      "aliases": [
+        "ISO/IEC 27002"
+      ],
       "citation": "ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls*.",
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27002:2022",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Controls",
       "url": "https://www.iso.org/standard/75652.html",
       "year": 2022
@@ -855,23 +934,34 @@
       "year": 2016
     },
     "iso-iec-27005": {
+      "aliases": [
+        "ISO/IEC 27005"
+      ],
       "citation": "ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.",
       "edition": "2022",
       "kind": "standard",
       "label": "ISO/IEC 27005:2022",
+      "reviewed": "2027-01-01",
       "title": "Guidance on Managing Information Security Risks",
       "url": "https://www.iso.org/standard/80585.html",
       "year": 2022
     },
     "iso-iec-27017": {
+      "aliases": [
+        "ISO/IEC 27017"
+      ],
       "citation": "ISO/IEC 27017:2026. *Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services*.",
       "kind": "standard",
       "label": "ISO/IEC 27017:2026",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Information Security Controls Based on ISO/IEC 27002 for Cloud Services",
       "url": "https://www.iso.org/standard/27017",
       "year": 2026
     },
     "iso-iec-27018": {
+      "aliases": [
+        "ISO/IEC 27018"
+      ],
       "citation": "ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.",
       "kind": "standard",
       "label": "ISO/IEC 27018:2025",
@@ -889,6 +979,9 @@
       "title": "Cybersecurity — Supplier Relationships"
     },
     "iso-iec-27701": {
+      "aliases": [
+        "ISO/IEC 27701"
+      ],
       "citation": "ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.",
       "edition": "2025",
       "kind": "standard",
@@ -924,6 +1017,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC 42005:2025",
+      "reviewed": "2026-12-31",
       "title": "Information Technology — Artificial Intelligence — AI System Impact Assessment",
       "url": "https://www.iso.org/standard/42005",
       "year": 2025
@@ -1021,11 +1115,16 @@
       "year": 2025
     },
     "nist-2020-nist-privacy-framework": {
-      "citation": "National Institute of Standards and Technology. *NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management*, version 1.0. 2020.",
+      "aliases": [
+        "NIST Privacy Framework",
+        "NIST Privacy Framework 1.0"
+      ],
+      "citation": "National Institute of Standards and Technology. *NIST Privacy Framework*, Version 1.1. NIST CSWP 40, December 2026 (Version 1.0, January 2020, archived).",
       "kind": "framework",
-      "label": "NIST Privacy Framework 1.0",
+      "label": "NIST Privacy Framework 1.1",
+      "reviewed": "2026-12-30",
       "title": "NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management",
-      "year": 2020
+      "year": 2026
     },
     "nist-2023-artificial-intelligence-risk": {
       "aliases": [
@@ -1036,6 +1135,7 @@
       "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1, 2023.",
       "kind": "framework",
       "label": "NIST AI RMF",
+      "reviewed": "2026-12-31",
       "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework",
       "year": 2023
@@ -1053,12 +1153,14 @@
     "nist-2024-measurement-information-security": {
       "citation": "National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures*. NIST SP 800-55 Volume 1, 2024.",
       "kind": "report",
+      "reviewed": "2026-12-31",
       "title": "Measurement Guide for Information Security, Volume 1: Identifying and Selecting Measures",
       "year": 2024
     },
     "nist-2025-cybersecurity-framework-profile": {
       "citation": "National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.",
       "kind": "report",
+      "reviewed": "2026-12-31",
       "title": "Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)",
       "year": 2025
     },
@@ -1071,6 +1173,7 @@
       "citation": "National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.",
       "kind": "framework",
       "label": "NIST Cybersecurity Framework 2.0",
+      "reviewed": "2026-12-31",
       "title": "The NIST Cybersecurity Framework (CSF) 2.0",
       "year": 2024
     },
@@ -1078,6 +1181,7 @@
       "citation": "National Institute of Standards and Technology. *Transition to Post-Quantum Cryptography Standards*. NIST IR 8547, 2026.",
       "kind": "report",
       "label": "NIST IR 8547",
+      "reviewed": "2027-01-01",
       "title": "Transition to Post-Quantum Cryptography Standards",
       "year": 2026
     },
@@ -1094,6 +1198,7 @@
       "citation": "National Cybersecurity Center of Excellence. *Implementing a Zero Trust Architecture*. NIST Special Publication 1800-35.",
       "kind": "guideline",
       "label": "NIST SP 1800-35",
+      "reviewed": "2027-01-01",
       "title": "Implementing a Zero Trust Architecture"
     },
     "nist-sp-800-111": {
@@ -1103,6 +1208,7 @@
       "citation": "Scarfone, K., Souppaya, M. and Sexton, M. *Guide to Storage Encryption Technologies for End User Devices*. NIST Special Publication 800-111, 2007.",
       "kind": "guideline",
       "label": "NIST SP 800-111",
+      "reviewed": "2026-12-31",
       "title": "Guide to Storage Encryption Technologies for End User Devices",
       "year": 2007
     },
@@ -1113,6 +1219,7 @@
       "citation": "Barker, E. and Roginsky, A. *Transitioning the Use of Cryptographic Algorithms and Key Lengths*. NIST Special Publication 800-131A Revision 2, 2019.",
       "kind": "guideline",
       "label": "NIST SP 800-131A",
+      "reviewed": "2026-12-28",
       "title": "Transitioning the Use of Cryptographic Algorithms and Key Lengths",
       "year": 2019
     },
@@ -1123,6 +1230,7 @@
       "citation": "Ross, R., Winstead, M. and McEvilley, M. *Engineering Trustworthy Secure Systems*. NIST Special Publication 800-160 Volume 1 Revision 1, 2022.",
       "kind": "guideline",
       "label": "NIST SP 800-160 Volume 1",
+      "reviewed": "2026-12-29",
       "title": "Engineering Trustworthy Secure Systems",
       "year": 2022
     },
@@ -1133,6 +1241,7 @@
       "citation": "Ross, R., Pillitteri, V., Graubart, R., Bodeau, D. and McQuaid, R. *Developing Cyber-Resilient Systems: A Systems Security Engineering Approach*. NIST Special Publication 800-160 Volume 2 Revision 1, 2021.",
       "kind": "guideline",
       "label": "NIST SP 800-160 Volume 2",
+      "reviewed": "2027-01-01",
       "title": "Developing Cyber-Resilient Systems: A Systems Security Engineering Approach",
       "year": 2021
     },
@@ -1143,6 +1252,7 @@
       "citation": "Hu, V. C., Ferraiolo, D., Kuhn, R., Schnitzer, A., Sandlin, K., Miller, R. and Scarfone, K. *Guide to Attribute Based Access Control (ABAC) Definition and Considerations*. NIST Special Publication 800-162, 2014.",
       "kind": "guideline",
       "label": "NIST SP 800-162",
+      "reviewed": "2026-12-28",
       "title": "Guide to Attribute Based Access Control (ABAC) Definition and Considerations",
       "year": 2014
     },
@@ -1153,6 +1263,7 @@
       "citation": "Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184, 2016.",
       "kind": "guideline",
       "label": "NIST SP 800-184",
+      "reviewed": "2026-12-27",
       "title": "Guide for Cybersecurity Event Recovery",
       "year": 2016
     },
@@ -1160,6 +1271,7 @@
       "citation": "NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and Technology, 2017.",
       "kind": "guideline",
       "label": "NIST SP 800-190",
+      "reviewed": "2027-01-01",
       "title": "Application Container Security Guide",
       "url": "https://csrc.nist.gov/pubs/sp/800/190/final",
       "year": 2017
@@ -1168,6 +1280,7 @@
       "citation": "Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.",
       "kind": "standard",
       "label": "NIST SP 800-207",
+      "reviewed": "2027-01-01",
       "title": "Zero Trust Architecture",
       "url": "https://doi.org/10.6028/NIST.SP.800-207",
       "year": 2020
@@ -1179,6 +1292,7 @@
       "citation": "Joint Task Force Transformation Initiative. *Guide for Conducting Risk Assessments*. NIST Special Publication 800-30 Revision 1, 2012.",
       "kind": "guideline",
       "label": "NIST SP 800-30",
+      "reviewed": "2027-01-01",
       "title": "Guide for Conducting Risk Assessments",
       "year": 2012
     },
@@ -1189,6 +1303,7 @@
       "citation": "Dworkin, M. *Recommendation for Block Cipher Modes of Operation: Methods for Format-Preserving Encryption*. NIST Special Publication 800-38G, 2016.",
       "kind": "guideline",
       "label": "NIST SP 800-38G",
+      "reviewed": "2027-01-01",
       "title": "Recommendation for Block Cipher Modes of Operation: Methods for Format-Preserving Encryption",
       "year": 2016
     },
@@ -1199,6 +1314,7 @@
       "citation": "Scarfone, K. and Hoffman, P. *Guidelines on Firewalls and Firewall Policy*. NIST Special Publication 800-41 Revision 1, 2009.",
       "kind": "guideline",
       "label": "NIST SP 800-41",
+      "reviewed": "2027-01-01",
       "title": "Guidelines on Firewalls and Firewall Policy",
       "year": 2009
     },
@@ -1209,6 +1325,7 @@
       "citation": "Joint Task Force. *Control Baselines for Information Systems and Organizations*. NIST Special Publication 800-53B, 2020.",
       "kind": "guideline",
       "label": "NIST SP 800-53B",
+      "reviewed": "2026-12-24",
       "title": "Control Baselines for Information Systems and Organizations",
       "year": 2020
     },
@@ -1220,13 +1337,18 @@
       "citation": "Joint Task Force. *Security and Privacy Controls for Information Systems and Organizations*. NIST Special Publication 800-53 Revision 5, 2020.",
       "kind": "guideline",
       "label": "NIST SP 800-53",
+      "reviewed": "2026-12-31",
       "title": "Security and Privacy Controls for Information Systems and Organizations",
       "year": 2020
     },
     "nist-sp-800-55v2": {
+      "aliases": [
+        "NIST SP 800-55"
+      ],
       "citation": "National Institute of Standards and Technology. *Measurement Guide for Information Security, Volume 2: Developing an Information Security Measurement Program*. NIST Special Publication 800-55 Volume 2, 2024.",
       "kind": "guideline",
       "label": "NIST SP 800-55 Volume 2",
+      "reviewed": "2026-12-21",
       "title": "Measurement Guide for Information Security, Volume 2: Developing an Information Security Measurement Program",
       "year": 2024
     },
@@ -1234,6 +1356,7 @@
       "citation": "Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*. NIST, May 2020.",
       "kind": "standard",
       "label": "NIST SP 800-57 Part 1",
+      "reviewed": "2026-12-29",
       "title": "NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General",
       "url": "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final",
       "year": 2020
@@ -1247,6 +1370,7 @@
       "citation": "National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special Publication 800-63-4, 2025.",
       "kind": "guideline",
       "label": "NIST SP 800-63-4",
+      "reviewed": "2026-12-31",
       "title": "Digital Identity Guidelines",
       "year": 2025
     },
@@ -1257,6 +1381,7 @@
       "citation": "Stouffer, K. et al. *Guide to Operational Technology (OT) Security*. NIST Special Publication 800-82 Revision 3, 2023.",
       "kind": "guideline",
       "label": "NIST SP 800-82",
+      "reviewed": "2026-12-31",
       "title": "Guide to Operational Technology (OT) Security",
       "year": 2023
     },
@@ -1267,6 +1392,7 @@
       "citation": "National Institute of Standards and Technology. *Guidelines for Media Sanitization*. NIST Special Publication 800-88 Revision 2, 2025.",
       "kind": "guideline",
       "label": "NIST SP 800-88",
+      "reviewed": "2026-12-31",
       "title": "Guidelines for Media Sanitization",
       "year": 2025
     },
@@ -1296,6 +1422,16 @@
       "label": "OWASP Top 10 for LLM Applications",
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
+    },
+    "openid-connect-core": {
+      "aliases": [
+        "OpenID Connect",
+        "OIDC"
+      ],
+      "citation": "OpenID Foundation. *OpenID Connect Core 1.0*.",
+      "kind": "standard",
+      "label": "OpenID Connect Core 1.0",
+      "title": "OpenID Connect Core 1.0"
     },
     "owasp-2025-application-security-verification": {
       "aliases": [
@@ -1514,6 +1650,16 @@
       "title": "OAuth 2 in Action",
       "year": 2017
     },
+    "saml-2-0": {
+      "aliases": [
+        "SAML"
+      ],
+      "citation": "OASIS. *Security Assertion Markup Language (SAML) 2.0*. 2005.",
+      "kind": "standard",
+      "label": "SAML 2.0",
+      "title": "Security Assertion Markup Language (SAML) 2.0",
+      "year": 2005
+    },
     "sherwood-2005-enterprise-security-architecture": {
       "citation": "Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven Approach*. CRC Press, 2005.",
       "kind": "book",
@@ -1578,6 +1724,7 @@
       "citation": "Vassilev, A. et al. *Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations*. NIST AI 100-2 E2025, 2025.",
       "kind": "report",
       "label": "NIST AI 100-2",
+      "reviewed": "2027-01-01",
       "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
       "year": 2025
     },

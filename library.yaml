@@ -45,6 +45,8 @@ references:
     - nist-sp-800-162
     - rfc-7643
     - jones-2020-oauth-2-0
+    - openid-connect-core
+    - saml-2-0
     - rfc-9700
     - madden-2020-api-security-action
     - meunier-2026-http-message-signatures
