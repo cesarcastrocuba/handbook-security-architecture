@@ -271,7 +271,7 @@ glossary:
         risk-appetite: 4.1.4
         sabsa: '3.1'
         sase: 10.4.3
-        sbom: 19.1.5
+        sbom: 18.4.1
         scim: 7.3.5
         secrets-manager: 9.3.2
         security-architecture: 1.1.1

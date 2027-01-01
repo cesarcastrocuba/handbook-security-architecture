@@ -1,5 +1,5 @@
 {
-  "commit": "21e9e1389fab149759ed7ac0f46b43c9cdcc8e7c",
+  "commit": "ef79f5a6034b82c6591754248c500043b1b1600b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -599,12 +599,14 @@
       "citation": "CA/Browser Forum. *Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates*. Current version.",
       "kind": "standard",
       "label": "CA/Browser Forum Baseline Requirements",
+      "reviewed": "2027-01-01",
       "title": "Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates"
     },
     "cis-benchmarks": {
       "citation": "Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.",
       "kind": "guideline",
       "label": "CIS Benchmarks",
+      "reviewed": "2026-12-31",
       "title": "CIS Benchmarks",
       "url": "https://www.cisecurity.org/cis-benchmarks",
       "year": 2026
@@ -635,6 +637,7 @@
       ],
       "citation": "Cloud Security Alliance. *Cloud Controls Matrix (CCM)* and *Consensus Assessments Initiative Questionnaire (CAIQ)*.",
       "kind": "web",
+      "reviewed": "2026-12-31",
       "title": "Cloud Controls Matrix (CCM)"
     },
     "csa-security-guidance-5": {
@@ -669,6 +672,7 @@
     "edpb-2020-guidelines-05-2020": {
       "citation": "European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*. 2020.",
       "kind": "guideline",
+      "reviewed": "2026-12-03",
       "title": "Guidelines 05/2020 on Consent under Regulation 2016/679",
       "year": 2020
     },
@@ -685,6 +689,8 @@
       "citation": "European Union Agency for Cybersecurity. *European Cybersecurity Skills Framework (ECSF)*. ENISA, 2022.",
       "kind": "framework",
       "label": "European Cybersecurity Skills Framework",
+      "review_every": 6,
+      "reviewed": "2026-10-27",
       "title": "European Cybersecurity Skills Framework (ECSF)",
       "year": 2022
     },
@@ -1117,6 +1123,7 @@
     "meunier-2026-http-message-signatures": {
       "citation": "Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft draft-ietf-webbotauth-httpsig-protocol-01, October 2026.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "HTTP Message Signatures for Automated Traffic",
       "year": 2026
     },
@@ -1200,6 +1207,7 @@
       "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
       "kind": "framework",
       "label": "NIST AI 600-1",
+      "reviewed": "2027-01-01",
       "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
       "year": 2024
     },
@@ -1242,6 +1250,7 @@
       "citation": "National Institute of Standards and Technology. *Open Security Controls Assessment Language (OSCAL)*. NIST, current version.",
       "kind": "specification",
       "label": "OSCAL",
+      "reviewed": "2026-12-24",
       "title": "Open Security Controls Assessment Language (OSCAL)"
     },
     "nist-sp-1800-35": {
@@ -1521,6 +1530,7 @@
       "citation": "OWASP Foundation. *OWASP Automated Threats to Web Applications*. OWASP, current version.",
       "kind": "guideline",
       "label": "OWASP Automated Threats to Web Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Automated Threats to Web Applications"
     },
     "owasp-core-rule-set": {
@@ -1530,6 +1540,7 @@
       "citation": "OWASP Foundation. *OWASP Core Rule Set*. OWASP, current version.",
       "kind": "specification",
       "label": "OWASP Core Rule Set",
+      "reviewed": "2027-01-01",
       "title": "OWASP Core Rule Set"
     },
     "owasp-masvs": {
@@ -1575,6 +1586,7 @@
       "citation": "PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1*. PCI SSC, 2024.",
       "kind": "standard",
       "label": "PCI DSS",
+      "reviewed": "2027-01-01",
       "title": "Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1",
       "year": 2024
     },
@@ -1777,6 +1789,7 @@
       "citation": "SPIFFE Project. *SPIFFE Specification*. Cloud Native Computing Foundation, current version.",
       "kind": "specification",
       "label": "SPIFFE",
+      "reviewed": "2027-01-01",
       "title": "SPIFFE Specification"
     },
     "stallings-2023-cryptography-network-security": {
@@ -3347,7 +3360,7 @@
       },
       "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
       "full_name": "Retrieval-augmented generation",
-      "source": "book:AIG:15.1.2",
+      "source": "book:SEC:20.2.4",
       "term": "RAG"
     },
     "rebac": {
@@ -3479,7 +3492,7 @@
       },
       "definition": "Software bill of materials: an inventory of the components in a software product.",
       "note": "Requested from suppliers so that a new vulnerability can be traced to the products that contain it.",
-      "source": "book:SEC:19.1.5",
+      "source": "book:SEC:18.4.1",
       "term": "SBOM"
     },
     "scim": {
