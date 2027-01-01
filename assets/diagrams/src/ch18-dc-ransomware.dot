@@ -4,7 +4,7 @@ digraph G {
  pb [class="titled", label="OT playbook\nagreed with operations and safety:\nwho may isolate zones or stop equipment"];
  {rank=same; safe; man;}
  safe [class="titled", label="Safety stays separate\nhard-wired emergency stops,\none-way monitoring only"];
- man [class="focal titled", label="Manual picking on paper\n~35% of normal throughput;\nexercised twice a year"];
- rest [class="titled", label="Warehouse control system\nrestored from offline\nimages in 6 h"];
+ man [class="focal titled", label="Manual picking on paper\nwritten for each distribution centre,\nexercised twice a year"];
+ rest [class="titled", label="Warehouse control system\nrestored from offline\ncopies and images"];
  ev -> pb; pb -> safe; pb -> man; man -> rest;
 }

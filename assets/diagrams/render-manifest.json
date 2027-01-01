@@ -456,9 +456,9 @@
       "styled_source_sha256": "7df14720e69449d4891f3d56a7538eb8eb53fd3c6a9feb5e11afbdc588b74809"
     },
     "ch18-dc-ransomware": {
-      "png_sha256": "154f291044687b85b7e1f0286c1fad8ffb9135c0629d136b669d0ba9ffef72d0",
-      "source_sha256": "1e369402dbe8c61820e8a78d50d251b62f1580ccebf06c0c191747e0fd425464",
-      "styled_source_sha256": "aa314e00e8651d93577765cdad578c6792073a35ce30213f853aa9e8d32ec965"
+      "png_sha256": "142d87745fd9052c6de36498854276783ed3eaed997f01cdc39d8eef8e16b166",
+      "source_sha256": "45d62e6434835ad07eb8dbdb5b4d4f3ff57839325a780e5346b528db702d0ad8",
+      "styled_source_sha256": "697bdbba140bb5cedc218726d370bbee831dcd9c7a3209f133e464d024132e14"
     },
     "ch18-device-lifecycle": {
       "png_sha256": "f001544ce011a7dc49d807693cc3cfd13fe0beb628ed61faa80c38405c60f8a9",
