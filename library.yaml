@@ -62,7 +62,7 @@ references:
     - siriwardena-2023-openid-connect-action
     - spiffe-spec
     - thorgersen-2023-keycloak-identity-access
-    - w3c-webauthn-level-2
+    - w3c-webauthn-level-3
     - eu-regulation-2024-1183
     - fbi-2025-north-korean-it-workers
     infrastructure-data-cryptography-and-privacy:
@@ -83,7 +83,7 @@ references:
     - iso-iec-27018
     - iso-iec-27701
     - iso-iec-31700-1
-    - rfc-7489
+    - rfc-9989
     - luk-a-2018-kubernetes-action
     - rfc-8461
     - meyer-2026-when-malware-borrows
@@ -360,7 +360,7 @@ further_reading:
     - eu-regulation-2016-679
     - siriwardena-2023-openid-connect-action
     - fido2-passkeys
-    - w3c-webauthn-level-2
+    - w3c-webauthn-level-3
     - edpb-2020-guidelines-05-2020
     - meunier-2026-http-message-signatures
     - agent-payments-protocol-ap2
@@ -382,7 +382,7 @@ further_reading:
     - stallings-2023-cryptography-network-security
     - pci-dss-4-0-1
     - nist-sp-800-41r1
-    - rfc-7489
+    - rfc-9989
     - rfc-8461
     - rais-2024-zero-trust-networks
     - owasp-core-rule-set

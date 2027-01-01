@@ -1,5 +1,5 @@
 {
-  "commit": "e99938850452318a2b60348cc94dc8cb2cfdc5eb",
+  "commit": "dea195a8b2bb5d92f5d9730bea50a713fe1ef398",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -639,6 +639,7 @@
     "dama-international-2017-dama-dmbok-data": {
       "citation": "DAMA International. *DAMA-DMBOK: Data Management Body of Knowledge*. Technics Publications, 2nd edition, 2017.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "DAMA-DMBOK: Data Management Body of Knowledge",
       "year": 2017
     },
@@ -930,6 +931,8 @@
       "edition": "2016",
       "kind": "standard",
       "label": "ISO/IEC 27004",
+      "notes": "A third edition (ISO/IEC DIS 27004) is in development and will replace the 2016 edition.",
+      "reviewed": "2026-12-31",
       "title": "Information technology — Security techniques — Information security management — Monitoring, measurement, analysis and evaluation",
       "year": 2016
     },
@@ -1031,6 +1034,7 @@
     "jones-2020-oauth-2-0": {
       "citation": "Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*. IETF RFC 8693, 2020.",
       "kind": "web",
+      "reviewed": "2026-12-31",
       "title": "OAuth 2.0 Token Exchange",
       "year": 2020
     },
@@ -1420,6 +1424,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
       "kind": "guideline",
       "label": "OWASP Top 10 for LLM Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
     },
@@ -1491,6 +1496,7 @@
       "citation": "OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.",
       "kind": "guideline",
       "label": "OWASP Top 10:2025",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10:2025",
       "year": 2025
     },
@@ -1549,6 +1555,8 @@
       "citation": "PCI Security Standards Council. *PIN Transaction Security (PTS) Point of Interaction (POI) Modular Security Requirements*. PCI SSC, current version.",
       "kind": "standard",
       "label": "PCI PTS POI",
+      "notes": "Version 7.0 (May 2025) current in January 2027.",
+      "reviewed": "2027-01-01",
       "title": "PIN Transaction Security (PTS) Point of Interaction (POI) Modular Security Requirements"
     },
     "php-group-2026-security-advisory-critical": {
@@ -1575,16 +1583,6 @@
       "title": "Critical Security Vulnerability in React Server Components",
       "year": 2025
     },
-    "rfc-7489": {
-      "aliases": [
-        "DMARC"
-      ],
-      "citation": "Kucherawy, M. and Zwicky, E. (eds.). *Domain-based Message Authentication, Reporting, and Conformance (DMARC)*. IETF RFC 7489, 2015.",
-      "kind": "standard",
-      "label": "RFC 7489",
-      "title": "Domain-based Message Authentication, Reporting, and Conformance (DMARC)",
-      "year": 2015
-    },
     "rfc-7643": {
       "aliases": [
         "SCIM"
@@ -1592,6 +1590,8 @@
       "citation": "Hunt, P., Grizzle, K., Wahlstroem, E. and Mortimore, C. *System for Cross-domain Identity Management: Core Schema*. IETF RFC 7643, 2015.",
       "kind": "standard",
       "label": "RFC 7643",
+      "notes": "Updated by RFC 9865 and RFC 9967.",
+      "reviewed": "2027-01-01",
       "title": "System for Cross-domain Identity Management: Core Schema",
       "year": 2015
     },
@@ -1602,6 +1602,7 @@
       "citation": "Margolis, D., Risher, M., Ramakrishnan, B., Brotman, A. and Jones, J. *SMTP MTA Strict Transport Security (MTA-STS)*. IETF RFC 8461, 2018.",
       "kind": "standard",
       "label": "RFC 8461",
+      "reviewed": "2027-01-01",
       "title": "SMTP MTA Strict Transport Security (MTA-STS)",
       "year": 2018
     },
@@ -1609,6 +1610,7 @@
       "citation": "Barnes, R., Hoffman-Andrews, J., McCarney, D. and Kasten, J. *Automatic Certificate Management Environment (ACME)*. RFC 8555. IETF, 2019.",
       "kind": "standard",
       "label": "RFC 8555",
+      "reviewed": "2026-12-30",
       "title": "Automatic Certificate Management Environment (ACME)",
       "url": "https://www.rfc-editor.org/rfc/rfc8555",
       "year": 2019
@@ -1617,6 +1619,7 @@
       "citation": "Campbell, B., Bradley, J., Sakimura, N. and Lodderstedt, T. *OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens*. IETF RFC 8705, 2020.",
       "kind": "standard",
       "label": "RFC 8705",
+      "reviewed": "2027-01-01",
       "title": "OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens",
       "year": 2020
     },
@@ -1624,6 +1627,7 @@
       "citation": "Bertocci, V. *JSON Web Token (JWT) Profile for OAuth 2.0 Access Tokens*. IETF RFC 9068, 2021.",
       "kind": "standard",
       "label": "RFC 9068",
+      "reviewed": "2027-01-01",
       "title": "JSON Web Token (JWT) Profile for OAuth 2.0 Access Tokens",
       "year": 2021
     },
@@ -1634,6 +1638,7 @@
       "citation": "Fett, D., Campbell, B., Bradley, J., Lodderstedt, T., Jones, M. and Waite, D. *OAuth 2.0 Demonstrating Proof of Possession (DPoP)*. IETF RFC 9449, 2023.",
       "kind": "standard",
       "label": "RFC 9449",
+      "reviewed": "2026-12-30",
       "title": "OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
       "year": 2023
     },
@@ -1641,8 +1646,21 @@
       "citation": "Lodderstedt, T., Bradley, J., Labunets, A. and Fett, D. *Best Current Practice for OAuth 2.0 Security*. IETF RFC 9700, 2025.",
       "kind": "standard",
       "label": "RFC 9700",
+      "reviewed": "2027-01-01",
       "title": "Best Current Practice for OAuth 2.0 Security",
       "year": 2025
+    },
+    "rfc-9989": {
+      "aliases": [
+        "DMARC"
+      ],
+      "citation": "Herr, T. and Levine, J. (eds.). *Domain-Based Message Authentication, Reporting, and Conformance (DMARC)*. IETF RFC 9989, May 2026 (obsoletes RFC 7489; reporting in RFC 9990 and RFC 9991).",
+      "kind": "standard",
+      "label": "RFC 9989",
+      "reviewed": "2027-01-01",
+      "title": "Domain-Based Message Authentication, Reporting, and Conformance (DMARC)",
+      "url": "https://datatracker.ietf.org/doc/rfc9989/",
+      "year": 2026
     },
     "richer-2017-oauth-2-action": {
       "citation": "Richer, J. and Sanso, A. *OAuth 2 in Action*. Manning, 2017.",
@@ -1728,15 +1746,17 @@
       "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
       "year": 2025
     },
-    "w3c-webauthn-level-2": {
+    "w3c-webauthn-level-3": {
       "aliases": [
         "Web Authentication"
       ],
-      "citation": "W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 2*. W3C Recommendation, 2021.",
+      "citation": "W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 3*. W3C Recommendation, August 2026.",
       "kind": "standard",
       "label": "WebAuthn",
-      "title": "Web Authentication: An API for accessing Public Key Credentials, Level 2",
-      "year": 2021
+      "reviewed": "2027-01-01",
+      "title": "Web Authentication: An API for accessing Public Key Credentials, Level 3",
+      "url": "https://www.w3.org/TR/webauthn-3/",
+      "year": 2026
     },
     "wang-2026-who-pays-price": {
       "citation": "Wang, Z., Li, Y. et al. \"Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents\". arXiv:2606.13385, 2026.",

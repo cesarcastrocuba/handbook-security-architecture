@@ -279,7 +279,7 @@ safely that is conveyed are different questions with different controls.
 ### 6.2.3 FIDO2, WebAuthn and Passkeys
 
 **Definition.** [FIDO2]{source=fido2-passkeys} is a set of specifications from the FIDO Alliance and the W3C — the Web
-Authentication ([WebAuthn]{source=w3c-webauthn-level-2}) API and the Client to Authenticator Protocol (CTAP) — for public-key
+Authentication ([WebAuthn]{source=w3c-webauthn-level-3}) API and the Client to Authenticator Protocol (CTAP) — for public-key
 authentication bound to the website or application origin; passkeys are FIDO credentials designed for
 everyday use.
 

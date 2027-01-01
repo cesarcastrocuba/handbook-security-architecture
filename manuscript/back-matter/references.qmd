@@ -111,8 +111,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - SPIFFE Project. *SPIFFE Specification*. Cloud Native Computing Foundation, current version.
 - Thorgersen, S. and Silva, P. I. *Keycloak — Identity and Access Management for Modern
   Applications*, 2nd ed. Packt, 2023. (Labelled product example.)
-- W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 2*. W3C
-  Recommendation, 2021.
+- W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 3*. W3C
+  Recommendation, August 2026.
 - European Union. *Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards
   establishing the European Digital Identity Framework*. 2024.
 - Federal Bureau of Investigation and partners. Public service announcements on North Korean IT
@@ -153,8 +153,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.
 - ISO/IEC 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services —
   Part 1: High-level requirements*.
-- Kucherawy, M. and Zwicky, E. (eds.). *Domain-based Message Authentication, Reporting, and
-  Conformance (DMARC)*. IETF RFC 7489, 2015.
+- Herr, T. and Levine, J. (eds.). *Domain-Based Message Authentication, Reporting, and Conformance
+  (DMARC)*. IETF RFC 9989, May 2026 (obsoletes RFC 7489; reporting in RFC 9990 and RFC 9991).
 - Lukša, M. *Kubernetes in Action*. Manning, 2018.
 - Margolis, D., Risher, M., Ramakrishnan, B., Brotman, A. and Jones, J. *SMTP MTA Strict Transport
   Security (MTA-STS)*. IETF RFC 8461, 2018.

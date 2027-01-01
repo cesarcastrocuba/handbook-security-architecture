@@ -39,7 +39,7 @@ This appendix brings together, in one place, the security frameworks, standards,
 | :--- | :--- | :--- | :--- |
 | eIDAS Regulation, revised | [Regulation (EU) 2024/1183]{source=eu-regulation-2024-1183}; wallets by 24 December 2026, acceptance by regulated private parties and very large platforms from December 2027 | European Digital Identity Wallets, selective disclosure, relying party registration | 8.5.6 |
 | [NIST SP 800-63-4]{source=nist-sp-800-63-4} | NIST, Digital Identity Guidelines (2025) | Identity, authenticator and federation assurance levels | 6, 8 |
-| WebAuthn and FIDO2 | W3C [Web Authentication]{source=w3c-webauthn-level-2} Level 2 (2021); FIDO Alliance specifications | Phishing-resistant authentication and passkeys | 6, 8 |
+| WebAuthn and FIDO2 | W3C [Web Authentication]{source=w3c-webauthn-level-3} Level 3 (2026); FIDO Alliance specifications | Phishing-resistant authentication and passkeys | 6, 8 |
 | [SAML 2.0]{source=saml-2-0} | OASIS | Federation with legacy and enterprise applications | 6 |
 | [OpenID Connect]{source=openid-connect-core} and OAuth 2.0 | OpenID Foundation; IETF | Federation, delegated authorization and token flows | 6, 8 |
 | OAuth 2.0 Security Best Current Practice | IETF [RFC 9700]{source=rfc-9700} (2025) | Secure use of OAuth flows | 6 |
@@ -62,7 +62,7 @@ This appendix brings together, in one place, the security frameworks, standards,
 | [NIST SP 1800-35]{source=nist-sp-1800-35} | NIST National Cybersecurity Center of Excellence | Example zero trust implementations | 10 |
 | [Zero Trust Maturity Model]{source=cisa-zero-trust-maturity-model-2} | CISA, version 2.0 (2023) | Pillars and maturity stages for zero trust programmes | 10 |
 | [NIST SP 800-41]{source=nist-sp-800-41r1} | NIST, Revision 1 (2009) | Firewall policy design | 11 |
-| DMARC and MTA-STS | IETF [RFC 7489]{source=rfc-7489} and [RFC 8461]{source=rfc-8461} | Email authentication and transport security | 11 |
+| DMARC and MTA-STS | IETF [RFC 9989]{source=rfc-9989} (2026, replaces RFC 7489) and [RFC 8461]{source=rfc-8461} | Email authentication and transport security | 11 |
 | [OWASP Core Rule Set]{source=owasp-core-rule-set} | OWASP, current version | Web application firewall rules | 11 |
 
 : Zero trust and network references
@@ -155,7 +155,7 @@ This appendix brings together, in one place, the security frameworks, standards,
 | [NIST SP 800-184]{source=nist-sp-800-184} | NIST (2016) | Cybersecurity event recovery | 21 |
 | [NIST SP 800-160 Volume 2]{source=nist-sp-800-160v2r1} | NIST, Revision 1 (2021) | Cyber-resilient systems engineering | 21 |
 | [NIST SP 800-55]{source=nist-sp-800-55v2} | NIST, Volumes 1 and 2 | Selecting measures and building a measurement programme | 23 |
-| [ISO/IEC 27004]{source=iso-iec-27004} | ISO/IEC, 2016 edition | Monitoring, measurement, analysis and evaluation of the ISMS | 23 |
+| [ISO/IEC 27004]{source=iso-iec-27004} | ISO/IEC, 2016 edition (third edition in development) | Monitoring, measurement, analysis and evaluation of the ISMS | 23 |
 
 : Resilience and measurement references
 

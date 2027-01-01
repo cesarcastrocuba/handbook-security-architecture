@@ -948,8 +948,8 @@ linking events were added to the takeover detection rules.
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - Siriwardena, P. *OpenID Connect in Action*. Manning, 2023.
 - FIDO Alliance. *Passkeys and FIDO2 specifications*. FIDO Alliance, current versions.
-- W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 2*. W3C
-  Recommendation, 2021.
+- W3C. *Web Authentication: An API for accessing Public Key Credentials, Level 3*. W3C
+  Recommendation, August 2026.
 - European Data Protection Board. *Guidelines 05/2020 on Consent under Regulation 2016/679*. 2020.
 - Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft
   draft-ietf-webbotauth-httpsig-protocol-01, October 2026.
