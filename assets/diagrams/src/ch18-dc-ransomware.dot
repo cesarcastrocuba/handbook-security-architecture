@@ -1,8 +1,10 @@
 digraph G {
- rankdir=LR;
- ev [label="Ransomware in\nDC IT systems"];
- iso [label="OT isolated\nseparate management"];
- man [class="focal", label="Manual picking\n~35% throughput"];
- rest [label="WCS restore 6 h"];
- ev -> iso -> man -> rest;
+ rankdir=TB;
+ ev [class="titled", label="Ransomware in the largest\ndistribution centre's IT\nscenario: 4 days of degraded\nreplenishment for ~70 stores"];
+ pb [class="titled", label="OT playbook\nagreed with operations and safety:\nwho may isolate zones or stop equipment"];
+ {rank=same; safe; man;}
+ safe [class="titled", label="Safety stays separate\nhard-wired emergency stops,\none-way monitoring only"];
+ man [class="focal titled", label="Manual picking on paper\n~35% of normal throughput;\nexercised twice a year"];
+ rest [class="titled", label="Warehouse control system\nrestored from offline\nimages in 6 h"];
+ ev -> pb; pb -> safe; pb -> man; man -> rest;
 }

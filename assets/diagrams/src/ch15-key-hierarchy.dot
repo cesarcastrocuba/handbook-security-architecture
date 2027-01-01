@@ -1,9 +1,14 @@
 digraph G {
  rankdir=TB;
- hsm [class="focal", label="HSM root keys"];
- kms [label="KMS customer-managed keys"];
- dek [label="Data encryption keys\nenvelope encryption"];
+ hsm [class="focal titled", label="Dedicated HSM cluster\nCA keys, IdP signing keys,\ntokenization keys"];
+ cust [class="titled", label="Root key shares\nfive custodians, any three act;\nrecovery ceremony every year"];
+ subgraph cluster_kms { label="Cloud key service: separate hierarchies";
+  h [class="titled", label="Four hierarchies\nproduction, non-production,\nbackup, payment-related"];
+ }
+ kek [class="titled", label="Customer-managed keys\nrotated yearly; old versions\ndecrypt only"];
+ dek [class="titled", label="Data encryption keys\nwrapped per object,\nre-wrapped automatically"];
  data [label="Data"];
- esc [label="Escrow and\nrecovery partition"];
- hsm -> kms -> dek -> data; kms -> esc [style=dashed];
+ cs [class="titled", label="Destruction and escrow\ncrypto-shredding for deletion;\nescrow under separate custody"];
+ cust -> hsm [style=dashed];
+ h -> kek; kek -> dek -> data; kek -> cs [style=dashed];
 }

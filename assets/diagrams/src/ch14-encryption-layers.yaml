@@ -1,0 +1,9 @@
+type: bands
+title: Encryption layers and key management
+alt: Four encryption layers from the value outwards, field-level, customer-managed keys, database and storage encryption, each with what it protects against and where the reference retailer uses it, beside key management that covers them all.
+items:
+  - {label: Field-level encryption, text: "Protects values from administrators; bank account details in supplier payments", highlight: true}
+  - {label: Customer-managed keys, text: "One key per data domain; customer data product and order database"}
+  - {label: Database encryption, text: "Protects data files and backups, not queries"}
+  - {label: Storage encryption, text: "Lost media and disposal; provider-managed by default"}
+across: "Key management: separate duties; external keys only for employee records"

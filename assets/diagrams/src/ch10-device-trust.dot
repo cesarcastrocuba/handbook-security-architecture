@@ -1,9 +1,11 @@
 digraph G {
  rankdir=TB;
- dev [label="Device"];
- mdm [label="Management\nenrolled, owned"];
- edr [label="EDR health"];
- patch [label="Patch level"];
- post [class="focal", label="Posture decision\nfull, limited or no access"];
- dev -> mdm; dev -> edr; dev -> patch; mdm -> post; edr -> post; patch -> post;
+ lap [class="titled", label="Laptops and handhelds\n~2,600 + ~2,900:\nhardware-bound certificates"];
+ bo [class="titled", label="Back-office PCs\n~900: shared-device mode,\nshort user session"];
+ hl [class="titled", label="Headless devices\nincl. ~1,600 payment terminals:\nprofiled segments, fixed destinations"];
+ sig [class="titled", label="Fresh posture signals\npatch level, disk encryption,\nEDR reporting, attestation"];
+ post [class="focal titled", label="Posture decision\nfull, limited or no access;\nstricter for admin and payment"];
+ ref [class="titled", label="Graceful refusal\nnames the failed condition\nand the fix"];
+ lap -> sig; bo -> sig; sig -> post; post -> ref [style=dashed, label=" refused"];
+ hl -> post [label=" network identity"];
 }

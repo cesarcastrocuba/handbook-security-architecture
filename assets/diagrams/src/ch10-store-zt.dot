@@ -1,11 +1,15 @@
 digraph G {
  rankdir=TB;
- {rank=same; staff hh idp}
- {rank=same; pol apps}
- staff [label="Store and warehouse\nstaff"];
- hh [label="Shared handhelds\ndevice certificate"];
- idp [label="Workforce IdP\nbadge tap + PIN,\nshift session max 10 h"];
- pol [class="focal", label="Access policy\nrole, store, shift,\ndevice posture"];
- apps [label="Store apps"];
- staff -> hh -> idp -> pol -> apps;
+ hh [class="titled", label="Shared handheld\ndevice certificate at enrolment"];
+ sign [class="titled", label="Shift sign-in\nbadge tap + PIN, about 6 s;\nsession at most 10 h"];
+ gw [class="focal titled", label="Site enclave gateway\none pair per site"];
+ pdp [class="titled", label="Central policy decision service\npolicies as code, 140 scenarios\ntested before each release"];
+ cache [class="titled", label="Link down: cached decision\nand posture, up to 4 h"];
+ {rank=same; ok; closed;}
+ ok [class="titled", label="Store sales and stock\nknown staff, known devices"];
+ closed [class="titled", label="Refunds and price changes\nfail closed"];
+ hh -> sign -> gw;
+ gw -> pdp [label=" each new session"];
+ gw -> cache [style=dashed];
+ cache -> ok; cache -> closed [style=dashed, label=" refused"];
 }

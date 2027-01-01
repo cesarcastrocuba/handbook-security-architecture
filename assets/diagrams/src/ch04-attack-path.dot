@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  ph [label="Phishing-compromised\nstore account or supplier\nremote access"];
  ws [label="Store back-office PCs\nand shared servers\nwhere admins log on"];
  ad [label="Domain administrator\nrights\n2,140 identities with a path"];
@@ -7,5 +7,4 @@ digraph G {
  ch [label="Choke points: tiering,\nprivileged access workstations,\nno local admin rights\n2,140 -> 37 in nine months"];
  ph -> ws -> ad -> cj;
  ch -> ws [style=dashed, label=" cuts"]; ch -> ad [style=dashed];
- {rank=same; ws; ch;}
 }

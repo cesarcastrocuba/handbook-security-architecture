@@ -1,8 +1,12 @@
 digraph G {
  rankdir=TB;
- store [label="Store cell\ntrades offline 2 h"];
- onl [label="Online platform\n2 regional cells"];
- sec [class="focal", label="Protected accounts\nlogging, security, backup"];
- bkp [label="Backup admin\nseparate identity domain"];
- sec -> bkp; store -> sec [style=dashed]; onl -> sec [style=dashed];
+ {rank=same; store; onl;}
+ store [class="titled", label="Each store a cell\ntrades offline for 2 h"];
+ onl [class="titled", label="Online platform\ntwo regional cells,\nstaged deployments"];
+ id [class="titled", label="Identity blast radius\npaths to domain admin:\n2,140 → 37"];
+ sec [class="focal titled", label="Protected accounts\nlogging, security tooling, backup:\nno deletion without two-person break-glass"];
+ bkp [class="titled", label="Backup administration\nseparate identity domain,\nhardware keys"];
+ q [class="titled", label="Assume-breach reviews\na question in every review;\nblast radius measured quarterly"];
+ store -> sec [style=dashed]; onl -> sec [style=dashed]; id -> sec [style=dashed]; sec -> bkp;
+ {rank=same; bkp; q;}
 }

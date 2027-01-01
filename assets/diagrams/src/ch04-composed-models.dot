@@ -1,9 +1,12 @@
 digraph G {
- rankdir=LR;
- s1 [label="Service model\nonline ordering"];
- s2 [label="Service model\nstore sales"];
- s3 [label="Service model\npayments"];
- sh [class="focal", label="Shared components\ndirectory, integration\nplatform, backups"];
- est [label="Estate map\ncross-service\nattack paths"];
- s1 -> sh; s2 -> sh; s3 -> sh; sh -> est;
+ rankdir=TB;
+ subgraph cluster_sup { label="Supplier service model"; portal [class="titled", label="Supplier portal\nowned by one team"]; }
+ subgraph cluster_shared { label="Shared components"; integ [class="titled", label="Integration platform\nplatform team"]; dir [label="Directory"]; bk [label="Backups"]; }
+ subgraph cluster_pay { label="Payments service model"; pay [class="titled", label="Payment service\nowned by another team"]; }
+ portal -> integ [label=" outbound trust:\n what the portal can reach"];
+ integ -> pay [label=" inbound trust:\n who can call payments"];
+ integ -> dir [style=dashed]; integ -> bk [style=dashed];
+ map [class="focal titled", label="Estate map\njoins the models at their interfaces,\nshows the path across three teams"];
+ chk [class="titled", label="Assumption check\n\"caller authenticated by the gateway\"\nagainst the gateway's own model"];
+ integ -> map [style=dashed, label=" interfaces"]; map -> chk;
 }

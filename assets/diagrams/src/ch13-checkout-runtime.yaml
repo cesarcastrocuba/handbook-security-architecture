@@ -1,0 +1,24 @@
+type: before-after
+title: Hardening the checkout runtime in one quarter
+alt: Before, 41 base images, 312 critical vulnerabilities in running images, about a third of pods running as root, two namespaces without network policies, nodes running for up to five months and SSH access to nodes; after one quarter of staged enforcement, six base images rebuilt weekly, 9 critical vulnerabilities all with exceptions and dates, application pods non-root with read-only root file systems, default-deny network policies in every namespace, nodes replaced every 14 days and no SSH.
+before:
+  label: "Before: the assessment"
+  items:
+    - {label: 41 base images}
+    - {label: 312 critical vulnerabilities, text: in running images}
+    - {label: About a third of pods as root}
+    - {label: No network policies, text: in two namespaces}
+    - {label: Nodes up to five months old, text: SSH access for the platform team}
+transition:
+  label: "One quarter, about 160 days of effort"
+  items:
+    - {label: Audit mode first, text: "Restricted pod standard, signed-image admission"}
+    - {label: Enforce namespace by namespace, text: as teams fix violations}
+after:
+  label: "After: enforced"
+  items:
+    - {label: Six base images, text: rebuilt weekly}
+    - {label: 9 critical vulnerabilities, text: all with exceptions and dates}
+    - {label: Application pods non-root, text: read-only root file systems}
+    - {label: Default-deny network policies, text: in every namespace}
+    - {label: Nodes replaced every 14 days, text: "no SSH; secrets from the secrets manager"}

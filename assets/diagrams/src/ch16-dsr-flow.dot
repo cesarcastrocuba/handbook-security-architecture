@@ -1,12 +1,14 @@
 digraph G {
  rankdir=TB;
- {rank=same; req ver graph0}
- {rank=same; prs sys chk}
- req [label="Customer request\nerase or access"];
- ver [label="Verify identity\nsign-in or order"];
- graph0 [label="Identity graph\nfrom data product"];
- prs [class="focal", label="Privacy request service\nfan-out to systems"];
- sys [label="Connectors, SaaS\nAPIs, manual tasks"];
- chk [label="Verification\nsample deleted IDs"];
- req -> ver -> graph0 -> prs -> sys -> chk;
+ req [class="titled", label="Requests each month\n~1,900 erasure, ~700 access;\nbefore: email, spreadsheets,\nmedian 41 days"];
+ ver [class="titled", label="Verify the requester\naccount sign-in, or email\nplus a recent order"];
+ graph0 [class="titled", label="Identity graph\nfrom the customer data product;\nuncertain matches to a person"];
+ prs [class="focal titled", label="Privacy request service\ntasks, one-month deadline,\nescalation"];
+ {rank=same; con; man;}
+ con [class="titled", label="Connectors\nAPIs and events,\nSaaS included"];
+ man [class="titled", label="Manual tasks\nsystems without\nconnectors"];
+ chk [class="titled", label="Evidence per system\nand a readable, portable\naccess response"];
+ {rank=same; req; ver;}
+ {rank=same; graph0; prs;}
+ req -> ver -> graph0 -> prs; prs -> con; prs -> man; con -> chk; man -> chk;
 }

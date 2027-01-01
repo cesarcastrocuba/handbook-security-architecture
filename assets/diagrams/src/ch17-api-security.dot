@@ -1,8 +1,9 @@
 digraph G {
- rankdir=LR;
- inv [label="API inventory\npublic, partner, internal"];
- gw [class="focal", label="Gateway\nauthn, schema, rate limits"];
- svc [label="Service\nobject-level authorization"];
- test [label="BOLA test suite\nwith test customers"];
- inv -> gw -> svc; test -> svc [style=dashed];
+ rankdir=TB;
+ inv [class="titled", label="API inventory, ~1,100 APIs\n96 public, 140 partner, the rest\ninternal and administrative"];
+ gw [class="focal titled", label="Gateway\ntokens, mTLS for partners,\nschema validation,\nrate limits and quotas"];
+ rep [class="titled", label="Reporting mode first\n31 specifications did\nnot match behaviour"];
+ svc [class="titled", label="Service\nobject-level authorization:\nthe caller is checked for\nevery customer object"];
+ sms [class="titled", label="Costly endpoints\nSMS limits per number\nand account after ~60,000\nbot messages"];
+ inv -> gw -> svc; gw -> rep [style=dashed]; gw -> sms [style=dashed];
 }

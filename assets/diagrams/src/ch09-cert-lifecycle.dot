@@ -1,9 +1,14 @@
 digraph G {
  rankdir=LR;
- root [label="Offline root CA\nkeys in HSM"];
- ica [label="Issuing CAs\nworkloads, devices,\nusers"];
- acme [class="focal", label="Automated issuance\nACME, renewal at\nhalf lifetime"];
- inv [label="Certificate\ninventory"];
- use [label="TLS, mTLS,\ndevice and code\nsigning"];
- root -> ica -> acme -> use; acme -> inv;
+ root [class="titled", label="Offline root CA\nkeys in hardware security modules"];
+ {rank=same; wl; dv; us;}
+ wl [class="titled", label="Issuing CA: workloads\n24-hour certificates,\nrenewed at half lifetime"];
+ dv [class="titled", label="Issuing CA: devices\ncertificates at enrolment"];
+ us [class="titled", label="Issuing CA: users"];
+ pub [class="focal titled", label="Public certificates on ACME\n96% automated ahead of the\n200-day limit, rest monitored"];
+ lim [class="titled", label="Public lifetime limit (SC-081)\n398 → 200 days (March 2026)\n→ 100 (2027) → 47 (2029)"];
+ out [class="titled", label="Result\ncertificate outages\n7 a year → 1"];
+ root -> wl; root -> dv; root -> us;
+ lim -> pub [style=dashed, label=" drives"];
+ wl -> out; pub -> out;
 }

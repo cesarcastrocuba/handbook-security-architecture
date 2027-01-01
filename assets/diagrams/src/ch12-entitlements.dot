@@ -1,11 +1,11 @@
 digraph G {
  rankdir=TB;
- {rank=same; idp; role; pol;}
- {rank=same; ciem; fix;}
- idp [label="Workforce IdP\nphishing-resistant"];
- role [label="Role templates\nshort-lived credentials"];
- pol [label="Identity and\nresource policies,\ncross-account trust"];
- ciem [class="focal", label="Entitlement management\neffective permissions,\nunused, escalation paths"];
- fix [label="Right-sizing\nfrom observed usage"];
- idp -> role -> pol -> ciem -> fix; fix -> role [style=dashed];
+ found [class="titled", label="Entitlement analysis found\n61 human admins, 380 long-lived keys\n(112 unused 90 days), 23 escalation paths"];
+ ciem [class="focal titled", label="Entitlement management\neffective permissions from all policy\ntypes, unused rights, escalation paths"];
+ {rank=same; jit; keys; esc;}
+ jit [class="titled", label="Admin roles\neligible, just-in-time\nactivation"];
+ keys [class="titled", label="People's access keys\nremoved: federated\nshort-lived credentials"];
+ esc [class="titled", label="Escalation paths\nclosed, treated like\ndomain admin paths"];
+ res [class="titled", label="Six months later\nproduction write access for people:\nbreak-glass + 3 just-in-time roles"];
+ found -> ciem; ciem -> jit; ciem -> keys; ciem -> esc; jit -> res; keys -> res; esc -> res;
 }

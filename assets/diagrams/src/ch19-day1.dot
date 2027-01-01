@@ -3,9 +3,9 @@ digraph G {
  {rank=same; acq pre edr}
  {rank=same; zone apps}
  acq [label="Acquired chain"];
- pre [label="Pre-close\nexposed services and\nleaked creds closed"];
- edr [label="EDR 61% -> 99%\nin 3 weeks"];
- zone [class="focal", label="Connection zone\n9 flows, one-way trust"];
+ pre [class="titled", label="Pre-close\nexposed services and\nleaked creds closed"];
+ edr [class="titled", label="EDR coverage\n61% -> 99% in 3 weeks"];
+ zone [class="focal titled", label="Connection zone\n9 flows, one-way trust"];
  apps [label="3 acquirer apps"];
  acq -> pre -> edr -> zone -> apps;
 }

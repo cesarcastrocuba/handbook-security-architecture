@@ -1,10 +1,12 @@
 digraph G {
- rankdir=LR;
- order [label="Order data"];
- fin [label="Finance retention\nperiod"];
- anon [class="focal", label="Anonymize"];
- mkt [label="Marketing profile"];
- del [label="Delete 24 months\nafter last activity"];
- bkp [label="Backups 35 days\nreapply deletion log"];
- order -> fin -> anon; mkt -> del; del -> bkp [style=dashed];
+ rankdir=TB;
+ svc [class="focal titled", label="Retention service\nrules by data category and trigger,\nqueried by every system"];
+ {rank=same; order; mkt; hold;}
+ order [class="titled", label="Order records\nanonymized after the\nfinance retention period"];
+ mkt [class="titled", label="Marketing profiles\ndeleted 24 months after\nlast activity"];
+ hold [class="titled", label="Legal holds\nper matter: held data\nskipped and reported"];
+ bkp [class="titled", label="Backups\nkept 35 days; deletion log\nreapplied after every restore"];
+ chk [class="titled", label="Weekly verification\n500 deleted identifiers searched\nin the data platform and stores"];
+ svc -> order; svc -> mkt; svc -> hold [style=dashed];
+ mkt -> bkp [style=dashed]; order -> chk; mkt -> chk;
 }

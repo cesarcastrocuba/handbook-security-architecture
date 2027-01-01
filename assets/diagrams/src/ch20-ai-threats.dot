@@ -1,9 +1,15 @@
 digraph G {
  rankdir=TB;
- sys [class="focal", label="AI system"];
- pi [label="Prompt injection\ndirect and indirect"];
- leak [label="Data leakage\nretrieval, prompts"];
- tool [label="Excessive agency\ntool misuse"];
- sc [label="Model supply chain"];
- pi -> sys; leak -> sys; tool -> sys; sc -> sys;
+ {rank=same; pi; po; leak;}
+ {rank=same; tool; cons; ext;}
+ pi [class="titled", label="Prompt injection\ndirect, and indirect through\nreviews, emails, documents"];
+ po [class="titled", label="Poisoning and supply chain\ndatasets, backdoored models,\nunsafe model files"];
+ leak [class="titled", label="Disclosure\nretrieval beyond the user's\nrights, system prompts"];
+ sys [class="focal titled", label="AI system\nthe model is not the boundary:\nrules enforced in code outside it"];
+ tool [class="titled", label="Excessive agency\ntools beyond the task,\nunchecked output"];
+ cons [class="titled", label="Unbounded consumption\ndenial of wallet"];
+ ext [class="titled", label="Model extraction\nmany accounts, repeated\nprompts"];
+ rev [class="titled", label="First review of 12 systems with personal data\n5 service accounts read more than any user;\n3 system prompts held rules or credentials"];
+ pi -> sys; po -> sys; leak -> sys; sys -> tool [dir=back]; sys -> cons [dir=back]; sys -> ext [dir=back];
+ cons -> rev [style=invis];
 }

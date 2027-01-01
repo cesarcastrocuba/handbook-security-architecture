@@ -1,12 +1,15 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
+ {rank=same; admin; req;}
+ {rank=same; two; pam;}
+ {rank=same; tgt; exp;}
  admin [label="Store support\nengineer"];
- req [label="Activate eligible role\nscoped by region,\nagainst an open ticket"];
+ req [class="titled", label="Activate eligible role\nscoped by region,\nagainst an open ticket"];
  tier [shape=diamond, label="Top-tier\nrole?"];
  two [label="Second administrator\napproves; privileged\naccess workstation"];
- pam [class="focal", label="Time-bound grant\nup to 4 hours,\nlogged, sampled weekly"];
+ pam [class="focal titled", label="Time-bound grant\nup to 4 hours,\nlogged, sampled weekly"];
  tgt [label="Store systems"];
- exp [label="Grant expires\nno standing privilege"];
+ exp [class="titled", label="Grant expires\nno standing privilege"];
  admin -> req -> tier; tier -> pam [label=" no"]; tier -> two [label=" yes"]; two -> pam;
  pam -> tgt; pam -> exp [style=dashed];
 }

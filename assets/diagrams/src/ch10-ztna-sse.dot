@@ -1,9 +1,12 @@
 digraph G {
- rankdir=LR;
- user [label="Staff anywhere"];
- sse [class="focal", label="SSE\nZTNA, secure web gateway,\nCASB"];
- priv [label="Private apps\nconnector, no inbound"];
+ rankdir=TB;
+ user [class="titled", label="Staff\noffice, home, 180 own stores"];
+ sse [class="focal titled", label="Security service edge\nZTNA broker, secure web\ngateway, SaaS control"];
+ pdp [class="titled", label="Policy decision service\nshared policies,\ndecision logs"];
+ priv [class="titled", label="64 private web apps\noutbound connectors,\nno inbound exposure"];
  saas [label="SaaS"];
  web [label="Internet"];
- user -> sse; sse -> priv; sse -> saas; sse -> web;
+ user -> sse [label=" two links per store"];
+ sse -> pdp [dir=both, style=dashed, label=" signals and\n revocation: 5 min admin,\n 60 min low-risk"];
+ sse -> priv; sse -> saas; sse -> web;
 }

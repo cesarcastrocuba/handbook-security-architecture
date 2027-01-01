@@ -1,10 +1,13 @@
 digraph G {
- rankdir=TB;
- root [class="focal", label="Offline root CA\nkeys in dedicated HSMs"];
- iss1 [label="Issuing CA\nworkloads, short-lived"];
- iss2 [label="Issuing CA\ndevices"];
- iss3 [label="Issuing CA\nusers"];
- acme [label="Automated enrolment\nACME"];
- cs [label="Separate code-signing root\nhandheld and terminal software,\nwitnessed ceremony"];
- root -> iss1; root -> iss2; root -> iss3; iss1 -> acme; iss2 -> acme;
+ rankdir=LR;
+ root [class="focal titled", label="Offline root CA\npowered on only for ceremonies;\nkeys in dedicated HSMs"];
+ {rank=same; iss1; iss2; iss3;}
+ iss1 [class="titled", label="Issuing CA: workloads\nshort-lived, ACME"];
+ iss2 [class="titled", label="Issuing CA: devices\nat enrolment"];
+ iss3 [class="titled", label="Issuing CA: users"];
+ cs [class="titled", label="Separate code-signing root\nhandheld and terminal software,\nwitnessed ceremony"];
+ pub [class="titled", label="Public certificates\nCAA: two authorities; ACME ahead\nof 200 days; 19 appliances to replace"];
+ ct [class="titled", label="Transparency monitoring\nfound 3 agency certificates:\nrevoked, moved to ACME"];
+ root -> iss1; root -> iss2; root -> iss3;
+ pub -> ct [style=dashed];
 }

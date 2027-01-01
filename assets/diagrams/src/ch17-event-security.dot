@@ -1,8 +1,11 @@
 digraph G {
- rankdir=LR;
- prod [label="Producer\nworkload identity"];
- topic [class="focal", label="Topic\ndomain-owned grants"];
- cons [label="Consumer\nthin event, fetch details"];
- hook [label="Webhook receiver\nsignature + timestamp"];
- prod -> topic -> cons; hook -> topic [style=dashed];
+ rankdir=TB;
+ prod [class="titled", label="Producer\nworkload identity"];
+ topic [class="focal titled", label="Topic\ngrants owned by the domain;\n230 broad consumer grants removed"];
+ cons [class="titled", label="Consumer\nthin event: order changed;\ndetails fetched through the API"];
+ api [class="titled", label="Order API\nauthorization applies"];
+ hook [class="titled", label="Payment webhook\nsignature and timestamp\nverified"];
+ conf [class="titled", label="Order service\nconfirms status with the\nprovider before release"];
+ idem [class="titled", label="Refund and stock consumers\nidempotency keys"];
+ prod -> topic -> cons -> api; hook -> conf; topic -> idem;
 }

@@ -1,9 +1,9 @@
 digraph G {
  rankdir=TB;
- ciso [label="CISO\nsecurity strategy and risk"];
- ca [label="Chief architect\narchitecture board"];
- lead [class="focal", label="Chief security architect\nstandards, design authority"];
- dom [label="Three domain security architects\nidentity and access, cloud and\nplatform, stores and OT"];
+ ciso [class="titled", label="CISO\nsecurity strategy and risk"];
+ ca [class="titled", label="Chief architect\narchitecture board"];
+ lead [class="focal titled", label="Chief security architect\nstandards, design authority"];
+ dom [class="titled", label="Three domain security architects\nidentity and access, cloud and\nplatform, stores and OT"];
  champ [label="22 security champions\nin stream-aligned teams"];
  ca -> lead; ciso -> lead [style=dashed, label=" dotted line"];
  lead -> dom; dom -> champ [label=" coach"];
