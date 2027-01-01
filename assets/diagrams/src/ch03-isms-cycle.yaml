@@ -4,7 +4,7 @@ alt: The clauses of ISO/IEC 27001 in order, from context and scope to improvemen
 items:
   - {label: Context and scope, text: Clause 4}
   - {label: Leadership and policy, text: Clause 5}
-  - {label: "Planning: risk assessment and treatment", text: "Clause 6; Statement of Applicability, Annex A, 93 controls"}
+  - {label: "Planning: risk assessment and treatment", text: "Clause 6; Statement of Applicability, Annex A, 93 controls", highlight: true}
   - {label: Support and operation, text: Clauses 7 and 8}
   - {label: Performance evaluation, text: Clause 9}
   - {label: Improvement, text: "Clause 10, back into planning"}

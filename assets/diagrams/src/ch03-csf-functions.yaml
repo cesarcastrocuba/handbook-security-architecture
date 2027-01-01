@@ -2,6 +2,7 @@ type: bands
 title: NIST CSF 2.0 functions, with Govern around the others
 alt: The five functions Identify, Protect, Detect, Respond and Recover, with Govern across all of them.
 across: "Govern: strategy, roles, policy, supply chain"
+across_highlight: true
 items:
   - {label: Identify}
   - {label: Protect}
