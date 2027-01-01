@@ -1,9 +1,9 @@
 type: cycle
 title: The security architecture lifecycle
-alt: Five stages in a loop, strategy and context, design, implementation and assurance, operation and feedback, and evolution, which leads back into design.
+alt: Five stages in a loop, strategy and context, design, implementation and assurance, operation and feedback, and evolution, whose roadmap feeds the next strategy refresh; operation also feeds incidents and detections back into design and strategy.
 items:
-  - {label: Strategy and context, text: "Business services, obligations, threats"}
+  - {label: Strategy and context, text: "Yearly refresh: services, appetite, obligations, threats"}
   - {label: Design, text: "Services, patterns, controls"}
   - {label: Implementation and assurance, text: "Tests, evidence"}
-  - {label: Operation and feedback, text: "Incidents and exceptions, fed back to strategy"}
-  - {label: Evolution, text: "New threats, retired controls, back into design"}
+  - {label: Operation and feedback, text: "Incidents and detections, fed back into design and strategy"}
+  - {label: Evolution, text: "Roadmap and retired controls, into the next strategy refresh"}

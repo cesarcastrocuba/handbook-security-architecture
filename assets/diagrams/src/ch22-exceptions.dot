@@ -1,15 +1,18 @@
 digraph G {
  rankdir=TB;
  {rank=same; req; arch;}
- {rank=same; acc; comp;}
- {rank=same; reg; rev;}
- req [label="Exception request"];
- arch [label="Architect assessment\n(2 days)"];
- comp [label="Compensating\ncontrol"];
- acc [class="focal", label="Acceptance by\nauthority level"];
- reg [label="Register with end\ndate and owner"];
- rev [label="Review before\nexpiry"];
- board [label="Board risk committee\nreport every six months"];
+ {rank=same; acc; board;}
+ {rank=same; rev; da;}
+ req [class="titled", label="Exception request\nstandard, scope, reason, risk"];
+ arch [class="titled", label="Architect assessment\ntwo working days"];
+ comp [class="titled", label="Compensating control\n61% defined as patterns"];
+ acc [class="focal titled", label="Acceptance by\nauthority level"];
+ board [class="titled", label="Board risk committee\nabove the executive\nthreshold, every six months"];
+ reg [class="titled", label="Register with end date\nand owner; about 140 open"];
+ rev [label="Review before expiry"];
+ da [class="titled", label="Design authority\nrenewed more than twice;\nfunded replacement of\ntwo legacy systems"];
  req -> arch -> comp -> acc -> reg -> rev;
- acc -> board [label=" above executive\n threshold", style=dashed];
+ rev -> reg [label=" renew"];
+ rev -> da [style=dashed];
+ acc -> board [style=dashed];
 }

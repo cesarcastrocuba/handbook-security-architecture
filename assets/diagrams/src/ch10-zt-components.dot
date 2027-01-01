@@ -1,9 +1,9 @@
 digraph G {
  rankdir=LR;
- subj [label="Subject\nuser, device, workload"];
- pep [label="Policy enforcement\npoint"];
- pe [class="focal", label="Policy engine\nand administrator"];
- sig [label="Signals\nidentity, posture,\nthreat intel"];
+ subj [class="titled", label="Subject\nuser, device, workload\nor agent acting for one"];
+ pep [class="titled", label="Enforcement points\nidentity-aware proxy, an enclave\ngateway per store and DC,\nin-app authorization for\norder and payment services"];
+ pe [class="focal titled", label="Policy decision service\none for workforce access;\npolicies as code, released\nweekly after tests"];
+ sig [class="titled", label="Eight signals\nidentity, entitlements, device\nposture, shared-device identity,\nnetwork zone, session risk,\nthreat intel, resource class"];
  res [label="Enterprise\nresource"];
- subj -> pep -> res; pep -> pe [label=" decide"]; sig -> pe;
+ subj -> pep -> res; pep -> pe [label=" decide", dir=both]; sig -> pe;
 }

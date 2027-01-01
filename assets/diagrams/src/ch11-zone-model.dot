@@ -1,12 +1,20 @@
 digraph G {
  rankdir=TB;
  inet [label="Internet"];
- edg [class="titled", label="Edge\nCDN, WAF, DDoS"];
- dmz [label="Exposed services"];
- app [label="Application zones"];
- data [label="Data zones"];
- cde [class="focal", label="Cardholder data\nenvironment"];
- mgmt [label="Management zone"];
- inet -> edg -> dmz -> app -> data;
- app -> cde [label=" tokenized only"]; mgmt -> app [style=dashed]; mgmt -> data [style=dashed];
+ edg [class="titled", label="Internet edge\nCDN, WAF, DDoS"];
+ pub [class="titled", label="Public services\ninternet-facing apps and APIs"];
+ part [class="titled", label="Partner connections\nconnection zones, API gateways"];
+ app [class="titled", label="Internal applications\nhold tokens, never card data"];
+ data [label="Data"];
+ pay [class="focal titled", label="Payment\nreached only through the\ntokenization interface"];
+ {rank=same; mgmt; sec; rec;}
+ mgmt [class="titled", label="Management\nprivileged access path"];
+ sec [class="titled", label="Security tooling\nand log archive"];
+ rec [class="titled", label="Recovery\nbackups and vault"];
+ inet -> edg -> pub -> app -> data;
+ part -> app;
+ app -> pay [label=" tokenization\n interface only"];
+ {rank=same; data; pay;}
+ data -> mgmt [style=invis];
+ mgmt -> app [style=dashed];
 }

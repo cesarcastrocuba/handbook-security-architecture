@@ -1,10 +1,9 @@
 digraph G {
  rankdir=LR;
- practice [class="focal", label="Security architecture\npractice"];
- std [label="Standards and\nreference architectures"];
- rev [label="Design reviews and\nthreat modelling"];
- svc [label="Shared security\nservices roadmap"];
- adv [label="Advisory and\nengagement"];
- debt [label="Security architecture\ndebt register"];
- practice -> std; practice -> rev; practice -> svc; practice -> adv; practice -> debt;
+ mand [class="focal titled", label="Mandate\napproved by the CIO\nand the CISO"];
+ dec [class="titled", label="Decides\nsecurity standards;\ntier 1 and tier 2 designs;\nall security exceptions"];
+ adv [class="titled", label="Advises\nproduct selection"];
+ cat [class="titled", label="Catalogue: eight services\nwith lead times, e.g.\ntier 2 review in five days,\ntier 1 threat modelling\nthe same week"];
+ rep [class="titled", label="First quarterly report\nmedian review lead time\n4 working days; 71% of tier 1\nand 2 designs reviewed\nbefore implementation"];
+ mand -> dec; mand -> adv; mand -> cat; cat -> rep [style=dashed];
 }

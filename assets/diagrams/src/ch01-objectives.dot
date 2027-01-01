@@ -1,10 +1,16 @@
 digraph G {
- rankdir=LR;
- cia [label="Confidentiality,\nintegrity, availability"];
- auth [label="Authenticity and\naccountability"];
- priv [label="Privacy"];
- res [label="Resilience\nand safety"];
- attr [class="focal", label="Business attributes\nper service, with\nmeasurable targets"];
- ctl [label="Risks and\ncontrols"];
- cia -> attr; auth -> attr; priv -> attr; res -> attr; attr -> ctl [label=" traced to"];
+ rankdir=LR; compound=true;
+ cia [class="titled", label="Confidentiality, integrity,\navailability\nrated high, high, high"];
+ ext [class="titled", label="Authenticity, accountability,\nprivacy, resilience"];
+ subgraph cluster_prof { label="Online ordering: six business attributes";
+  av [class="titled", label="Available\nimpact tolerance 4 hours"];
+  acc [class="focal titled", label="Accurate\nno order accepted\nat a wrong price"];
+  con [class="titled", label="Confidential\ncustomer and payment data"];
+  prv [class="titled", label="Private\nused only for stated purposes"];
+  aud [class="titled", label="Auditable\nprice and refund changes\nattributable"];
+  rec [class="focal titled", label="Recoverable\nknown good state within\nthe tolerance"];
+ }
+ ctl [class="titled", label="Missing controls\ndriven mostly by accuracy\nand recoverability"];
+ cia -> con [lhead=cluster_prof]; ext -> aud [lhead=cluster_prof];
+ acc -> ctl; rec -> ctl;
 }

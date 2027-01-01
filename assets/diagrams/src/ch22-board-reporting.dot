@@ -1,6 +1,7 @@
 digraph G {
  rankdir=LR;
- {rank=same; kri; scen; acc;}
+ {rank=same; kri; scen; acc; ev;}
+ {rank=same; card; board; ex;}
  kri [class="titled", label="8 key risk indicators\ne.g. paths to domain admin,\nphishing-resistant coverage,\nrecovery time"];
  scen [class="titled", label="Top scenarios, quantified\nstore ransomware P90:\n€21M → €5M modelled,\n~€6M after delivery"];
  acc [class="titled", label="Significant acceptances\nand decisions requested"];
@@ -8,5 +9,5 @@ digraph G {
  board [class="titled", label="Board risk committee\naccountable under NIS2"];
  ex [class="titled", label="Full board\nannual training with a\nransomware exercise"];
  ev [class="titled", label="Shared evidence store\nNIS2, PCI DSS and ISO 27001\nreporting tell one story"];
- kri -> card; scen -> card; acc -> card; card -> board; ex -> board [style=dashed]; ev -> card [style=dashed];
+ kri -> card; scen -> card; acc -> card; card -> board; board -> ex [label=" reports to"]; ev -> card [style=dashed];
 }

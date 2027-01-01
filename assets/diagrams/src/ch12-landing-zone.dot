@@ -1,9 +1,16 @@
 digraph G {
  rankdir=TB;
- org [class="focal titled", label="Cloud organization\npolicies and guardrails"];
- sec [class="titled", label="Security accounts\nlogging, tooling"];
- net [label="Network hub"];
- shared [label="Shared services"];
- wl [class="titled", label="Workload accounts\nper product and stage"];
- org -> sec; org -> net; org -> shared; org -> wl; wl -> net; wl -> sec [label=" logs", style=dashed];
+ mgmt [class="titled", label="Management account\norganization administration only,\nminimal access"];
+ org [class="focal titled", label="Organization guardrails\n21 preventive policies, e.g. no user\naccess keys, log archive protected"];
+ {rank=same; sec; log; net;}
+ sec [class="titled", label="Security tooling\naccount"];
+ log [class="titled", label="Log archive account\nprotected from deletion\nand alteration"];
+ net [label="Network hub and\nshared services"];
+ {rank=same; ous; pay;}
+ ous [class="titled", label="Organizational units\nproduction, non-production,\nsandbox"];
+ pay [class="titled", label="Payment-related unit\napproved services only"];
+ base [class="titled", label="Every account by default\ncontrol plane logs, flow logs,\nprovider threat detection"];
+ mgmt -> org; org -> sec; org -> log; org -> net;
+ org -> ous; org -> pay;
+ ous -> base [style=dashed]; base -> log [style=dashed, label=" logs"];
 }

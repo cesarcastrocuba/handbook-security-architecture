@@ -1,10 +1,15 @@
 digraph G {
- rankdir=TB;
+ rankdir=LR;
  it [label="Enterprise IT"];
- dmz [class="focal titled", label="OT DMZ\nbrokered conduits"];
- sup [class="titled", label="Supervisory zone\nWCS, HMIs"];
- ctl [class="titled", label="Control zone\nPLCs, SL 3"];
- saf [label="Safety zone\nisolated"];
- vend [class="titled", label="Supplier equipment\nzero trust gateway"];
- it -> dmz -> sup -> ctl; ctl -> saf [style=dashed, label=" monitor only"]; vend -> dmz;
+ vend [class="titled", label="Supplier remote access\nzero trust gateway;\n31 modems and tools removed"];
+ dmz [class="focal titled", label="OT DMZ\nbrokered conduits only;\nzones target SL 2,\ncontrol zones SL 3"];
+ sup [class="titled", label="Supervisory zone\nwarehouse control, HMIs"];
+ ctl [class="titled", label="Control zones\nsorting and storage PLCs"];
+ saf [class="titled", label="Safety zone\nisolated, monitored only"];
+ amr [label="Mobile robot fleet"];
+ bms [label="Building management"];
+ seq [label="Supplier equipment"];
+ it -> dmz; vend -> dmz;
+ dmz -> sup; dmz -> ctl; dmz -> amr; dmz -> bms; dmz -> seq;
+ dmz -> saf [style=dashed];
 }

@@ -39,7 +39,7 @@ combinations as patterns that teams can reuse.
 A security requirement is a statement of what a system or organization must achieve to protect its
 assets, written so that it can be designed, tested and traced. Good requirements come from three
 sources — the business attribute profile, the risk scenarios and the obligations — and are expressed at
-a level that leaves design freedom while removing ambiguity.
+a level that leaves design freedom while removing ambiguity. Figure 5.1 shows the path from risk scenario to tested security requirement.
 
 ![Figure 5.1 — From risk scenario to tested security requirement](../../assets/diagrams/rendered/ch05-risk-to-requirement.png){#fig-5-1 width="100%"}
 
@@ -186,9 +186,9 @@ Choose how security requirements reach delivery teams.
 
 A control is any measure that modifies risk. Controls differ in what they do, how they work and where
 they sit, and a sound architecture combines them so that the failure of one does not mean the failure of
-the defence. This section gives the vocabulary and the principles for designing that combination.
+the defence. This section gives the vocabulary and the principles for designing that combination. Figure 5.2 shows four questions for every top scenario.
 
-![Figure 5.2 — Control types as layers](../../assets/diagrams/rendered/ch05-control-layers.png){#fig-5-2 width="100%"}
+![Figure 5.2 — Four questions for every top scenario](../../assets/diagrams/rendered/ch05-control-layers.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 Controls by Function
 
@@ -337,7 +337,7 @@ Choose where to place a control that many systems need.
 Control catalogues provide the raw material; the common control framework is the organization's own set,
 built from that material and mapped to every obligation. The *Enterprise Architecture Handbook*
 introduces the common control framework in {EA:15.5}. This section covers how to build, structure and
-maintain it.
+maintain it. Figure 5.3 shows the common control framework as the hub between catalogues and obligations.
 
 ![Figure 5.3 — The common control framework as the hub between catalogues and obligations](../../assets/diagrams/rendered/ch05-ccf-hub.png){#fig-5-3 width="100%"}
 
@@ -479,7 +479,7 @@ Choose how to store and manage the common control framework.
 
 A control that exists is not necessarily a control that works. Effectiveness asks whether a control,
 as designed and as operated, actually modifies the risk it was meant to modify. Assurance is the
-evidence that gives stakeholders justified confidence in that answer.
+evidence that gives stakeholders justified confidence in that answer. Figure 5.4 shows the path from a designed control to an effective one.
 
 ![Figure 5.4 — From a designed control to an effective one](../../assets/diagrams/rendered/ch05-assurance.png){#fig-5-4 width="100%"}
 
@@ -795,7 +795,7 @@ scoped to the cardholder data environment. NIS2 mapped to 118 controls; gaps con
 warning, supply chain security for critical suppliers, and the Article 20 obligations for management bodies
 to approve and oversee the measures and to follow training. Nine controls were added and 21
 strengthened, bringing the framework to 180 controls. The PCI DSS team moved to the shared framework,
-and evidence lists for PCI DSS, NIS2 and ISO/IEC 27001 were generated from it, filtered by scope.
+and evidence lists for PCI DSS, NIS2 and ISO/IEC 27001 were generated from it, filtered by scope. Figure 5.5 shows one common control set mapped to several obligations.
 
 ![Figure 5.5 — One common control set mapped to several obligations](../../assets/diagrams/rendered/ch05-common-controls.png){#fig-5-5 width="100%"}
 

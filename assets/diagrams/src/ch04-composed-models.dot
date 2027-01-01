@@ -6,7 +6,7 @@ digraph G {
  portal -> integ [label=" outbound trust:\n what the portal can reach"];
  integ -> pay [label=" inbound trust:\n who can call payments"];
  integ -> dir [style=dashed]; integ -> bk [style=dashed];
- map [class="focal titled", label="Estate map\njoins the models at their interfaces,\nshows the path across three teams"];
- chk [class="titled", label="Assumption check\n\"caller authenticated by the gateway\"\nagainst the gateway's own model"];
+ map [class="focal titled", label="Estate map\nsix service models joined\nat 14 shared components"];
+ chk [class="titled", label="Assumption check\n3 service models assumed the platform\nauthenticated every caller; its own model:\n2 legacy store interfaces on a shared\nstatic key, moved to mutual TLS"];
  integ -> map [style=dashed, label=" interfaces"]; map -> chk;
 }

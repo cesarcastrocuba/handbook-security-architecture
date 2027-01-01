@@ -1,10 +1,10 @@
 digraph G {
  rankdir=LR;
- rt [label="Restore tests\nweekly samples,\nquarterly full"];
- tt [label="Tabletop\nexercises"];
- ae [label="Adversary emulation\nand purple teaming"];
- fi [label="Failure injection\nstore offline,\nIdP outage"];
- learn [class="focal", label="Blameless review\nfindings with owners"];
- upd [label="Updated architecture,\nrunbooks and\nobjectives"];
+ rt [class="titled", label="Restore tests\nweekly samples of central\nbackups; quarterly full restore\nof one important service"];
+ tt [class="titled", label="Executive tabletops\ntwice a year, one on\nransomware"];
+ ae [class="titled", label="Purple team exercise\nyearly: ransomware chain\nfrom a supplier laptop"];
+ fi [class="titled", label="Failure injection\noffline trading monthly in\none store per region"];
+ learn [class="focal titled", label="Blameless review\nfindings with owners;\nyear one: 34 found, 29 closed"];
+ upd [label="Updated architecture,\nrunbooks and objectives"];
  rt -> learn; tt -> learn; ae -> learn; fi -> learn; learn -> upd;
 }

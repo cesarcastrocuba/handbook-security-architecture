@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; pub; ven; own;}
+ pub [class="titled", label="Public references\nNIST SP 800-207"];
+ ven [class="titled", label="Cloud provider's security\nreference architecture\ntranslated, vendor-neutral"];
+ own [class="titled", label="The retailer's own\ndecisions and incidents"];
+ refs [class="focal titled", label="Four internal references\ncustomer-facing web application,\nsupplier integration,\nstore deployment, data product\n70% of tier 1 and 2 reviews"];
+ use [class="titled", label="Following year\n46 initiatives used a reference;\npaved-road templates for the first two"];
+ dep [class="titled", label="12 departures recorded\nthree recurring ones led to\nsupplier integration v2"];
+ pub -> refs; ven -> refs; own -> refs; refs -> use; use -> dep; {rank=same; use; dep;} dep -> refs [style=dashed, label=" new version"];
+}

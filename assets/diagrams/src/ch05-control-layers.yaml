@@ -1,8 +1,8 @@
 type: bands
-title: Control types as layers
-alt: Governance controls on top, then preventive, detective, and corrective and recovery controls.
+title: Four questions for every top scenario
+alt: Controls grouped by the four questions of Section 5.2.1, what stops it, what notices it, what limits it and what restores service, each with the control functions that answer it and the retailer's finding.
 items:
-  - {label: Governance, text: "policy, roles, risk acceptance"}
-  - {label: Preventive, text: "identity, segmentation, hardening"}
-  - {label: Detective, text: "logging, monitoring, integrity checks"}
-  - {label: Corrective and recovery, text: "response, restore, rebuild"}
+  - {label: "What stops it?", text: "Preventive and deterrent controls. Store ransomware: strong prevention"}
+  - {label: "What notices it?", text: "Detective controls. Store ransomware: weak detection on store servers"}
+  - {label: "What limits it?", text: "Containment controls. Account takeover: weak; fixed with step-up and a cooling period"}
+  - {label: "What restores service?", text: "Corrective and recovery controls. Store ransomware: no tested restore"}

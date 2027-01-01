@@ -1,8 +1,11 @@
 digraph G {
- rankdir=LR;
- src [label="Source systems"];
- dp [class="focal", label="Customer data product\nlabels, pseudonymized\ncolumns"];
- pol [label="Purpose-based\naccess policy"];
- cons [label="Analysts and\nmodels"];
- src -> dp; pol -> dp; dp -> cons [label=" masked\n by purpose"];
+ rankdir=TB;
+ src [class="titled", label="Raw zone\nonly pipeline identities;\ncustomer-managed keys"];
+ dp [class="focal titled", label="Customer data product\n7.2 million accounts; every\nfield tagged in the contract"];
+ {rank=same; ps; mask; reid;}
+ ps [class="titled", label="Keyed pseudonyms\ndifferent for marketing,\nforecasting and fraud"];
+ mask [class="titled", label="Contact fields masked\nunless the purpose is customer\ncontact or customer service"];
+ reid [class="titled", label="Re-identification interface\ncampaign execution and contact\ncentre only; consent checked"];
+ aud [class="titled", label="Result\nreaders of direct identifiers\n140 → 12; copies outside 37 → 6;\nrestricted-column reads audited"];
+ src -> dp; dp -> ps; dp -> mask; dp -> reid; ps -> aud [style=dashed]; mask -> aud [style=dashed]; reid -> aud [style=dashed];
 }

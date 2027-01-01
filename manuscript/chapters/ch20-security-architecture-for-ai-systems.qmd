@@ -40,7 +40,7 @@ attacks catalogued by OWASP and [MITRE ATLAS]{source=mitre-atlas-adversarial-thr
 ## 20.1 The AI Threat Landscape {#sec-ai-threat-landscape}
 
 AI systems inherit every threat to ordinary software and add new ones that come from how models learn and how they process language. Understanding
-those new threats is the basis for proportionate controls.
+those new threats is the basis for proportionate controls. Figure 20.1 shows the main threats to an AI system.
 
 ![Figure 20.1 — The main threats to an AI system](../../assets/diagrams/rendered/ch20-ai-threats.png){#fig-20-1 width="100%"}
 
@@ -188,7 +188,7 @@ Choose how an AI system accesses data on behalf of users.
 ## 20.2 Securing Models, Data and Retrieval {#sec-securing-models-retrieval}
 
 Models, the data they learn from and the content they retrieve are the assets at the heart of AI systems. A shared platform that governs how they
-are obtained, stored and used gives the organization consistent control.
+are obtained, stored and used gives the organization consistent control. Figure 20.2 shows the AI platform with its model gateway, curated retrieval and evaluation.
 
 ![Figure 20.2 — The AI platform: model gateway, curated retrieval and evaluation](../../assets/diagrams/rendered/ch20-ai-platform.png){#fig-20-2 width="100%"}
 
@@ -308,7 +308,7 @@ Choose how models are sourced for an AI system.
 ## 20.3 Guardrails, Isolation and Tool Use for Agents {#sec-guardrails-agents}
 
 Assistants that only answer questions can mislead or disclose. Agents that use tools can act. The architecture around agents decides how much harm a
-manipulated or mistaken agent can do.
+manipulated or mistaken agent can do. Figure 20.3 shows agent tool use through a gateway with delegated tokens.
 
 ![Figure 20.3 — Agent tool use through a gateway with delegated tokens](../../assets/diagrams/rendered/ch20-tool-gateway.png){#fig-20-3 width="100%"}
 
@@ -489,7 +489,7 @@ Choose the autonomy of an agent that takes business actions.
 ## 20.4 AI Security Frameworks and Regulation {#sec-ai-frameworks-regulation}
 
 AI security is young, but frameworks, taxonomies and regulation now give architects a shared vocabulary and a set of external expectations. Using them avoids
-reinventing threat lists and helps demonstrate diligence.
+reinventing threat lists and helps demonstrate diligence. Figure 20.4 shows AI security frameworks and regulation feeding AI controls.
 
 ![Figure 20.4 — AI security frameworks and regulation feeding AI controls](../../assets/diagrams/rendered/ch20-ai-frameworks.png){#fig-20-4 width="100%"}
 
@@ -636,7 +636,7 @@ Choose how AI governance is structured.
 ## 20.5 AI in the Security Architecture Practice {#sec-ai-in-security-practice}
 
 AI is also a tool for security architects. It can speed up threat modelling, design review, documentation and analysis, but it brings the same risks into the
-security function that this chapter describes elsewhere.
+security function that this chapter describes elsewhere. Figure 20.5 shows AI-assisted security work under human review.
 
 ![Figure 20.5 — AI-assisted security work under human review](../../assets/diagrams/rendered/ch20-ai-in-practice.png){#fig-20-5 width="100%"}
 
@@ -766,7 +766,7 @@ the policy engine to the published policy amounts and one voucher per delayed or
 whose structured output was passed to the assistant. Guardrails at the gateway screened inputs for injection and outputs for personal data of other people and off-topic
 content. Retrieval used a customer-facing index built from the policy set. Rate limits per customer and per session, and a daily budget, applied at the gateway, with bot
 signals from the edge (Chapter 17). Conversations were logged with sources and tool calls for 90 days. A red team ran about 1,200 attack prompts from ATLAS-based scenarios
-before launch and monthly afterwards.
+before launch and monthly afterwards. Figure 20.6 shows the customer service assistant.
 
 ![Figure 20.6 — The customer service assistant](../../assets/diagrams/rendered/ch20-customer-assistant.png){#fig-20-6 width="100%"}
 

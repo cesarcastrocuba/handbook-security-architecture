@@ -34,7 +34,7 @@ activity.
 ## 22.1 Policy Architecture and Personnel Security {#sec-policy-architecture}
 
 Policies state what the organization requires; standards say how; procedures say who does what. Personnel security applies those rules to the
-people who hold access, from hiring to departure.
+people who hold access, from hiring to departure. Figure 22.1 shows the path from policy to tested controls.
 
 ![Figure 22.1 — From policy to tested controls](../../assets/diagrams/rendered/ch22-policy-architecture.png){#fig-22-1 width="100%"}
 
@@ -148,7 +148,7 @@ Choose where security standards are published and maintained.
 ## 22.2 The Regulatory Landscape {#sec-regulatory-landscape}
 
 A European retailer faces a growing body of cybersecurity regulation, some aimed at it as an operator, some at the products it sells, and some at the
-data it processes. Mapping that landscape once into the control framework is the foundation of efficient compliance.
+data it processes. Mapping that landscape once into the control framework is the foundation of efficient compliance. Figure 22.2 shows the retailer's regulatory landscape mapped once into the control framework.
 
 ![Figure 22.2 — The retailer's regulatory landscape mapped once into the control framework](../../assets/diagrams/rendered/ch22-regulatory-map.png){#fig-22-2 width="100%"}
 
@@ -166,7 +166,7 @@ setting incident reporting stages. Supervision and penalties, which differ betwe
 
 **Why it is needed.** NIS2 reaches retailers mainly as digital providers, such as online marketplaces (Annex II). For food, it covers only wholesale distribution and industrial production (Annex II); retail sale alone is out of scope. It makes management personally accountable.
 
-The reference retailer was an important entity because it provides an online marketplace (Chapter 5). The Article 21 measures map closely to the
+The reference retailer was an important entity because it provides an online marketplace (Chapter 5). Commission [Implementing Regulation (EU) 2024/2690]{source=eu-implementing-regulation-2024-2690} details the Article 21 measures for digital providers and defines when an incident at an online marketplace is significant; the retailer's reporting decision tree uses its thresholds (Section 22.2.5). The Article 21 measures map closely to the
 architecture of this book; the main new work was in governance — board approval and training — and in incident reporting timelines. Mapping each
 measure to existing controls showed that most requirements were already met and evidenced.
 
@@ -268,6 +268,8 @@ The main reporting obligations differ in trigger, deadline and recipient, as the
 | CRA early warning | Actively exploited vulnerability or severe incident in an own-brand product | 24 hours from awareness | CSIRT coordinator and ENISA, through the single reporting platform |
 | CRA notification | Same | 72 hours from awareness | Same |
 | CRA final report | Same | 14 days after a corrective measure is available (vulnerability); one month after notification (incident) | Same |
+| CRA importer or distributor | Vulnerability in a product it sells | Without undue delay | Manufacturer |
+| CRA importer or distributor | Product presents a significant cybersecurity risk | Immediately | Market surveillance authorities, and the manufacturer |
 
 : Incident reporting obligations: trigger, deadline and recipient
 
@@ -281,7 +283,7 @@ are what let responders decide within hours whether a 24-hour early warning is d
 **Example.** The reference retailer mapped NIS2, the GDPR, PCI DSS, the CRA, the [AI Act]{source=eu-regulation-2024-1689} and 14 contractual and insurance requirements into its control framework.
 The CRA analysis found 23 own-brand products with digital elements, mostly small appliances and toys, for which contracts with producers were updated to cover
 vulnerability handling and support periods. A single reporting decision tree, owned by the security operations centre and the data protection officer, covered
-NIS2, GDPR, card brand, insurer and partner notifications.
+NIS2, GDPR, CRA (for the own-brand products), card brand, insurer and partner notifications.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 A separate compliance programme for each regulation. NIS2, PCI DSS and the GDPR each get a project, a spreadsheet and an evidence request, and engineering teams
@@ -301,7 +303,7 @@ Choose how new regulation is absorbed.
 ## 22.3 Compliance as Code and Continuous Control Monitoring {#sec-compliance-as-code}
 
 Compliance traditionally means periodic audits, sampling and manual evidence. Compliance as code expresses controls and policies in machine-readable form, checks
-them continuously and collects evidence automatically, so that the organization knows its compliance state at any time.
+them continuously and collects evidence automatically, so that the organization knows its compliance state at any time. Figure 22.3 shows compliance as code from catalogue to evidence.
 
 ![Figure 22.3 — Compliance as code from catalogue to evidence](../../assets/diagrams/rendered/ch22-compliance-as-code.png){#fig-22-3 width="100%"}
 
@@ -411,7 +413,7 @@ Choose how a control's operation is evidenced.
 ## 22.4 Exceptions and Risk Acceptance {#sec-exceptions-risk-acceptance}
 
 No organization meets every standard everywhere. Exceptions acknowledge that reality; risk acceptance makes it a deliberate decision by someone with the authority
-to take the risk.
+to take the risk. Figure 22.4 shows the exception and risk acceptance path.
 
 ![Figure 22.4 — The exception and risk acceptance path](../../assets/diagrams/rendered/ch22-exceptions.png){#fig-22-4 width="100%"}
 
@@ -517,7 +519,7 @@ Choose who accepts a residual security risk.
 ## 22.5 Reporting to the Board {#sec-board-reporting}
 
 The board is accountable for the organization's cybersecurity risk, and under [NIS2]{source=eu-directive-2022-2555} its members can be held personally responsible. Board reporting must help directors
-understand risk, make decisions and oversee management, in the limited time they have.
+understand risk, make decisions and oversee management, in the limited time they have. Figure 22.5 shows reporting security risk to the board.
 
 ![Figure 22.5 — Reporting security risk to the board](../../assets/diagrams/rendered/ch22-board-reporting.png){#fig-22-5 width="100%"}
 
@@ -700,6 +702,8 @@ flagging systems outside the population as failures. Internal audit added a year
 <!-- library:further-reading ch22 -->
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
   (NIS2).
+- Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of
+  Directive (EU) 2022/2555, 2024.
 - Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
 - Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
   elements (Cyber Resilience Act).

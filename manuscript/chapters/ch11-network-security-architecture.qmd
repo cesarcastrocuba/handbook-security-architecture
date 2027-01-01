@@ -37,7 +37,7 @@ what each workload needs.
 
 Segmentation divides a network into zones with controlled communication between them. It limits the
 spread of compromise, reduces the scope of regulations and makes traffic patterns visible.
-Microsegmentation applies the same idea at the level of individual workloads.
+Microsegmentation applies the same idea at the level of individual workloads. Figure 11.1 shows the zone model.
 
 ![Figure 11.1 — The zone model](../../assets/diagrams/rendered/ch11-zone-model.png){#fig-11-1 width="100%"}
 
@@ -200,9 +200,9 @@ Choose the segmentation granularity for a zone of internal servers.
 
 Connectivity links sites, data centres, clouds, partners and services. Every link is a path an attacker
 might use and a channel whose confidentiality and integrity must be protected. Secure connectivity
-authenticates and encrypts these links and limits what flows across them.
+authenticates and encrypts these links and limits what flows across them. Figure 11.2 shows site, cloud and partner connectivity.
 
-![Figure 11.2 — Mutual TLS and service authorization in a service mesh](../../assets/diagrams/rendered/ch11-service-mesh.png){#fig-11-2 width="100%"}
+![Figure 11.2 — Site, cloud and partner connectivity](../../assets/diagrams/rendered/ch11-connectivity.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 Site and Cloud Connectivity
 
@@ -339,7 +339,7 @@ Choose how a partner integrates with internal systems.
 Internet-facing applications and APIs are attacked constantly, by automated scanners, by bots and by
 denial-of-service attacks. Edge protection filters malicious traffic before it reaches applications and
 absorbs volumes no application could handle. It complements, but never replaces, secure application design
-(Chapter 17).
+(Chapter 17). Figure 11.3 shows layers of edge protection in front of the origin.
 
 ![Figure 11.3 — Layers of edge protection in front of the origin](../../assets/diagrams/rendered/ch11-edge-protection.png){#fig-11-3 width="100%"}
 
@@ -511,7 +511,7 @@ Choose the DDoS mitigation model for a customer-facing service.
 
 Domains, DNS and email are part of the organization's identity on the internet. Attackers spoof them to
 phish customers and employees, hijack them to redirect traffic, and abuse them to hide command and control.
-Securing them protects the organization's reputation and its users.
+Securing them protects the organization's reputation and its users. Figure 11.4 shows email authentication with SPF, DKIM and DMARC.
 
 ![Figure 11.4 — Email authentication with SPF, DKIM and DMARC](../../assets/diagrams/rendered/ch11-email-auth.png){#fig-11-4 width="100%"}
 
@@ -658,7 +658,7 @@ Choose the DMARC policy for a domain.
 
 Outbound traffic is how malware receives commands and how stolen data leaves. Many networks allow any
 internal system to reach any internet destination. Egress control limits outbound traffic to what each
-workload and user needs, and inspection gives visibility of what does leave.
+workload and user needs, and inspection gives visibility of what does leave. Figure 11.5 shows egress control by workload type.
 
 ![Figure 11.5 — Egress control by workload type](../../assets/diagrams/rendered/ch11-egress.png){#fig-11-5 width="100%"}
 
@@ -836,7 +836,7 @@ store by store, with enclave gateways and network access control using device ce
 acquired stores were replaced with models in the provider's validated point-to-point encryption solution, already
 used in the original stores, so that card data was encrypted at the terminal and unreadable to anything on the
 store network. Terminal management moved to the central terminal management segment. Allowed flows from the
-terminal segment were limited to the payment provider's endpoints and the management segment.
+terminal segment were limited to the payment provider's endpoints and the management segment. Figure 11.6 shows reducing the cardholder data environment with P2PE and tokenization.
 
 ![Figure 11.6 — Reducing the cardholder data environment with P2PE and tokenization](../../assets/diagrams/rendered/ch11-cde-segmentation.png){#fig-11-6 width="100%"}
 

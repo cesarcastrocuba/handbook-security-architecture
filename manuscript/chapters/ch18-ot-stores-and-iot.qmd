@@ -34,7 +34,7 @@ an inconvenience rather than a hazard.
 ## 18.1 Cyber-Physical Systems in Retail {#sec-cyber-physical-retail}
 
 Retail OT and IoT are less visible than in manufacturing or utilities, but they are everywhere: in every store, every distribution
-centre and every delivery vehicle. Understanding what the estate contains, how it differs from IT and who owns it is the first step.
+centre and every delivery vehicle. Understanding what the estate contains, how it differs from IT and who owns it is the first step. Figure 18.1 shows cyber-physical systems in stores and distribution centres.
 
 ![Figure 18.1 — Cyber-physical systems in stores and distribution centres](../../assets/diagrams/rendered/ch18-cyber-physical.png){#fig-18-1 width="100%"}
 
@@ -159,7 +159,7 @@ Choose how OT assets are discovered.
 ## 18.2 Zones and Conduits {#sec-zones-conduits}
 
 The central architectural control for cyber-physical systems is separation. [IEC 62443]{source=iec-62443} formalizes it as zones — groups of assets with common security
-requirements — joined by conduits, the controlled communication paths between them.
+requirements — joined by conduits, the controlled communication paths between them. Figure 18.2 shows zones and conduits in a distribution centre.
 
 ![Figure 18.2 — Zones and conduits in a distribution centre](../../assets/diagrams/rendered/ch18-zones-conduits.png){#fig-18-2 width="100%"}
 
@@ -288,7 +288,7 @@ Choose how a critical OT zone exchanges data with IT.
 ## 18.3 Point-of-Sale and Payment Terminals {#sec-pos-payment-terminals}
 
 The store checkout is where the retailer takes money. It combines tills, payment terminals, self-checkouts and mobile devices, and it carries the strictest
-compliance obligations of any store system.
+compliance obligations of any store system. Figure 18.3 shows semi-integrated point of sale with P2PE terminals.
 
 ![Figure 18.3 — Semi-integrated point of sale with P2PE terminals](../../assets/diagrams/rendered/ch18-pos-architecture.png){#fig-18-3 width="100%"}
 
@@ -401,7 +401,7 @@ Choose how card payments are integrated with the till.
 ## 18.4 Device Lifecycle and Updates {#sec-device-lifecycle}
 
 Connected devices are secure only if they can be identified, configured, updated and retired safely throughout lives that may span a decade. Most of these properties
-are decided when the device is bought.
+are decided when the device is bought. Figure 18.4 shows the security lifecycle of a connected device.
 
 ![Figure 18.4 — The security lifecycle of a connected device](../../assets/diagrams/rendered/ch18-device-lifecycle.png){#fig-18-4 width="100%"}
 
@@ -522,7 +522,7 @@ Choose how a vulnerable device that cannot be patched is handled.
 ## 18.5 Safety and Security {#sec-safety-security}
 
 In cyber-physical systems, security failures can cause physical harm, and safety mechanisms can be affected by security controls. Architecture must keep safety first and
-make sure security measures never undermine it.
+make sure security measures never undermine it. Figure 18.5 shows degraded operation of a distribution centre after ransomware.
 
 ![Figure 18.5 — Degraded operation of a distribution centre after ransomware](../../assets/diagrams/rendered/ch18-dc-ransomware.png){#fig-18-5 width="100%"}
 

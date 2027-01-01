@@ -1,8 +1,8 @@
 type: steps
 title: Compliance as code from catalogue to evidence
-alt: Four steps from an OSCAL catalogue of mapped obligations to component definitions, automated control tests and an immutable evidence store.
+alt: Four steps from an OSCAL catalogue of mapped obligations to component definitions, automated control tests covering 155 of 180 controls from hourly to weekly, and an immutable evidence store with views for the PCI DSS assessor, the ISO/IEC 27001 auditor and the NIS2 supervisor.
 items:
   - {label: OSCAL catalogue, text: mapped obligations}
   - {label: Component definitions, text: "landing zone, identity provider"}
-  - {label: Automated control tests}
-  - {label: Immutable evidence store, text: audience views}
+  - {label: Automated control tests, text: "155 of 180 controls, hourly to weekly"}
+  - {label: Immutable evidence store, text: "views for the PCI DSS assessor, ISO 27001 auditor, NIS2 supervisor"}

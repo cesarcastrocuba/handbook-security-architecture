@@ -1,8 +1,10 @@
 digraph G {
  rankdir=LR;
- a [label="Retailer account"]; b [label="Acquired chain\naccount"];
- match [shape=diamond, label="Verified match?\nsign-in to both"];
- merge [class="focal", label="Merged account\nlinked identities,\none consent record"];
- keep [label="Kept separate\noffer link later"];
+ a [label="Retailer account"]; b [label="Acquired chain account\n380,000 emails in both"];
+ match [shape=diamond, label="Proof of\ncontrol at\nlinking?"];
+ how [class="titled", label="Proof accepted\nsign-in to both accounts, or\na code sent to the email verified\non the retailer's side"];
+ how -> match [style=dashed];
+ merge [class="focal", label="Linked account\nbalances combined;\n71% linked by the end"];
+ keep [label="Kept separate\ninvited to link"];
  a -> match; b -> match; match -> merge [label=" yes"]; match -> keep [label=" no"];
 }

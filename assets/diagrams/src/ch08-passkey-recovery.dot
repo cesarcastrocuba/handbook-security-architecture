@@ -7,6 +7,6 @@ digraph G {
  lost [shape=diamond, label="Device\nlost?"];
  plat [label="Platform recovery\nof synced passkeys"];
  ver [label="Verified email or\nphone, single-use code"];
- hv [label="Stronger recovery\nfor high-value accounts"];
+ hv [label="High-value accounts\n24-hour wait before redemptions\nor new payment methods;\nall verified channels notified"];
  reg -> pk -> lost; lost -> plat [label=" first"]; lost -> ver [label=" fallback"]; ver -> hv [style=dashed];
 }

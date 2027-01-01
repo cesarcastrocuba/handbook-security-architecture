@@ -161,7 +161,7 @@ Choose where to place the security architecture function.
 
 The architecture trilogy distinguishes enterprise, solution and software architecture by scope and
 time horizon. Security architecture exists at each of the three levels, with different questions,
-artefacts and partners, and many security failures happen at the boundary between levels.
+artefacts and partners, and many security failures happen at the boundary between levels. Figure 1.1 shows security architecture at enterprise, solution and software level.
 
 ![Figure 1.1 — Security architecture at enterprise, solution and software level](../../assets/diagrams/rendered/ch01-three-levels.png){#fig-1-1 width="100%"}
 
@@ -288,7 +288,7 @@ Choose how to staff security architecture across levels.
 Confidentiality, integrity and availability remain the core security objectives, but they do not
 cover everything an organization needs from its security architecture. Authenticity,
 accountability, privacy, resilience and safety are objectives in their own right, with their own
-controls and their own trade-offs.
+controls and their own trade-offs. Figure 1.2 shows security objectives traced through business attributes.
 
 ![Figure 1.2 — Security objectives traced through business attributes](../../assets/diagrams/rendered/ch01-objectives.png){#fig-1-2 width="100%"}
 
@@ -422,7 +422,7 @@ Choose how to express security objectives for a service.
 
 Architects and security specialists often use the same words with different meanings. This section
 fixes the vocabulary used throughout the book, consistent with ISO/IEC 27000 and NIST usage, and
-shows how the terms combine into risk.
+shows how the terms combine into risk. Figure 1.3 shows threat actors, threats, vulnerabilities, assets, controls and risk.
 
 ![Figure 1.3 — Threat actors, threats, vulnerabilities, assets, controls and risk](../../assets/diagrams/rendered/ch01-vocabulary.png){#fig-1-3 width="100%"}
 
@@ -556,7 +556,7 @@ Choose the starting point of security analysis.
 
 Security architecture is not a document produced once. It follows a lifecycle from strategy to
 design, implementation, operation and evolution, and each stage hands information to the next and
-back. This section describes the lifecycle used throughout the book.
+back. This section describes the lifecycle used throughout the book. Figure 1.4 shows the security architecture lifecycle.
 
 ![Figure 1.4 — The security architecture lifecycle](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-4 width="100%"}
 
@@ -687,10 +687,10 @@ into the architecture practice, with a dotted line to the chief information secu
 the first quarter they profiled the six important business services with business attributes,
 traced 412 supporting assets in the enterprise repository, and ran threat models for online
 ordering and store sales. The result was a catalogue of eight shared security services, nine
-principles, a first common control set mapped to [PCI DSS]{source=pci-dss-4-0-1}, ISO/IEC 27001 and the expected [NIS2]{source=eu-directive-2022-2555}
-obligations, and a two-year roadmap whose first items were tokenization, phishing-resistant
+principles, a first common control set mapped to [PCI DSS]{source=pci-dss-4-0-1}, ISO/IEC 27001 and the [NIS2]{source=eu-directive-2022-2555}
+obligations of an important entity, and a three-year roadmap whose first items were tokenization, phishing-resistant
 authentication and payment-page script control. The architecture was reviewed by the board's risk
-committee every six months.
+committee every six months. Figure 1.5 shows the reference retailer's security architecture scope.
 
 ![Figure 1.5 — The reference retailer's security architecture scope](../../assets/diagrams/rendered/ch01-retailer-scope.png){#fig-1-5 width="100%"}
 

@@ -34,7 +34,7 @@ acquisitions as the largest third-party onboarding of all, with a Day-1 baseline
 ## 19.1 Third-Party Risk Architecture {#sec-third-party-risk-architecture}
 
 Third-party risk management is often run as a procurement process. Third-party risk architecture adds the technical view: what each
-third party can reach, how it connects, what software it supplies, and how access ends when the relationship does.
+third party can reach, how it connects, what software it supplies, and how access ends when the relationship does. Figure 19.1 shows third-party tiers and the controls each receives.
 
 ![Figure 19.1 — Third-party tiers and the controls each receives](../../assets/diagrams/rendered/ch19-tiering.png){#fig-19-1 width="100%"}
 
@@ -166,7 +166,7 @@ Choose how a supplier's support staff access internal systems.
 ## 19.2 SaaS Security and Integrations {#sec-saas-security}
 
 SaaS services hold more of a retailer's data and processes every year: email and collaboration, HR and payroll, marketing, customer service, finance and parts of
-commerce. Each is operated by its provider, but configured, connected and populated by the organization, which remains responsible for what happens to its data.
+commerce. Each is operated by its provider, but configured, connected and populated by the organization, which remains responsible for what happens to its data. Figure 19.2 shows controls around a high-tier SaaS application.
 
 ![Figure 19.2 — Controls around a high-tier SaaS application](../../assets/diagrams/rendered/ch19-saas-controls.png){#fig-19-2 width="100%"}
 
@@ -281,7 +281,7 @@ Choose how new SaaS services are approved.
 ## 19.3 Concentration and Fourth-Party Risk {#sec-concentration-fourth-party}
 
 Third parties have their own suppliers, and many organizations depend on the same few providers of cloud, identity, payments, content delivery and security tools. A failure
-at one of them can affect many services and many organizations at once.
+at one of them can affect many services and many organizations at once. Figure 19.3 shows concentration of important business services on few providers.
 
 ![Figure 19.3 — Concentration of important business services on few providers](../../assets/diagrams/rendered/ch19-concentration.png){#fig-19-3 width="100%"}
 
@@ -385,7 +385,7 @@ Choose how to respond to concentration on a critical provider.
 ## 19.4 Contracts, Audit Rights, Assurance Reports and Monitoring {#sec-contracts-assurance}
 
 Assessment at onboarding gives a snapshot. Contracts, audit rights, independent assurance reports and continuous monitoring give the organization ongoing leverage and visibility over
-its third parties.
+its third parties. Figure 19.4 shows ongoing supplier assurance feeding the third-party inventory.
 
 ![Figure 19.4 — Ongoing supplier assurance feeding the third-party inventory](../../assets/diagrams/rendered/ch19-supplier-assurance.png){#fig-19-4 width="100%"}
 
@@ -620,7 +620,7 @@ response retainer covering both organizations and a Day-1 runbook agreed with th
 including 2 remote desktop services, and leaked credentials for 9 acquired accounts; the target closed these before closing as a deal condition. On Day 1, endpoint detection was deployed to all acquired
 endpoints and servers, privileged credentials were reset, multi-factor authentication was enforced on remote access and email, and logs flowed to the acquirer's security operations centre. The connection
 zone allowed nine flows: email routing, collaboration federation, finance reporting and six application integrations. A one-way trust let acquired users reach three acquirer applications. Within 30 days,
-the gap assessment against the 18 critical standards produced the 11 items and 3 bridging controls that fed the integration tranches.
+the gap assessment against the 18 critical standards produced the 11 items and 3 bridging controls that fed the integration tranches. Figure 19.5 shows day-1 security for the acquired chain.
 
 ![Figure 19.5 — Day-1 security for the acquired chain](../../assets/diagrams/rendered/ch19-day1.png){#fig-19-5 width="100%"}
 

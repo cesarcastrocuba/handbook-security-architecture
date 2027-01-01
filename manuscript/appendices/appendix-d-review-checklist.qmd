@@ -199,7 +199,7 @@ These items are applied to the security architecture practice itself, once a yea
 
 ## D.11 Coverage of the Solutions Architecture Security Requirements Baseline
 
-The *Solutions Architecture Handbook*'s Appendix F consolidates the security requirements that enterprise customers commonly place on suppliers and that organizations apply to their own solutions. Its tables F.2 to F.9 hold 52 requirements. The tables below list each requirement in short form, with the unit of this book that explains how to design for it and the architecture evidence that shows it is met. Requirements numbered as in the source, such as F.4-1 for the first row of Table F.4. Where a requirement belongs mainly to a sibling security book, the unit named here gives the architecture view and the sibling book is named.
+The *Solutions Architecture Handbook*'s Appendix F consolidates the security requirements that enterprise customers commonly place on suppliers and that organizations apply to their own solutions. Its tables F.2 to F.9 hold 51 requirements. The tables below list each requirement in short form, with the unit of this book that explains how to design for it and the architecture evidence that shows it is met. Requirements numbered as in the source, such as F.4-1 for the first row of Table F.4. Where a requirement belongs mainly to a sibling security book, the unit named here gives the architecture view and the sibling book is named.
 
 | Req. | Requirement (short form) | Unit | Evidence |
 | :--- | :--- | :--- | :--- |

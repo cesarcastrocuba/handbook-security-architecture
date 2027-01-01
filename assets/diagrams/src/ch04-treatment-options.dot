@@ -5,7 +5,7 @@ digraph G {
  ret [label="Retain"];
  avo [label="Avoid"];
  sha [label="Share\ninsurance, contract"];
- acc [class="focal", label="Residual risk\naccepted by the\nbusiness owner"];
+ acc [class="focal", label="Residual risk accepted\nby a business director,\nexpiry at most 12 months,\nmonitored condition"];
  kri [label="Key risk indicators\nand quarterly report"];
  sc -> mod; sc -> ret; sc -> avo; sc -> sha;
  mod -> acc; ret -> acc; sha -> acc; acc -> kri;

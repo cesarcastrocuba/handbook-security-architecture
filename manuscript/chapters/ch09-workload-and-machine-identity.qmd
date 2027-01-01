@@ -40,9 +40,9 @@ their own scoped, delegated and auditable identities.
 Non-human identities are the service accounts, application registrations, cloud roles, API keys,
 certificates, tokens and device identities that systems use to authenticate. They usually outnumber
 human identities many times over and are governed far less. An inventory is the starting point for every
-improvement.
+improvement. Figure 9.1 shows kinds of non-human identity in the first inventory.
 
-![Figure 9.1 — Kinds of non-human identity in the inventory](../../assets/diagrams/rendered/ch09-nhi-inventory.png){#fig-9-1 width="100%"}
+![Figure 9.1 — Kinds of non-human identity in the first inventory](../../assets/diagrams/rendered/ch09-nhi-inventory.png){#fig-9-1 width="100%"}
 
 ### 9.1.1 Types of Non-Human Identity
 
@@ -195,7 +195,7 @@ Choose how to handle a non-human identity with no identifiable owner.
 
 Workload identity federation lets a workload prove who it is using a credential issued by the platform it
 runs on, and exchange that credential for access to other systems, without any stored secret. It is the
-machine equivalent of single sign-on and the core pattern of secretless architecture.
+machine equivalent of single sign-on and the core pattern of secretless architecture. Figure 9.2 shows workload identity federation and token exchange.
 
 ![Figure 9.2 — Workload identity federation and token exchange](../../assets/diagrams/rendered/ch09-workload-federation.png){#fig-9-2 width="100%"}
 
@@ -337,7 +337,7 @@ Choose the workload identity system for a multi-platform estate.
 
 Even with federation, some secrets remain: legacy databases that only accept passwords, external APIs
 that only issue keys, devices that cannot run modern protocols. The goal is to make these few secrets
-dynamic, vaulted and short-lived, and to make leaks detectable and recoverable.
+dynamic, vaulted and short-lived, and to make leaks detectable and recoverable. Figure 9.3 shows steps towards eliminating long-lived secrets.
 
 ![Figure 9.3 — Steps towards eliminating long-lived secrets](../../assets/diagrams/rendered/ch09-secret-elimination.png){#fig-9-3 width="100%"}
 
@@ -489,7 +489,7 @@ Choose how services access a legacy database that accepts only passwords.
 
 Certificates bind public keys to identities and underpin TLS, mutual TLS, code signing and device
 authentication. They are also a leading cause of outages, when they expire unnoticed. Short lifetimes and
-full automation address both security and reliability.
+full automation address both security and reliability. Figure 9.4 shows a private PKI with automated, short-lived certificates.
 
 ![Figure 9.4 — A private PKI with automated, short-lived certificates](../../assets/diagrams/rendered/ch09-cert-lifecycle.png){#fig-9-4 width="100%"}
 
@@ -630,9 +630,9 @@ AI agents are software that plans and takes actions — calling APIs, reading da
 on behalf of a user. They combine properties of workloads and of delegated users, and they introduce new
 risks: they can be manipulated through their inputs, they may chain many actions quickly, and their
 behaviour is less predictable than conventional code. Chapter 20 covers AI system security more broadly;
-this section covers their identity.
+this section covers their identity. Figure 9.5 shows the contact centre's order assistant acting for a staff member.
 
-![Figure 9.5 — An AI agent acting on behalf of a user through a tool gateway](../../assets/diagrams/rendered/ch09-agent-identity.png){#fig-9-5 width="100%"}
+![Figure 9.5 — The contact centre's order assistant acting for a staff member](../../assets/diagrams/rendered/ch09-agent-identity.png){#fig-9-5 width="100%"}
 
 ### 9.5.1 What Makes Agent Identity Different
 
