@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  des [label="Design or\nexception request"];
  prec [shape=diamond, label="Follows\nprecedent?"];
  async [label="Asynchronous\ndecision"];
