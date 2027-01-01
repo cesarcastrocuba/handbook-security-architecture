@@ -1,5 +1,5 @@
 {
-  "commit": "ef79f5a6034b82c6591754248c500043b1b1600b",
+  "commit": "a15e3fb229a7c9b9202ee92b8b7b37333ca44ecc",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -1941,6 +1941,7 @@
         "SEC": "Automatic Certificate Management Environment: the protocol for automated issuance and renewal of certificates."
       },
       "definition": "Automatic Certificate Management Environment: protocol that automates issuing and renewing certificates by proving control of names.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:17.4.2",
       "term": "ACME"
     },
@@ -1972,6 +1973,7 @@
       ],
       "definition": "Redirecting an AI agent's objective, usually through injected content, so that it pursues an attacker's goal with its own tools.",
       "note": "The agent keeps its tools and rights but serves the attacker's objective; injected content is the usual route.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:20.4.1",
       "term": "Agent goal hijack"
     },
@@ -1982,6 +1984,7 @@
       ],
       "definition": "A signed statement of what an agent may buy for a customer, with limits and an expiry date.",
       "note": "Lets a merchant check what the customer actually authorized an agent to buy.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:8.2.6",
       "term": "Mandate (agent payment)"
     },
@@ -1995,6 +1998,7 @@
       ],
       "definition": "A browser in which an AI agent reads pages and acts for the user.",
       "note": "Bridges the separation between sites that browsers normally keep, with one memory across pages.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:20.3.6",
       "term": "Agentic browser"
     },
@@ -2079,6 +2083,7 @@
         "non-human-identity"
       ],
       "note": "Proves what is running and where, so that credentials are released only to the right workload or device.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:9.2.2",
       "term": "Attestation"
     },
@@ -2122,6 +2127,7 @@
         "SEC": "The set of systems, data and identities affected when one component or credential is compromised."
       },
       "definition": "The share of users, services or data affected when a component fails.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:15.1.4",
       "term": "Blast radius"
     },
@@ -2134,6 +2140,7 @@
       },
       "definition": "Broken object-level authorization: an API returns or changes objects the caller is not entitled to, because it checks only the token's scope.",
       "note": "The most common API flaw; fixed by authorization checks on each object in the service, not at the gateway.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:17.2.3",
       "term": "BOLA"
     },
@@ -2146,6 +2153,7 @@
       ],
       "definition": "Emergency access used when normal privileged access fails, with sealed credentials, a two-person rule and alerting.",
       "note": "Tested regularly; an emergency path that nobody has used fails when it is needed.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:7.4.5",
       "term": "Break-glass access"
     },
@@ -2177,6 +2185,7 @@
       ],
       "definition": "Cloud access security broker: a service that discovers and controls the use of cloud applications, now usually part of a security service edge.",
       "note": "Now usually delivered as part of a security service edge.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:10.4.2",
       "term": "CASB"
     },
@@ -2227,6 +2236,7 @@
         "data-clean-room"
       ],
       "note": "Systems are rebuilt and checked there before returning, so recovery does not restore the attacker too.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:21.2.4",
       "term": "Clean room (recovery)"
     },
@@ -2239,6 +2249,7 @@
       },
       "definition": "A lure that asks a user to paste and run a command to fix a fake error or pass a fake check, so that the user runs the attacker's code.",
       "note": "The user runs the attacker's command, so controls that inspect downloads do not see it.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:13.5.1",
       "term": "ClickFix"
     },
@@ -2285,6 +2296,7 @@
       ],
       "definition": "A control that reduces the risk of a requirement that cannot be met as written.",
       "note": "Recorded with an exception and an expiry; it treats the risk, not the wording of the requirement.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:5.2.5",
       "term": "Compensating control"
     },
@@ -2330,6 +2342,7 @@
       ],
       "definition": "Tricking a user into granting a malicious application access through a genuine consent screen.",
       "note": "The consent screen is genuine; the application behind it is not, so password and MFA controls do not help.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:6.5.2",
       "term": "Consent phishing"
     },
@@ -2417,6 +2430,7 @@
         "cryptographic-inventory"
       ],
       "note": "Depends on knowing where cryptography is used; the inventory comes first.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:15.1.4",
       "term": "Crypto-agility"
     },
@@ -2432,6 +2446,7 @@
       },
       "definition": "Making data unreadable by destroying the keys that encrypt it, used for deletion in streams and backups.",
       "note": "Deletes by destroying keys, which reaches copies in streams and backups that cannot be edited.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:16.4.2",
       "term": "Crypto-shredding"
     },
@@ -2574,6 +2589,7 @@
       },
       "definition": "Data protection impact assessment",
       "full_name": "Data protection impact assessment",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:13.4.1",
       "term": "DPIA"
     },
@@ -2598,6 +2614,7 @@
       ],
       "definition": "A policy enforcement point at a site, such as a store, that controls access to local systems and caches policy for offline operation.",
       "note": "Keeps cached decisions, so a site can keep working when the central service is unreachable.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:10.1.3",
       "term": "Enclave gateway"
     },
@@ -2612,6 +2629,7 @@
         "SEC": "Encrypting data with data keys that are themselves encrypted by key-encryption keys held in a key management service."
       },
       "definition": "The encryption of data with a data key, which is itself encrypted with a master key held in a key service.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:19.4.3",
       "term": "Envelope encryption"
     },
@@ -2672,6 +2690,7 @@
       ],
       "definition": "A high-assurance security profile of OAuth and OpenID Connect, originally for financial APIs.",
       "note": "A profile of OAuth and OpenID Connect for high-value APIs, used beyond finance.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:6.3.5",
       "term": "FAPI 2.0"
     },
@@ -2684,6 +2703,7 @@
         "SEC": "Trust between identity providers and applications so that users authenticate once and present assertions or tokens elsewhere."
       },
       "definition": "Signing in to a service with the enterprise identity, without separate user accounts in that service.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.3.1",
       "term": "Federation"
     },
@@ -2776,6 +2796,7 @@
       ],
       "definition": "A key exchange that combines a classical and a post-quantum algorithm, secure if either holds.",
       "note": "Secure if either the classical or the post-quantum algorithm holds, which eases the transition.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:15.4.3",
       "term": "Hybrid key exchange"
     },
@@ -2788,6 +2809,7 @@
         "authenticator-assurance-level"
       ],
       "note": "Measures identity proofing at enrolment, not the strength of each later sign-in.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:6.2.2",
       "term": "IAL"
     },
@@ -2851,6 +2873,7 @@
         "SEC": "The maximum tolerable disruption to an important business service, expressed as time or volume."
       },
       "definition": "The maximum disruption that an important business service can bear, set by the business.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.1.1",
       "term": "Impact tolerance"
     },
@@ -2864,6 +2887,7 @@
       },
       "definition": "A service whose disruption would cause intolerable harm to customers, the market or the organization.",
       "note": "Each has an impact tolerance that recovery is designed and tested against.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:1.6",
       "term": "Important business service"
     },
@@ -2893,6 +2917,7 @@
         "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
       },
       "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.1.1",
       "term": "Landing zone"
     },
@@ -2906,6 +2931,7 @@
         "SSD": "Granting an identity only the permissions its task requires."
       },
       "definition": "The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:19.2.1",
       "term": "Least privilege"
     },
@@ -2978,6 +3004,7 @@
         "SEC": "The smallest set of services, data and people the organization needs to keep operating after a severe attack."
       },
       "definition": "The smallest set of services and infrastructure the enterprise needs to keep trading after a destructive attack.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.3.4",
       "term": "Minimum viable company"
     },
@@ -2988,6 +3015,7 @@
       ],
       "definition": "Reconstructing the abilities or decision rules of a model from its answers, often by training another model on them.",
       "note": "Steals what a model can do through its answers, without access to the weights.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:20.1.6",
       "term": "Model extraction"
     },
@@ -3030,6 +3058,7 @@
       ],
       "definition": "Network access control: admission of devices to a network segment based on their identity and posture.",
       "note": "Admits devices to a segment by identity and posture, which matters where users share devices.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:11.6",
       "term": "NAC"
     },
@@ -3122,6 +3151,7 @@
       ],
       "definition": "A FIDO credential that replaces passwords with a key pair bound to a site, synced or bound to a device.",
       "note": "Bound to the site, so a fake site cannot relay it.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:6.2.3",
       "term": "Passkey"
     },
@@ -3131,6 +3161,7 @@
       ],
       "definition": "A period in which many urgent updates arrive at once.",
       "note": "Planned for with pre-approved emergency changes, not with ordinary patch service levels.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:13.1.6",
       "term": "Patch wave"
     },
@@ -3229,6 +3260,7 @@
         "SSD": "Expressing rules as code that engines evaluate automatically, with tests and versioning."
       },
       "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.4.4",
       "term": "Policy as code"
     },
@@ -3241,6 +3273,7 @@
       ],
       "definition": "The post-quantum key encapsulation and signature algorithms standardized in FIPS 203, 204 and 205.",
       "note": "Standardized by NIST in 2024 as FIPS 203, 204 and 205.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:15.4.2",
       "term": "ML-KEM, ML-DSA, SLH-DSA"
     },
@@ -3254,6 +3287,7 @@
       },
       "definition": "Public-key algorithms believed secure against quantum computers.",
       "note": "Replaces public-key algorithms; symmetric encryption mostly needs longer keys only.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:15.4",
       "term": "Post-quantum cryptography (PQC)"
     },
@@ -3324,6 +3358,7 @@
         "differential-privacy"
       ],
       "note": "Pseudonymized data is still personal data under the GDPR.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:14.4.3",
       "term": "Pseudonymization"
     },
@@ -3360,6 +3395,7 @@
       },
       "definition": "Retrieval-augmented generation: a model answers with passages that a search has supplied",
       "full_name": "Retrieval-augmented generation",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:20.2.4",
       "term": "RAG"
     },
@@ -3426,6 +3462,7 @@
         "SEC": "The risk that remains after treatment, compared with appetite and accepted by an authorized owner."
       },
       "definition": "The risk that remains after all measures.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:13.5",
       "term": "Residual risk"
     },
@@ -3477,6 +3514,7 @@
         "SEC": "Secure access service edge: networking and security services delivered together from the cloud."
       },
       "definition": "Secure access service edge: wide-area connectivity and security services delivered together from the cloud; its security part is the security service edge.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.1",
       "term": "SASE"
     },
@@ -3492,6 +3530,7 @@
       },
       "definition": "Software bill of materials: an inventory of the components in a software product.",
       "note": "Requested from suppliers so that a new vulnerability can be traced to the products that contain it.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:18.4.1",
       "term": "SBOM"
     },
@@ -3627,6 +3666,7 @@
       ],
       "definition": "Dividing tasks so that no single identity can complete a sensitive action alone.",
       "note": "Checked when access is granted and in reviews, not only by role design.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:7.3.4",
       "term": "Separation of duties"
     },
@@ -3640,6 +3680,7 @@
         "SEC": "An infrastructure layer that handles service-to-service traffic, typically with mutual TLS and authorization."
       },
       "definition": "An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:14.2.1",
       "term": "Service mesh"
     },
@@ -3668,6 +3709,7 @@
         "SEC": "The division of security responsibilities between a cloud or SaaS provider and its customer."
       },
       "definition": "The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:3.3.1",
       "term": "Shared responsibility model"
     },
@@ -3716,6 +3758,7 @@
       },
       "definition": "Security service edge",
       "full_name": "Security service edge",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.1",
       "term": "SSE"
     },
@@ -3747,6 +3790,7 @@
         "SEC": "The ISO/IEC 27001 document that lists the Annex A controls, whether they apply and why."
       },
       "definition": "The document that lists the chosen controls of a management system and justifies each inclusion and exclusion.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:10.3.2",
       "term": "Statement of applicability"
     },
@@ -3759,6 +3803,7 @@
         "step-up-confirmation"
       ],
       "note": "Asks for stronger or fresher proof only where the action is risky.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:6.2.4",
       "term": "Step-up authentication"
     },
@@ -3882,6 +3927,7 @@
         "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
       },
       "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.3.4",
       "term": "Workload identity"
     },
@@ -3912,6 +3958,7 @@
       },
       "definition": "Zero trust network access",
       "full_name": "Zero trust network access",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:11.4.3",
       "term": "ZTNA"
     }
