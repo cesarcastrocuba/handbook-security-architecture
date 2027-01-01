@@ -5,9 +5,9 @@
 | Title | Security Architecture Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.14.2 |
+| Version | 1.15.0 |
 | Status | Released |
-| Date | December 2026 |
+| Date | January 2027 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
 | Scope | The Security Architect Role, Chapters 1–23, Conclusions, Appendices A–I and References |
@@ -20,6 +20,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.15.0 | January 2027 | Figures and study edition: the 122 figures share one book look (grey boxes, one blue key box, bold titles over grey detail, about 9 pt text, boxes fitted to their text); 35 are drawn as DiagramForge types such as pyramids, cycles, steps, timelines, bands, before-after and decision trees; 26 figures that only repeated headings now carry the facts of their sections, and wide figures are laid out again so no text prints below 8 pt. The reference cards, missing from editions 1.14.1 and 1.14.2, return as one full page per chapter. The 82 chapter tables are numbered and listed. Appendices E and F are generated from the chapters and Appendix G links to the library; sources are updated (DMARC is RFC 9989, WebAuthn Level 3, FAPI 2.0, NIST Privacy Framework 1.1, Check Point's new name, the PHP2Shell report credited to TechTarget). Section 12.6 names the second migration wave's applications as in the *Enterprise Cloud Strategy Handbook*. Origin seal on every release file (toolkit 0.54.0). |
 | 1.14.2 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. |
 | 1.4.0 | December 2026 | Figures edition: 30 new figures, at least one in every chapter, drawn in the book's transparent style for sections that had none, such as the ISO/IEC 27001 management system (Chapter 3), risk treatment options (Chapter 4), email authentication (Chapter 11), confidential computing attestation (Chapter 13) and the ransomware attack chain (Chapter 21); the book now holds 122 figures, and figure numbers within each chapter follow the new order; toolkit 0.44.0: on a phone, the table of contents opens on the left |
 | 1.14.1 | December 2026 | Review corrections: the retailer's NIS2 basis is its online marketplace, its impact tolerances are the board's answer to NIS2 continuity duties, and store, device, account, offline and directory facts match the library; Chapter 22 adds CRA reporting clocks, Chapter 12 cites ISO/IEC 27017:2026 and CCM v4.1, and six figures are redrawn to match their text. |
