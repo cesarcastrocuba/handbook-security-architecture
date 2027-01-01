@@ -98,7 +98,7 @@ appendices:
     how far to isolate a recovery environment. Treating them as recurring decisions with known options shortens
     debates and makes the choice explicit. Where the organization has already decided, record the decision once,
     with its scope and review date, and cite it in security briefs instead of reopening it (Section 2.4.4). The
-    worked example of each chapter (Table A.2) shows one of these decisions taken for the reference retailer, with
+    worked example of each chapter (Table A.3) shows one of these decisions taken for the reference retailer, with
     the alternatives considered and what went wrong. Enterprise-level decisions are catalogued in the *Enterprise
     Architecture Handbook*''s Appendix F and solution-level decisions in the *Solutions Architecture Handbook*''s
     Appendix J.'

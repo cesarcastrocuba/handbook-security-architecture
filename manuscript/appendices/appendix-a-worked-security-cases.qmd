@@ -72,7 +72,7 @@ The checkout is the system that both the architecture trilogy and this book foll
 
 ## A.6 Canonical Security Facts
 
-The chapters share the facts in Table A.1. New examples that use the reference retailer should remain consistent with them. Facts inherited from the *Enterprise Architecture Handbook* are marked EA.
+The chapters share the facts in Table A.2. New examples that use the reference retailer should remain consistent with them. Facts inherited from the *Enterprise Architecture Handbook* are marked EA.
 
 | Area | Fact | Value | Section |
 | :--- | :--- | :--- | :--- |
@@ -120,7 +120,7 @@ The chapters share the facts in Table A.1. New examples that use the reference r
 
 ## A.7 Case Index
 
-Each chapter ends with a worked example that applies its content to the retailer and records what went wrong. Table A.2 lists them with their failure scenarios, so that a reader can find a case by the decision it illustrates or by the kind of failure it teaches.
+Each chapter ends with a worked example that applies its content to the retailer and records what went wrong. Table A.3 lists them with their failure scenarios, so that a reader can find a case by the decision it illustrates or by the kind of failure it teaches.
 
 | Section | Worked example | Failure scenario and lesson |
 | :--- | :--- | :--- |
