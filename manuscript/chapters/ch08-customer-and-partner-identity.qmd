@@ -38,7 +38,7 @@ and move customers to passkeys while designing recovery as carefully as sign-in.
 Customer identity and access management (CIAM) provides registration, authentication, profile, consent
 and session management for customers across every channel. It shares protocols with workforce identity
 but differs in scale, user experience, privacy obligations and threat profile, and it usually deserves
-its own platform.
+its own platform. Figure 8.1 shows customer identity architecture.
 
 ![Figure 8.1 — Customer identity architecture](../../assets/diagrams/rendered/ch08-ciam-architecture.png){#fig-8-1 width="100%"}
 
@@ -185,7 +185,7 @@ Choose the platform for customer identity.
 Account takeover is the dominant threat to customer identity. It is driven by automation: billions of
 leaked credentials, bot frameworks that mimic browsers and services that solve challenges for a fee.
 Defence requires layers that raise the cost of automation at every stage while keeping legitimate
-customers moving.
+customers moving. Figure 8.2 shows layered defence against account takeover.
 
 ![Figure 8.2 — Layered defence against account takeover](../../assets/diagrams/rendered/ch08-ato-defence.png){#fig-8-2 width="100%"}
 
@@ -528,7 +528,7 @@ Choose how downstream systems learn about consent changes.
 Partners interact with the organization through portals, APIs and shared processes: suppliers manage
 product data and invoices, carriers update deliveries, loyalty partners award and redeem points and, in
 marketplace models, third-party sellers list and fulfil orders. Their access combines the scale of
-customer identity with the authority of workforce identity.
+customer identity with the authority of workforce identity. Figure 8.3 shows partner and marketplace access through a gateway.
 
 ![Figure 8.3 — Partner and marketplace access through a gateway](../../assets/diagrams/rendered/ch08-partner-access.png){#fig-8-3 width="100%"}
 
@@ -670,7 +670,7 @@ Choose how partner users are administered.
 How sure the organization needs to be about who a customer is, how customers regain access when they
 lose it and how they authenticate day to day are tightly linked. Recovery is where most customer
 authentication schemes are weakest, and passkeys offer both stronger authentication and a chance to
-redesign recovery.
+redesign recovery. Figure 8.4 shows passkey enrolment and layered recovery for customers.
 
 ![Figure 8.4 — Passkey enrolment and layered recovery for customers](../../assets/diagrams/rendered/ch08-passkey-recovery.png){#fig-8-4 width="100%"}
 
@@ -878,7 +878,7 @@ the 380,000 overlapping emails, customers were invited to link accounts by signi
 confirming a code sent to the email that was verified on the reference retailer's side; balances were then
 combined. Imported consent flags were treated as unversioned; customers were asked to confirm marketing
 preferences at first sign-in, and marketing was suspended for those who did not. Passkey enrolment was
-offered during the linking journey.
+offered during the linking journey. Figure 8.5 shows merging customer accounts only after proof of control.
 
 ![Figure 8.5 — Merging customer accounts only after proof of control](../../assets/diagrams/rendered/ch08-account-merge.png){#fig-8-5 width="100%"}
 

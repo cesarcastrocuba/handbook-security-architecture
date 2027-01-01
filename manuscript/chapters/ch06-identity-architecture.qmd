@@ -41,7 +41,7 @@ systems as the crown jewels they are.
 An identity fabric is the set of directories, identity providers, governance tools and protocols that
 together establish, authenticate and describe every identity the organization deals with. Designing it
 deliberately, rather than letting it grow one application at a time, is the foundation of every other
-identity decision.
+identity decision. Figure 6.1 shows the identity fabric.
 
 ![Figure 6.1 — The identity fabric](../../assets/diagrams/rendered/ch06-identity-fabric.png){#fig-6-1 width="100%"}
 
@@ -209,7 +209,7 @@ Choose the target workforce identity topology.
 Authentication establishes that the person or system presenting an identifier is the one it belongs to.
 How strongly it must do so depends on the risk of the transaction. Attackers have adapted to traditional
 multi-factor authentication with real-time phishing proxies and push-fatigue attacks; phishing-resistant
-methods close that gap.
+methods close that gap. Figure 6.2 shows authentication methods by resistance to phishing.
 
 ![Figure 6.2 — Authentication methods by resistance to phishing](../../assets/diagrams/rendered/ch06-assurance-levels.png){#fig-6-2 width="100%"}
 
@@ -374,7 +374,7 @@ Choose the passkey type for a population.
 Federation lets one system rely on another's authentication. It is what makes single sign-on, partner
 access and API delegation possible, and it is also where many identity vulnerabilities live. The
 protocols are mature; the risks come from choosing the wrong flow, configuring it loosely or trusting
-assertions without validating them.
+assertions without validating them. Figure 6.3 shows workforce federation to SaaS, internal and legacy applications.
 
 ![Figure 6.3 — Workforce federation to SaaS, internal and legacy applications](../../assets/diagrams/rendered/ch06-federation.png){#fig-6-3 width="100%"}
 
@@ -540,7 +540,7 @@ Choose how user identity travels across a chain of services.
 
 Authentication happens once; sessions and tokens carry its result through every request afterwards. Their
 design decides how long a stolen credential is useful, how fast access can be revoked and whether the
-browser or mobile client holds anything worth stealing.
+browser or mobile client holds anything worth stealing. Figure 6.4 shows tokens kept server-side by a back end for front end.
 
 ![Figure 6.4 — Tokens kept server-side by a back end for front end](../../assets/diagrams/rendered/ch06-bff-tokens.png){#fig-6-4 width="100%"}
 
@@ -857,7 +857,7 @@ the cloud provider through OIDC or SAML, 24 legacy applications remained bound t
 directory, now synchronized from the cloud identity, and 18 were retired. The acquired company's directory
 was decommissioned in month 23, on 28 September 2026, once the last acquired store tills had stopped
 signing in to it. Both two-way trusts were
-removed by month 9; the remaining synchronization ran one way from the authoritative source.
+removed by month 9; the remaining synchronization ran one way from the authoritative source. Figure 6.5 shows consolidating three workforce directories.
 
 ![Figure 6.5 — Consolidating three workforce directories](../../assets/diagrams/rendered/ch06-directory-consolidation.png){#fig-6-5 width="100%"}
 

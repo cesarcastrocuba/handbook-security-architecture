@@ -35,7 +35,7 @@ years, because the systems that must be replaced take longest to change.
 ## 15.1 Cryptographic Inventory and Agility {#sec-crypto-inventory-agility}
 
 An organization cannot manage cryptography it cannot see. The inventory shows where cryptography is used; agility makes it
-possible to change it without redesigning every system.
+possible to change it without redesigning every system. Figure 15.1 shows the path from cryptographic discovery to agility.
 
 ![Figure 15.1 — From cryptographic discovery to agility](../../assets/diagrams/rendered/ch15-crypto-inventory.png){#fig-15-1 width="100%"}
 
@@ -174,7 +174,7 @@ Choose how teams consume cryptography.
 ## 15.2 Key Management Architecture {#sec-key-management-architecture}
 
 Cryptography is only as strong as the protection of its keys. Key management architecture decides where keys live, how they are organized,
-who can use and administer them, and how they are created, rotated, recovered and destroyed.
+who can use and administer them, and how they are created, rotated, recovered and destroyed. Figure 15.2 shows a key hierarchy with envelope encryption and escrow.
 
 ![Figure 15.2 — A key hierarchy with envelope encryption and escrow](../../assets/diagrams/rendered/ch15-key-hierarchy.png){#fig-15-2 width="100%"}
 
@@ -294,7 +294,7 @@ Choose where a class of keys is held.
 ## 15.3 Public Key Infrastructure Design {#sec-pki-design}
 
 Public key infrastructure binds keys to identities through certificates. Chapter 9 covered certificates for workloads and their automation; this
-section covers the design of the infrastructure itself: hierarchy, policies, revocation, public certificates and recovery from compromise.
+section covers the design of the infrastructure itself: hierarchy, policies, revocation, public certificates and recovery from compromise. Figure 15.3 shows a PKI hierarchy with automated enrolment.
 
 ![Figure 15.3 — A PKI hierarchy with automated enrolment](../../assets/diagrams/rendered/ch15-pki.png){#fig-15-3 width="100%"}
 
@@ -545,7 +545,7 @@ Choose how to adopt post-quantum key exchange on a channel.
 ## 15.5 Cryptographic Governance {#sec-cryptographic-governance}
 
 Cryptography touches every team but belongs to none. Governance gives it policy, ownership, a route for exceptions, monitoring and evidence for
-regulators, so that decisions about algorithms and keys are made once and applied everywhere.
+regulators, so that decisions about algorithms and keys are made once and applied everywhere. Figure 15.4 shows cryptographic governance from policy to evidence.
 
 ![Figure 15.4 — Cryptographic governance from policy to evidence](../../assets/diagrams/rendered/ch15-crypto-governance.png){#fig-15-4 width="100%"}
 
@@ -680,7 +680,7 @@ and handhelds. Phase 2, to 2029, adopted hybrid key exchange in the service mesh
 longest-lived data, introduced dual classical and post-quantum signatures for new handheld firmware, and agreed migration plans with the payment provider and the 12
 largest SaaS suppliers. Phase 3, to 2031, would create a new private PKI root generation with post-quantum algorithms, migrate token signing when identity standards
 and products supported it, and retire the legacy profile as the last store devices were refreshed. Symmetric encryption of stored data, already AES with 256-bit
-keys, needed no change.
+keys, needed no change. Figure 15.5 shows the order of a post-quantum migration.
 
 ![Figure 15.5 — The order of a post-quantum migration](../../assets/diagrams/rendered/ch15-pqc-plan.png){#fig-15-5 width="100%"}
 

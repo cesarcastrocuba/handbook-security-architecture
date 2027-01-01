@@ -37,7 +37,7 @@ devices, media and premises with the same rigour as servers.
 
 Hardening reduces the attack surface of systems by removing what is not needed and configuring what remains
 securely. Immutable infrastructure keeps systems in their hardened state by replacing them rather than
-changing them in place.
+changing them in place. Figure 13.1 shows immutable infrastructure from hardened base to deployment.
 
 ![Figure 13.1 — Immutable infrastructure from hardened base to deployment](../../assets/diagrams/rendered/ch13-immutable-pipeline.png){#fig-13-1 width="100%"}
 
@@ -208,7 +208,7 @@ Choose how a class of servers receives patches.
 Containers and Kubernetes have become the standard runtime for many applications. They bring strong tools for
 consistency and isolation, but default configurations are permissive, and the orchestrator itself is a powerful
 control plane. [NIST SP 800-190]{source=nist-sp-800-190}, *Application Container Security Guide*, organizes the risks into images,
-registries, orchestrators, containers and host operating systems; this section follows the same layers.
+registries, orchestrators, containers and host operating systems; this section follows the same layers. Figure 13.2 shows layers of Kubernetes security.
 
 ![Figure 13.2 — Layers of Kubernetes security](../../assets/diagrams/rendered/ch13-kubernetes-layers.png){#fig-13-2 width="100%"}
 
@@ -357,7 +357,7 @@ Choose the isolation for a sensitive containerized workload.
 Serverless functions and managed services shift much of the platform's security to the provider, but they create
 new concerns: fine-grained permissions per function, event sources as inputs, and the isolation of tenants in
 services shared by many customers. Multi-tenant software built by the organization itself raises the same
-isolation questions from the other side.
+isolation questions from the other side. Figure 13.3 shows tenant isolation models.
 
 ![Figure 13.3 — Tenant isolation models](../../assets/diagrams/rendered/ch13-tenant-isolation.png){#fig-13-3 width="100%"}
 
@@ -518,7 +518,7 @@ Choose the tenant isolation model for a multi-tenant service.
 
 Encryption protects data at rest and in transit, but data must normally be decrypted to be processed, and at that
 moment it is visible to the operating system, the hypervisor and anyone who controls them. Confidential computing
-protects data in use by processing it inside hardware-based trusted execution environments.
+protects data in use by processing it inside hardware-based trusted execution environments. Figure 13.4 shows attestation before key release in confidential computing.
 
 ![Figure 13.4 — Attestation before key release in confidential computing](../../assets/diagrams/rendered/ch13-attestation.png){#fig-13-4 width="100%"}
 
@@ -853,7 +853,7 @@ audit mode, published reports per namespace, and then enforced them namespace by
 Default-deny network policies were introduced with allow rules generated from observed traffic. Nodes moved to a
 container-optimized operating system replaced every 14 days, SSH was removed, and break-glass node access went through the
 privileged access path. Secrets moved from Kubernetes secrets to the secrets manager through a storage driver, and runtime
-detection was deployed on all nodes.
+detection was deployed on all nodes. Figure 13.5 shows the hardened runtime for the checkout platform.
 
 ![Figure 13.5 — The hardened runtime for the checkout platform](../../assets/diagrams/rendered/ch13-checkout-runtime.png){#fig-13-5 width="100%"}
 

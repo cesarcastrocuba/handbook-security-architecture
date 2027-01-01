@@ -35,7 +35,7 @@ as security architecture debt with an owner and a date.
 
 A practice without a mandate negotiates its authority in every project. A charter states what the
 practice decides, advises on and is informed about, and a service catalogue tells delivery teams what
-they can ask for. Together they make the practice predictable for the rest of the organization.
+they can ask for. Together they make the practice predictable for the rest of the organization. Figure 2.1 shows the services of a security architecture practice.
 
 ![Figure 2.1 — The services of a security architecture practice](../../assets/diagrams/rendered/ch02-practice-services.png){#fig-2-1 width="100%"}
 
@@ -172,7 +172,7 @@ Choose how to fund the security architecture practice.
 A small central team cannot design security for hundreds of systems. Mature practices federate:
 a central core sets direction and owns shared services, domain security architects work with
 portfolios, and security champions inside delivery teams apply the patterns daily. This section
-describes these roles and how they work together.
+describes these roles and how they work together. Figure 2.2 shows a federated security architecture practice.
 
 ![Figure 2.2 — A federated security architecture practice](../../assets/diagrams/rendered/ch02-federation.png){#fig-2-2 width="100%"}
 
@@ -296,7 +296,7 @@ Choose the federation model for security architecture.
 
 How the practice engages with delivery teams decides whether security shapes designs or only
 inspects them. Early, proportionate and self-service engagement changes designs at low cost; late,
-uniform and manual engagement finds problems when they are expensive to fix.
+uniform and manual engagement finds problems when they are expensive to fix. Figure 2.3 shows risk tiering of engagements with delivery teams.
 
 ![Figure 2.3 — Risk tiering of engagements with delivery teams](../../assets/diagrams/rendered/ch02-engagement-tiers.png){#fig-2-3 width="100%"}
 
@@ -426,7 +426,7 @@ Choose the default engagement for a mid-risk initiative.
 
 Even with paved roads and champions, some decisions need a formal forum: standards, deviations,
 high-risk designs and residual risks that business owners must accept. The security design authority
-is that forum. Its value depends on consistency, speed and transparency.
+is that forum. Its value depends on consistency, speed and transparency. Figure 2.4 shows decisions through the security design authority and precedent.
 
 ![Figure 2.4 — Decisions through the security design authority and precedent](../../assets/diagrams/rendered/ch02-design-authority.png){#fig-2-4 width="100%"}
 
@@ -544,7 +544,7 @@ Choose how security design decisions are governed.
 
 Every design compromise, deferred control and accepted exception leaves something behind that will
 cost effort later. Security architecture debt is that accumulated cost. Like technical debt, it is not
-always bad; unlike most technical debt, it can turn into an incident without warning.
+always bad; unlike most technical debt, it can turn into an incident without warning. Figure 2.5 shows the lifecycle of a security architecture debt item.
 
 ![Figure 2.5 — The lifecycle of a security architecture debt item](../../assets/diagrams/rendered/ch02-debt-lifecycle.png){#fig-2-5 width="100%"}
 

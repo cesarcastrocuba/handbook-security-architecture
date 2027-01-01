@@ -34,7 +34,7 @@ technical attacks.
 ## 17.1 Application Security Reference Architecture {#sec-appsec-reference-architecture}
 
 An application security reference architecture describes how secure applications are built in the organization: which requirements apply,
-which shared components provide security functions, and which classes of weakness each layer must prevent.
+which shared components provide security functions, and which classes of weakness each layer must prevent. Figure 17.1 shows the application security reference architecture.
 
 ![Figure 17.1 — The application security reference architecture](../../assets/diagrams/rendered/ch17-appsec-reference.png){#fig-17-1 width="100%"}
 
@@ -200,7 +200,7 @@ Choose how application security requirements are met.
 ## 17.2 API Security Architecture {#sec-api-security-architecture}
 
 APIs expose business functions directly, without the constraints a user interface imposes. They are the main interface for mobile apps,
-partners and services, and the main target of automated attacks.
+partners and services, and the main target of automated attacks. Figure 17.2 shows API security from inventory to object-level authorization.
 
 ![Figure 17.2 — API security from inventory to object-level authorization](../../assets/diagrams/rendered/ch17-api-security.png){#fig-17-2 width="100%"}
 
@@ -338,7 +338,7 @@ Choose where API request validation is enforced.
 
 Web front ends run in the customer's browser, outside the organization's control, alongside scripts from many sources. Mobile apps run on devices the
 organization does not manage. Front-end security architecture uses the browser's and platform's security features to keep clients from being turned
-against their users.
+against their users. Figure 17.3 shows front-end controls in the customer's browser.
 
 ![Figure 17.3 — Front-end controls in the customer's browser](../../assets/diagrams/rendered/ch17-front-end.png){#fig-17-3 width="100%"}
 
@@ -485,7 +485,7 @@ Choose where browser applications keep tokens.
 ## 17.4 Event and Messaging Security {#sec-event-messaging-security}
 
 Event-driven systems pass messages through brokers and webhooks rather than direct calls. The security questions are the same as for APIs — who sent
-this, may they send it, has it been altered, who can read it — but the answers are often neglected because no user is directly involved.
+this, may they send it, has it been altered, who can read it — but the answers are often neglected because no user is directly involved. Figure 17.4 shows securing events, topics and webhooks.
 
 ![Figure 17.4 — Securing events, topics and webhooks](../../assets/diagrams/rendered/ch17-event-security.png){#fig-17-4 width="100%"}
 
@@ -595,7 +595,7 @@ Choose how much data an event carries.
 ## 17.5 Business Logic Abuse {#sec-business-logic-abuse}
 
 The most costly attacks on a retailer often exploit no technical vulnerability. They use legitimate functions — promotions, refunds, gift cards, stock
-reservations, account sign-up — in ways the business did not intend, at a scale only automation allows.
+reservations, account sign-up — in ways the business did not intend, at a scale only automation allows. Figure 17.5 shows defences against business logic abuse.
 
 ![Figure 17.5 — Defences against business logic abuse](../../assets/diagrams/rendered/ch17-logic-abuse.png){#fig-17-5 width="100%"}
 
@@ -728,7 +728,7 @@ scripts, fraud device fingerprinting and consent management, nine in total. A no
 for four weeks and was then enforced. First-party bundles used Subresource Integrity, and third-party scripts were pinned to reviewed versions where providers
 allowed it. A script inventory recorded each script's owner, purpose and approval, and adding one required a change through the design authority. Change detection
 combined CSP violation reports with a synthetic browser that loaded the payment page every 15 minutes, compared scripts and headers with the approved baseline and
-alerted the security operations centre.
+alerted the security operations centre. Figure 17.6 shows the scripts allowed on the payment page.
 
 ![Figure 17.6 — The scripts allowed on the payment page](../../assets/diagrams/rendered/ch17-payment-page.png){#fig-17-6 width="100%"}
 

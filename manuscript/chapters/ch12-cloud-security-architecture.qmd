@@ -37,7 +37,7 @@ and tested exit rather than slogans.
 
 Every cloud service divides security responsibilities between the provider and the customer. The division
 differs by service model and by service, and most cloud incidents arise on the customer's side of it. A
-shared responsibility model is useful only when it is translated into concrete duties for named teams.
+shared responsibility model is useful only when it is translated into concrete duties for named teams. Figure 12.1 shows what always stays with the customer across service models.
 
 ![Figure 12.1 — What always stays with the customer across service models](../../assets/diagrams/rendered/ch12-shared-responsibility.png){#fig-12-1 width="100%"}
 
@@ -215,7 +215,7 @@ Choose who carries customer-side responsibilities for a cloud service.
 
 A landing zone is the governed foundation into which every cloud workload is deployed: account structure,
 identity, network, logging, security services and policies. Security that is built into the landing zone
-applies to every workload automatically; security left to each workload is applied inconsistently.
+applies to every workload automatically; security left to each workload is applied inconsistently. Figure 12.2 shows a secure landing zone.
 
 ![Figure 12.2 — A secure landing zone](../../assets/diagrams/rendered/ch12-landing-zone.png){#fig-12-2 width="100%"}
 
@@ -352,7 +352,7 @@ Choose how to enforce a cloud security rule.
 In cloud, permissions are the perimeter. An identity with the right permissions can read any data, change
 any network and disable any control through the provider's API, from anywhere. Cloud entitlements are
 numerous, fine-grained and combined in ways that make effective permissions hard to see. Governing them is
-one of the central tasks of cloud security architecture.
+one of the central tasks of cloud security architecture. Figure 12.3 shows managing cloud entitlements towards least privilege.
 
 ![Figure 12.3 — Managing cloud entitlements towards least privilege](../../assets/diagrams/rendered/ch12-entitlements.png){#fig-12-3 width="100%"}
 
@@ -492,7 +492,7 @@ Choose how engineers change production cloud resources.
 Cloud environments change continuously. Posture management compares their actual configuration with the
 intended state and with security baselines; cloud-native protection secures the workloads running in them.
 Together they form the detective and protective layer that complements the preventive guardrails of the
-landing zone.
+landing zone. Figure 12.4 shows posture management from code to runtime.
 
 ![Figure 12.4 — Posture management from code to runtime](../../assets/diagrams/rendered/ch12-posture.png){#fig-12-4 width="100%"}
 
@@ -808,7 +808,7 @@ removing public access from storage and enabling encryption. Three migration pat
 behind the application gateway, replatformed web application on the container platform, and database moved to a
 managed service with private endpoints — came with infrastructure-as-code templates. Applications that fitted a
 pattern needed no individual review; the pricing engine and the two personal-data applications received full threat
-models.
+models. Figure 12.5 shows guardrails for the second migration wave.
 
 ![Figure 12.5 — Guardrails for the second migration wave](../../assets/diagrams/rendered/ch12-migration-guardrails.png){#fig-12-5 width="100%"}
 

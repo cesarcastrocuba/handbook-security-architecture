@@ -37,7 +37,7 @@ reopen it.
 A risk-based security architecture chooses and places controls according to the risks they treat, not
 according to a checklist or a product catalogue. It needs a risk vocabulary shared with the enterprise,
 a method for identifying risks that fits design work, and a way of linking each risk to the parts of
-the architecture that create or reduce it.
+the architecture that create or reduce it. Figure 4.1 shows the path from important business service to residual risk decision.
 
 ![Figure 4.1 — From important business service to residual risk decision](../../assets/diagrams/rendered/ch04-risk-flow.png){#fig-4-1 width="100%"}
 
@@ -192,7 +192,7 @@ Choose the primary risk identification approach.
 Qualitative ratings are fast and familiar, but they cannot say whether a control worth one million euros
 is worth buying, nor compare cyber risk with other enterprise risks. Quantitative methods estimate the
 frequency and magnitude of loss as ranges and distributions. They are not more precise than
-qualitative ones; they are more honest about uncertainty and more useful for decisions.
+qualitative ones; they are more honest about uncertainty and more useful for decisions. Figure 4.2 shows the factor structure of a quantified loss scenario.
 
 ![Figure 4.2 — The factor structure of a quantified loss scenario](../../assets/diagrams/rendered/ch04-fair-model.png){#fig-4-2 width="100%"}
 
@@ -346,7 +346,7 @@ applications: an attacker enters through a supplier portal, moves through an int
 reaches a payment service owned by a different team. Threat modelling at system-of-systems scale finds
 those paths by modelling services, shared platforms and the trust relationships between them. The
 application-level practice in delivery is the subject of [*Secure Software Delivery*]({SSD:4.1}); this section covers
-the architecture level.
+the architecture level. Figure 4.3 shows service threat models composed through shared components.
 
 ![Figure 4.3 — Service threat models composed through shared components](../../assets/diagrams/rendered/ch04-composed-models.png){#fig-4-3 width="100%"}
 
@@ -505,7 +505,7 @@ Choose who owns estate-level threat modelling.
 Attackers do not attack risks; they follow paths. A path begins at an entry point, crosses identities,
 hosts, networks and applications, and ends at an asset worth reaching. Identifying the assets that
 matter most, the paths that lead to them and the choke points where a few controls cut many paths is one
-of the highest-return activities in security architecture.
+of the highest-return activities in security architecture. Figure 4.4 shows an attack path from initial access to the crown jewels.
 
 ![Figure 4.4 — An attack path from initial access to the crown jewels](../../assets/diagrams/rendered/ch04-attack-path.png){#fig-4-4 width="100%"}
 
@@ -646,7 +646,7 @@ Choose how to analyse attack paths.
 Analysis ends in decisions. For each significant scenario the organization chooses how to treat it,
 accepts the residual risk explicitly and monitors whether the treatment works. The architecture's role is
 to offer treatment options with their costs and effects, and to make sure that accepted risks are
-visible, owned and revisited.
+visible, owned and revisited. Figure 4.5 shows risk treatment options and accepted residual risk.
 
 ![Figure 4.5 — Risk treatment options and accepted residual risk](../../assets/diagrams/rendered/ch04-treatment-options.png){#fig-4-5 width="100%"}
 
@@ -809,7 +809,7 @@ frequency was estimated at between 0.5 and 3 attempts a year reaching store syst
 between 10% and 35%. The simulation showed that option C reduced the 90th-percentile annual loss from
 about 21 million to about 5 million euros, within the board's tolerance of 8 million, while options A and
 B alone did not reach tolerance. The committee approved option C; option A's managed service was deferred
-to the following year's budget.
+to the following year's budget. Figure 4.6 shows treatment options for store ransomware and their modelled loss.
 
 ![Figure 4.6 — Treatment options for store ransomware and their modelled loss](../../assets/diagrams/rendered/ch04-ransomware-quant.png){#fig-4-6 width="100%"}
 

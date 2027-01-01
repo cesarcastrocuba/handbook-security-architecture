@@ -36,7 +36,7 @@ favour of just-in-time elevation, and give every third-party access a sponsor, a
 
 An authorization model is the way permissions are expressed and evaluated: by role, by attribute, by
 relationship or by scope. Each fits a different kind of problem, and most estates need more than one.
-The architect's job is to match model to problem and to keep the combination understandable.
+The architect's job is to match model to problem and to keep the combination understandable. Figure 7.1 shows authorization models feeding a per-request decision.
 
 ![Figure 7.1 — Authorization models feeding a per-request decision](../../assets/diagrams/rendered/ch07-authz-models.png){#fig-7-1 width="100%"}
 
@@ -192,7 +192,7 @@ Choose the primary authorization model for a domain.
 When every application embeds its own authorization logic, policies diverge, changes require code
 releases and nobody can review the whole. Externalized authorization moves decisions to a policy
 decision service, leaving applications to enforce them. It is the authorization counterpart of the
-identity platform in Chapter 6 and a core element of the zero trust architecture in Chapter 10.
+identity platform in Chapter 6 and a core element of the zero trust architecture in Chapter 10. Figure 7.2 shows the enforcement, decision, information and administration points of externalized authorization.
 
 ![Figure 7.2 — Externalized authorization: enforcement, decision, information and administration points](../../assets/diagrams/rendered/ch07-pep-pdp.png){#fig-7-2 width="100%"}
 
@@ -334,7 +334,7 @@ Choose where policy decision points run.
 
 Identity governance and administration (IGA) decides who should have access, provisions it, reviews it
 and removes it. It is the process side of authorization: without it, even the best model accumulates
-excessive access over time.
+excessive access over time. Figure 7.3 shows joiner, mover and leaver processes driven by the HR source.
 
 ![Figure 7.3 — Joiner, mover and leaver processes driven by the HR source](../../assets/diagrams/rendered/ch07-jml.png){#fig-7-3 width="100%"}
 
@@ -675,7 +675,7 @@ Choose how administrators obtain privilege for routine work.
 
 Suppliers, partners, contractors and customers' businesses increasingly need access to the
 organization's systems. Their access is often the least governed: created in a hurry, owned by nobody
-and removed late or never. Many serious incidents began with a supplier's credentials.
+and removed late or never. Many serious incidents began with a supplier's credentials. Figure 7.4 shows governed supplier access through a zero trust gateway.
 
 ![Figure 7.4 — Governed supplier access through a zero trust gateway](../../assets/diagrams/rendered/ch07-third-party-access.png){#fig-7-4 width="100%"}
 
@@ -837,7 +837,7 @@ Store support staff received eligible roles scoped by region, activated for up t
 open incident or change ticket, without approval; activation was logged and sampled weekly. Supplier
 staff moved to named accounts on the zero trust gateway with per-session approval. Top-tier roles
 required approval by a second administrator and use of a privileged access workstation. Store servers
-became middle-tier systems, administered only through the privileged access path.
+became middle-tier systems, administered only through the privileged access path. Figure 7.5 shows just-in-time privileged access to store systems.
 
 ![Figure 7.5 — Just-in-time privileged access to store systems](../../assets/diagrams/rendered/ch07-jit-access.png){#fig-7-5 width="100%"}
 

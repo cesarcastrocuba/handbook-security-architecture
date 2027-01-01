@@ -38,7 +38,7 @@ decision point fails open or closed, and log every decision so that detection an
 A zero trust architecture has a small number of logical roles: something decides, something enforces
 and many things inform the decision. Naming those roles, and keeping them separate even when one
 product plays several of them, is what turns a collection of access tools into an architecture that
-can be reasoned about, tested and audited.
+can be reasoned about, tested and audited. Figure 10.1 shows logical components of a zero trust architecture.
 
 ![Figure 10.1 — Logical components of a zero trust architecture](../../assets/diagrams/rendered/ch10-zt-components.png){#fig-10-1 width="100%"}
 
@@ -189,7 +189,7 @@ Choose the trust algorithm for a class of resources.
 Zero trust cannot be switched on. It is reached through many small changes across identities,
 devices, networks, applications and data, and maturity models give those changes an order and a
 measure. The security architect uses them to set targets per pillar, to sequence the logical
-components of Section 10.1 and to show progress in terms that executives and auditors recognize.
+components of Section 10.1 and to show progress in terms that executives and auditors recognize. Figure 10.2 shows zero trust maturity stages across pillars.
 
 ![Figure 10.2 — Zero trust maturity stages across pillars](../../assets/diagrams/rendered/ch10-maturity-pillars.png){#fig-10-2 width="100%"}
 
@@ -308,7 +308,7 @@ Choose the reference model for the zero trust programme.
 In a zero trust architecture the device is a subject of its own. A valid user on a compromised
 laptop is still a compromised session. This section covers how devices obtain an identity, how their
 health is measured and attested, and how devices that cannot run an agent — shared handhelds,
-partner laptops, payment terminals and sensors — are brought into the same decisions.
+partner laptops, payment terminals and sensors — are brought into the same decisions. Figure 10.3 shows device signals combined into a posture decision.
 
 ![Figure 10.3 — Device signals combined into a posture decision](../../assets/diagrams/rendered/ch10-device-trust.png){#fig-10-3 width="100%"}
 
@@ -439,7 +439,7 @@ Most organizations meet zero trust first through the way users reach application
 network access replaces network-level remote access with per-application access decided by the
 policy engine; security service edge and secure access service edge bundle it with web, cloud and
 network security services delivered from the provider's points of presence. These are product
-categories, so this section describes them by the logical roles of Section 10.1 they fill.
+categories, so this section describes them by the logical roles of Section 10.1 they fill. Figure 10.4 shows security service edge for private apps, SaaS and the internet.
 
 ![Figure 10.4 — Security service edge for private apps, SaaS and the internet](../../assets/diagrams/rendered/ch10-ztna-sse.png){#fig-10-4 width="100%"}
 
@@ -571,7 +571,7 @@ No organization starts zero trust on a blank page. It starts from flat networks,
 network, firewall rules nobody dares to remove and applications that assume the network is safe.
 Migration is where most zero trust programmes stall, so it needs its own design: what to protect
 first, how old and new access coexist, how legacy applications are handled and how the old perimeter
-is finally switched off.
+is finally switched off. Figure 10.5 shows phased migration from a perimeter model.
 
 ![Figure 10.5 — Phased migration from a perimeter model](../../assets/diagrams/rendered/ch10-perimeter-migration.png){#fig-10-5 width="100%"}
 
@@ -712,7 +712,7 @@ connection failed, the gateway kept admitting known staff on known devices to st
 functions using the cache, and refused order refunds and price changes, which were set to fail
 closed. Every decision, live or cached, was logged locally and forwarded when the link returned.
 Policies were written as code in the shared repository and tested against 140 access scenarios
-before each release.
+before each release. Figure 10.6 shows zero trust access for store and warehouse staff.
 
 ![Figure 10.6 — Zero trust access for store and warehouse staff](../../assets/diagrams/rendered/ch10-store-zt.png){#fig-10-6 width="100%"}
 
