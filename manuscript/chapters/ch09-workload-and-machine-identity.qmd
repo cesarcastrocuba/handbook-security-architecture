@@ -70,6 +70,8 @@ The types differ in who issues them and in how their credentials leak, as the ta
 | Pipeline or automation token | Source control and build systems | Token | Reach into production from the pipeline |
 | AI agent identity | Agent platform | Workload identity plus delegated tokens | Actions beyond the principal's intent |
 
+: Types of non-human identity and their main risks
+
 **Why it is needed.** Each type has different issuance, storage, rotation and revocation mechanisms. A
 programme that addresses only directory service accounts misses the cloud keys, API tokens and
 certificates where most current risk lies.
@@ -362,6 +364,8 @@ The hierarchy ranks credential approaches from the most to the least preferred, 
 | 3 | Dynamic secrets from a secrets manager | Lease, such as one hour | Systems that accept generated credentials |
 | 4 | Vaulted static secrets, rotated automatically | Rotation period | Systems that cannot use the above |
 | 5 | Static secrets in configuration or environment variables | Until changed by hand | Only with a recorded exception and migration plan |
+
+: The secret elimination hierarchy
 
 **Why it is needed.** "Use a vault" is not enough; a vault full of static, never-rotated secrets has only
 moved the problem. The hierarchy pushes each integration towards the strongest option it supports.
@@ -777,6 +781,8 @@ had not changed in four years; one cloud access key had appeared in a build log.
 | Move all secrets into the secrets manager with rotation | Keep the same credential types, stored centrally and rotated quarterly | Secrets still exist and are retrieved by each instance; leaks remain possible |
 | Full secretless design | Workload identity for every dependency; federation to the cloud; mTLS to services; dynamic database credentials; key-based client authentication to the payment provider | More change at once; depends on reliable identity and certificate issuance |
 | Secretless for internal dependencies only | Federation and mTLS internally; external API key vaulted | Simpler; leaves the most valuable external credential static |
+
+: Options considered for secretless access from the order service
 
 **Outcome.** The retailer chose the full secretless design. The service received a [SPIFFE]{source=spiffe-spec} identity attested
 by namespace, service account and signed image digest. It called the payment and customer services over

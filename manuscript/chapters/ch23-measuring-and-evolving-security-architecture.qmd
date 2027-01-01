@@ -57,6 +57,8 @@ The four kinds of measure answer different questions, and a balanced set uses al
 | Efficiency | What does the control cost in time and money? | Review lead time, cost per assessment |
 | Impact | What happened, or could happen, to the business? | Losses from incidents, estimated scenario exposure |
 
+: Kinds of security measure and the question each answers
+
 **Why it is needed.** Most security reporting relies on implementation measures, which show that controls exist but not that they work or reduce risk.
 
 A balanced set combines types. Coverage of phishing-resistant authentication is an implementation measure; the share of account takeover attempts that
@@ -192,6 +194,8 @@ The four CSF tiers describe how rigorous and adaptive risk management is, as the
 | 2 | Risk Informed | Practices approved by management but not applied consistently across the organization |
 | 3 | Repeatable | Practices approved as policy, applied consistently and updated as needs change |
 | 4 | Adaptive | Practices adjusted continuously from lessons learned and predictive indicators |
+
+: The four CSF 2.0 Tiers
 
 **Why it is needed.** A common framework makes assessments comparable over time and understandable to boards, auditors and peers.
 
@@ -594,6 +598,8 @@ tolerance for a single severe event remained 8 million euros. The roadmap had to
 | Capability roadmap from maturity gaps | Close all CSF subcategory gaps to target in priority order | Weak link to risk; invests in low-value gaps |
 | Product refresh roadmap | Replace and consolidate tools as contracts expire | Driven by vendors and contracts, not risk |
 | Risk-led roadmap aligned with the enterprise roadmap | Initiatives ranked by risk reduction per euro, sequenced with enterprise programmes, tracked by KRIs | Requires estimates for each initiative and quarterly outcome tracking |
+
+: Options considered for the three-year security architecture roadmap
 
 **Outcome.** The committee approved a risk-led roadmap of 14 initiatives in five themes: resilience (vault scope extended to the new distribution centre automation and ERP successor
 services, recovery automation to meet the 24-hour objective); exposure (attack surface management and patch automation for internet-facing systems, retirement of legacy directory

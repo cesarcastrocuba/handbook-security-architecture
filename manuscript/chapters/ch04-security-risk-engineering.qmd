@@ -242,6 +242,8 @@ The FAIR factors decompose risk into quantities that can each be estimated from 
 | Primary loss | Loss borne directly by the organization | Response, replacement and productivity costs |
 | Secondary loss | Loss from reactions of customers, regulators and others | Fines, judgements, reputation and competitive effects |
 
+: The FAIR factors and typical evidence for each
+
 **Why it is needed.** Without a model, estimates mix factors and double-count them. FAIR forces analysts
 to state what they are estimating and why, which makes analyses comparable and reviewable.
 
@@ -416,6 +418,8 @@ The methods suit different questions at service and estate scale, as the table c
 | LINDDUN | Personal data flows | Privacy threats | Privacy threats and mitigations |
 | ATT&CK-based analysis | Adversary tactics and techniques | Control coverage along realistic paths | Coverage map of prevent, detect and contain |
 | Trust-boundary and dependency analysis | The architecture repository | Shared services and trust relationships across the estate | Estate-level trust map |
+
+: Risk analysis methods for service and estate scale
 
 **Why it is needed.** No single method fits every question. Attack trees suit one high-value goal; PASTA
 suits a business service with strong risk context; [ATT&CK]{source=mitre-attack} suits detection and resilience planning;
@@ -795,6 +799,8 @@ a budget ceiling of 2.5 million euros over two years.
 | A: Endpoint detection and response upgrade with a managed 24×7 service | Susceptibility, response loss | 1.6 | 14 |
 | B: Isolated, immutable store backups and a tested two-hour store restore | Productivity and replacement loss | 1.2 | 11 |
 | C: Supplier access through the zero trust gateway, store server tiering, separate backup identity domain, plus B | Threat event frequency, susceptibility and loss magnitude | 2.3 | 5 |
+
+: Ransomware options modelled: cost and 90th-percentile annual loss
 
 **Outcome.** Calibrated estimates came from security operations (attempt frequency and detection rates),
 store operations and finance (sales lost per store-hour, by day of week), the insurer (claims data for

@@ -234,6 +234,8 @@ The three natures differ in how a control is implemented and in the evidence tha
 | Organizational | People and processes | Segregation of duties, approvals, training, supplier management | Records, review sign-offs, training completion |
 | Physical | Sites and equipment | Locks, cameras, tamper-evident seals on payment terminals | Inspections, seal checks, visitor logs |
 
+: Controls by nature and the evidence that shows they work
+
 **Why it is needed.** Technical architects tend to neglect organizational controls and overestimate
 technical ones; compliance teams sometimes do the reverse. Many scenarios, such as refund fraud or
 insider data theft, need both kinds together.
@@ -570,6 +572,8 @@ Each testing method answers a different question about a control, as the table c
 | Detection testing | Does attacker behaviour raise the expected alerts? | Detection rules and their pipelines |
 | Recovery testing | Can the service be restored within its target time? | Backups and recovery procedures |
 
+: Methods for testing control effectiveness
+
 **Why it is needed.** Configuration evidence says a control is present; only testing shows that it works
 in combination with everything else. Many incidents involve controls that were configured but bypassed,
 suppressed or never triggered.
@@ -781,6 +785,8 @@ evidence, but PCI DSS evidence was still collected by a separate team with its o
 | Separate programmes | A PCI DSS project, a NIS2 project and the ISMS, each with its own controls and evidence | Triple effort; inconsistent controls for the same risks |
 | Extend the PCI DSS programme to cover NIS2 | Use the PCI DSS team and controls as the base | PCI DSS scope is narrow by design; NIS2 applies to the whole entity |
 | Map both obligations into the common control framework | One control set, scoped by attributes, with generated evidence per obligation | Mapping effort; requires the PCI DSS team to work from the shared framework |
+
+: Options considered for one control set across PCI DSS, NIS2 and ISO/IEC 27001
 
 **Outcome.** The retailer mapped every PCI DSS requirement and the ten risk-management measures of NIS2
 Article 21 to its common control framework, judging each link as full, partial or none and checking

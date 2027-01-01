@@ -66,6 +66,8 @@ The customer's share of responsibility shrinks as the service model rises, but n
 | Configuration of security features | Customer | Customer | Customer |
 | Identities, access and data | Customer | Customer | Customer |
 
+: Shared responsibility by cloud service model
+
 **Why it is needed.** Customers who believe "the cloud is secure" leave storage public, keys unrotated and
 logs disabled. Providers secure their part well; the customer's part is where breaches happen.
 
@@ -165,6 +167,8 @@ the role that well-architected frameworks play for the whole workload.
 | Center for Internet Security | Not applicable | CIS Benchmarks for each major cloud platform |
 | Google Cloud | Enterprise foundations blueprint | Security foundations guidance and Security Command Center findings |
 | Microsoft | Microsoft Cybersecurity Reference Architectures (MCRA) | Microsoft cloud security benchmark |
+
+: Market examples of cloud reference architectures and benchmarks (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -579,6 +583,8 @@ A cloud-native application protection platform combines capabilities that answer
 | Kubernetes posture management | Are clusters and their workloads configured safely? |
 | Attack path analysis | Which combinations of findings lead to sensitive data? |
 
+: Capabilities of a cloud-native application protection platform
+
 **Why it is needed.** Individual findings are numerous and mostly low risk on their own. A vulnerability on an
 internal workload with no permissions is far less urgent than the same vulnerability on an exposed workload
 with access to customer data. Correlation shows the difference.
@@ -793,6 +799,8 @@ and one, the pricing engine, was a crown jewel.
 | Security review per application | Each migration reviewed individually before cut-over | Slow; inconsistent results; bottleneck for 31 applications |
 | Migrate first, harden later | Lift and shift into existing accounts, then apply controls after migration | Exposure during and after migration; hardening rarely completed |
 | Guardrails as a migration product | Preventive policies, detective rules with auto-remediation and migration patterns, with review only for exceptions and crown jewels | Up-front design effort; policies may block legacy designs |
+
+: Options considered for security in the second migration wave
 
 **Outcome.** The retailer chose guardrails as a migration product. A new organizational unit for migrated
 workloads inherited the 21 preventive policies and added three: no public IP addresses on virtual machines, no

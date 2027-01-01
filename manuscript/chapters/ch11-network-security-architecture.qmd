@@ -88,6 +88,8 @@ groups them by where they stand.
 | Inside clusters and hosts | Kubernetes network policies with [Calico]{product=calico} or [Cilium]{product=cilium}; host firewalls such as [nftables]{product=nftables} | Flows between workloads (Section 11.1.3) |
 | Open source for sites | [OPNsense]{product=opnsense}, [pfSense Community Edition]{product=pfsense-ce} | Small sites and laboratories |
 
+: Market examples of firewalls (December 2026)
+
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
 Next-generation firewalls recognize applications and users, not only addresses and ports, and they
@@ -370,6 +372,8 @@ more than the rule set does.
 | Appliance or software | [F5 BIG-IP Advanced WAF]{product=f5-big-ip-advanced-waf}, [Fortinet FortiWeb]{product=fortinet-fortiweb}, [Imperva Web Application Firewall]{product=imperva-waf} | On premises, or one policy across clouds |
 | Open source | [Coraza]{product=coraza}, [ModSecurity]{product=modsecurity}, each with the OWASP Core Rule Set | Own operation, full control of rules |
 
+: Market examples of web application firewalls (December 2026)
+
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
 A WAF at a content delivery network stops attacks far from the origin and absorbs volume, but it
@@ -431,6 +435,8 @@ The three kinds of attack exhaust different resources and need different defence
 | Volumetric | Network link capacity | Anycast networks and scrubbing services with far greater capacity |
 | Protocol | State in network devices | Scrubbing and edge filtering |
 | Application layer | Application resources, through seemingly valid requests | Rate limiting, challenges, caching, graceful degradation |
+
+: Kinds of DDoS attack and the main defence for each
 
 **Why it is needed.** DDoS attacks are cheap to launch and increasingly large. For a retailer, an attack
 during a major sale can cost more than many breaches. Only providers with large distributed capacity can
@@ -579,6 +585,8 @@ The three mechanisms check different things and only work together, as the table
 | DKIM | The message was signed by the domain and not altered | DNS public key, signature in the header | Says nothing about what receivers should do on failure |
 | DMARC | The visible From domain aligns with SPF or DKIM, and what to do on failure | DNS policy with reporting addresses | Depends on SPF and DKIM being in place |
 
+: SPF, DKIM and DMARC compared
+
 **Why it is needed.** Spoofed emails from the organization's own domain are among the most convincing phishing
 messages for customers and employees. A DMARC reject policy stops direct spoofing at receivers that enforce it.
 
@@ -699,6 +707,8 @@ access and cloud access controls as one service:
 | :--- | :--- | :--- |
 | Security service edge offered by a security vendor | [Cato Networks]{product=cato-networks-sase}, [Cisco Secure Access]{product=cisco-secure-access}, [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Palo Alto Networks Prisma Access]{product=prisma-access}, [Zscaler]{product=zscaler-zero-trust-exchange} | Usually with software-defined WAN for a full SASE |
 | Open source building blocks | [Squid]{product=squid} as a forward proxy | For servers; no user-facing service edge |
+
+: Market examples of security service edge and forward proxies (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -822,6 +832,8 @@ tolerance applied throughout.
 | Accept the larger scope for the acquired stores | Apply CDE controls to all devices on the flat networks | Costly controls on thousands of devices; ongoing assessment burden |
 | Apply the standard site template to acquired stores | Rebuild acquired store networks with the seven-segment template and enclave gateways | Network work in 40 stores within eight months |
 | Template plus validated point-to-point encryption terminals | Standard template and terminals using a validated point-to-point encryption solution, so card data is encrypted from the terminal to the provider | Terminal replacement cost in acquired stores; dependency on the provider's solution |
+
+: Options considered for segmenting the cardholder data environment
 
 **Outcome.** The retailer chose the third option. Acquired stores received the standard site template overnight,
 store by store, with enclave gateways and network access control using device certificates. Terminals in

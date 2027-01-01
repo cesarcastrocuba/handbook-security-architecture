@@ -361,6 +361,8 @@ Each lifecycle event has its own trigger and its own way of failing, as the tabl
 | Leaver | Termination recorded | Disable all access, tokens and badges, such as within one hour | Local accounts and tokens left active |
 | Special cases | Rehire, long absence, name change, contractor conversion | Case-specific handling | Duplicate or orphaned identities |
 
+: Joiner, mover and leaver events and their typical failures
+
 **Why it is needed.** Movers are the main source of excessive access: people take on new roles and keep
 their old rights. Leavers who retain access are a persistent audit finding and a real risk. Automated JML
 driven by authoritative events addresses both.
@@ -411,6 +413,8 @@ Review campaigns can be organized in three ways, each suited to a different ques
 | Manager | All access of each team member | Access that no longer fits a person's job |
 | Application owner | All users of one application | Users who should not reach that application |
 | Entitlement | Everyone holding one sensitive entitlement | Excessive holders of privileged or toxic rights |
+
+: Ways of organizing access review campaigns
 
 **Why it is needed.** Reviews are required by many frameworks and catch accumulation that JML misses.
 Badly designed reviews, however, become rubber stamps: managers approve hundreds of lines they do not
@@ -539,6 +543,8 @@ Each tier holds different systems and keeps its own accounts, devices and manage
 | Top: control plane | Identity systems, cloud and virtualization management, pipelines, backup, key management | Control of the whole estate | Administered only from privileged access workstations |
 | Middle | Servers and business applications | Control of those systems and their data | Separate accounts from the top tier |
 | Lower | User devices | Control of a user's device and sessions | Never signed in to with higher-tier credentials |
+
+: Privilege tiers, what their compromise gives and the rule for each
 
 **Why it is needed.** The most common path to full compromise is an administrator signing in to a
 compromised workstation or server, leaving credentials that the attacker harvests and reuses upwards.
@@ -822,6 +828,8 @@ committee.
 | Restrict and monitor standing rights | Keep standing rights but reduce their scope and add monitoring | Paths remain; relies on detection being fast enough |
 | Full PAM with approval for every elevation | Remove all standing rights; every elevation needs a second person's approval | Too slow for store trading incidents; likely bypasses |
 | Tiering, JIT with ticket-linked self-activation, approval only for top tier | Remove local admin from store staff, give support eligible roles activated against a ticket, approval for control plane only | Requires reliable PAM and ticketing integration and a strong emergency path |
+
+: Options considered for removing standing privilege from store systems
 
 **Outcome.** The retailer chose the third option. Store managers lost local administrator rights; printer
 drivers and common updates were delivered through software distribution and a self-service catalogue.

@@ -82,6 +82,8 @@ An approved list states one choice per purpose and names what is no longer allow
 | Key exchange and signatures | Elliptic curves or RSA of adequate size, moving to post-quantum successors | RSA keys below 2,048 bits |
 | Password storage | Memory-hard password hashing functions | Fast general-purpose hashes |
 
+: An approved cryptographic algorithm list by purpose
+
 **Why it is needed.** Cryptographic libraries offer dozens of options, many unsafe. A short approved list turns an expert decision into a
 default.
 
@@ -454,6 +456,8 @@ The standardized and selected algorithms differ in purpose and trade-offs, as th
 | HQC | Selected in 2025 | Key establishment | Code-based backup to ML-KEM |
 | Stateful hash-based signatures | Separate specifications | Firmware signing | Requires careful state management |
 
+: Post-quantum algorithms standardized and selected
+
 **Why it is needed.** Algorithm choice affects performance, sizes and interoperability for decades. Standards reduce the risk of choosing an algorithm that
 is later broken or unsupported.
 
@@ -667,6 +671,8 @@ fit within normal refresh cycles as far as possible and avoid disrupting store t
 | Follow suppliers | Adopt post-quantum algorithms as products enable them by default | No control over timing; long-lived devices and data left exposed |
 | Accelerated replacement | Replace all quantum-vulnerable cryptography by 2028, including early device replacement | High cost and disruption; many products not yet ready |
 | Risk-prioritized phases | Hybrid key exchange first for long-lived data, procurement requirements now, signatures and PKI aligned with refresh cycles | Requires sustained governance for about six years |
+
+: Options considered for the post-quantum migration plan
 
 **Outcome.** The committee approved risk-prioritized phases. Phase 1, in the first two years, completed the inventory, enabled hybrid key exchange on public edge
 services and the content delivery network, added post-quantum readiness to procurement, and required updatable trust anchors in the next generation of terminals

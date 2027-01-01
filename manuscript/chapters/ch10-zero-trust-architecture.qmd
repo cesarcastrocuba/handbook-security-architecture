@@ -390,6 +390,8 @@ Each device class proves its identity differently and gets a different access ap
 | Shared device, such as a store handheld | Device certificate in shared mode | Management reports | Short user session on top of the device |
 | Headless device, such as a sensor | IEEE 802.1X or device profiling | Network behaviour | Segmented to the few destinations it needs |
 
+: Shared and headless device classes and their access approach
+
 **Why it is needed.** Stores and warehouses have more shared and headless devices than users. A zero
 trust design that covers only laptops leaves most of the operational estate on implicit trust.
 
@@ -461,6 +463,8 @@ Zero trust network access, the security service edge and the secure access servi
 | ZTNA | Private applications | Connectors, broker, device agent or browser mode | Network VPN for application access |
 | SSE | ZTNA plus internet and SaaS use | ZTNA, web filtering, SaaS visibility, inline data protection | On-premises proxies and gateways |
 | SASE | SSE plus the site network | SSE with software-defined edge devices in each site | Separate WAN and security stacks |
+
+: ZTNA, SSE and SASE compared
 
 **Why it is needed.** A user on a virtual private network can usually reach far more than the
 applications they need, and so can malware on their device. Per-application access shrinks the
@@ -697,6 +701,8 @@ corporate device, and handhelds were shared across shifts.
 | Store network as the trust zone | Keep network trust; add MFA at the back-office login | Any compromised device on the store network still reaches every store system |
 | Central identity-aware proxy only | Every request goes to a cloud proxy that decides and enforces | Store operations stop when the connection fails |
 | Enclave gateway per site with central decisions and local cache | Central policy decision service; an enforcement gateway in each site caches decisions and device trust | More components to run; cached decisions must expire safely |
+
+: Options considered for zero trust access for store and warehouse staff
 
 **Outcome.** The retailer chose the enclave gateway design. Each shared handheld received a device
 certificate at enrolment, and staff signed in to it at the start of a shift with a badge tap and a

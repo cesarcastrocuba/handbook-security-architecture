@@ -80,6 +80,8 @@ The seven LINDDUN categories each name a different privacy threat, as the table 
 | Unawareness | People do not know or control what happens to their data | Unexplained personalization | Transparency, user control |
 | Non-compliance | Processing breaks law, policy or consent | Using data beyond its consented purpose | Purpose binding, privacy impact assessments |
 
+: The seven LINDDUN privacy threat categories
+
 **Why it is needed.** Without a structure, privacy reviews depend on the reviewer's memory and tend to focus only on disclosure, missing threats
 such as linkage, inference and lack of transparency.
 
@@ -215,6 +217,8 @@ Central and local differential privacy place trust and noise in different places
 | :--- | :--- | :--- | :--- |
 | Central | A trusted curator, after collecting raw data | The curator sees raw data | Higher for the same budget |
 | Local | Each device, before sending | None in the collector | Lower; needs many contributors |
+
+: Central and local differential privacy compared
 
 **Why it is needed.** Aggregates and models can leak information about individuals through repeated or carefully designed queries. Differential
 privacy bounds that leakage regardless of the attacker's background knowledge.
@@ -517,6 +521,8 @@ The three sanitization methods of NIST SP 800-88 differ in strength and in what 
 | Purge | Makes recovery infeasible even with laboratory techniques; includes cryptographic erase | Yes | Media leaving the organization's control |
 | Destroy | Physically destroys the media | No | Failed media or the most sensitive data |
 
+: The NIST SP 800-88 sanitization methods
+
 **Why it is needed.** Deletion without verification is a claim. Audits, regulators and customers may ask the organization to prove that data is gone.
 
 Automated verification catches the systems that drift. A weekly job that searches the data platform, search indexes and main stores for a sample of
@@ -680,6 +686,8 @@ evidence per system, within one year.
 | Improve the manual process | Ticketing workflow with tasks per system owner and deadline tracking | Still slow and dependent on dozens of owners; weak evidence |
 | Crypto-shredding everywhere | Encrypt each customer's data under a per-customer key and destroy it on erasure | Requires redesigning most systems; impractical for SaaS and existing data |
 | Central orchestration with connectors and deletion semantics | Privacy request service, identity graph, connectors or events per system, defined semantics and verification | Connector work for 86 applications; governance of semantics per system |
+
+: Options considered for deletion across 150 applications
 
 **Outcome.** The retailer chose central orchestration. A privacy request service received requests from the customer account portal and the contact centre,
 verified requesters through customer identity, and resolved identifiers through the identity graph built from the customer data product. Each application
