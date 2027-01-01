@@ -163,10 +163,10 @@ the role that well-architected frameworks play for the whole workload.
 
 | Provider or body | Reference architecture | Benchmark or control set |
 | :--- | :--- | :--- |
-| Amazon Web Services | AWS Security Reference Architecture | AWS Foundational Security Best Practices |
-| Center for Internet Security | Not applicable | CIS Benchmarks for each major cloud platform |
-| Google Cloud | Enterprise foundations blueprint | Security foundations guidance and Security Command Center findings |
-| Microsoft | Microsoft Cybersecurity Reference Architectures (MCRA) | Microsoft cloud security benchmark |
+| Amazon Web Services | [AWS Security Reference Architecture]{source=amazon-web-services-aws-security-reference} | AWS Foundational Security Best Practices |
+| Center for Internet Security | Not applicable | [CIS Benchmarks]{source=cis-benchmarks} for each major cloud platform |
+| Google Cloud | [Enterprise foundations blueprint]{source=google-cloud-enterprise-foundations-blueprint} | Security foundations guidance and [Security Command Center]{product=google-security-command-center} findings |
+| Microsoft | [Microsoft Cybersecurity Reference Architectures]{source=microsoft-microsoft-cybersecurity-reference} (MCRA) | Microsoft cloud security benchmark |
 
 : Market examples of cloud reference architectures and benchmarks (December 2026)
 

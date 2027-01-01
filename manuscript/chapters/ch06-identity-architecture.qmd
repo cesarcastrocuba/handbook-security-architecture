@@ -90,7 +90,7 @@ authority for each attribute.
 | Kind | Examples |
 | :--- | :--- |
 | Workforce identity provider | [Google Cloud Identity]{product=google-cloud-identity}, [JumpCloud]{product=jumpcloud}, [Microsoft Entra ID]{product=microsoft-entra-id}, [Okta Workforce Identity]{product=okta-workforce-identity}, [Ping Identity]{product=ping-identity}; [Keycloak]{product=keycloak} (open source) |
-| Customer identity (Chapter 8) | [Amazon Cognito]{product=amazon-cognito}, [Auth0]{product=auth0}, [Microsoft Entra External ID]{product=microsoft-entra-external-id}, Ping Identity; Keycloak, [Ory]{product=ory} (open source) |
+| Customer identity (Chapter 8) | [Amazon Cognito]{product=amazon-cognito}, [Auth0]{product=auth0}, [Microsoft Entra External ID]{product=microsoft-entra-external-id}, [Ping Identity]{product=ping-identity}; [Keycloak]{product=keycloak}, [Ory]{product=ory} (open source) |
 | Privileged access (Chapter 7) | [BeyondTrust]{product=beyondtrust}, [CyberArk]{product=cyberark}, [Delinea]{product=delinea}, [Teleport]{product=teleport}; [HashiCorp Vault]{product=hashicorp-vault} and [OpenBao]{product=openbao} for secrets |
 | Identity governance (Chapter 7) | [Omada]{product=omada}, [SailPoint]{product=sailpoint}, [Saviynt]{product=saviynt}; [Evolveum midPoint]{product=evolveum-midpoint} (open source) |
 

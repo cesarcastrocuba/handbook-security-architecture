@@ -1,5 +1,5 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "64e5eb8a378cecd6d465a676801ddcae630a57cb",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -224,6 +224,13 @@
       "name": "Google Cloud Next Generation Firewall",
       "status": "active",
       "url": "https://cloud.google.com/firewall"
+    },
+    "google-security-command-center": {
+      "category": "cloud-threat-detection",
+      "licence": "proprietary service",
+      "name": "Security Command Center",
+      "status": "active",
+      "url": "https://cloud.google.com/security/products/security-command-center"
     },
     "gvisor": {
       "category": "sandboxed-runtime",

@@ -370,7 +370,7 @@ more than the rule set does.
 | At a content delivery network | [Akamai App and API Protector]{product=akamai-app-api-protector}, [Cloudflare WAF]{product=cloudflare-waf}, [Fastly Next-Gen WAF]{product=fastly-next-gen-waf} | Public sites with global traffic and denial-of-service exposure |
 | Native to a cloud platform | [AWS WAF]{product=aws-waf}, [Azure Web Application Firewall]{product=azure-web-application-firewall}, [Google Cloud Armor]{product=google-cloud-armor} | Applications behind that cloud's load balancers |
 | Appliance or software | [F5 BIG-IP Advanced WAF]{product=f5-big-ip-advanced-waf}, [Fortinet FortiWeb]{product=fortinet-fortiweb}, [Imperva Web Application Firewall]{product=imperva-waf} | On premises, or one policy across clouds |
-| Open source | [Coraza]{product=coraza}, [ModSecurity]{product=modsecurity}, each with the OWASP Core Rule Set | Own operation, full control of rules |
+| Open source | [Coraza]{product=coraza}, [ModSecurity]{product=modsecurity}, each with the [OWASP Core Rule Set]{source=owasp-core-rule-set} | Own operation, full control of rules |
 
 : Market examples of web application firewalls (December 2026)
 
