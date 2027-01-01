@@ -876,8 +876,8 @@ discovery to the quarterly exposure measurement.
 - ISO/IEC 27005:2022. *Guidance on Managing Information Security Risks*.
 - Joint Task Force Transformation Initiative. *Guide for Conducting Risk Assessments*. NIST Special
   Publication 800-30 Revision 1, 2012.
-- Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*.
-  Butterworth-Heinemann, 2014.
+- Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*, 2nd edition.
+  Elsevier, 2025.
 - Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed. Wiley,
   2023.
 - Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.

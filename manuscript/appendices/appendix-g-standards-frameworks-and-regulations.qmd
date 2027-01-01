@@ -27,7 +27,7 @@ This appendix brings together, in one place, the security frameworks, standards,
 | :--- | :--- | :--- | :--- |
 | [ISO/IEC 27005]{source=iso-iec-27005} | ISO/IEC, 2022 edition | Information security risk management process | 4 |
 | [NIST SP 800-30]{source=nist-sp-800-30r1} | NIST, Revision 1 (2012) | Conducting risk assessments | 4 |
-| FAIR | FAIR Institute; model described by [Freund and Jones (2014)]{source=freund-2014-measuring-managing-information} | Quantitative risk analysis in loss and frequency ranges | 4, 23 |
+| FAIR | FAIR Institute; model described by [Freund and Jones (2nd edition, 2025)]{source=freund-2025-measuring-managing-information} | Quantitative risk analysis in loss and frequency ranges | 4, 23 |
 | [MITRE ATT&CK]{source=mitre-attack} | MITRE, current version | Adversary techniques for threat models, attack paths and coverage | 4, 21 |
 | STRIDE and attack trees | Good practices described by [Shostack (2014)]{source=shostack-2014-threat-modeling-designing} | Threat elicitation at system and service scale | 4 |
 

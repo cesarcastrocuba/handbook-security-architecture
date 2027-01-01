@@ -1,5 +1,5 @@
 {
-  "commit": "59faa3cc60ce88564941c76a5f00df73875f7c6e",
+  "commit": "daa7092bfbad841059a3ba644a4155a6fb424fde",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -546,6 +546,7 @@
     "atchison-2020-architecting-scale-how": {
       "citation": "Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk in the Cloud*. 2nd edition. O'Reilly, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Architecting for Scale: How to Maintain High Availability and Manage Risk in the Cloud",
       "year": 2020
     },
@@ -558,6 +559,7 @@
     "ball-2022-hacking-apis-breaking": {
       "citation": "Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Hacking APIs: Breaking Web Application Programming Interfaces",
       "year": 2022
     },
@@ -586,6 +588,7 @@
     "burns-2018-managing-kubernetes-operating": {
       "citation": "Burns, B. and Tracey, C. *Managing Kubernetes: Operating Kubernetes Clusters in the Real World*. O'Reilly, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Managing Kubernetes: Operating Kubernetes Clusters in the Real World",
       "year": 2018
     },
@@ -618,6 +621,7 @@
       "citation": "Cybersecurity and Infrastructure Security Agency. *Zero Trust Maturity Model*, Version 2.0, 2023.",
       "kind": "framework",
       "label": "Zero Trust Maturity Model",
+      "reviewed": "2027-01-01",
       "title": "Zero Trust Maturity Model",
       "year": 2023
     },
@@ -634,6 +638,7 @@
       "citation": "Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5*. CSA, 2024.",
       "kind": "guideline",
       "label": "CSA Security Guidance",
+      "reviewed": "2026-12-31",
       "title": "Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5",
       "year": 2024
     },
@@ -682,6 +687,7 @@
       "citation": "European Telecommunications Standards Institute. *ETSI EN 303 645: Cyber Security for Consumer Internet of Things — Baseline Requirements*. ETSI, current version.",
       "kind": "standard",
       "label": "ETSI EN 303 645",
+      "reviewed": "2027-01-01",
       "title": "ETSI EN 303 645: Cyber Security for Consumer Internet of Things — Baseline Requirements"
     },
     "etsi-en-304-223": {
@@ -796,12 +802,14 @@
     "fernandez-2013-security-patterns-practice": {
       "citation": "Fernandez, E. B. *Security Patterns in Practice: Designing Secure Architectures Using Software Patterns*. Wiley, 2013.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Security Patterns in Practice: Designing Secure Architectures Using Software Patterns",
       "year": 2013
     },
     "ferraiolo-2007-role-based-access": {
       "citation": "Ferraiolo, D. F., Kuhn, D. R. and Chandramouli, R. *Role-Based Access Control*, 2nd ed. Artech House, 2007.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Role-Based Access Control",
       "year": 2007
     },
@@ -858,14 +866,18 @@
     "fournier-2024-platform-engineering-technical": {
       "citation": "Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly Media, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Platform Engineering: A Guide for Technical, Product, and People Leaders",
       "year": 2024
     },
-    "freund-2014-measuring-managing-information": {
-      "citation": "Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*. Butterworth-Heinemann, 2014.",
-      "kind": "web",
+    "freund-2025-measuring-managing-information": {
+      "citation": "Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*, 2nd edition. Elsevier, 2025.",
+      "edition": "2nd",
+      "kind": "book",
+      "reviewed": "2026-12-17",
       "title": "Measuring and Managing Information Risk: A FAIR Approach",
-      "year": 2014
+      "url": "https://shop.elsevier.com/books/measuring-and-managing-information-risk/freund/978-0-443-13484-5",
+      "year": 2025
     },
     "google-cloud-enterprise-foundations-blueprint": {
       "citation": "Google Cloud. *Enterprise foundations blueprint*; documentation of Google Cloud Armor, Cloud Next Generation Firewall and Security Command Center.",
@@ -881,12 +893,14 @@
     "hohpe-2020-software-architect-elevator": {
       "citation": "Hohpe, G. *The Software Architect Elevator*. O'Reilly Media, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Software Architect Elevator",
       "year": 2020
     },
     "hubbard-2023-how-measure-anything": {
       "citation": "Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed. Wiley, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "How to Measure Anything in Cybersecurity Risk",
       "year": 2023
     },
@@ -994,6 +1008,7 @@
       "citation": "ISO/IEC 27036 series. *Cybersecurity — Supplier Relationships*.",
       "kind": "standard",
       "label": "ISO/IEC 27036 series",
+      "reviewed": "2026-12-31",
       "title": "Cybersecurity — Supplier Relationships"
     },
     "iso-iec-27701": {
@@ -1004,6 +1019,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC 27701:2025",
+      "reviewed": "2027-01-01",
       "title": "Privacy Information Management Systems — Requirements and Guidance",
       "year": 2025
     },
@@ -1045,6 +1061,7 @@
     "johnsson-2019-secure-design": {
       "citation": "Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Secure by Design",
       "year": 2019
     },
@@ -1061,15 +1078,19 @@
       "label": "LINDDUN",
       "title": "LINDDUN: Privacy Threat Modeling Framework"
     },
-    "luk-a-2018-kubernetes-action": {
-      "citation": "Lukša, M. *Kubernetes in Action*. Manning, 2018.",
+    "luksa-2026-kubernetes-action-second": {
+      "citation": "Lukša, M. and Conner, K. *Kubernetes in Action*, 2nd edition. Manning, 2026.",
+      "edition": "2nd",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Kubernetes in Action",
-      "year": 2018
+      "url": "https://www.manning.com/books/kubernetes-in-action-second-edition",
+      "year": 2026
     },
     "madden-2020-api-security-action": {
       "citation": "Madden, N. *API Security in Action*. Manning, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "API Security in Action",
       "year": 2020
     },
@@ -1451,9 +1472,10 @@
         "OpenID Connect",
         "OIDC"
       ],
-      "citation": "OpenID Foundation. *OpenID Connect Core 1.0*.",
+      "citation": "Sakimura, N., Bradley, J., Jones, M., de Medeiros, B. and Mortimore, C. *OpenID Connect Core 1.0 incorporating errata set 2*. OpenID Foundation, Final, 15 December 2023.",
       "kind": "standard",
       "label": "OpenID Connect Core 1.0",
+      "reviewed": "2027-01-01",
       "title": "OpenID Connect Core 1.0"
     },
     "owasp-2025-application-security-verification": {
@@ -1463,6 +1485,7 @@
       "citation": "OWASP. *Application Security Verification Standard*, version 5.0. 2025.",
       "kind": "standard",
       "label": "Application Security Verification Standard",
+      "reviewed": "2027-01-01",
       "title": "Application Security Verification Standard",
       "year": 2025
     },
@@ -1505,6 +1528,7 @@
       "citation": "OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE. OWASP, current version.",
       "kind": "standard",
       "label": "MASVS",
+      "reviewed": "2027-01-01",
       "title": "Mobile Application Security Verification Standard (MASVS)"
     },
     "owasp-top-10-2025": {
@@ -1586,12 +1610,14 @@
     "rais-2024-zero-trust-networks": {
       "citation": "Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in Untrusted Networks*, 2nd ed. O'Reilly, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Zero Trust Networks: Building Secure Systems in Untrusted Networks",
       "year": 2024
     },
     "ray-2024-policy-as-code": {
       "citation": "Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Policy as Code: Improving Cloud Native Security",
       "year": 2024
     },
@@ -1682,6 +1708,8 @@
     "richer-2017-oauth-2-action": {
       "citation": "Richer, J. and Sanso, A. *OAuth 2 in Action*. Manning, 2017.",
       "kind": "book",
+      "review_every": 3,
+      "reviewed": "2027-01-01",
       "title": "OAuth 2 in Action",
       "year": 2017
     },
@@ -1698,24 +1726,29 @@
     "sherwood-2005-enterprise-security-architecture": {
       "citation": "Sherwood, J., Clark, A. and Lynas, D. *Enterprise Security Architecture: A Business-Driven Approach*. CRC Press, 2005.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Enterprise Security Architecture: A Business-Driven Approach",
       "year": 2005
     },
     "shostack-2014-threat-modeling-designing": {
       "citation": "Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.",
       "kind": "book",
+      "review_every": 2,
+      "reviewed": "2027-01-01",
       "title": "Threat Modeling: Designing for Security",
       "year": 2014
     },
     "siriwardena-2020-microservices-security-action": {
       "citation": "Siriwardena, P. and Dias, N. *Microservices Security in Action*. Manning, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Microservices Security in Action",
       "year": 2020
     },
     "siriwardena-2023-openid-connect-action": {
       "citation": "Siriwardena, P. *OpenID Connect in Action*. Manning, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "OpenID Connect in Action",
       "year": 2023
     },
@@ -1734,18 +1767,21 @@
     "stallings-2023-cryptography-network-security": {
       "citation": "Stallings, W. *Cryptography and Network Security: Principles and Practice*, 8th ed. Pearson, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Cryptography and Network Security: Principles and Practice",
       "year": 2023
     },
     "tarandach-2020-threat-modeling-practical": {
       "citation": "Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*. O'Reilly, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Threat Modeling: A Practical Guide for Development Teams",
       "year": 2020
     },
     "thorgersen-2023-keycloak-identity-access": {
       "citation": "Thorgersen, S. and Silva, P. I. *Keycloak — Identity and Access Management for Modern Applications*, 2nd ed. Packt, 2023. (Labelled product example.)",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Keycloak — Identity and Access Management for Modern Applications",
       "year": 2023
     },
@@ -1796,6 +1832,7 @@
     "zalewski-2011-tangled-web-securing": {
       "citation": "Zalewski, M. *The Tangled Web: A Guide to Securing Modern Web Applications*. No Starch Press, 2011.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Tangled Web: A Guide to Securing Modern Web Applications",
       "year": 2011
     },

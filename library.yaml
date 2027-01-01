@@ -17,7 +17,7 @@ references:
     - cis-controls-8-1
     - cloud-security-alliance-cloud-controls-matrix
     - fernandez-2013-security-patterns-practice
-    - freund-2014-measuring-managing-information
+    - freund-2025-measuring-managing-information
     - hubbard-2023-how-measure-anything
     - iso-iec-27002
     - iso-iec-27005
@@ -85,7 +85,7 @@ references:
     - iso-iec-27701
     - iso-iec-31700-1
     - rfc-9989
-    - luk-a-2018-kubernetes-action
+    - luksa-2026-kubernetes-action-second
     - rfc-8461
     - meyer-2026-when-malware-borrows
     - microsoft-2026-lessons-59-linux
@@ -326,7 +326,7 @@ further_reading:
     ch04:
     - iso-iec-27005
     - nist-sp-800-30r1
-    - freund-2014-measuring-managing-information
+    - freund-2025-measuring-managing-information
     - hubbard-2023-how-measure-anything
     - shostack-2014-threat-modeling-designing
     - tarandach-2020-threat-modeling-practical
@@ -399,7 +399,7 @@ further_reading:
     ch13:
     - cis-benchmarks
     - nist-sp-800-190
-    - luk-a-2018-kubernetes-action
+    - luksa-2026-kubernetes-action-second
     - burns-2018-managing-kubernetes-operating
     - nsa-cisa-kubernetes-hardening-guide
     - nist-sp-800-88r2
@@ -500,4 +500,4 @@ further_reading:
     - nist-sp-800-55v2
     - nist-csf-2
     - iso-iec-27004
-    - freund-2014-measuring-managing-information
+    - freund-2025-measuring-managing-information

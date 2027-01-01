@@ -919,7 +919,7 @@ for emergency fixes that still met the policies.
 - Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.
 - NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and
   Technology, 2017.
-- Lukša, M. *Kubernetes in Action*. Manning, 2018.
+- Lukša, M. and Conner, K. *Kubernetes in Action*, 2nd edition. Manning, 2026.
 - Burns, B. and Tracey, C. *Managing Kubernetes: Operating Kubernetes Clusters in the Real World*.
   O'Reilly, 2018.
 - National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes

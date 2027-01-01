@@ -34,8 +34,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   Questionnaire (CAIQ)*.
 - Fernandez, E. B. *Security Patterns in Practice: Designing Secure Architectures Using Software
   Patterns*. Wiley, 2013.
-- Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*.
-  Butterworth-Heinemann, 2014.
+- Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*, 2nd edition.
+  Elsevier, 2025.
 - Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed. Wiley,
   2023.
 - ISO/IEC 27002:2022. *Information Security, Cybersecurity and Privacy Protection — Information
@@ -89,7 +89,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   February 2025.
 - Jones, M., Nadalin, A., Campbell, B., Bradley, J. and Mortimore, C. *OAuth 2.0 Token Exchange*.
   IETF RFC 8693, 2020.
-- OpenID Foundation. *OpenID Connect Core 1.0*.
+- Sakimura, N., Bradley, J., Jones, M., de Medeiros, B. and Mortimore, C. *OpenID Connect Core 1.0
+  incorporating errata set 2*. OpenID Foundation, Final, 15 December 2023.
 - OASIS. *Security Assertion Markup Language (SAML) 2.0*. 2005.
 - Lodderstedt, T., Bradley, J., Labunets, A. and Fett, D. *Best Current Practice for OAuth 2.0
   Security*. IETF RFC 9700, 2025.
@@ -157,7 +158,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   1: High-level requirements*.
 - Herr, T. and Levine, J. (eds.). *Domain-Based Message Authentication, Reporting, and Conformance
   (DMARC)*. IETF RFC 9989, May 2026 (obsoletes RFC 7489; reporting in RFC 9990 and RFC 9991).
-- Lukša, M. *Kubernetes in Action*. Manning, 2018.
+- Lukša, M. and Conner, K. *Kubernetes in Action*, 2nd edition. Manning, 2026.
 - Margolis, D., Risher, M., Ramakrishnan, B., Brotman, A. and Jones, J. *SMTP MTA Strict Transport
   Security (MTA-STS)*. IETF RFC 8461, 2018.
 - Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29

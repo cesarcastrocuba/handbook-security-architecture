@@ -671,7 +671,7 @@ initiative to cover cloud roles with directory rights, and added an attack path 
   CSWP 29, 2024.
 - ISO/IEC 27004:2016, *Information technology — Security techniques — Information security
   management — Monitoring, measurement, analysis and evaluation*.
-- Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*.
-  Butterworth-Heinemann, 2014.
+- Freund, J. and Jones, J. *Measuring and Managing Information Risk: A FAIR Approach*, 2nd edition.
+  Elsevier, 2025.
 
 <!-- /library -->
