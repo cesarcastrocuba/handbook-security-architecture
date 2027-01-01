@@ -1,0 +1,14 @@
+digraph G {
+ rankdir=TB; compound=true;
+ cust [label="Customer"];
+ subgraph cluster_cde { labelloc=t; labeljust=l; label="Cardholder data environment\nwith terminal management";
+  tok [class="titled", label="Tokenization interface\ntokens only leave it"];
+  term [class="focal titled", label="1,600 P2PE terminals\ncard data encrypted\nat the terminal"]; }
+ prov [label="Payment provider"];
+ till [class="titled", label="Tills and back-office PCs\nout of scope"];
+ core [class="titled", label="Central services\ntokens only"];
+ ord [shape=cylinder, label="Order records"];
+ cust -> term [label=" card"]; cust -> till [label=" basket"];
+ term -> prov [label=" encrypted\n card data"]; prov -> tok [label=" token"];
+ tok -> core [label=" tokens"]; till -> core [label=" sales, no\n card data"]; core -> ord;
+}
