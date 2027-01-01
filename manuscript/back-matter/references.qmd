@@ -218,6 +218,8 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
   Browsers". arXiv:2605.05509, May 2026.
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
   (NIS2).
+- Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of
+  Directive (EU) 2022/2555, 2024.
 - European Telecommunications Standards Institute. *ETSI EN 303 645: Cyber Security for Consumer
   Internet of Things — Baseline Requirements*. ETSI, current version.
 - ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security

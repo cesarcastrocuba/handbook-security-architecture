@@ -1,12 +1,14 @@
 digraph G {
  rankdir=TB;
- user [class="titled", label="Staff\noffice, home, 180 own stores"];
+ {rank=same; off; st;}
+ off [class="titled", label="Office staff\nyear one: VPN replaced\nby zero trust access"];
+ st [class="titled", label="180 own stores\nyear two: SASE edge with\ntwo internet links per store;\n40 acquired stores in 2026"];
  sse [class="focal titled", label="Security service edge\nZTNA broker, secure web\ngateway, SaaS control"];
  pdp [class="titled", label="Policy decision service\nshared policies,\ndecision logs"];
  priv [class="titled", label="64 private web apps\noutbound connectors,\nno inbound exposure"];
  saas [label="SaaS"];
  web [label="Internet"];
- user -> sse [label=" two links per store"];
+ off -> sse; st -> sse;
  sse -> pdp [dir=both, style=dashed, label=" signals and\n revocation: 5 min admin,\n 60 min low-risk"];
  sse -> priv; sse -> saas; sse -> web;
 }

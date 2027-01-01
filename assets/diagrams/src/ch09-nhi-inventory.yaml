@@ -1,0 +1,11 @@
+type: bars
+title: Kinds of non-human identity in the first inventory
+alt: About 9,400 non-human identities, 3,100 certificates, 2,100 directory service accounts, 1,900 API keys and client secrets, 1,700 cloud roles and service principals and about 600 database logins; 31% had no identifiable owner and 2,300 unused ones were removed within a year.
+unit: identities
+note: "About 9,400 in all; 31% had no owner. 2,300 unused identities removed within a year."
+bars:
+  - {label: Certificates, value: 3100}
+  - {label: Directory service accounts, value: 2100}
+  - {label: API keys and client secrets, value: 1900}
+  - {label: Cloud roles and service principals, value: 1700}
+  - {label: Database logins, value: 600}

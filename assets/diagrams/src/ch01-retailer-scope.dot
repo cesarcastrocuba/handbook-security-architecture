@@ -3,10 +3,9 @@ digraph G {
  subgraph cluster_svc { label="Six important business services";
   s1 [label="Online ordering"]; s2 [label="Store sales\nand payment"]; s3 [label="Click and collect"];
   s4 [label="Customer refunds"]; s5 [label="Store replenishment"]; s6 [label="Supplier payment"]; }
- subgraph cluster_estate { label="Estate in scope";
-  st [label="180 stores"]; apps [label="~150 applications"];
-  cloud [label="Cloud platforms"]; dc [label="Remaining data centre"]; }
  sec [class="focal titled", label="Security architecture scope\nprotect the services,\nnot only the systems"];
+ assets [class="titled", label="Supporting assets in scope,\nyear one: 412\ntraced in the enterprise repository"];
+ add [class="titled", label="Added after the six-month review\n23 applications with sensitive data\nscoping also by data sensitivity"];
  s1 -> sec; s2 -> sec; s3 -> sec; s4 -> sec; s5 -> sec; s6 -> sec;
- sec -> st; sec -> apps; sec -> cloud; sec -> dc;
+ sec -> assets; sec -> add [style=dashed];
 }

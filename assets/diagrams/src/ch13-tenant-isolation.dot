@@ -1,7 +1,7 @@
 digraph G {
- rankdir=LR;
- shared [class="titled", label="Shared everything\nrow-level tenant ID"];
- pooled [class="focal titled", label="Pooled compute\nper-tenant keys\nand policies"];
- silo [class="titled", label="Silo per tenant\nown account"];
- shared -> pooled [label=" more isolation"]; pooled -> silo [label=" more isolation,\n more cost"];
+ rankdir=TB;
+ pool [class="focal titled", label="Pool\nshared infrastructure, tenant ID\nenforced in every query and request;\nloyalty platform, nine partners:\nrow-level security, per-partner keys,\ncross-tenant tests every release"];
+ bridge [class="titled", label="Bridge\nshared compute with separate\ndata stores, or dedicated resources\nfor premium or regulated tenants"];
+ silo [class="titled", label="Silo\nseparate account, cluster\nor database per tenant"];
+ pool -> bridge [label=" more isolation"]; bridge -> silo [label=" more isolation,\n more cost"];
 }

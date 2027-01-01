@@ -1,10 +1,10 @@
 digraph G {
  rankdir=LR;
- sabsa [class="titled", label="SABSA\nbusiness-driven design method"];
- csf [class="titled", label="NIST CSF 2.0\noutcomes and profiles"];
- iso [class="titled", label="ISO/IEC 27001 / 27002\nmanagement system and controls"];
- cis [class="titled", label="CIS Controls and Benchmarks\nprioritized safeguards, hardening"];
- arch [class="focal", label="Security architecture\nof the retailer"];
- sabsa -> arch [label=" method"]; csf -> arch [label=" target profile"];
- iso -> arch [label=" certification scope"]; cis -> arch [label=" baselines"];
+ sabsa [class="titled", label="SABSA\nattribute profile per service:\nwhat the business needs"];
+ csf [class="titled", label="NIST CSF 2.0\ntarget profile: outcomes and\ntiers, the board's view"];
+ iso [class="titled", label="ISO/IEC 27001\nmanagement system for the\ncertified online ordering scope"];
+ cis [class="titled", label="CIS Controls and Benchmarks\nimplementation groups and\nlevels by environment"];
+ ccf [class="focal titled", label="Common control framework\none control set, mapped to Annex A,\nCIS, PCI DSS and NIS2 Article 21"];
+ rep [class="titled", label="Architecture repository\ncontrols linked to components"];
+ sabsa -> ccf; csf -> ccf; iso -> ccf; cis -> ccf; ccf -> rep;
 }

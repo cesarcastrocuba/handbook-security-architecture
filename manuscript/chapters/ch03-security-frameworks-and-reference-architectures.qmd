@@ -666,7 +666,7 @@ relationships, the controls they implement and the conditions under which the de
 reference architectures are the most effective way to scale a security architecture practice, because
 they turn decisions taken once into designs reused many times.
 
-![Figure 3.5 — What each framework contributes to the retailer's architecture](../../assets/diagrams/rendered/ch03-framework-roles.png){#fig-3-5 width="100%"}
+![Figure 3.5 — Internal reference architectures: sources, use and departures](../../assets/diagrams/rendered/ch03-reference-architectures.png){#fig-3-5 width="100%"}
 
 ### 3.5.1 What a Reference Security Architecture Is
 
@@ -834,7 +834,9 @@ its platforms. CIS Implementation Groups and Benchmark levels were assigned by e
 received a one-page view per service: target outcomes, current gaps, trend and the roadmap items that
 closed them.
 
-![Figure 3.6 — From current and target profiles to a roadmap](../../assets/diagrams/rendered/ch03-target-profile.png){#fig-3-6 width="100%"}
+![Figure 3.6 — What each framework contributes to the retailer's architecture](../../assets/diagrams/rendered/ch03-framework-roles.png){#fig-3-6 width="100%"}
+
+![Figure 3.7 — From current and target profiles to a roadmap](../../assets/diagrams/rendered/ch03-target-profile.png){#fig-3-7 width="100%"}
 
 **Costs and measures.** Building the mappings took about 160 days of architect and analyst effort over
 four months, and the common control framework grew from 142 to 171 controls, mostly governance and

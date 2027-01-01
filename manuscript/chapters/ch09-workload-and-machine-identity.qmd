@@ -42,7 +42,7 @@ certificates, tokens and device identities that systems use to authenticate. The
 human identities many times over and are governed far less. An inventory is the starting point for every
 improvement.
 
-![Figure 9.1 — Kinds of non-human identity in the inventory](../../assets/diagrams/rendered/ch09-nhi-inventory.png){#fig-9-1 width="100%"}
+![Figure 9.1 — Kinds of non-human identity in the first inventory](../../assets/diagrams/rendered/ch09-nhi-inventory.png){#fig-9-1 width="100%"}
 
 ### 9.1.1 Types of Non-Human Identity
 
@@ -632,7 +632,7 @@ risks: they can be manipulated through their inputs, they may chain many actions
 behaviour is less predictable than conventional code. Chapter 20 covers AI system security more broadly;
 this section covers their identity.
 
-![Figure 9.5 — An AI agent acting on behalf of a user through a tool gateway](../../assets/diagrams/rendered/ch09-agent-identity.png){#fig-9-5 width="100%"}
+![Figure 9.5 — The contact centre's order assistant acting for a staff member](../../assets/diagrams/rendered/ch09-agent-identity.png){#fig-9-5 width="100%"}
 
 ### 9.5.1 What Makes Agent Identity Different
 

@@ -1,5 +1,5 @@
 {
-  "commit": "3af83f6c6aa05dcf32f347377eb494172c34ed03",
+  "commit": null,
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -722,6 +722,12 @@
       "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
+    },
+    "eu-implementing-regulation-2024-2690": {
+      "citation": "Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of Directive (EU) 2022/2555, 2024.",
+      "kind": "law",
+      "label": "Implementing Regulation (EU) 2024/2690",
+      "year": 2024
     },
     "eu-regulation-2016-679": {
       "aliases": [

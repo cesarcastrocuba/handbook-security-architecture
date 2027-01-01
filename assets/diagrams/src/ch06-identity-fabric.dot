@@ -1,6 +1,6 @@
 digraph G {
  rankdir=TB;
- src [class="titled", label="Authoritative sources\nHR, supplier register,\ncustomer platform"];
+ src [class="titled", label="Sources for six populations\nHR for employees; sponsors for\ncontractors; partners' own IdPs;\ncustomers register themselves;\ndevices and workloads enrolled"];
  idp [class="focal titled", label="Identity providers\nworkforce and customer"];
  gov [class="titled", label="Identity governance\njoiners, movers, leavers"];
  pam [label="Privileged access"];

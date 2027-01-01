@@ -1,15 +1,16 @@
 digraph G {
  rankdir=TB;
- app [class="titled", label="Wave-2 application\n31 in the wave"];
- pre [class="titled", label="Preventive guardrails\n21 inherited\n+ 3 policies"];
- det [class="titled", label="Detective guardrails\n52 rules,\n18 auto-remediated"];
+ app [class="titled", label="Second wave\n31 applications"];
+ cj [shape=diamond, label="Crown jewel or\npersonal data\nat scale?"];
+ tm [class="titled", label="Full threat model\npricing engine and two\npersonal-data applications"];
  fit [shape=diamond, label="Fits one of\nthree patterns?"];
- pat [class="focal titled", label="Pattern template\nno individual\nreview"];
- exc [label="Exception with\nowner and expiry,\nor threat model"];
- tm [class="titled", label="Full threat models\npricing engine +\n2 personal-data apps"];
- lz [label="Migrated-workload\norganizational unit"];
- app -> fit; fit -> pat [label=" yes"]; fit -> exc [label=" no"];
+ pat [class="focal titled", label="Pattern template\n27 applications,\nno individual review"];
+ exc [class="titled", label="Exception\n4 applications, each\nwith owner and expiry"];
  {rank=same; pre; lz; det;}
- {rank=same; pat; exc; tm;}
- pat -> lz; exc -> lz; tm -> lz; pre -> lz; det -> lz;
+ pre [class="titled", label="Preventive guardrails\n21 inherited\n+ 3 policies"];
+ lz [label="Migrated-workload\norganizational unit"];
+ det [class="titled", label="Detective guardrails\n52 rules,\n18 auto-remediated"];
+ app -> cj; cj -> tm [label=" yes"]; cj -> fit [label=" no"]; tm -> fit;
+ fit -> pat [label=" yes"]; fit -> exc [label=" no"];
+ pat -> lz; exc -> lz; pre -> lz; det -> lz;
 }

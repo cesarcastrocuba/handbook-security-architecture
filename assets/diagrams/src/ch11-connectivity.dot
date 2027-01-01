@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ sites [class="titled", label="Stores, DCs and\ndata centre\nall links encrypted,\nprivate circuits too"];
+ hub [class="focal titled", label="Transit hub\neach cloud account reaches\nonly the sites and services\nit needs"];
+ cloud [class="titled", label="Container platform\nservice mesh: mutual TLS and\nidentity-based authorization\nfor 230 services"];
+ part [class="titled", label="17 partner connections\n11 replaced by APIs;\n6 in connection zones\nwith specific flows"];
+ adm [class="titled", label="Remote administration\nonly through privileged\naccess gateways"];
+ sites -> hub -> cloud; part -> hub [style=dashed]; adm -> hub [style=dashed];
+}

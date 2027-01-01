@@ -115,6 +115,7 @@ references:
     - boyens-2022-cybersecurity-supply-chain
     - datta-2026-waaa-web-adversaries
     - eu-directive-2022-2555
+    - eu-implementing-regulation-2024-2690
     - etsi-en-303-645
     - etsi-en-304-223
     - huyen-2025-ai-engineering-building
@@ -489,6 +490,7 @@ further_reading:
     - mitre-attack
     ch22:
     - eu-directive-2022-2555
+    - eu-implementing-regulation-2024-2690
     - eu-regulation-2022-2554
     - eu-regulation-2024-2847
     - eu-regulation-2016-679

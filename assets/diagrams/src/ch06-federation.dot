@@ -2,9 +2,9 @@ digraph G {
  rankdir=TB;
  user [label="Employee"];
  idp [class="focal titled", label="Workforce IdP\nsingle sign-on"];
- saml [class="titled", label="SaaS apps\nSAML 2.0: signed assertion,\naudience and validity checked"];
- int [class="titled", label="Internal apps\nOIDC: authorization code\nwith PKCE, ID token kept\nby the client"];
- api [class="titled", label="Downstream APIs\naccess token only,\nnever the ID token"];
+ saml [class="titled", label="SaaS apps without OIDC\nSAML 2.0: signed assertion,\naudience and validity checked"];
+ int [class="titled", label="Interactive apps\nOIDC: authorization code\nwith PKCE, ID token kept\nby the client"];
+ api [class="titled", label="Order, payment and\ncustomer services\naccess token only,\nnever the ID token"];
  legacy [class="titled", label="Legacy apps\nheader proxy"];
  user -> idp;
  idp -> saml [label=" SP-initiated"]; idp -> int; idp -> legacy;

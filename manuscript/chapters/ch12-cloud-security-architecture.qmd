@@ -783,8 +783,8 @@ Choose the key control model for a sensitive data class in cloud.
 **Context and constraints.** The reference retailer's cloud strategy targeted 75% of workloads in cloud within
 three years, up from 35%, together with the exit from its owned data centre. The first wave had moved seven applications. The second
 migration wave covered 31 applications: test and development systems, internal applications such as the
-pricing engine, and the first SaaS cut-overs; customer-facing services, store replenishment and the ERP
-followed in later waves. The landing zone existed, with 42 accounts organized into a hierarchy, but its
+pricing engine, and the first SaaS cut-overs; the remaining customer-facing services, the rest of the replenishment group and
+the ERP core followed in later waves. The landing zone existed, with 42 accounts organized into a hierarchy, but its
 guardrails had been designed for new cloud-native development rather than for migrated applications with legacy
 dependencies. The security architecture practice had eight weeks before the first migrations, and migration teams
 were under pressure to meet the data centre exit schedule. Two of the applications handled personal data at scale,
@@ -821,7 +821,7 @@ account in the pre-landing-zone accounts. The patterns were reused for the later
 changes.
 
 **Failure scenario.** In the second week, an auto-remediation rule removed public read access from a storage
-bucket that served product images to the website, because the bucket had not been tagged as designated public
+bucket that served product images to the website, because nothing marked the bucket as intended public
 content. The bucket sat in a shared-services account where public storage was still allowed by a recorded
 exception, so only the detective rule applied. Product images disappeared from the website for about 25 minutes until the rule's alert was traced and
 the access restored. The retailer moved public content behind the content delivery network with origin access

@@ -1,12 +1,16 @@
 digraph G {
- rankdir=TB;
+ rankdir=TB; compound=true;
  inet [label="Internet"];
  edg [class="titled", label="Edge\nCDN, WAF, DDoS"];
  dmz [label="Exposed services"];
- app [label="Application zones"];
+ app [class="titled", label="Application zones\nhold tokens, never card data"];
  data [label="Data zones"];
- cde [class="focal", label="Cardholder data\nenvironment"];
- mgmt [label="Management zone"];
+ mgmt [class="titled", label="Management zone\nadministration through the\nprivileged access path"];
+ subgraph cluster_cde { label="Cardholder data environment";
+  tok [class="focal titled", label="Tokenization interface\nthe only way in"];
+  term [label="Payment terminals and\nterminal management"];
+ }
  inet -> edg -> dmz -> app -> data;
- app -> cde [label=" tokenized only"]; mgmt -> app [style=dashed]; mgmt -> data [style=dashed];
+ app -> tok [label=" tokenization\n interface only"];
+ mgmt -> app [style=dashed]; mgmt -> data [style=dashed];
 }

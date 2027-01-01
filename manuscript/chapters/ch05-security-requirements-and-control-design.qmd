@@ -188,7 +188,7 @@ A control is any measure that modifies risk. Controls differ in what they do, ho
 they sit, and a sound architecture combines them so that the failure of one does not mean the failure of
 the defence. This section gives the vocabulary and the principles for designing that combination.
 
-![Figure 5.2 — Control types as layers](../../assets/diagrams/rendered/ch05-control-layers.png){#fig-5-2 width="100%"}
+![Figure 5.2 — Four questions for every top scenario](../../assets/diagrams/rendered/ch05-control-layers.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 Controls by Function
 

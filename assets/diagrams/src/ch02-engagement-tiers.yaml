@@ -2,8 +2,8 @@ type: decision-tree
 title: Risk tiering of engagements with delivery teams
 alt: A change intake with a short security brief leads to a risk tier question; high goes to tier 1, medium to tier 2 and low to tier 3.
 nodes:
-  - {id: intake, label: Change intake, text: short security brief}
+  - {id: intake, label: Change intake, text: "short security brief, about 120 initiatives a year"}
   - {id: tier, label: "Risk tier?", kind: question, parent: intake}
-  - {id: t1, label: Tier 1, text: "full threat model, design authority review", parent: tier, answer: high, tone: critical}
-  - {id: t2, label: Tier 2, text: "review, template threat model", parent: tier, answer: medium, tone: caution}
-  - {id: t3, label: Tier 3, text: self-service checklist, parent: tier, answer: low, tone: good}
+  - {id: t1, label: Tier 1, text: "13 a year: threat model in discovery, design authority review", parent: tier, answer: high, tone: critical}
+  - {id: t2, label: Tier 2, text: "37 a year: review at design, short threat model", parent: tier, answer: medium, tone: caution}
+  - {id: t3, label: Tier 3, text: "the rest: checklist against paved roads, signed off by champions", parent: tier, answer: low, tone: good}

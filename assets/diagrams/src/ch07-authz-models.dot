@@ -1,8 +1,9 @@
 digraph G {
  rankdir=LR;
- rbac [class="titled", label="RBAC\nroles to permissions"];
- abac [class="titled", label="ABAC\nattributes and policy"];
- rebac [class="titled", label="ReBAC\nrelationships\n(owner, member)"];
- pdp [class="focal", label="Policy decision\nper request"];
- rbac -> pdp [label=" coarse"]; abac -> pdp [label=" context"]; rebac -> pdp [label=" fine-grained"];
+ rbac [class="titled", label="Roles\njob function, kept coarse:\n1,370 application roles\nbecame 214 business roles"];
+ abac [class="titled", label="Attributes\ncontext: store, region,\ndevice posture"];
+ rebac [class="titled", label="Relationships\nownership and sharing inside\nproducts: households, lists"];
+ scope [class="titled", label="Scopes\nwhat a client may do\non the user's behalf"];
+ pdp [class="focal titled", label="Policy decision per request\n96 rules; deny overrides allow;\nexplainable in plain language"];
+ rbac -> pdp; abac -> pdp; rebac -> pdp; scope -> pdp;
 }

@@ -1,9 +1,9 @@
 digraph G {
  rankdir=LR;
  cust [label="Signed-in customer"];
- asst [class="focal titled", label="Customer assistant\n4 tools"];
- sum [label="Tool-less summarizer\nfor emails and notes"];
+ asst [class="focal titled", label="Customer assistant\nfour tools: list orders, order\nstatus, start a return, goodwill\nvoucher (policy amount, one\nper delayed order)"];
+ sum [class="titled", label="Summarizer without tools\nreads emails and notes"];
  idx [class="titled", label="Customer index\nlabelled content only"];
- tg [class="titled", label="Tool gateway\ncustomer-delegated token"];
+ tg [class="titled", label="Tool gateway\ncustomer-delegated token;\nrate limits per customer and\nsession, a daily budget"];
  cust -> asst -> tg; asst -> idx; sum -> asst [label=" summaries"];
 }

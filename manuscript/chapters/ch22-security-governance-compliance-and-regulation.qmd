@@ -166,7 +166,7 @@ setting incident reporting stages. Supervision and penalties, which differ betwe
 
 **Why it is needed.** NIS2 reaches retailers mainly as digital providers, such as online marketplaces (Annex II). For food, it covers only wholesale distribution and industrial production (Annex II); retail sale alone is out of scope. It makes management personally accountable.
 
-The reference retailer was an important entity because it provides an online marketplace (Chapter 5). The Article 21 measures map closely to the
+The reference retailer was an important entity because it provides an online marketplace (Chapter 5). Commission [Implementing Regulation (EU) 2024/2690]{source=eu-implementing-regulation-2024-2690} details the Article 21 measures for digital providers and defines when an incident at an online marketplace is significant; the retailer's reporting decision tree uses its thresholds (Section 22.2.5). The Article 21 measures map closely to the
 architecture of this book; the main new work was in governance — board approval and training — and in incident reporting timelines. Mapping each
 measure to existing controls showed that most requirements were already met and evidenced.
 
@@ -268,6 +268,8 @@ The main reporting obligations differ in trigger, deadline and recipient, as the
 | CRA early warning | Actively exploited vulnerability or severe incident in an own-brand product | 24 hours from awareness | CSIRT coordinator and ENISA, through the single reporting platform |
 | CRA notification | Same | 72 hours from awareness | Same |
 | CRA final report | Same | 14 days after a corrective measure is available (vulnerability); one month after notification (incident) | Same |
+| CRA importer or distributor | Vulnerability in a product it sells | Without undue delay | Manufacturer |
+| CRA importer or distributor | Product presents a significant cybersecurity risk | Immediately | Market surveillance authorities, and the manufacturer |
 
 : Incident reporting obligations: trigger, deadline and recipient
 
@@ -700,6 +702,8 @@ flagging systems outside the population as failures. Internal audit added a year
 <!-- library:further-reading ch22 -->
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
   (NIS2).
+- Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of
+  Directive (EU) 2022/2555, 2024.
 - Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
 - Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
   elements (Cyber Resilience Act).

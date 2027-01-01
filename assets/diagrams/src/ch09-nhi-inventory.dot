@@ -1,7 +1,0 @@
-digraph G {
- rankdir=LR;
- nhi [class="focal titled", label="Non-human identities\nowner, purpose, credential type"];
- sa [label="Service accounts"]; wl [label="Workload identities"];
- keys [label="API keys and tokens"]; certs [label="Certificates"]; bots [label="Automation and\nAI agents"];
- nhi -> sa; nhi -> wl; nhi -> keys; nhi -> certs; nhi -> bots;
-}

@@ -1,8 +1,11 @@
 digraph G {
- rankdir=LR;
- user [label="User"];
- agent [class="titled", label="AI agent\nown identity"];
- tg [class="focal titled", label="Tool gateway\ndelegated token,\npolicy check"];
- tool [label="Business tool\nAPI"];
- user -> agent [label=" delegates"]; agent -> tg; tg -> tool [label=" on behalf of\n user"];
+ rankdir=TB;
+ {rank=same; user; agent;}
+ user [class="titled", label="Contact centre\nstaff member\nsubject"];
+ agent [class="titled", label="Order assistant\nown workload identity;\nregistered with owner, model\nversion, tools and limits"];
+ tg [class="focal titled", label="Token exchange and policy\nagent as actor, staff member\nas subject; refund policy\nchecks every call"];
+ read [class="titled", label="Read orders"];
+ ref [class="titled", label="Propose refunds\nnever executes one\nabove 20 euros"];
+ log [class="titled", label="Agent audit log\nplanted-instruction test\nblocked and recorded"];
+ user -> agent [label=" delegates"]; agent -> tg; tg -> read; tg -> ref; tg -> log [style=dashed];
 }
