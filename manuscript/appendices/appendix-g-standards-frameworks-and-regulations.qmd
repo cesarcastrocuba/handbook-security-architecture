@@ -10,10 +10,10 @@ This appendix brings together, in one place, the security frameworks, standards,
 
 | Reference | Issuer and edition | Use in security architecture | See |
 | :--- | :--- | :--- | :--- |
-| SABSA | The SABSA Institute; method described by Sherwood, Clark and Lynas (2005) | Deriving security from business attributes; two-way traceability from attributes to mechanisms | 1, 3 |
+| SABSA | The SABSA Institute; method described by [Sherwood, Clark and Lynas (2005)]{source=sherwood-2005-enterprise-security-architecture} | Deriving security from business attributes; two-way traceability from attributes to mechanisms | 1, 3 |
 | [NIST Cybersecurity Framework]{source=nist-csf-2} | NIST, CSF 2.0 (2024) | Outcomes, profiles and tiers for reporting and target setting | 1, 3, 23 |
-| [ISO/IEC 27001]{source=iso-iec-27001} | ISO/IEC, 2022 edition | Certifiable information security management system | 3, 22 |
-| ISO/IEC 27002 | ISO/IEC, 2022 edition | Control guidance and attributes for the control framework | 3, 5, 7, 13 |
+| [ISO/IEC 27001]{source=iso-iec-27001} | ISO/IEC, 2022 edition with Amendment 1 (2024) | Certifiable information security management system | 3, 22 |
+| [ISO/IEC 27002]{source=iso-iec-27002} | ISO/IEC, 2022 edition | Control guidance and attributes for the control framework | 3, 5, 7, 13 |
 | [CIS Critical Security Controls]{source=cis-controls-8-1} | Center for Internet Security, version 8.1 (2024) | Prioritized safeguards by implementation group | 3 |
 | [NIST SP 800-53]{source=nist-sp-800-53r5} and 800-53B | NIST, Revision 5 and control baselines (2020) | Control catalogue and baselines for requirement derivation | 5 |
 | [NIST SP 800-160 Volume 1]{source=nist-sp-800-160v1r1} | NIST, Revision 1 (2022) | Systems security engineering and trustworthy secure design | 1 |
@@ -25,11 +25,11 @@ This appendix brings together, in one place, the security frameworks, standards,
 
 | Reference | Issuer and edition | Use in security architecture | See |
 | :--- | :--- | :--- | :--- |
-| ISO/IEC 27005 | ISO/IEC, 2022 edition | Information security risk management process | 4 |
+| [ISO/IEC 27005]{source=iso-iec-27005} | ISO/IEC, 2022 edition | Information security risk management process | 4 |
 | [NIST SP 800-30]{source=nist-sp-800-30r1} | NIST, Revision 1 (2012) | Conducting risk assessments | 4 |
-| FAIR | FAIR Institute; model described by Freund and Jones (2014) | Quantitative risk analysis in loss and frequency ranges | 4, 23 |
+| FAIR | FAIR Institute; model described by [Freund and Jones (2nd edition, 2025)]{source=freund-2025-measuring-managing-information} | Quantitative risk analysis in loss and frequency ranges | 4, 23 |
 | [MITRE ATT&CK]{source=mitre-attack} | MITRE, current version | Adversary techniques for threat models, attack paths and coverage | 4, 21 |
-| STRIDE and attack trees | Good practices described by Shostack (2014) | Threat elicitation at system and service scale | 4 |
+| STRIDE and attack trees | Good practices described by [Shostack (2014)]{source=shostack-2014-threat-modeling-designing} | Threat elicitation at system and service scale | 4 |
 
 : Risk and threat knowledge
 
@@ -39,14 +39,14 @@ This appendix brings together, in one place, the security frameworks, standards,
 | :--- | :--- | :--- | :--- |
 | eIDAS Regulation, revised | [Regulation (EU) 2024/1183]{source=eu-regulation-2024-1183}; wallets by 24 December 2026, acceptance by regulated private parties and very large platforms from December 2027 | European Digital Identity Wallets, selective disclosure, relying party registration | 8.5.6 |
 | [NIST SP 800-63-4]{source=nist-sp-800-63-4} | NIST, Digital Identity Guidelines (2025) | Identity, authenticator and federation assurance levels | 6, 8 |
-| WebAuthn and FIDO2 | W3C [Web Authentication]{source=w3c-webauthn-level-2} Level 2 (2021); FIDO Alliance specifications | Phishing-resistant authentication and passkeys | 6, 8 |
-| SAML 2.0 | OASIS | Federation with legacy and enterprise applications | 6 |
-| OpenID Connect and OAuth 2.0 | OpenID Foundation; IETF | Federation, delegated authorization and token flows | 6, 8 |
+| WebAuthn and FIDO2 | W3C [Web Authentication]{source=w3c-webauthn-level-3} Level 3 (2026); FIDO Alliance specifications | Phishing-resistant authentication and passkeys | 6, 8 |
+| [SAML 2.0]{source=saml-2-0} | OASIS | Federation with legacy and enterprise applications | 6 |
+| [OpenID Connect]{source=openid-connect-core} and OAuth 2.0 | OpenID Foundation; IETF | Federation, delegated authorization and token flows | 6, 8 |
 | OAuth 2.0 Security Best Current Practice | IETF [RFC 9700]{source=rfc-9700} (2025) | Secure use of OAuth flows | 6 |
 | JWT Profile for OAuth 2.0 Access Tokens | IETF [RFC 9068]{source=rfc-9068} (2021) | Structured access tokens and their validation | 6 |
 | DPoP and mutual-TLS bound tokens | IETF [RFC 9449]{source=rfc-9449} and [RFC 8705]{source=rfc-8705} | Proof-of-possession for tokens | 6, 9 |
-| OAuth 2.0 Token Exchange | IETF RFC 8693 (2020) | Delegation and per-hop tokens in service chains | 6, 9 |
-| FAPI 2.0 | OpenID Foundation | High-assurance API security profile for payment and partner APIs | 6 |
+| [OAuth 2.0 Token Exchange]{source=jones-2020-oauth-2-0} | IETF RFC 8693 (2020) | Delegation and per-hop tokens in service chains | 6, 9 |
+| [FAPI 2.0]{source=fapi-2-0-security-profile} | OpenID Foundation, Final (2025) | High-assurance API security profile for payment and partner APIs | 6 |
 | SCIM | IETF [RFC 7643]{source=rfc-7643} and RFC 7644 | Automated provisioning and deprovisioning | 7 |
 | ABAC guidance | [NIST SP 800-162]{source=nist-sp-800-162} | Attribute-based access control design | 7 |
 | [SPIFFE]{source=spiffe-spec} | Cloud Native Computing Foundation, current specification | Workload identity across platforms | 9 |
@@ -62,7 +62,7 @@ This appendix brings together, in one place, the security frameworks, standards,
 | [NIST SP 1800-35]{source=nist-sp-1800-35} | NIST National Cybersecurity Center of Excellence | Example zero trust implementations | 10 |
 | [Zero Trust Maturity Model]{source=cisa-zero-trust-maturity-model-2} | CISA, version 2.0 (2023) | Pillars and maturity stages for zero trust programmes | 10 |
 | [NIST SP 800-41]{source=nist-sp-800-41r1} | NIST, Revision 1 (2009) | Firewall policy design | 11 |
-| DMARC and MTA-STS | IETF [RFC 7489]{source=rfc-7489} and [RFC 8461]{source=rfc-8461} | Email authentication and transport security | 11 |
+| DMARC and MTA-STS | IETF [RFC 9989]{source=rfc-9989} (2026, replaces RFC 7489) and [RFC 8461]{source=rfc-8461} | Email authentication and transport security | 11 |
 | [OWASP Core Rule Set]{source=owasp-core-rule-set} | OWASP, current version | Web application firewall rules | 11 |
 
 : Zero trust and network references
@@ -71,9 +71,9 @@ This appendix brings together, in one place, the security frameworks, standards,
 
 | Reference | Issuer and edition | Use in security architecture | See |
 | :--- | :--- | :--- | :--- |
-| Cloud Controls Matrix | Cloud Security Alliance, version 4.1 (2026) | Cloud control framework and provider assessment | 5, 12 |
+| [Cloud Controls Matrix]{source=cloud-security-alliance-cloud-controls-matrix} | Cloud Security Alliance, version 4.1 (2026) | Cloud control framework and provider assessment | 5, 12 |
 | [CSA Security Guidance]{source=csa-security-guidance-5} | Cloud Security Alliance, version 5 (2024) | Cloud security domains | 12 |
-| ISO/IEC 27017 and 27018 | ISO/IEC, 2026 and 2025 editions | Cloud security controls and protection of personal data in public clouds | 12 |
+| [ISO/IEC 27017]{source=iso-iec-27017} and [ISO/IEC 27018]{source=iso-iec-27018} | ISO/IEC, 2026 and 2025 editions | Cloud security controls and protection of personal data in public clouds | 12 |
 | [CIS Benchmarks]{source=cis-benchmarks} | Center for Internet Security, current versions | Secure configuration of operating systems, clouds and platforms | 3, 13 |
 | [Kubernetes Hardening Guide]{source=nsa-cisa-kubernetes-hardening-guide} | NSA and CISA, version 1.2 | Cluster hardening | 13 |
 | [NIST SP 800-190]{source=nist-sp-800-190} | NIST, Application Container Security Guide (2017) | Container and orchestrator security | 13 |
@@ -86,17 +86,17 @@ This appendix brings together, in one place, the security frameworks, standards,
 | :--- | :--- | :--- | :--- |
 | [FIPS 140-3]{source=fips-140-3} | NIST (2019) | Validated cryptographic modules | 15 |
 | [FIPS 203]{source=fips-203}, 204 and 205 | NIST (2024) | Post-quantum key encapsulation and signatures: ML-KEM, [ML-DSA]{source=fips-204}, [SLH-DSA]{source=fips-205} | 15 |
-| NIST IR 8547 | NIST, final (2026) | Timeline for deprecating and disallowing quantum-vulnerable algorithms | 15 |
+| [NIST IR 8547]{source=nist-ir-8547} | NIST, final (October 2026) | Timeline for deprecating and disallowing quantum-vulnerable algorithms | 15 |
 | [NIST SP 800-57 Part 1]{source=nist-sp-800-57p1} | NIST, Revision 5 (2020) | Key management, key types and cryptoperiods | 15 |
 | [NIST SP 800-131A]{source=nist-sp-800-131ar2} | NIST, Revision 2 (2019) | Transitions of algorithms and key lengths | 15 |
 | [NIST SP 800-38G]{source=nist-sp-800-38g} | NIST | Format-preserving encryption | 14 |
 | [CA/Browser Forum Baseline Requirements]{source=ca-browser-forum-tls-baseline-requirements} | CA/Browser Forum, current version | Public TLS certificates and their shrinking lifetimes | 9, 15 |
 | [NIST SP 800-88]{source=nist-sp-800-88r2} | NIST, Revision 2 (2025) | Media sanitization | 13, 16 |
-| ISO/IEC 27701 | ISO/IEC, 2025 edition | Privacy information management system | 16 |
-| [ISO/IEC 31700-1]{source=iso-iec-31700-1} | ISO/IEC, 2023 edition | Privacy by design for consumer goods and services | 16 |
-| NIST Privacy Framework | NIST | Privacy risk management outcomes | 16 |
+| [ISO/IEC 27701]{source=iso-iec-27701} | ISO/IEC, 2025 edition | Privacy information management system | 16 |
+| [ISO 31700-1]{source=iso-iec-31700-1} | ISO, 2023 edition | Privacy by design for consumer goods and services | 16 |
+| [NIST Privacy Framework]{source=nist-2020-nist-privacy-framework} | NIST, version 1.1 (December 2026) | Privacy risk management outcomes | 16 |
 | [LINDDUN]{source=linddun} | DistriNet, KU Leuven, current version | Privacy threat modelling | 16 |
-| ENISA pseudonymisation guidance | ENISA (2019) | Pseudonymization techniques | 14 |
+| [ENISA pseudonymisation guidance]{source=enisa-2019-pseudonymisation-techniques} | ENISA (2019) | Pseudonymization techniques | 14 |
 
 : Data, cryptography and privacy references
 
@@ -130,16 +130,16 @@ This appendix brings together, in one place, the security frameworks, standards,
 
 | Reference | Issuer and edition | Use in security architecture | See |
 | :--- | :--- | :--- | :--- |
-| NIST SP 800-161 | NIST, Revision 1 | Cybersecurity supply chain risk management | 19 |
+| [NIST SP 800-161]{source=boyens-2022-cybersecurity-supply-chain} | NIST, Revision 1 | Cybersecurity supply chain risk management | 19 |
 | [ISO/IEC 27036]{source=iso-iec-27036-series} | ISO/IEC, series | Information security in supplier relationships | 19 |
-| AICPA Trust Services Criteria | AICPA, 2017 with revised points of focus | Basis of SOC 2 reports used as supplier assurance | 19 |
+| [AICPA Trust Services Criteria]{source=aicpa-2022-trust-services-criteria} | AICPA, 2017 with revised points of focus | Basis of SOC 2 reports used as supplier assurance | 19 |
 | [ISO/IEC 42001]{source=iso-iec-42001} | ISO/IEC, 2023 edition | AI management system | 20, 22 |
 | [NIST AI RMF]{source=nist-2023-artificial-intelligence-risk} | NIST AI 100-1 (2023) and [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk} | AI risk management | 20 |
-| NIST AI 100-2 | NIST, E2025 edition | Taxonomy of adversarial machine learning attacks | 20 |
+| [NIST AI 100-2]{source=vassilev-2025-adversarial-machine-learning} | NIST, E2025 edition | Taxonomy of adversarial machine learning attacks | 20 |
 | [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} | OWASP, 2026 edition | Risks of applications built on large language models | 17, 20 |
 | [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} | OWASP, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 6, 20 |
 | [OWASP Agentic Skills Top 10]{source=owasp-agentic-skills-top-10} | OWASP, version 1.0, draft under review (2026) | Risks of skills and other agent extensions | 20 |
-| Careful Adoption of Agentic AI Services | Cyber security agencies of five countries, May 2026, updated December 2026 | Guidance on harness, privileges, approvals and providers of agents | 20 |
+| [Careful Adoption of Agentic AI Services]{source=australian-signals-directorate-2026-careful-adoption-agentic} | Cyber security agencies of five countries, May 2026, updated December 2026 | Guidance on harness, privileges, approvals and providers of agents | 20 |
 | [ISO/IEC 42005]{source=iso-iec-42005} | ISO/IEC, 2025 edition | AI system impact assessment | 16, 20 |
 | [ETSI EN 304 223]{source=etsi-en-304-223} | ETSI, V2.1.1 (2025) | Baseline cyber security requirements for AI models and systems | 19, 20 |
 | NIST IR 8596 (Cyber AI Profile) | NIST, preliminary draft (2025) | [CSF 2.0]{source=nist-csf-2} outcomes for securing AI, AI-enabled defence and AI-enabled attacks | 20 |
@@ -151,11 +151,11 @@ This appendix brings together, in one place, the security frameworks, standards,
 
 | Reference | Issuer and edition | Use in security architecture | See |
 | :--- | :--- | :--- | :--- |
-| [ISO 22301]{source=iso-22301} | ISO, 2019 edition | Business continuity management | 21 |
+| [ISO 22301]{source=iso-22301} | ISO, 2019 edition with Amendment 1 (2024); revision in development | Business continuity management | 21 |
 | [NIST SP 800-184]{source=nist-sp-800-184} | NIST (2016) | Cybersecurity event recovery | 21 |
 | [NIST SP 800-160 Volume 2]{source=nist-sp-800-160v2r1} | NIST, Revision 1 (2021) | Cyber-resilient systems engineering | 21 |
-| NIST SP 800-55 | NIST, Volumes 1 and 2 | Selecting measures and building a measurement programme | 23 |
-| [ISO/IEC 27004]{source=iso-iec-27004} | ISO/IEC, 2016 edition | Monitoring, measurement, analysis and evaluation of the ISMS | 23 |
+| [NIST SP 800-55]{source=nist-sp-800-55v2} | NIST, Volumes 1 and 2 | Selecting measures and building a measurement programme | 23 |
+| [ISO/IEC 27004]{source=iso-iec-27004} | ISO/IEC, 2016 edition (third edition in development) | Monitoring, measurement, analysis and evaluation of the ISMS | 23 |
 
 : Resilience and measurement references
 

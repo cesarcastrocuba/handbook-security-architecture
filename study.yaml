@@ -15,8 +15,7 @@ posters:
       items:
         - {at: 0, tag: Start, label: "Three directories, two identity providers", text: "11 trust and synchronization relationships connected the directories"}
         - {at: 9, tag: By month 9, label: Two-way trusts removed, text: "Both two-way trusts were removed by month 9"}
-        - {at: 19, tag: Month 19, label: Acquired directory decommissioned, text: "The acquired company's directory was decommissioned in month 19 after 30 days without authentication traffic"}
-        - {at: 20, tag: Month 20, label: Programme complete, text: "The programme took 20 months and about 9,000 days of effort across identity, application and store teams"}
+        - {at: 23, tag: Month 23, label: Acquired directory decommissioned, text: "The acquired company's directory was decommissioned in month 23, on 28 September 2026"}
       figures:
         - {value: "16,500 → 13,900", label: Workforce identities}
         - {value: "108 / 24 / 18", label: Applications federated / legacy / retired}
@@ -43,6 +42,10 @@ posters:
 cards:
   book: true
   chapters: all
+  # Each chapter card fills its printed page in the book look of the figures (owner choice
+  # 2027-01-01, sheet A): Key Takeaway, the card's drawing when it has one, Remember, decisions,
+  # pitfalls, review checklist, measures of the worked example, standards, cases and other books.
+  layout: sheet
 
 # Learning inside the book (HandbookForge HF-DEC-018): a "Practice this chapter" box after each
 # chapter's Review Questions (with a QR code in the PDF, Word and EPUB editions), a "Study this book"

@@ -371,6 +371,8 @@ Each objective asks a different question of an asset, and each calls for differe
 | Privacy | Is personal data used only as people expect? | Minimization, retention, data-subject rights | Loyalty programme data |
 | Resilience and safety | Can the service recover, and can it harm anyone? | Immutable backups, clean rooms, safety interlocks | Cold chain and warehouse automation |
 
+: The security objectives, the question each answers and typical controls
+
 **Why it is needed.** Prevention alone fails eventually. An architecture judged only on prevention
 has no answer to ransomware that gets through.
 
@@ -501,6 +503,8 @@ The control types differ in when they act relative to an incident, as the table 
 | Deterrent | Before | Discourage the attempt | Visible monitoring at self-checkouts |
 | Recovery | After | Restore the service | Restoring order services from immutable backups |
 | Compensating | Instead | Reduce risk where the preferred control is not possible | Extra monitoring around a legacy system that cannot use single sign-on |
+
+: Control types by when they act, with retail examples
 
 **Why it is needed.** Controls chosen without reference to risk become a collection; controls
 grouped into services become an architecture.
@@ -675,6 +679,8 @@ team had 14 people, mostly in operations; there was no security architect.
 | Framework gap assessment | All [ISO/IEC 27001]{source=iso-iec-27001} controls across the estate | Months of assessment before any design; no business priority |
 | Project-by-project security reviews | Only new projects | Leaves the existing estate, where the incidents happened, untouched |
 | Business-service-driven scoping | The six important business services and their supporting assets first | Uneven coverage of less important systems in year one |
+
+: Options considered for scoping the security architecture work
 
 **Outcome.** The retailer chose business-service-driven scoping. Two security architects were hired
 into the architecture practice, with a dotted line to the chief information security officer. In

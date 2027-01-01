@@ -1,0 +1,10 @@
+type: pyramid
+title: Operational metrics, KPIs and board KRIs
+alt: Eight board key risk indicators at the top, management KPIs in the middle and operational control telemetry at the base.
+items:
+  - label: Board KRIs
+    text: "8 indicators of risk in business terms, on a one-page scorecard."
+  - label: Management KPIs
+    text: "Programme performance: review lead time, template adoption."
+  - label: Operational metrics
+    text: "Control telemetry tied to the inventory."

@@ -85,6 +85,8 @@ A four-level scheme with retail examples and typical handling rules looks like t
 | Confidential | Customer profiles, supplier contracts, sales figures | Need-to-know access, encrypted in transit and at rest |
 | Restricted | Payment card data, credentials, health data, data of minors | Named access, strongest controls, specific obligations |
 
+: A four-level data classification scheme with retail examples
+
 **Why it is needed.** Without a scheme, every team invents its own sense of sensitivity, and controls are either too weak for
 the most sensitive data or too heavy for everything else.
 
@@ -331,6 +333,8 @@ Each encryption layer stops some threats and not others, which is why the threat
 | Column or field encryption | Administrators and readers without the key | The application that holds the key |
 | Application-level encryption | The store and its operators | A compromised application |
 | Encryption in transit | Interception between components | Compromised endpoints |
+
+: Encryption layers: what each protects against and what it does not
 
 **Why it is needed.** Each layer has a cost in complexity and capability. Encrypting at the wrong layer gives a false sense of security
 or breaks search, sorting and joins without protecting against the threat that matters.
@@ -699,6 +703,8 @@ marketing campaigns or forecasting work.
 | Central lockdown | Remove all analyst access; the data team runs queries on request | Bottleneck for every analysis; pushes teams back to unofficial copies |
 | Application-level encryption of all personal fields | Encrypt every personal field with keys held by the product team | Breaks joins and analytics; access still needed to decrypt for most uses |
 | Layered protection by design | Pseudonymized identifiers, masked contact fields, purpose-based access, controlled re-identification interface, audit and copy removal | Requires labelling, a purpose catalogue and changes for every consumer |
+
+: Options considered for protecting the customer data product
 
 **Outcome.** The domain owner chose layered protection by design. Every field received a classification and category tag in the product's contract.
 Customer identifiers were replaced in the published views with keyed pseudonyms, different for marketing, forecasting and fraud, so that their outputs

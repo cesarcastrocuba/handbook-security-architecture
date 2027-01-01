@@ -1,11 +1,14 @@
 digraph G {
  rankdir=TB;
- {rank=same; client cdn waap}
- {rank=same; gw origin}
- client [label="Clients and bots"];
- cdn [label="CDN and\nDDoS scrubbing"];
- waap [class="focal", label="WAAP\nWAF, bot, API\nprotection"];
- gw [label="API gateway"];
- origin [label="Origin services\nonly accept edge"];
+ client [class="titled", label="Clients, bots and attackers\ne.g. 1.2 million requests a minute\nagainst product search"];
+ cdn [class="titled", label="CDN and DDoS scrubbing\nanycast, always on;\ncached pages absorb volume"];
+ waap [class="focal titled", label="WAAP\nWAF rules, bot management,\nAPI discovery and schema enforcement"];
+ disc [class="titled", label="API discovery\n63 uncatalogued endpoints:\n41 retired, 22 brought under schema"];
+ gw [class="titled", label="API gateway\nrate limits per client,\ntoken and endpoint"];
+ origin [class="titled", label="Origin services\naccept only the edge,\nauthenticated by mutual TLS"];
+ code [class="titled", label="Edge policies as code\nreviewed, tested, staged\nin monitoring mode"];
  client -> cdn -> waap -> gw -> origin;
+ waap -> disc [style=dashed]; code -> waap [style=dashed];
+ {rank=same; waap; disc;}
+ {rank=same; cdn; code;}
 }

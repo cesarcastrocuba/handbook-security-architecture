@@ -181,6 +181,8 @@ Disaster recovery and cyber recovery answer different scenarios, as the table co
 | Identity and administration | Shared with production | Separate identity domain and administrators |
 | Recovery target | Short, often minutes to hours | Longer and realistic, including investigation and clean rebuild |
 
+: Disaster recovery and cyber recovery compared
+
 **Why it is needed.** Replication protects against a lost data centre, not against an attacker who encrypts data that then replicates. Many organizations discover this
 during their first ransomware attack.
 
@@ -444,6 +446,8 @@ Each degraded mode keeps one minimum capability running and has its own limits, 
 | Paying suppliers and staff | Manual payment through bank fallback procedures | Offline contact lists and bank channels |
 | Customer service | Scripts for when systems are unavailable | Out-of-band communication channels |
 
+: Degraded modes for minimum capabilities
+
 **Why it is needed.** Recovery of complex systems takes days. Organizations that can operate manually during that time lose far less than those that must stop.
 
 Degraded modes must be practised. A paper picking process documented years ago, with forms nobody can find and staff who have never used it, will not work under
@@ -625,6 +629,8 @@ the 24-hour severe-scenario objective for the minimum viable company. The vault 
 | Recovery-as-a-service provider | Specialist provider holds copies and provides recovery environments | Dependency on the provider; crown-jewel data held in provider custody |
 | Own cyber recovery vault and clean room | Separate cloud organization and identity, pulled immutable copies, escrowed keys, templated clean room, automated recovery sequence | Build and run cost; discipline to keep vault scope current |
 
+: Options considered for a cyber recovery vault
+
 **Outcome.** The retailer built its own vault in a separate cloud organization with its own identity provider, administered by four custodians using hardware security keys, any two
 of whom could approve changes. A collector inside the vault pulled daily copies of the minimum viable company's data, including the order database, the customer data product,
 product, price and stock data, and finance and payroll exports, into storage with compliance-mode retention for 35 days, plus monthly copies kept for a year. The vault also held
@@ -694,7 +700,8 @@ customer data product with escrowed keys (Chapter 14) became part of every exerc
   Revision 1, 2021.
 - Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184,
   2016.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk in the
   Cloud*. 2nd edition. O'Reilly, 2020.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.

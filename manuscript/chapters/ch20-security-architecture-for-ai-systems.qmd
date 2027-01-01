@@ -82,6 +82,8 @@ Direct and indirect injection differ in who places the instructions and in where
 | Direct | The user, in the conversation | A customer asks the assistant to ignore its rules and issue a refund | Limit what the assistant can do, whatever it is told |
 | Indirect | Anyone who can write content the system reads | Hidden instructions in a product review or customer email | Treat retrieved content as data; confirm actions with a person |
 
+: Direct and indirect prompt injection compared
+
 **Why it is needed.** Prompt injection is first in the [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10}. Any system that combines untrusted content with
 access to data or tools is exposed.
 
@@ -600,6 +602,8 @@ The frameworks and the regulation play different roles in an AI security archite
 | [ISO/IEC 42001]{source=iso-iec-42001} | Certifiable management system | Organizing AI risk management with the existing ISMS |
 | EU AI Act | Regulation | Cybersecurity and robustness duties for high-risk systems |
 
+: AI security frameworks and regulation, and their use in architecture
+
 **Why it is needed.** The AI Act makes cybersecurity a legal requirement for high-risk AI and creates documentation and logging duties that security architecture
 must support.
 
@@ -754,6 +758,8 @@ customers' data, voucher fraud, harmful content under the retailer's brand and f
 | Broad agent on the back-office API | Assistant uses the contact centre's API with a service account | Any injection could read or change any customer's orders |
 | Constrained agent with delegated access | Customer-delegated tokens, narrow tools, policy engine, guardrails, separate retrieval index, limits and monitoring | More design and testing; some requests handed to staff |
 
+: Options considered for securing the customer service assistant
+
 **Outcome.** The retailer chose a constrained agent. The assistant acted with a token derived from the customer's own session through token exchange, so the order
 API returned only that customer's orders. It had four tools: list orders, get order status, start a return and issue a goodwill voucher; the voucher tool was limited by
 the policy engine to the published policy amounts and one voucher per delayed order. Case emails and order notes were summarized by a separate component without tools,
@@ -849,8 +855,8 @@ conversations.
   Adaptive Visual Prompt Injection". arXiv:2611.29268, 2026.
 - Wang, Z., Li, Y. et al. "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for
   Real-World Web Agents". arXiv:2606.13385, 2026.
-- Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Web Agents".
-  arXiv:2605.05509, 2026.
+- Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Agentic
+  Browsers". arXiv:2605.05509, May 2026.
 - Parker, N. "Architecting Security for Agentic Capabilities in Chrome". Google Security Blog, 8
   December 2025 (labelled example).
 - Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.

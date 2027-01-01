@@ -79,14 +79,14 @@ reference for new rules.
 Allowed flows are enforced by firewalls of different kinds, often several on one path. The table
 groups them by where they stand.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it inspects |
 | :--- | :--- | :--- |
-| Next-generation firewall, appliance or virtual | [Check Point Quantum]{product=check-point-quantum}, [Cisco Secure Firewall]{product=cisco-secure-firewall}, [Fortinet FortiGate]{product=fortinet-fortigate}, [Juniper SRX]{product=juniper-srx}, [Palo Alto Networks]{product=palo-alto-networks-ngfw} | Applications, users and threats at zone boundaries |
+| Next-generation firewall, appliance or virtual | [Check Point Network Security]{product=check-point-quantum}, [Cisco Secure Firewall]{product=cisco-secure-firewall}, [Fortinet FortiGate]{product=fortinet-fortigate}, [Juniper SRX]{product=juniper-srx}, [Palo Alto Networks]{product=palo-alto-networks-ngfw} | Applications, users and threats at zone boundaries |
 | Native to a cloud platform | [AWS Network Firewall]{product=aws-network-firewall}, [Azure Firewall]{product=azure-firewall}, [Google Cloud Next Generation Firewall]{product=google-cloud-ngfw} | Traffic between networks of that cloud |
 | Inside clusters and hosts | Kubernetes network policies with [Calico]{product=calico} or [Cilium]{product=cilium}; host firewalls such as [nftables]{product=nftables} | Flows between workloads (Section 11.1.3) |
 | Open source for sites | [OPNsense]{product=opnsense}, [pfSense Community Edition]{product=pfsense-ce} | Small sites and laboratories |
+
+: Market examples of firewalls (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -361,14 +361,14 @@ detection.
 WAFs are offered in four forms. The form decides where the WAF sees traffic and who operates it,
 more than the rule set does.
 
-**Market examples (as of December 2026).**
-
 | Form | Examples | Fits when |
 | :--- | :--- | :--- |
 | At a content delivery network | [Akamai App and API Protector]{product=akamai-app-api-protector}, [Cloudflare WAF]{product=cloudflare-waf}, [Fastly Next-Gen WAF]{product=fastly-next-gen-waf} | Public sites with global traffic and denial-of-service exposure |
 | Native to a cloud platform | [AWS WAF]{product=aws-waf}, [Azure Web Application Firewall]{product=azure-web-application-firewall}, [Google Cloud Armor]{product=google-cloud-armor} | Applications behind that cloud's load balancers |
 | Appliance or software | [F5 BIG-IP Advanced WAF]{product=f5-big-ip-advanced-waf}, [Fortinet FortiWeb]{product=fortinet-fortiweb}, [Imperva Web Application Firewall]{product=imperva-waf} | On premises, or one policy across clouds |
-| Open source | [Coraza]{product=coraza}, [ModSecurity]{product=modsecurity}, each with the OWASP Core Rule Set | Own operation, full control of rules |
+| Open source | [Coraza]{product=coraza}, [ModSecurity]{product=modsecurity}, each with the [OWASP Core Rule Set]{source=owasp-core-rule-set} | Own operation, full control of rules |
+
+: Market examples of web application firewalls (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -431,6 +431,8 @@ The three kinds of attack exhaust different resources and need different defence
 | Volumetric | Network link capacity | Anycast networks and scrubbing services with far greater capacity |
 | Protocol | State in network devices | Scrubbing and edge filtering |
 | Application layer | Application resources, through seemingly valid requests | Rate limiting, challenges, caching, graceful degradation |
+
+: Kinds of DDoS attack and the main defence for each
 
 **Why it is needed.** DDoS attacks are cheap to launch and increasingly large. For a retailer, an attack
 during a major sale can cost more than many breaches. Only providers with large distributed capacity can
@@ -559,7 +561,7 @@ with existing resources catch these before attackers do.
 ### 11.4.3 Email Authentication: SPF, DKIM and DMARC
 
 **Definition.** Email authentication uses Sender Policy Framework (SPF, RFC 7208), DomainKeys Identified Mail
-(DKIM, RFC 6376) and Domain-based Message Authentication, Reporting and Conformance (DMARC, [RFC 7489]{source=rfc-7489}) to let
+(DKIM, RFC 6376) and Domain-based Message Authentication, Reporting and Conformance (DMARC, [RFC 9989]{source=rfc-9989}, which replaced RFC 7489 in May 2026) to let
 receivers verify that email claiming to come from a domain is authorized by its owner.
 
 **Purpose.** It prevents attackers from sending email that appears to come from the organization's domains.
@@ -578,6 +580,8 @@ The three mechanisms check different things and only work together, as the table
 | SPF | The sending server is authorized for the envelope domain | DNS record listing sources | Breaks on forwarding; does not cover the visible From address |
 | DKIM | The message was signed by the domain and not altered | DNS public key, signature in the header | Says nothing about what receivers should do on failure |
 | DMARC | The visible From domain aligns with SPF or DKIM, and what to do on failure | DNS policy with reporting addresses | Depends on SPF and DKIM being in place |
+
+: SPF, DKIM and DMARC compared
 
 **Why it is needed.** Spoofed emails from the organization's own domain are among the most convincing phishing
 messages for customers and employees. A DMARC reject policy stops direct spoofing at receivers that enforce it.
@@ -630,7 +634,7 @@ without giving up the privacy benefits of encrypted DNS to the organization's ow
 
 **Example.** The reference retailer consolidated 640 domains, 210 of them from the acquisition and old
 campaigns, to two registrars with registry locks on its 12 primary domains. Automated checks found 38 dangling DNS
-records, three of which pointed to deleted cloud resources that could have been claimed. [DMARC]{source=rfc-7489} moved from
+records, three of which pointed to deleted cloud resources that could have been claimed. [DMARC]{source=rfc-9989} moved from
 monitoring to reject over nine months after aggregate reports identified 27 legitimate sending services; reported
 spoofing of the retailer's brand in customer phishing fell sharply in the following quarter.
 
@@ -692,13 +696,15 @@ for users, on premises or delivered from the cloud as part of security service e
 categorization and threat intelligence. Malware scanning of downloads. Logging of requests with user or
 workload identity. Authentication of users and workloads to the proxy.
 
-**Market examples (as of December 2026).** Security service edge, which delivers the gateway, private
+Security service edge, which delivers the gateway, private
 access and cloud access controls as one service:
 
 | Kind | Examples | Note |
 | :--- | :--- | :--- |
 | Security service edge offered by a security vendor | [Cato Networks]{product=cato-networks-sase}, [Cisco Secure Access]{product=cisco-secure-access}, [Cloudflare One]{product=cloudflare-one}, [Netskope One]{product=netskope-one}, [Palo Alto Networks Prisma Access]{product=prisma-access}, [Zscaler]{product=zscaler-zero-trust-exchange} | Usually with software-defined WAN for a full SASE |
 | Open source building blocks | [Squid]{product=squid} as a forward proxy | For servers; no user-facing service edge |
+
+: Market examples of security service edge and forward proxies (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -823,6 +829,8 @@ tolerance applied throughout.
 | Apply the standard site template to acquired stores | Rebuild acquired store networks with the seven-segment template and enclave gateways | Network work in 40 stores within eight months |
 | Template plus validated point-to-point encryption terminals | Standard template and terminals using a validated point-to-point encryption solution, so card data is encrypted from the terminal to the provider | Terminal replacement cost in acquired stores; dependency on the provider's solution |
 
+: Options considered for segmenting the cardholder data environment
+
 **Outcome.** The retailer chose the third option. Acquired stores received the standard site template overnight,
 store by store, with enclave gateways and network access control using device certificates. Terminals in
 acquired stores were replaced with models in the provider's validated point-to-point encryption solution, already
@@ -853,7 +861,7 @@ weekly automated comparison of devices seen on terminal segments with the termin
 - [ ] All links, including private circuits, are encrypted and authenticated; partners integrate by API where
   possible.
 - [ ] Internet-facing services are behind WAAP and DDoS protection, with authenticated origins.
-- [ ] Domains are inventoried and locked, dangling records are detected, and [DMARC]{source=rfc-7489} is at reject.
+- [ ] Domains are inventoried and locked, dangling records are detected, and [DMARC]{source=rfc-9989} is at reject.
 - [ ] Server egress is denied by default, TLS inspection scope is documented, and outbound volumes are baselined.
 :::
 
@@ -867,7 +875,7 @@ weekly automated comparison of devices seen on terminal segments with the termin
   protect.
 - Edge protection, through WAF, WAAP and DDoS mitigation, filters malicious traffic before it
   reaches applications and APIs.
-- Domains, DNS and email are part of the organization's identity on the internet, and [DMARC]{source=rfc-7489}, DNS and
+- Domains, DNS and email are part of the organization's identity on the internet, and [DMARC]{source=rfc-9989}, DNS and
   domain controls protect them from spoofing and hijacking.
 - Egress control and inspection limit how malware receives commands and how stolen data leaves.
 
@@ -879,7 +887,7 @@ weekly automated comparison of devices seen on terminal segments with the termin
    internal networks (Section 11.2)?
 3. What are the trade-offs between always-on edge mitigation, on-demand scrubbing and own capacity
    for DDoS protection (Section 11.3)?
-4. What does each [DMARC]{source=rfc-7489} policy, from `p=none` to `p=reject`, assume about a domain's legitimate
+4. What does each [DMARC]{source=rfc-9989} policy, from `p=none` to `p=reject`, assume about a domain's legitimate
    senders (Section 11.4)?
 5. In segmenting the cardholder data environment, how did a signage player end up on the terminal
    segment, and which controls stopped it recurring (Section 11.6)?
@@ -892,8 +900,8 @@ weekly automated comparison of devices seen on terminal segments with the termin
   Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
 - Scarfone, K. and Hoffman, P. *Guidelines on Firewalls and Firewall Policy*. NIST Special
   Publication 800-41 Revision 1, 2009.
-- Kucherawy, M. and Zwicky, E. (eds.). *Domain-based Message Authentication, Reporting, and
-  Conformance (DMARC)*. IETF RFC 7489, 2015.
+- Herr, T. and Levine, J. (eds.). *Domain-Based Message Authentication, Reporting, and Conformance
+  (DMARC)*. IETF RFC 9989, May 2026 (obsoletes RFC 7489; reporting in RFC 9990 and RFC 9991).
 - Margolis, D., Risher, M., Ramakrishnan, B., Brotman, A. and Jones, J. *SMTP MTA Strict Transport
   Security (MTA-STS)*. IETF RFC 8461, 2018.
 - Rais, R., Morillo, C., Gilman, E. and Barth, D. *Zero Trust Networks: Building Secure Systems in

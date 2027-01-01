@@ -1,8 +1,12 @@
 digraph G {
  rankdir=LR;
- kri [label="8 KRIs"];
- card [class="focal", label="One-page scorecard"];
- ex [label="Annual ransomware\nexercise"];
- board [label="Board"];
- kri -> card -> board; ex -> board;
+ {rank=same; kri; scen; acc;}
+ kri [class="titled", label="8 key risk indicators\ne.g. paths to domain admin,\nphishing-resistant coverage,\nrecovery time"];
+ scen [class="titled", label="Top scenarios, quantified\nstore ransomware P90:\n€21M → €5M modelled,\n~€6M after delivery"];
+ acc [class="titled", label="Significant acceptances\nand decisions requested"];
+ card [class="focal titled", label="One-page scorecard\nevery six months,\npresented by CISO and chief architect"];
+ board [class="titled", label="Board risk committee\naccountable under NIS2"];
+ ex [class="titled", label="Full board\nannual training with a\nransomware exercise"];
+ ev [class="titled", label="Shared evidence store\nNIS2, PCI DSS and ISO 27001\nreporting tell one story"];
+ kri -> card; scen -> card; acc -> card; card -> board; ex -> board [style=dashed]; ev -> card [style=dashed];
 }

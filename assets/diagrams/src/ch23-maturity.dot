@@ -1,8 +1,0 @@
-digraph G {
- rankdir=LR;
- self [label="Self-assessment\nCSF profile"];
- ind [class="focal", label="Independent assessor\nevery 2nd year"];
- gaps [label="Prioritized gaps"];
- road [label="Roadmap"];
- self -> ind -> gaps -> road;
-}

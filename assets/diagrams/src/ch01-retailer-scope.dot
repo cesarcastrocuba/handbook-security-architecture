@@ -1,12 +1,12 @@
 digraph G {
- rankdir=TB;
+ rankdir=LR;
  subgraph cluster_svc { label="Six important business services";
   s1 [label="Online ordering"]; s2 [label="Store sales\nand payment"]; s3 [label="Click and collect"];
   s4 [label="Customer refunds"]; s5 [label="Store replenishment"]; s6 [label="Supplier payment"]; }
  subgraph cluster_estate { label="Estate in scope";
   st [label="180 stores"]; apps [label="~150 applications"];
   cloud [label="Cloud platforms"]; dc [label="Remaining data centre"]; }
- sec [class="focal", label="Security architecture scope\nprotect the services,\nnot only the systems"];
+ sec [class="focal titled", label="Security architecture scope\nprotect the services,\nnot only the systems"];
  s1 -> sec; s2 -> sec; s3 -> sec; s4 -> sec; s5 -> sec; s6 -> sec;
  sec -> st; sec -> apps; sec -> cloud; sec -> dc;
 }

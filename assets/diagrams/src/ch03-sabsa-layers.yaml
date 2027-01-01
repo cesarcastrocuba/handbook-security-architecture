@@ -1,0 +1,10 @@
+type: bands
+title: The SABSA layers
+alt: Five SABSA layers from contextual at the top to component at the base, with service management across all of them.
+across: "Service management: operations across all layers"
+items:
+  - {label: Contextual, text: "business view: what and why"}
+  - {label: Conceptual, text: attributes profile}
+  - {label: Logical, text: security services and policies}
+  - {label: Physical, text: mechanisms and platforms}
+  - {label: Component, text: products and tools}

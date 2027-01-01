@@ -321,6 +321,8 @@ The tiers differ in what triggers them and in how much of the practice's time ea
 | Tier 2 | Personal data, a new supplier or a new technology, without tier 1 triggers | Review at design | Short threat model and review record |
 | Tier 3 | None of the above | Self-service checklist | Completed checklist |
 
+: Risk tiers of initiatives and the engagement each receives
+
 **Why it is needed.** Treating every initiative the same either overloads the practice or makes reviews
 superficial. Tiering is the simplest lever to scale a practice without hiring.
 
@@ -569,6 +571,8 @@ Debt arrives from different sources, and each source has its natural moment for 
 | Changes in threats or regulation | Encryption that no longer meets a new requirement | A planned remediation item with a date |
 | Acquisitions | An acquired estate with different standards | Integration tranches, with bridging controls meanwhile |
 
+: Sources of security architecture debt and their natural repayment
+
 **Why it is needed.** Unrecorded debt is discovered by attackers or auditors. Recorded debt can be
 prioritized, funded and paid down.
 
@@ -681,6 +685,8 @@ time had risen to 3 weeks, and two integration projects had gone ahead without a
 | Hire more central reviewers | Add three security architects to the central team | Expensive and slow to hire; keeps the review bottleneck model |
 | Outsource reviews to a consultancy | Contract reviews per initiative | Loses knowledge of the estate; inconsistent decisions |
 | Federate with domain architects and champions | One chief and three domain security architects, champions in every team, paved roads | Takes a year to mature; relies on champions' quality |
+
+: Options considered for scaling the security architecture practice
 
 **Outcome.** The retailer chose federation. It appointed one of the two architects as chief security
 architect, hired two domain security architects and trained one of the acquired company's security

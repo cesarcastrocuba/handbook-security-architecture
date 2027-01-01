@@ -1,0 +1,8 @@
+type: steps
+title: From cryptographic discovery to agility
+alt: Four steps from discovery to a cryptographic inventory, prioritization by data lifetime and exposure, and crypto agility.
+items:
+  - {label: Discovery, text: "code, certificates, protocols, HSMs"}
+  - {label: Cryptographic inventory, text: CBOM}
+  - {label: Prioritize, text: "data lifetime, exposure"}
+  - {label: Crypto agility, text: configurable algorithms}

@@ -108,7 +108,7 @@ Where a framework, standard or protocol is named, the definition gives its role 
 | Risk appetite | The amount and type of risk an organization is willing to take, expressed in terms that guide design. | 4.1.4 |
 | SABSA | A business-driven method for security architecture that derives controls from business attributes across layers. | 3.1 |
 | SASE | Secure access service edge: networking and security services delivered together from the cloud. | 10.4.3 |
-| SBOM | Software bill of materials: an inventory of the components in a software product. | 19.1.5 |
+| SBOM | Software bill of materials: an inventory of the components in a software product. | 18.4.1 |
 | SCIM | System for Cross-domain Identity Management: the standard API for provisioning and deprovisioning accounts. | 7.3.5 |
 | Secrets manager | A service that stores, issues and rotates secrets, ideally as short-lived dynamic credentials. | 9.3.2 |
 | Security architecture | The design of the controls an organization relies on: which risks they treat, where they sit, how they depend on each other and how they are assured. | 1.1.1 |

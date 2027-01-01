@@ -1,0 +1,13 @@
+type: responsibility
+title: Zero trust maturity stages across pillars
+alt: The retailer's assessment and its two-year targets per pillar; identity, store networks and shared devices aim at advanced, data at initial.
+roles: [Assessed, Two-year target]
+key: {Traditional: stage 1 of 4, Initial: stage 2 of 4, Advanced: stage 3 of 4, Not set: no target in this plan}
+rows:
+  - {label: Identity and privileged access, cells: [Initial, Advanced]}
+  - {label: "Devices, shared", cells: [Traditional, Advanced]}
+  - {label: "Devices, laptops", cells: [Initial, Not set]}
+  - {label: "Networks, stores", cells: [Traditional, Advanced]}
+  - {label: "Networks, cloud", cells: [Initial, Not set]}
+  - {label: Applications, cells: [Initial, Not set]}
+  - {label: Data, cells: [Traditional, Initial]}

@@ -85,14 +85,14 @@ several providers — for example a partner's provider or a social login — and
 applications in one format. Synchronization between directories, with a declared direction and
 authority for each attribute.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples |
 | :--- | :--- |
 | Workforce identity provider | [Google Cloud Identity]{product=google-cloud-identity}, [JumpCloud]{product=jumpcloud}, [Microsoft Entra ID]{product=microsoft-entra-id}, [Okta Workforce Identity]{product=okta-workforce-identity}, [Ping Identity]{product=ping-identity}; [Keycloak]{product=keycloak} (open source) |
-| Customer identity (Chapter 8) | [Amazon Cognito]{product=amazon-cognito}, [Auth0]{product=auth0}, [Microsoft Entra External ID]{product=microsoft-entra-external-id}, Ping Identity; Keycloak, [Ory]{product=ory} (open source) |
+| Customer identity (Chapter 8) | [Amazon Cognito]{product=amazon-cognito}, [Auth0]{product=auth0}, [Microsoft Entra External ID]{product=microsoft-entra-external-id}, [Ping Identity]{product=ping-identity}; [Keycloak]{product=keycloak}, [Ory]{product=ory} (open source) |
 | Privileged access (Chapter 7) | [BeyondTrust]{product=beyondtrust}, [CyberArk]{product=cyberark}, [Delinea]{product=delinea}, [Teleport]{product=teleport}; [HashiCorp Vault]{product=hashicorp-vault} and [OpenBao]{product=openbao} for secrets |
 | Identity governance (Chapter 7) | [Omada]{product=omada}, [SailPoint]{product=sailpoint}, [Saviynt]{product=saviynt}; [Evolveum midPoint]{product=evolveum-midpoint} (open source) |
+
+: Market examples of identity services (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -238,6 +238,8 @@ Authenticators differ mainly in whether they resist phishing, as the table summa
 | Push approval | Fatigue attacks without number matching and context | No |
 | Smart card, security key or platform authenticator | Loss of the device; recovery design | Yes, when origin-bound |
 
+: Authenticators, their main weaknesses and phishing resistance
+
 **Why it is needed.** "Multi-factor" is not one level of security. A password and an SMS code stop
 password reuse but not a phishing proxy; a security key stops both. Designs that treat all multi-factor
 methods as equal leave the organization exposed to attacks that are now routine.
@@ -275,7 +277,7 @@ safely that is conveyed are different questions with different controls.
 ### 6.2.3 FIDO2, WebAuthn and Passkeys
 
 **Definition.** [FIDO2]{source=fido2-passkeys} is a set of specifications from the FIDO Alliance and the W3C — the Web
-Authentication ([WebAuthn]{source=w3c-webauthn-level-2}) API and the Client to Authenticator Protocol (CTAP) — for public-key
+Authentication ([WebAuthn]{source=w3c-webauthn-level-3}) API and the Client to Authenticator Protocol (CTAP) — for public-key
 authentication bound to the website or application origin; passkeys are FIDO credentials designed for
 everyday use.
 
@@ -446,6 +448,8 @@ The grants serve different clients, and two of them no longer belong in new desi
 | Implicit | Former browser clients | Discouraged by RFC 9700, omitted from OAuth 2.1 |
 | Resource owner password credentials | Former first-party clients | Discouraged by RFC 9700, omitted from OAuth 2.1 |
 
+: OAuth grants, their use and their status
+
 **Why it is needed.** Choosing the wrong grant is a design flaw that no implementation can fix. The
 implicit grant exposes tokens in browser history and logs; the password grant trains users to give
 passwords to applications. RFC 9700 collects a decade of lessons into current requirements.
@@ -489,7 +493,7 @@ that enforces it.
 
 ### 6.3.5 High-Assurance Profiles: FAPI 2.0
 
-**Definition.** The Financial-grade API (FAPI) 2.0 Security Profile, published by the OpenID Foundation, is
+**Definition.** The [FAPI 2.0 Security Profile]{source=fapi-2-0-security-profile} (Financial-grade API), published by the OpenID Foundation, is
 a hardened profile of OAuth 2.0 for APIs that need high security, such as open banking, payments and
 health data.
 
@@ -842,6 +846,8 @@ sales.
 | Migrate everything into the retailer's on-premises directory | Acquired users and applications join the existing domain; cloud directory synchronized from it | Carries legacy protocols and attack paths forward; cloud administration depends on on-premises domain |
 | One cloud identity provider, on-premises directory contained for legacy applications | Human resources drives one workforce identity; modern applications federate to the cloud provider; legacy applications stay on one remaining on-premises directory | Legacy applications need bridging; directory administrators need new skills |
 | Keep three directories behind a broker | Applications trust the broker; directories remain | Fast to implement; three places to create accounts and attackers to persist |
+
+: Options considered for consolidating the workforce directories
 
 **Outcome.** The retailer chose the second option. The human resources system became the single source
 for employees and the sponsor process for contractors, provisioning one identity per person with a stable

@@ -210,6 +210,8 @@ Each regulation reaches the retailer in a different role, as the table summarize
 | Cyber Resilience Act | Manufacturer of own-brand connected products; importer or distributor of others | Secure design, vulnerability handling, updates, conformity checks |
 | AI Act | Deployer and sometimes provider of AI systems | Duties by risk tier, including robustness and cybersecurity for high-risk systems |
 
+: Regulations that reach the retailer, its role and main duties
+
 **Why it is needed.** Retailers sell connected products, sometimes under their own brands, and use AI systems. Product regulation creates obligations in roles
 that security teams may not have considered.
 
@@ -266,6 +268,8 @@ The main reporting obligations differ in trigger, deadline and recipient, as the
 | CRA early warning | Actively exploited vulnerability or severe incident in an own-brand product | 24 hours from awareness | CSIRT coordinator and ENISA, through the single reporting platform |
 | CRA notification | Same | 72 hours from awareness | Same |
 | CRA final report | Same | 14 days after a corrective measure is available (vulnerability); one month after notification (incident) | Same |
+
+: Incident reporting obligations: trigger, deadline and recipient
 
 **Why it is needed.** A single incident can trigger several obligations with different timelines, authorities and thresholds. Working them out during the
 incident wastes the hours that the timelines allow.
@@ -634,6 +638,8 @@ adding work for engineering teams.
 | Governance, risk and compliance platform with manual uploads | Central platform where owners upload evidence per request | Centralizes storage but keeps manual collection |
 | Separate automation per regulation | Automate evidence for PCI DSS first, then NIS2 and others separately | Duplicated pipelines and inconsistent results across audiences |
 | One evidence model on controls as data | [OSCAL]{source=nist-oscal} catalogue and component definitions, continuous tests, immutable evidence store, audience views | Initial modelling effort and dependence on inventory quality |
+
+: Options considered for one evidence model across NIS2, suppliers and PCI DSS
 
 **Outcome.** The compliance lead chose one evidence model on controls as data. The control catalogue, with mappings to PCI DSS, NIS2 Article 21, ISO/IEC 27001 Annex A and the supplier
 register requirements, was expressed in OSCAL. The landing zone, identity platform, service templates, endpoint platform and store site template published component definitions declaring the

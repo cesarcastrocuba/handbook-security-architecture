@@ -1,0 +1,15 @@
+type: durations
+title: The recovery sequence measured in the second exercise
+alt: Identity, PKI and secrets, platforms and data, and applications recover in sequence in about 22 hours, inside the 24-hour objective; online ordering takes its first orders at hour 20.
+unit: h
+start: 0
+end: 24
+note: "Estimate before the vault: about five days"
+markers:
+  - {at: 20, label: First online orders (h 20), tone: accent}
+  - {at: 24, label: Objective 24 h}
+tasks:
+  - {id: identity, label: Identity, start: 0, end: 6}
+  - {id: pki, label: PKI and secrets, start: 6, end: 9, after: [identity]}
+  - {id: platforms, label: Platforms and data, start: 9, end: 16, after: [pki]}
+  - {id: apps, label: Applications, start: 16, end: 22, after: [platforms]}

@@ -1,9 +1,14 @@
 digraph G {
- rankdir=TB;
- att [label="Credential stuffing\nand phishing"];
- l1 [label="Edge bot management\nrate limits"];
- l2 [label="Breached-password check\nrisk-based step-up"];
- l3 [class="focal", label="Passkeys\nphishing-resistant sign-in"];
- l4 [label="Change monitoring\nemail, address, payment"];
- att -> l1 -> l2 -> l3 -> l4;
+ rankdir=LR;
+ {rank=same; acq; test; acc; mon;}
+ {rank=same; c1; c2; c3;}
+ acq [class="titled", label="Acquisition\nbreaches elsewhere,\nphishing, malware"];
+ test [class="titled", label="Testing\ncredential stuffing via\nresidential proxies"];
+ acc [class="titled", label="Access and persistence\nattacker adds email,\nphone or passkey"];
+ mon [class="titled", label="Monetization\npoints, stored cards to\nnew addresses, resale"];
+ acq -> test -> acc -> mon;
+ c1 [class="titled", label="Edge and sign-in\nbot detection, rate limits by\naccount, device and network,\nbreached-password screening"];
+ c2 [class="focal titled", label="Passkeys\ncannot be stuffed;\nrisk-based step-up"];
+ c3 [class="titled", label="Change monitoring\nnew address + large redemption\n+ email change within minutes"];
+ test -> c1 [dir=back, style=dashed, label=" blocks"]; acc -> c2 [dir=back, style=dashed, label=" no password\n to reuse"]; mon -> c3 [dir=back, style=dashed, label=" interrupts"];
 }

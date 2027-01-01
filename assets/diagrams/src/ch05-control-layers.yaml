@@ -1,0 +1,8 @@
+type: bands
+title: Control types as layers
+alt: Governance controls on top, then preventive, detective, and corrective and recovery controls.
+items:
+  - {label: Governance, text: "policy, roles, risk acceptance"}
+  - {label: Preventive, text: "identity, segmentation, hardening"}
+  - {label: Detective, text: "logging, monitoring, integrity checks"}
+  - {label: Corrective and recovery, text: "response, restore, rebuild"}

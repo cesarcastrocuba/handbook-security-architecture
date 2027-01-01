@@ -91,6 +91,7 @@ This catalogue collects the security patterns and anti-patterns that the chapter
 | Defending sign-in only | Controls concentrate on the login page while attackers who get through add their own email and passkey and redeem points unnoticed. | 8.2 |
 | Consent stored per channel | The app, the website and the marketing platform each keep their own consent flags, so a withdrawal in one channel is ignored in others. | 8.3 |
 | Isolation tested on the main screens only | Portals check the organization attribute on primary pages, while exports, search and reports query shared data without filters. | 8.4 |
+| Asking the wallet for everything | Requesting full name, address and date of birth to check an age throws away the main benefit. | 8.5 |
 | Passkeys with a password still behind them | Customers enrol passkeys but keep a password, and attackers stuff the password as before. | 8.5 |
 | Counting identities but not credentials | The inventory lists service accounts and their permissions but not how they authenticate, so a federated identity and one with a three-year-old static secret look the same. | 9.1 |
 | Loose federation trust policies | A cloud role trusts every token from the continuous integration issuer, so any project, branch or fork can assume production access. | 9.2 |
@@ -112,7 +113,7 @@ This catalogue collects the security patterns and anti-patterns that the chapter
 | Segmentation on paper | Diagrams show separate zones, but broad rules, management interfaces reachable from user networks or a forgotten "any to any" rule connect them. | 11.1 |
 | Trusting private circuits | Links rented from carriers are left unencrypted because they are "private", although traffic crosses provider infrastructure the organization does not control. | 11.2 |
 | Reachable origins | Applications sit behind the edge service, but their origin addresses are discoverable and accept traffic from anywhere, so attackers bypass every edge control. | 11.3 |
-| [DMARC]{source=rfc-7489} stuck at monitoring | A `p=none` policy is published and never progressed, so spoofed mail is still delivered while the organization believes it is protected. | 11.4 |
+| DMARC stuck at monitoring | A `p=none` policy is published and never progressed, so spoofed mail is still delivered while the organization believes it is protected. | 11.4 |
 | Servers with unrestricted internet access | Internal servers and cloud workloads can reach any external destination, so attackers download tools and upload data freely. | 11.5 |
 | Assuming the provider secures the configuration | Teams rely on the provider's certifications while leaving storage public, logging disabled or keys unmanaged on their side of the model. | 12.1 |
 | Logs in the same account as the workload | Audit logs are stored where the workload's administrators can delete them, so an attacker with those rights erases the trail. | 12.2 |
@@ -153,7 +154,7 @@ This catalogue collects the security patterns and anti-patterns that the chapter
 | Trusting values from the client | The basket total, discount or price is sent from the browser or app and accepted by the server, and attackers change it. | 17.5 |
 | Scanning OT like IT | An active vulnerability scan is pointed at a warehouse control network, a PLC crashes, the sorter stops, and logistics bans security from the site. | 18.1 |
 | A DMZ in name only | An OT DMZ is built, but firewall rules allow the warehouse management servers to reach the controllers directly "temporarily" for a project, and the rules remain. | 18.2 |
-| Assuming [P2PE]{source=pci-p2pe} removes all store obligations | Terminals are replaced, the P2PE listing is cited, and nobody follows the instruction manual: terminals are not inventoried, inspections lapse and repaired devices return without checks. | 18.3 |
+| Assuming P2PE removes all store obligations | Terminals are replaced, the P2PE listing is cited, and nobody follows the instruction manual: terminals are not inventoried, inspections lapse and repaired devices return without checks. | 18.3 |
 | Buying devices on features and price alone | A new camera, signage or refrigeration system is chosen by facilities without security requirements, and arrives with default passwords, no update mechanism and a cloud connector to the supplier. | 18.4 |
 | Applying IT incident response unchanged to OT | Responders isolate a distribution centre network during an incident without consulting operations, robots stop mid-aisle, and safety procedures are bypassed to clear them. | 18.5 |
 | One questionnaire for every supplier | A long questionnaire is sent to thousands of suppliers, the answers are filed unread, and the critical managed service provider with administrative access receives no more scrutiny than a catering contractor. | 19.1 |
@@ -164,7 +165,7 @@ This catalogue collects the security patterns and anti-patterns that the chapter
 | Security by system prompt | An assistant is told in its instructions never to reveal other customers' data or exceed refund limits, and those instructions are treated as controls. | 20.1 |
 | Indexing everything with a privileged account | A knowledge assistant is built by indexing the whole document store under a service account, and any employee can now ask it about salaries, acquisitions and investigations. | 20.2 |
 | Giving an agent the administrator's API | An agent is connected to an existing back-office API so that it "can do anything it needs", and a prompt injection in a customer message changes delivery addresses or issues refunds. | 20.3 |
-| Treating AI regulation as a legal project only | Legal classifies systems under the [AI Act]{source=eu-regulation-2024-1689}, while the logging, oversight and cybersecurity the Act requires are left for later, and the first high-risk deployment lacks the evidence it needs. | 20.4 |
+| Treating AI regulation as a legal project only | Legal classifies systems under the AI Act, while the logging, oversight and cybersecurity the Act requires are left for later, and the first high-risk deployment lacks the evidence it needs. | 20.4 |
 | Letting AI security tools act unchecked | A security assistant is allowed to disable accounts or isolate hosts automatically, and an attacker plants text in log data that persuades it to lock out administrators during an incident. | 20.5 |
 
 : Anti-patterns from Chapters 17–20
@@ -179,7 +180,7 @@ This catalogue collects the security patterns and anti-patterns that the chapter
 | Defining the minimum viable company in IT alone | Architects list the systems they consider critical, and the first real exercise shows that stores cannot open without a label printing service or a price file job nobody listed. | 21.4 |
 | Restore tests that use production | Backups are restored into an environment that can still reach the production directory, key service and secrets manager, so the test passes. | 21.5 |
 | Policies written for auditors | A long policy document restates every framework requirement, is approved once, and is never read by the engineers who must follow it. | 22.1 |
-| A separate compliance programme for each regulation | [NIS2]{source=eu-directive-2022-2555}, [PCI DSS]{source=pci-dss-4-0-1} and the [GDPR]{source=eu-regulation-2016-679} each get a project, a spreadsheet and an evidence request, and engineering teams answer the same questions three times. | 22.2 |
+| A separate compliance programme for each regulation | NIS2, PCI DSS and the GDPR each get a project, a spreadsheet and an evidence request, and engineering teams answer the same questions three times. | 22.2 |
 | Trusting green dashboards | Automated tests report all controls passing, but some tests check only a subset of systems, and others have stopped receiving data. | 22.3 |
 | Exceptions without end dates | An exception is approved "until the system is replaced", the replacement slips for years, and the register fills with permanent deviations nobody reviews. | 22.4 |
 | Reporting activity instead of risk | The board receives counts of blocked emails, training completions and patched servers, and cannot tell whether the organization is more or less exposed than last year. | 22.5 |

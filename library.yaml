@@ -17,7 +17,7 @@ references:
     - cis-controls-8-1
     - cloud-security-alliance-cloud-controls-matrix
     - fernandez-2013-security-patterns-practice
-    - freund-2014-measuring-managing-information
+    - freund-2025-measuring-managing-information
     - hubbard-2023-how-measure-anything
     - iso-iec-27002
     - iso-iec-27005
@@ -44,7 +44,10 @@ references:
     - fido2-passkeys
     - nist-sp-800-162
     - rfc-7643
+    - fapi-2-0-security-profile
     - jones-2020-oauth-2-0
+    - openid-connect-core
+    - saml-2-0
     - rfc-9700
     - madden-2020-api-security-action
     - meunier-2026-http-message-signatures
@@ -60,7 +63,7 @@ references:
     - siriwardena-2023-openid-connect-action
     - spiffe-spec
     - thorgersen-2023-keycloak-identity-access
-    - w3c-webauthn-level-2
+    - w3c-webauthn-level-3
     - eu-regulation-2024-1183
     - fbi-2025-north-korean-it-workers
     infrastructure-data-cryptography-and-privacy:
@@ -81,8 +84,8 @@ references:
     - iso-iec-27018
     - iso-iec-27701
     - iso-iec-31700-1
-    - rfc-7489
-    - luk-a-2018-kubernetes-action
+    - rfc-9989
+    - luksa-2026-kubernetes-action-second
     - rfc-8461
     - meyer-2026-when-malware-borrows
     - microsoft-2026-lessons-59-linux
@@ -140,8 +143,8 @@ references:
     - eu-regulation-2024-2847
     - nist-sp-800-82r3
     - vassilev-2025-adversarial-machine-learning
+    - walker-2026-php2shell-disclosure-unravels
     - wang-2026-who-pays-price
-    - watchtowr-2026-php2shell-php-remote
     - zalewski-2011-tangled-web-securing
     - zhang-2026-benchmarking-web-agent
     resilience-governance-and-measurement:
@@ -268,7 +271,7 @@ glossary:
         risk-appetite: 4.1.4
         sabsa: '3.1'
         sase: 10.4.3
-        sbom: 19.1.5
+        sbom: 18.4.1
         scim: 7.3.5
         secrets-manager: 9.3.2
         security-architecture: 1.1.1
@@ -323,7 +326,7 @@ further_reading:
     ch04:
     - iso-iec-27005
     - nist-sp-800-30r1
-    - freund-2014-measuring-managing-information
+    - freund-2025-measuring-managing-information
     - hubbard-2023-how-measure-anything
     - shostack-2014-threat-modeling-designing
     - tarandach-2020-threat-modeling-practical
@@ -358,7 +361,7 @@ further_reading:
     - eu-regulation-2016-679
     - siriwardena-2023-openid-connect-action
     - fido2-passkeys
-    - w3c-webauthn-level-2
+    - w3c-webauthn-level-3
     - edpb-2020-guidelines-05-2020
     - meunier-2026-http-message-signatures
     - agent-payments-protocol-ap2
@@ -380,7 +383,7 @@ further_reading:
     - stallings-2023-cryptography-network-security
     - pci-dss-4-0-1
     - nist-sp-800-41r1
-    - rfc-7489
+    - rfc-9989
     - rfc-8461
     - rais-2024-zero-trust-networks
     - owasp-core-rule-set
@@ -396,7 +399,7 @@ further_reading:
     ch13:
     - cis-benchmarks
     - nist-sp-800-190
-    - luk-a-2018-kubernetes-action
+    - luksa-2026-kubernetes-action-second
     - burns-2018-managing-kubernetes-operating
     - nsa-cisa-kubernetes-hardening-guide
     - nist-sp-800-88r2
@@ -441,7 +444,7 @@ further_reading:
     - pci-dss-4-0-1
     - react-team-2025-critical-security-vulnerability
     - php-group-2026-security-advisory-critical
-    - watchtowr-2026-php2shell-php-remote
+    - walker-2026-php2shell-disclosure-unravels
     - owasp-masvs
     ch18:
     - iec-62443
@@ -497,4 +500,4 @@ further_reading:
     - nist-sp-800-55v2
     - nist-csf-2
     - iso-iec-27004
-    - freund-2014-measuring-managing-information
+    - freund-2025-measuring-managing-information

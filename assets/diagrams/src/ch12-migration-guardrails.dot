@@ -1,13 +1,15 @@
 digraph G {
- rankdir=LR;
- app [label="Wave-2 application\n31 in the wave"];
- pre [label="Preventive guardrails\n21 inherited + 3 policies"];
- det [label="Detective guardrails\n52 rules, 18 auto-remediated"];
+ rankdir=TB;
+ app [class="titled", label="Wave-2 application\n31 in the wave"];
+ pre [class="titled", label="Preventive guardrails\n21 inherited\n+ 3 policies"];
+ det [class="titled", label="Detective guardrails\n52 rules,\n18 auto-remediated"];
  fit [shape=diamond, label="Fits one of\nthree patterns?"];
- pat [class="focal", label="Pattern template\nno individual review"];
- exc [label="Exception with owner\nand expiry, or threat model"];
- tm [label="Full threat models\npricing engine +\n2 personal-data apps"];
+ pat [class="focal titled", label="Pattern template\nno individual\nreview"];
+ exc [label="Exception with\nowner and expiry,\nor threat model"];
+ tm [class="titled", label="Full threat models\npricing engine +\n2 personal-data apps"];
  lz [label="Migrated-workload\norganizational unit"];
  app -> fit; fit -> pat [label=" yes"]; fit -> exc [label=" no"];
+ {rank=same; pre; lz; det;}
+ {rank=same; pat; exc; tm;}
  pat -> lz; exc -> lz; tm -> lz; pre -> lz; det -> lz;
 }

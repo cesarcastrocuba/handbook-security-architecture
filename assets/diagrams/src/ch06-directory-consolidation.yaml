@@ -1,0 +1,19 @@
+type: before-after
+title: Consolidating three workforce directories
+alt: Before, three directories and two identity providers joined by 11 trust and synchronization relationships and about 16,500 identities; after 23 months, one cloud identity provider fed by HR, about 13,900 identities, 108 applications federated, 24 legacy applications on one retained directory and 18 retired.
+before:
+  label: "Before: three directories"
+  items:
+    - {label: Retailer directory, text: on premises}
+    - {label: Acquired company directory, text: on premises}
+    - {label: Cloud directory, text: office SaaS}
+    - {label: 11 relationships, text: "trust and synchronization, two of them two-way"}
+    - {label: "~16,500 identities"}
+after:
+  label: "After 23 months: one identity provider"
+  items:
+    - {label: Cloud identity provider, text: HR-driven workforce identity}
+    - {label: "~13,900 identities", text: "2,600 duplicates and orphans removed"}
+    - {label: 108 applications, text: federated through OIDC or SAML}
+    - {label: 24 legacy applications, text: on the retained directory}
+    - {label: 18 applications retired}

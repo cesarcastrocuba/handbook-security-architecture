@@ -66,6 +66,8 @@ The customer's share of responsibility shrinks as the service model rises, but n
 | Configuration of security features | Customer | Customer | Customer |
 | Identities, access and data | Customer | Customer | Customer |
 
+: Shared responsibility by cloud service model
+
 **Why it is needed.** Customers who believe "the cloud is secure" leave storage public, keys unrotated and
 logs disabled. Providers secure their part well; the customer's part is where breaches happen.
 
@@ -157,14 +159,14 @@ labelled examples. [CIS Benchmarks]{source=cis-benchmarks} for cloud platforms (
 The large providers publish their own security reference architectures and benchmarks. They play
 the role that well-architected frameworks play for the whole workload.
 
-**Market examples (as of December 2026).**
-
 | Provider or body | Reference architecture | Benchmark or control set |
 | :--- | :--- | :--- |
-| Amazon Web Services | AWS Security Reference Architecture | AWS Foundational Security Best Practices |
-| Center for Internet Security | Not applicable | CIS Benchmarks for each major cloud platform |
-| Google Cloud | Enterprise foundations blueprint | Security foundations guidance and Security Command Center findings |
-| Microsoft | Microsoft Cybersecurity Reference Architectures (MCRA) | Microsoft cloud security benchmark |
+| Amazon Web Services | [AWS Security Reference Architecture]{source=amazon-web-services-aws-security-reference} | AWS Foundational Security Best Practices |
+| Center for Internet Security | Not applicable | [CIS Benchmarks]{source=cis-benchmarks} for each major cloud platform |
+| Google Cloud | [Enterprise foundations blueprint]{source=google-cloud-enterprise-foundations-blueprint} | Security foundations guidance and [Security Command Center]{product=google-security-command-center} findings |
+| Microsoft | [Microsoft Cybersecurity Reference Architectures]{source=microsoft-microsoft-cybersecurity-reference} (MCRA) | Microsoft cloud security benchmark |
+
+: Market examples of cloud reference architectures and benchmarks (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -579,6 +581,8 @@ A cloud-native application protection platform combines capabilities that answer
 | Kubernetes posture management | Are clusters and their workloads configured safely? |
 | Attack path analysis | Which combinations of findings lead to sensitive data? |
 
+: Capabilities of a cloud-native application protection platform
+
 **Why it is needed.** Individual findings are numerous and mostly low risk on their own. A vulnerability on an
 internal workload with no permissions is far less urgent than the same vulnerability on an exposed workload
 with access to customer data. Correlation shows the difference.
@@ -778,8 +782,9 @@ Choose the key control model for a sensitive data class in cloud.
 
 **Context and constraints.** The reference retailer's cloud strategy targeted 75% of workloads in cloud within
 three years, up from 35%, together with the exit from its owned data centre. The first wave had moved seven applications. The second
-migration wave covered 31 applications, including the ERP's reporting components, the pricing engine and
-several customer-facing services. The landing zone existed, with 42 accounts organized into a hierarchy, but its
+migration wave covered 31 applications: test and development systems, internal applications such as the
+pricing engine, and the first SaaS cut-overs; customer-facing services, store replenishment and the ERP
+followed in later waves. The landing zone existed, with 42 accounts organized into a hierarchy, but its
 guardrails had been designed for new cloud-native development rather than for migrated applications with legacy
 dependencies. The security architecture practice had eight weeks before the first migrations, and migration teams
 were under pressure to meet the data centre exit schedule. Two of the applications handled personal data at scale,
@@ -792,6 +797,8 @@ and one, the pricing engine, was a crown jewel.
 | Security review per application | Each migration reviewed individually before cut-over | Slow; inconsistent results; bottleneck for 31 applications |
 | Migrate first, harden later | Lift and shift into existing accounts, then apply controls after migration | Exposure during and after migration; hardening rarely completed |
 | Guardrails as a migration product | Preventive policies, detective rules with auto-remediation and migration patterns, with review only for exceptions and crown jewels | Up-front design effort; policies may block legacy designs |
+
+: Options considered for security in the second migration wave
 
 **Outcome.** The retailer chose guardrails as a migration product. A new organizational unit for migrated
 workloads inherited the 21 preventive policies and added three: no public IP addresses on virtual machines, no

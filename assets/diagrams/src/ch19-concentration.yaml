@@ -1,0 +1,10 @@
+type: bars
+title: Concentration of important business services on few providers
+alt: All six important business services depend on the workforce identity provider, four on the primary cloud and three on the managed network provider; one file transfer product serves 11 critical suppliers.
+unit: services
+scale: 6
+note: "Also: one managed file transfer product serves 11 critical suppliers."
+bars:
+  - {label: Workforce identity provider, value: 6, highlight: true}
+  - {label: Primary cloud, value: 4}
+  - {label: Managed network provider, value: 3}

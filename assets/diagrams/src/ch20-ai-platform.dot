@@ -1,9 +1,15 @@
 digraph G {
- rankdir=LR;
- apps [label="AI applications"];
- gw [class="focal", label="Model gateway\napproved models,\nguardrails, logging"];
- ret [label="Curated retrieval\nindexes per audience"];
+ rankdir=TB;
+ compound=true;
+ apps [class="titled", label="AI applications\n9 unapproved tools found:\napproved or replaced"];
+ gw [class="focal titled", label="Model gateway\napp authentication, routing by data class,\nguardrails, budgets, logging"];
+ direct [class="titled", label="Direct external AI access\nrouted through the gateway\nor blocked"];
+ models [class="titled", label="3 approved models\nopen model files scanned,\nhashes recorded"];
+ subgraph cluster_ret { label="Curated retrieval, permission-aware";
+  {rank=same; rc; rs; rcc;}
+  rc [label="Customers"]; rs [label="Store staff"]; rcc [label="Contact centre"];
+ }
  eval [label="Evaluation and\nred teaming"];
- models [label="3 approved models"];
- apps -> gw -> models; gw -> ret; eval -> gw [style=dashed];
+ apps -> gw -> models; gw -> rs [lhead=cluster_ret]; direct -> gw [style=dashed]; eval -> gw [style=dashed];
+ {rank=same; apps; direct;}
 }

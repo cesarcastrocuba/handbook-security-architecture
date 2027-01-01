@@ -1,7 +1,12 @@
 digraph G {
  rankdir=LR;
- saas [class="focal", label="High-tier SaaS"];
- sso [label="SSO and SCIM"]; sspm [label="Posture management\n(SSPM)"];
- log [label="Logs to SOC"]; bkp [label="Independent backups"];
- sso -> saas; sspm -> saas; saas -> log; saas -> bkp;
+ disc [class="titled", label="Discovery: 63 shadow SaaS services\n22 sanctioned, 29 replaced,\n12 blocked"];
+ saas [class="focal titled", label="High-tier SaaS\ne.g. collaboration suite, HR platform"];
+ sso [class="titled", label="SSO and SCIM\nmandatory in\nhigh-tier contracts"];
+ sspm [class="titled", label="Posture management\nbaselines and drift\nfor the 12 largest"];
+ integ [class="titled", label="Connected apps\n96 of 140 user-approved\nintegrations revoked"];
+ {rank=same; log; bkp;}
+ log [class="titled", label="Audit logs\nto the SOC"];
+ bkp [class="titled", label="Independent backups\ncollaboration suite\nand HR platform"];
+ disc -> saas; sso -> saas; sspm -> saas; integ -> saas; saas -> log; saas -> bkp;
 }

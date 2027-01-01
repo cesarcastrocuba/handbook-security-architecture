@@ -1,0 +1,111 @@
+# The catalog appendices generated from the chapters by `handbookforge catalogs` (HF-DEC-008).
+chapters: manuscript/chapters/ch*.qmd
+appendices:
+- output: manuscript/appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  heading: Appendix E — Security Pattern and Anti-Pattern Catalog
+  prefix: E
+  intro: 'This catalogue collects the security patterns and anti-patterns that the chapters describe. A pattern
+    is a proven solution to a recurring security problem in a context, with known consequences; an anti-pattern
+    is a solution that looks reasonable but repeatedly leads to failure (Sections 5.5.1 and 5.5.3). E.1 lists the
+    core patterns the reference retailer turned into paved roads. E.2 to E.6 list, part by part, the anti-patterns
+    named in each section''s Common Pitfall, with what goes wrong; the section cited gives the remedy. E.7 explains
+    how to use and maintain the catalogue.
+
+
+    **Using the catalogue.** Start from the problem, not from the pattern name: find the patterns that address the
+    threat or requirement in front of you, read the section cited for the conditions and consequences, and prefer
+    the pattern that a platform already implements as a paved road (Section 5.5.4). When a review finds an anti-pattern,
+    name it with the term used here, so that the finding links to its remedy and the practice can count recurrences.
+    Broader solution-level catalogues are in the *Solutions Architecture Handbook*''s Appendices H and I; the *Enterprise
+    Architecture Handbook*''s Appendix E lists enterprise patterns.'
+  blocks:
+  - patterns: publishing/pattern-catalog.yaml
+    columns:
+    - Pattern
+    - Problem it solves
+    - Solution in brief
+    - Section
+    caption: Core security patterns
+  - callout: Common Pitfall
+    entry: name-rest
+    group: part
+    title: Anti-Patterns in {part}
+    columns:
+    - Anti-pattern
+    - What goes wrong
+    - Section
+    caption: Anti-patterns from Chapters {first}–{last}
+    parts:
+    - title: Part I — Foundations and Practice
+      chapters:
+      - 1
+      - 5
+    - title: Part II — Identity and Trust
+      chapters:
+      - 6
+      - 10
+    - title: Part III — Infrastructure and Data
+      chapters:
+      - 11
+      - 16
+    - title: Part IV — Applications, Ecosystems and Emerging Domains
+      chapters:
+      - 17
+      - 20
+    - title: Part V — Resilience, Governance and Assurance
+      chapters:
+      - 21
+      - 23
+  outro: '## {next} Using the Catalogue in Practice
+
+
+    **Grow it from evidence.** The reference retailer started with 22 patterns, 9 paved roads and 8 anti-patterns
+    chosen from its own review history and incidents (Section 5.5). A problem solved the same way three times in
+    the design authority is a candidate pattern; a pattern that is rarely used or often departed from is a candidate
+    for revision. Anti-patterns that recur in reviews or exceptions point to a missing pattern or paved road (Section
+    22.4.5).
+
+
+    **Pair every anti-pattern with its replacement.** Forbidding an anti-pattern without a workable alternative
+    produces non-compliance or a worse workaround. Each entry in E.2 to E.6 points to a section that describes the
+    replacement, and the standard that forbids an anti-pattern should name the pattern that replaces it and how
+    to migrate (Section 5.5.3).
+
+
+    **Make the pattern the default.** A pattern delivers most value when a platform implements it, so that teams
+    inherit it instead of building it: the landing zone implements guardrails, the service templates implement authentication
+    and authorization, the site template implements zones and the enclave gateway (Sections 5.5.4, 12.2 and 17.1.3).
+    The review then checks that the paved road is used, not how the pattern was built.
+
+
+    **Keep it short and owned.** A catalogue of hundreds of patterns is as unusable as none. Each pattern needs
+    an owner, a version and a review date, and the catalogue is reviewed at least once a year together with the
+    reference architectures that use it (Sections 3.5.5 and 5.5.5).
+
+    '
+- output: manuscript/appendices/appendix-f-decision-catalog.qmd
+  heading: Appendix F — Decision Catalog
+  prefix: F
+  intro: 'This catalogue lists the recurring security architecture decisions from the Decision & Trade-off callouts
+    of each chapter, with the options the chapter compares. It is meant as a starting point for a decision record:
+    find the decision, read the options and the conditions in the section listed, and record the choice with its
+    context, consequences and review date. The section each entry points to gives the conditions for choosing each
+    option and its consequences.
+
+
+    **Using the catalogue.** Most security architecture decisions recur: where to place the practice, which authentication
+    method to require for a population, how to deploy a policy engine, which key model to use for a data store,
+    how far to isolate a recovery environment. Treating them as recurring decisions with known options shortens
+    debates and makes the choice explicit. Where the organization has already decided, record the decision once,
+    with its scope and review date, and cite it in security briefs instead of reopening it (Section 2.4.4). The
+    worked example of each chapter (Table A.2) shows one of these decisions taken for the reference retailer, with
+    the alternatives considered and what went wrong. Enterprise-level decisions are catalogued in the *Enterprise
+    Architecture Handbook*''s Appendix F and solution-level decisions in the *Solutions Architecture Handbook*''s
+    Appendix J.'
+  callout: Decision & Trade-off
+  entry: decision
+  columns:
+  - Decision
+  - Options compared
+  - Section
+  caption: Decisions from Chapter {number}

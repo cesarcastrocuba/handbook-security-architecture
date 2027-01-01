@@ -223,6 +223,8 @@ The reference model places each kind of system at a level, with a demilitarized 
 | Field | Sensors and actuators | Reached only from the control level |
 | Safety | Safety instrumented systems | Separated from control systems |
 
+: OT reference model levels with retail and logistics examples
+
 **Why it is needed.** Direct connections from enterprise systems to controllers are the most common path by which IT incidents become OT incidents.
 
 The DMZ principle — every flow ends in the DMZ and a new one starts from it — is simple and effective. A warehouse management system sends orders to a
@@ -423,6 +425,8 @@ Procurement requirements come from different sources depending on the kind of de
 | IEC 62443-2-4 | Integrators and service providers | Secure integration and maintenance practices |
 | EU Cyber Resilience Act | Manufacturers of products with digital elements | Vulnerability handling and security updates; full application from December 2027 |
 | The organization's contract | Every supplier | Defined support period, SBOM, remedies when support ends early |
+
+: Sources of security requirements for procuring devices
 
 **Why it is needed.** A device without update capability or with a two-year support period, installed for ten years, becomes an unpatchable liability.
 
@@ -642,6 +646,8 @@ outside peak season.
 | Bring automation under IT standards | Join OT systems to the corporate domain, endpoint tools and IT patching | Unsafe for controllers; voids integrator support; IT incidents reach OT |
 | Air-gap the automation | Disconnect automation from all other networks, with manual data transfer | Operations need continuous order flow; manual transfer is impractical |
 | Zones and conduits with target security levels | [IEC 62443]{source=iec-62443} zones, OT DMZ, brokered flows, sanctioned supplier access, monitoring, offline backups and manual fallback | Requires integrator cooperation, staged migration and ongoing conduit governance |
+
+: Options considered for securing warehouse automation
 
 **Outcome.** The retailer chose zones and conduits, with target SL 2 for supervisory and robot fleet zones and SL 3 for the sorter and storage control zones. The integrator was
 contracted to implement the design under IEC 62443-2-4 obligations. The site template's six zones were built behind an OT DMZ: orders from the warehouse management system passed

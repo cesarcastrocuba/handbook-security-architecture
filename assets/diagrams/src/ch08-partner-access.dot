@@ -1,8 +1,15 @@
 digraph G {
- rankdir=LR;
- partner [label="Marketplace seller\nor partner"];
- fed [label="Partner IdP\nfederation"];
- gw [class="focal", label="Partner API gateway\nscoped tokens,\nquotas"];
- api [label="Catalogue, orders,\nstock APIs"];
- partner -> fed -> gw -> api;
+ rankdir=TB;
+ {rank=same; fed; plat; cli;}
+ org [class="titled", label="Partner organization record\nlinked to contract and risk record;\nits status drives every user's access"];
+ fed [class="titled", label="Large partners\nfederation, OIDC or SAML,\nassurance in the contract"];
+ plat [class="titled", label="Small partners\npartner identity platform,\nphishing-resistant for\nsensitive functions"];
+ cli [class="titled", label="System integration\nAPI clients, private-key\nJWT or mutual TLS"];
+ adm [class="titled", label="Partner administrators\nassign users within the\npartner's entitlement ceiling"];
+ gw [class="focal titled", label="Partner API gateway\nscoped tokens with the\norganization attribute, quotas"];
+ api [class="titled", label="Catalogue, orders, stock APIs\norganization checked on every\nrequest, exports included"];
+ org -> fed; org -> plat; org -> cli;
+ {rank=same; gw; adm;}
+ org -> adm [style=dashed];
+ fed -> gw; plat -> gw; cli -> gw; gw -> api;
 }

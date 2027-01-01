@@ -137,6 +137,8 @@ Each testing technique finds a different class of weakness at a different point 
 | Penetration testing | Chained and design weaknesses | Tier 1 applications and significant changes |
 | Abuse-case tests | Business logic abuse | With the features they protect |
 
+: Application security testing techniques compared
+
 **Why it is needed.** Each technique finds different weaknesses. Static analysis misses authorization flaws; penetration tests are too infrequent
 for weekly releases.
 
@@ -161,6 +163,8 @@ Two labelled examples show how little time there is.
 | :--- | :--- | :--- |
 | React Server Components, December 2025 | One request could run code on the server without sign-in. Applications could be affected even if they had no server functions of their own | Teams must know what the framework adds |
 | PHP, October 2026 | Two critical flaws that could let an attacker run code without sign-in. Limited details leaked a day before the release, which was brought forward, and attacks were seen on the day of the release | The first patch window is measured in hours |
+
+: Labelled examples of flaws below the application
 
 **Why it is needed.** Input validation, authorization and careful code do not help if the flaw is triggered before they run. What helps is the design around
 the process. If the process can read one database and reach two addresses, the attacker cannot easily go further. They still hold everything that passes
@@ -219,6 +223,8 @@ The exposure classes differ in who calls the API and in the controls each needs,
 | Partner | Suppliers, marketplaces, carriers | Mutual TLS or private-key JWT, scoped tokens | Over-broad scopes, contractual limits |
 | Internal | Other services of the organization | Workload identity, mutual TLS | Lateral movement, implicit trust |
 | Administrative | Operators and support tools | Phishing-resistant authentication, privileged paths | Privilege abuse, exposure to the internet |
+
+: API exposure classes and the controls each needs
 
 **Why it is needed.** Unknown APIs are unprotected APIs. Improper inventory management is one of the [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023} risks, and old
 versions left running are a common route for attackers.
@@ -441,6 +447,8 @@ another name.
 | Code in the app or browser | Only made harder to read | Assume that it is public |
 | Requests to the API | No | Authorize each one on the server |
 | Name, logo, texts and layout | Legally, not technically | Register the brand and monitor for copies |
+
+: What a mobile application can and cannot protect, and the decision for each
 
 The [Mobile Application Security Verification Standard]{source=owasp-masvs} groups the measures that raise the effort under resilience: checking the platform, detecting changes,
 and making static and dynamic analysis harder. They are an addition for applications with a real reason, such as payment or paid content. They do not replace
@@ -712,6 +720,8 @@ through the tag manager without a release. The change had to keep conversion sta
 | Monitoring only | Keep all scripts and add a commercial script-monitoring service | Detects changes but does not reduce the attack surface |
 | Isolate and control the payment page | Separate payment page with minimal scripts, strict CSP, inventory, integrity checks and change detection | Requires checkout redesign and ongoing governance of scripts |
 
+: Options considered for controlling payment-page scripts
+
 **Outcome.** The retailer chose to isolate and control the payment page. The payment step became a separate page type, served by the checkout
 backend-for-frontend, with no tag manager and only scripts needed for payment: the retailer's checkout bundle, the provider's hosted-fields and 3-D Secure
 scripts, fraud device fingerprinting and consent management, nine in total. A nonce-based CSP restricted scripts, frames and connections, ran in report-only mode
@@ -788,7 +798,8 @@ added synthetic tests for challenge flows with test cards from several issuers, 
   2025.
 - PHP Group. "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now".
   php.net, 21 October 2026.
-- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
+- Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget, 22
+  October 2026.
 - OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE.
   OWASP, current version.
 

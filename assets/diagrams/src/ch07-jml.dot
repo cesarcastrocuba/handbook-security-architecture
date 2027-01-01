@@ -1,8 +1,8 @@
 digraph G {
  rankdir=LR;
- hr [label="HR system\nauthoritative"];
- iga [class="focal", label="Identity governance\nroles, approvals,\ncertifications"];
- j [label="Joiner\nbirthright access"]; m [label="Mover\nremove old access"]; l [label="Leaver\nrevoke same day"];
- apps [label="Applications\nSCIM provisioning"];
+ hr [class="titled", label="HR system\nauthoritative"];
+ iga [class="focal titled", label="Identity governance\nroles, approvals,\ncertifications"];
+ j [class="titled", label="Joiner\nbirthright access"]; m [class="titled", label="Mover\nremove old access"]; l [class="titled", label="Leaver\nrevoke same day"];
+ apps [class="titled", label="Applications\nSCIM provisioning"];
  hr -> iga; iga -> j; iga -> m; iga -> l; j -> apps; m -> apps; l -> apps;
 }

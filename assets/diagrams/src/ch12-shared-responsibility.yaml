@@ -1,0 +1,10 @@
+type: responsibility
+title: What always stays with the customer across service models
+alt: The customer always runs data, identities and access configuration; from IaaS to PaaS to SaaS the provider takes the operating system, the runtime and the application.
+roles: [IaaS, PaaS, SaaS]
+key: {Customer: runs it, Provider: runs it}
+rows:
+  - {label: "Data, identities, access configuration", cells: [Customer, Customer, Customer]}
+  - {label: Application and its configuration, cells: [Customer, Customer, Provider]}
+  - {label: OS and network configuration, cells: [Customer, Provider, Provider]}
+  - {label: Physical hosts and network, cells: [Provider, Provider, Provider]}

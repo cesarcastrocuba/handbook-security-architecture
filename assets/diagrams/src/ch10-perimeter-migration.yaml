@@ -1,0 +1,9 @@
+type: steps
+title: Phased migration from a perimeter model
+alt: Five phases from protect surfaces chosen from the crown jewels to mapped flows, policies in audit mode, enforcement and retirement of the VPN and broad network rules.
+items:
+  - {label: Protect surfaces, text: from the crown jewels}
+  - {label: Map transaction flows}
+  - {label: Policies in audit mode}
+  - {label: Enforce, text: by user group and application risk}
+  - {label: Retire the VPN, text: and broad network rules}

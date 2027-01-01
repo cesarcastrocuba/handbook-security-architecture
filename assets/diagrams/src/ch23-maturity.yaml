@@ -1,0 +1,8 @@
+type: cycle
+title: The maturity assessment cycle
+alt: A self-assessment against the CSF profile, an independent assessor every second year, prioritized gaps and the roadmap, which leads to the next self-assessment.
+items:
+  - {label: Self-assessment, text: CSF profile}
+  - {label: Independent assessor, text: every second year}
+  - {label: Prioritized gaps}
+  - {label: Roadmap, text: then assess again}

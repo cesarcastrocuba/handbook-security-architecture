@@ -78,6 +78,8 @@ Assessment effort grows with the tier, as the table summarizes.
 | High | Review of independent assurance | Assurance reports and certifications |
 | Critical | Technical review, architecture walkthrough and testing | Assurance reports, test results, attack surface checks |
 
+: Third-party assessment effort by tier
+
 **Why it is needed.** Long questionnaires sent to every supplier produce volumes of unverified answers. Proportionate assessment produces fewer,
 more reliable conclusions where they matter.
 
@@ -437,6 +439,8 @@ Each kind of assurance report covers something different, and each needs its own
 | PCI DSS attestation | Service providers handling card data | Services covered and date |
 | Cloud-specific schemes | Cloud services | Services and regions covered |
 
+: Assurance reports, what they cover and what to check before relying on them
+
 **Why it is needed.** Reports are only useful if read. A certificate whose scope excludes the service in use, or a report with significant exceptions, provides little assurance.
 
 Complementary user entity controls are the most overlooked part of a SOC 2 report. They list controls the provider expects the customer to operate, such as reviewing user access or securing
@@ -608,6 +612,8 @@ before closing.
 | Full connection on Day 1 | Join networks and create a two-way directory trust at closing | Any compromise of the acquired estate spreads immediately |
 | No connection until tranche 2 | Keep the estates separate for six months | Blocks collaboration and finance reporting the business needs |
 | Day-1 baseline with a connection zone | Pre-staged baseline controls, detection first, minimal flows through a connection zone, widened as checks pass | Requires pre-closing preparation and a dedicated Day-1 team |
+
+: Options considered for Day-1 security of the acquired chain
 
 **Outcome.** The acquirer chose the Day-1 baseline with a connection zone. Before closing, it pre-staged endpoint detection licences and packages, a log collector for the acquired estate, an incident
 response retainer covering both organizations and a Day-1 runbook agreed with the target's security team under the deal's clean-team rules. The external assessment had found 14 internet-exposed services,

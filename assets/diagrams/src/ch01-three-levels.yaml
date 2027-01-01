@@ -1,0 +1,10 @@
+type: pyramid
+title: Security architecture at enterprise, solution and software level
+alt: Enterprise security architecture at the top, solution security architecture in the middle and software security architecture at the base, with what each level sends to the next.
+items:
+  - label: Enterprise
+    text: "Principles, shared services, zone model, target profile. Sends standards and reusable services down; receives exceptions and debt."
+  - label: Solution
+    text: "Threat model, control allocation, trust boundaries per solution. Sends security requirements and patterns down."
+  - label: Software
+    text: "Authentication, authorization, secrets and input handling in code. Sends design feedback up."

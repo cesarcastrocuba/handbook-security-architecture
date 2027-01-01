@@ -1,0 +1,141 @@
+# Core security patterns of Appendix E.1 (HF-DEC-008). `section` lists where each pattern is discussed;
+# handbookforge checks that one of them names it (`match` overrides the name to look for).
+Core Security Patterns:
+- name: Central authenticator
+  problem: Each application authenticates users its own way
+  solution: One identity provider issues assertions and tokens; applications federate
+  section: 6.1.2, 6.3
+  match: identity provider
+- name: Phishing-resistant sign-in
+  problem: Passwords and one-time codes are phished and replayed
+  solution: Passkeys or security keys bound to the origin, by role and assurance level
+  section: 6.2.3
+  match: phishing-resistant
+- name: Back end for front end
+  problem: Tokens stored in the browser can be stolen by scripts
+  solution: A server-side component holds tokens; the browser holds only a secure session cookie
+  section: 6.4.5
+- name: Token exchange per hop
+  problem: A user token is replayed by any service in a chain
+  solution: Each hop exchanges the token for one restricted to the next audience
+  section: 6.3.4
+  match: token exchange
+- name: Externalized authorization
+  problem: Authorization logic is scattered and inconsistent
+  solution: Policy decision points evaluate versioned policies; services enforce decisions
+  section: '7.2'
+- name: Just-in-time privilege
+  problem: Standing administrator rights are stolen and abused
+  solution: Eligible roles activated for a limited time against a ticket or approval
+  section: 7.4.4
+  match: just-in-time
+- name: Privileged access workstation
+  problem: Administrators work from devices exposed to phishing
+  solution: Dedicated, hardened devices for each privilege tier
+  section: 7.4.2
+- name: Break-glass access
+  problem: Emergency access fails when the normal path is down
+  solution: Sealed credentials with a two-person rule, alerting and regular exercises
+  section: 7.4.5
+- name: Supplier access through a zero trust gateway
+  problem: VPNs give suppliers broad network reach
+  solution: Named accounts, per-application access, approval and session recording
+  section: 7.5.3
+  match: supplier
+- name: Step-up authentication
+  problem: One authentication strength for all actions
+  solution: Stronger or fresher authentication for risky actions
+  section: 6.2.4, 8.2.4
+- name: Platform-issued workload identity
+  problem: Services authenticate with long-lived secrets
+  solution: Identities attested by the platform and federated to clouds and services
+  section: '9.2'
+- name: Secrets broker with short-lived credentials
+  problem: Static secrets leak and are never rotated
+  solution: Credentials issued on demand with short lifetimes and automatic rotation
+  section: 9.3.2
+  match: dynamic secret
+- name: Delegated agent credentials
+  problem: AI agents act with broad service rights
+  solution: Agents act on behalf of a user with scoped, short-lived tokens through a tool gateway
+  section: 9.5.2, 20.3.2
+  match: delegat
+- name: Policy decision and enforcement points
+  problem: Trust decided once at the network edge
+  solution: Per-request decisions on identity, device and context signals
+  section: '10.1'
+  match: policy decision point
+- name: Enclave gateway for sites
+  problem: Stores depend on the central network to trade
+  solution: A local enforcement point per site with cached policy for offline operation
+  section: 10.6, 18.3.5
+  match: enclave gateway
+- name: Zones and allowed flows
+  problem: A flat network lets a compromise spread
+  solution: Zones by risk and function with default-deny flows between them
+  section: '11.1'
+  match: allowed flow
+- name: Secure API gateway
+  problem: APIs exposed without consistent controls
+  solution: All external and partner APIs pass a gateway that authenticates, validates and limits
+  section: 17.2.2
+  match: API gateway
+- name: Egress proxy
+  problem: Compromised workloads reach any destination
+  solution: Default-deny egress with named destinations per workload
+  section: '11.5'
+  match: egress
+- name: Landing zone guardrails
+  problem: Cloud teams can create insecure resources
+  solution: Preventive organization policies and default security services in every account
+  section: '12.2'
+  match: landing zone
+- name: Immutable infrastructure
+  problem: Servers drift and are patched in place
+  solution: Rebuild from hardened images and redeploy instead of changing running systems
+  section: 13.1.3
+- name: Admission control
+  problem: Non-compliant workloads reach production
+  solution: Policies evaluated at deployment block images and configurations that break the standard
+  section: 13.2.3
+- name: Tokenization
+  problem: Sensitive values spread to many systems
+  solution: Values replaced by tokens; a controlled vault detokenizes
+  section: '14.4'
+- name: Envelope encryption
+  problem: Data encrypted with keys that cannot be rotated or controlled
+  solution: Data keys encrypted by key-encryption keys held in a key management service
+  section: 14.3.2
+- name: Pseudonymization per domain
+  problem: Analytics joins identities across purposes
+  solution: Keyed pseudonyms per domain with a controlled re-identification interface
+  section: 14.4.3, 14.6
+  match: pseudonym
+- name: Crypto-agile configuration
+  problem: Algorithms hard-coded and impossible to replace
+  solution: Algorithms and profiles set by configuration, with an inventory
+  section: 15.1.4
+  match: agility
+- name: Content security policy with nonces
+  problem: Injected or third-party scripts run on sensitive pages
+  solution: Only scripts with a per-response nonce or approved hash execute
+  section: 17.3.2
+  match: nonce
+- name: Business invariants server-side
+  problem: Business rules enforced only in the client
+  solution: Limits and invariants checked by the service that owns the transaction
+  section: 17.5.4
+  match: invariants
+- name: Isolated backup domain
+  problem: Attackers who own production also delete the backups
+  solution: Backups administered from a separate identity domain with immutable retention
+  section: 21.2.2, 21.3.2
+  match: separate identity domain
+- name: Cyber recovery vault
+  problem: Recovery depends on systems the attacker destroyed
+  solution: Pulled, immutable copies of critical data and configuration in a separate organization
+  section: 21.2.3
+- name: Controls as data
+  problem: Mappings to obligations kept in spreadsheets
+  solution: Controls, mappings and component definitions in a machine-readable catalogue with automated tests
+  section: 22.3.1

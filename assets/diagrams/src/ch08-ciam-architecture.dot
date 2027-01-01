@@ -1,7 +1,7 @@
 digraph G {
  rankdir=LR;
- cust [label="Customer\nweb, app, store"];
- ciam [class="focal", label="Customer identity\nsign-in, passkeys,\nprofile, consent"];
+ cust [class="titled", label="Customer\nweb, app, store"];
+ ciam [class="focal titled", label="Customer identity\nsign-in, passkeys,\nprofile, consent"];
  bot [label="Bot and fraud\nsignals"];
  shop [label="Shop and loyalty\nAPIs"];
  cdp [label="Customer data\nproduct"];
