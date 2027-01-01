@@ -855,8 +855,8 @@ conversations.
   Adaptive Visual Prompt Injection". arXiv:2611.29268, 2026.
 - Wang, Z., Li, Y. et al. "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for
   Real-World Web Agents". arXiv:2606.13385, 2026.
-- Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Web Agents".
-  arXiv:2605.05509, 2026.
+- Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. "WAAA! Web Adversaries Against Agentic
+  Browsers". arXiv:2605.05509, May 2026.
 - Parker, N. "Architecting Security for Agentic Capabilities in Chrome". Google Security Blog, 8
   December 2025 (labelled example).
 - Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.

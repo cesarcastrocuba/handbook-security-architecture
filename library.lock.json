@@ -1,5 +1,5 @@
 {
-  "commit": "daa7092bfbad841059a3ba644a4155a6fb424fde",
+  "commit": "21e9e1389fab149759ed7ac0f46b43c9cdcc8e7c",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -523,6 +523,7 @@
     "ahlemann-2012-strategic-enterprise-architecture": {
       "citation": "Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise Architecture Management*. Springer, 2012.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Strategic Enterprise Architecture Management",
       "year": 2012
     },
@@ -540,6 +541,7 @@
     "anthropic-2026-detecting-preventing-distillation": {
       "citation": "Anthropic. \"Detecting and Preventing Distillation Attacks\". 23 February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Detecting and Preventing Distillation Attacks",
       "year": 2026
     },
@@ -566,6 +568,7 @@
     "beckers-2015-pattern-security-requirements": {
       "citation": "Beckers, K. *Pattern and Security Requirements: Engineering-Based Establishment of Security Standards*. Springer, 2015.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Pattern and Security Requirements: Engineering-Based Establishment of Security Standards",
       "year": 2015
     },
@@ -650,14 +653,16 @@
       "year": 2017
     },
     "datta-2026-waaa-web-adversaries": {
-      "citation": "Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. \"WAAA! Web Adversaries Against Web Agents\". arXiv:2605.05509, 2026.",
+      "citation": "Datta, S., Nahapetyan, A., Enck, W. and Kapravelos, A. \"WAAA! Web Adversaries Against Agentic Browsers\". arXiv:2605.05509, May 2026.",
       "kind": "article",
-      "title": "WAAA! Web Adversaries Against Web Agents",
+      "reviewed": "2027-01-01",
+      "title": "WAAA! Web Adversaries Against Agentic Browsers",
       "year": 2026
     },
     "dwork-2014-algorithmic-foundations-differential": {
       "citation": "Dwork, C. and Roth, A. *The Algorithmic Foundations of Differential Privacy*. Foundations and Trends in Theoretical Computer Science, 2014.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Algorithmic Foundations of Differential Privacy",
       "year": 2014
     },
@@ -887,6 +892,7 @@
     "haigh-2026-major-step-change": {
       "citation": "Haigh, P. \"A Major Step Change in AI's Offensive Cyber Capability Demands a Response\". National Cyber Security Centre UK, 1 December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Major Step Change in AI's Offensive Cyber Capability Demands a Response",
       "year": 2026
     },
@@ -907,6 +913,7 @@
     "huyen-2025-ai-engineering-building": {
       "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "AI Engineering: Building Applications with Foundation Models",
       "year": 2025
     },
@@ -1116,12 +1123,14 @@
     "meyer-2026-when-malware-borrows": {
       "citation": "Meyer, D. \"When Malware Borrows Your AI Coding Agent to Find Your Secrets\". Checkmarx Zero, 29 October 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "When Malware Borrows Your AI Coding Agent to Find Your Secrets",
       "year": 2026
     },
     "microsoft-2026-lessons-59-linux": {
       "citation": "Microsoft. \"Lessons from 59 Linux Kernel Bug Reports\". Microsoft Security Blog, 11 November 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Lessons from 59 Linux Kernel Bug Reports",
       "year": 2026
     },
@@ -1153,6 +1162,7 @@
       "citation": "Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*, 3rd edition. O'Reilly Media, 2025.",
       "kind": "book",
       "label": "Kief Morris",
+      "reviewed": "2027-01-01",
       "title": "Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age",
       "url": "https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed",
       "year": 2025
@@ -1503,6 +1513,7 @@
       "citation": "OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.",
       "kind": "guideline",
       "label": "OWASP API Security Top 10",
+      "reviewed": "2027-01-01",
       "title": "OWASP API Security Top 10 2023",
       "year": 2023
     },
@@ -1545,12 +1556,14 @@
     "pang-2019-zanzibar-google-s": {
       "citation": "Pang, R. et al. \"Zanzibar: Google's Consistent, Global Authorization System\". *USENIX Annual Technical Conference*, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Zanzibar: Google's Consistent, Global Authorization System",
       "year": 2019
     },
     "parker-2025-architecting-security-agentic": {
       "citation": "Parker, N. \"Architecting Security for Agentic Capabilities in Chrome\". Google Security Blog, 8 December 2025 (labelled example).",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Architecting Security for Agentic Capabilities in Chrome",
       "year": 2025
     },
@@ -1624,6 +1637,7 @@
     "react-team-2025-critical-security-vulnerability": {
       "citation": "React Team. \"Critical Security Vulnerability in React Server Components\". React Blog, 3 December 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Critical Security Vulnerability in React Server Components",
       "year": 2025
     },
@@ -1755,6 +1769,7 @@
     "skelton-2025-team-topologies-organizing": {
       "citation": "Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*, 2nd ed. IT Revolution, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
       "year": 2025
     },
@@ -1788,6 +1803,7 @@
     "tranquillin-2023-architecting-data-machine": {
       "citation": "Tranquillin, M., Lakshmanan, V. and Tekiner, F. *Architecting Data and Machine Learning Platforms*. O'Reilly Media, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Architecting Data and Machine Learning Platforms",
       "year": 2023
     },
@@ -1814,6 +1830,7 @@
     "wang-2026-who-pays-price": {
       "citation": "Wang, Z., Li, Y. et al. \"Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents\". arXiv:2606.13385, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-World Web Agents",
       "year": 2026
     },
@@ -1826,6 +1843,7 @@
     "whitehouse-2026-preparing-vulnerability-patch": {
       "citation": "Whitehouse, O. \"Preparing for a 'Vulnerability Patch Wave'\". National Cyber Security Centre UK, 1 May 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Preparing for a 'Vulnerability Patch Wave'",
       "year": 2026
     },
@@ -1839,6 +1857,7 @@
     "zhang-2026-benchmarking-web-agent": {
       "citation": "Zhang, H., Zhong, Z., Dai, S.-C., Sun, X. and Tao, G. \"Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection\". arXiv:2611.29268, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection",
       "year": 2026
     }
