@@ -44,6 +44,7 @@ references:
     - fido2-passkeys
     - nist-sp-800-162
     - rfc-7643
+    - fapi-2-0-security-profile
     - jones-2020-oauth-2-0
     - openid-connect-core
     - saml-2-0

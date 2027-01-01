@@ -1,5 +1,5 @@
 {
-  "commit": "a84a31f4cffa7ae324988fa38ac3ac8eaf010dbb",
+  "commit": "59faa3cc60ce88564941c76a5f00df73875f7c6e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -610,6 +610,7 @@
       "citation": "Center for Internet Security. *CIS Critical Security Controls Version 8.1*. CIS, 2024.",
       "kind": "framework",
       "label": "CIS Critical Security Controls",
+      "reviewed": "2027-01-01",
       "title": "CIS Critical Security Controls Version 8.1",
       "year": 2024
     },
@@ -687,6 +688,7 @@
       "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
       "kind": "standard",
       "label": "ETSI EN 304 223",
+      "reviewed": "2027-01-01",
       "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
       "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
       "year": 2025
@@ -773,6 +775,18 @@
       "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
       "year": 2024
+    },
+    "fapi-2-0-security-profile": {
+      "aliases": [
+        "FAPI 2.0 Security Profile"
+      ],
+      "citation": "Fett, D., Tonge, D. and Heenan, J. *FAPI 2.0 Security Profile*. OpenID Foundation, Final, 22 February 2025.",
+      "kind": "specification",
+      "label": "FAPI 2.0",
+      "reviewed": "2026-12-31",
+      "title": "FAPI 2.0 Security Profile",
+      "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+      "year": 2025
     },
     "fbi-2025-north-korean-it-workers": {
       "citation": "Federal Bureau of Investigation and partners. Public service announcements on North Korean IT workers posing as remote employees. 2022–2025.",
@@ -892,10 +906,11 @@
       "aliases": [
         "ISO 22301"
       ],
-      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 22301:2019",
+      "reviewed": "2027-01-01",
       "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
       "url": "https://www.iso.org/standard/22301",
       "year": 2019
@@ -967,6 +982,7 @@
       "citation": "ISO/IEC 27018:2025. *Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors*.",
       "kind": "standard",
       "label": "ISO/IEC 27018:2025",
+      "reviewed": "2027-01-01",
       "title": "Information Security, Cybersecurity and Privacy Protection — Code of Practice for Protection of PII in Public Clouds Acting as PII Processors",
       "url": "https://www.iso.org/standard/27018",
       "year": 2025
@@ -992,10 +1008,11 @@
       "year": 2025
     },
     "iso-iec-31700-1": {
-      "citation": "ISO/IEC 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services — Part 1: High-level requirements*.",
+      "citation": "ISO 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services — Part 1: High-level requirements*.",
       "edition": "2023",
       "kind": "standard",
-      "label": "ISO/IEC 31700-1",
+      "label": "ISO 31700-1",
+      "reviewed": "2027-01-01",
       "title": "Consumer protection — Privacy by design for consumer goods and services — Part 1: High-level requirements",
       "year": 2023
     },
@@ -1007,6 +1024,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 42001:2023",
+      "reviewed": "2026-12-31",
       "title": "Information Technology — Artificial Intelligence — Management System",
       "url": "https://www.iso.org/standard/42001",
       "year": 2023
@@ -1107,6 +1125,7 @@
       "citation": "MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.",
       "kind": "framework",
       "label": "MITRE ATT&CK",
+      "reviewed": "2027-01-01",
       "title": "ATT&CK: Adversarial Tactics, Techniques and Common Knowledge"
     },
     "morris-infrastructure-as-code": {
@@ -1545,6 +1564,7 @@
       "citation": "PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. PCI SSC, current version.",
       "kind": "standard",
       "label": "P2PE",
+      "reviewed": "2026-12-31",
       "title": "Point-to-Point Encryption (P2PE) Standard"
     },
     "pci-pts-poi": {

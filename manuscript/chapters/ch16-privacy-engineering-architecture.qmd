@@ -141,7 +141,7 @@ the individual, only the personal data necessary for each purpose is processed.
 
 **Purpose.** They make privacy a property of the architecture rather than a correction applied afterwards.
 
-**What it includes.** Article 25 of the [GDPR]{source=eu-regulation-2016-679}, which requires both. [ISO/IEC 31700-1]{source=iso-iec-31700-1} for consumer products and services. Defaults that collect the
+**What it includes.** Article 25 of the [GDPR]{source=eu-regulation-2016-679}, which requires both. [ISO 31700-1]{source=iso-iec-31700-1} for consumer products and services. Defaults that collect the
 minimum, share nothing optional and keep data for the shortest period. Privacy patterns such as minimization at collection, pseudonymization,
 aggregation, local processing and user dashboards. Paved-road components for consent, deletion and access requests. Privacy requirements in the
 baselines of Chapter 5.
@@ -753,8 +753,8 @@ period with soft deletion in high-impact systems before irreversible deletion, s
 - Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: Privacy Threat Modeling Framework*. DistriNet, KU
   Leuven, current version.
 - ISO/IEC 27701:2025. *Privacy Information Management Systems — Requirements and Guidance*.
-- ISO/IEC 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services —
-  Part 1: High-level requirements*.
+- ISO 31700-1:2023, *Consumer protection — Privacy by design for consumer goods and services — Part
+  1: High-level requirements*.
 - Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
 - National Institute of Standards and Technology. *NIST Privacy Framework*, Version 1.1. NIST CSWP
   40, December 2026 (Version 1.0, January 2020, archived).

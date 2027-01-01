@@ -493,7 +493,7 @@ that enforces it.
 
 ### 6.3.5 High-Assurance Profiles: FAPI 2.0
 
-**Definition.** The Financial-grade API (FAPI) 2.0 Security Profile, published by the OpenID Foundation, is
+**Definition.** The [FAPI 2.0 Security Profile]{source=fapi-2-0-security-profile} (Financial-grade API), published by the OpenID Foundation, is
 a hardened profile of OAuth 2.0 for APIs that need high security, such as open banking, payments and
 health data.
 

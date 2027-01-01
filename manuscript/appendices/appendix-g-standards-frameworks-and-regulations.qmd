@@ -46,7 +46,7 @@ This appendix brings together, in one place, the security frameworks, standards,
 | JWT Profile for OAuth 2.0 Access Tokens | IETF [RFC 9068]{source=rfc-9068} (2021) | Structured access tokens and their validation | 6 |
 | DPoP and mutual-TLS bound tokens | IETF [RFC 9449]{source=rfc-9449} and [RFC 8705]{source=rfc-8705} | Proof-of-possession for tokens | 6, 9 |
 | [OAuth 2.0 Token Exchange]{source=jones-2020-oauth-2-0} | IETF RFC 8693 (2020) | Delegation and per-hop tokens in service chains | 6, 9 |
-| FAPI 2.0 | OpenID Foundation | High-assurance API security profile for payment and partner APIs | 6 |
+| [FAPI 2.0]{source=fapi-2-0-security-profile} | OpenID Foundation, Final (2025) | High-assurance API security profile for payment and partner APIs | 6 |
 | SCIM | IETF [RFC 7643]{source=rfc-7643} and RFC 7644 | Automated provisioning and deprovisioning | 7 |
 | ABAC guidance | [NIST SP 800-162]{source=nist-sp-800-162} | Attribute-based access control design | 7 |
 | [SPIFFE]{source=spiffe-spec} | Cloud Native Computing Foundation, current specification | Workload identity across platforms | 9 |
@@ -93,7 +93,7 @@ This appendix brings together, in one place, the security frameworks, standards,
 | [CA/Browser Forum Baseline Requirements]{source=ca-browser-forum-tls-baseline-requirements} | CA/Browser Forum, current version | Public TLS certificates and their shrinking lifetimes | 9, 15 |
 | [NIST SP 800-88]{source=nist-sp-800-88r2} | NIST, Revision 2 (2025) | Media sanitization | 13, 16 |
 | [ISO/IEC 27701]{source=iso-iec-27701} | ISO/IEC, 2025 edition | Privacy information management system | 16 |
-| [ISO/IEC 31700-1]{source=iso-iec-31700-1} | ISO/IEC, 2023 edition | Privacy by design for consumer goods and services | 16 |
+| [ISO 31700-1]{source=iso-iec-31700-1} | ISO, 2023 edition | Privacy by design for consumer goods and services | 16 |
 | [NIST Privacy Framework]{source=nist-2020-nist-privacy-framework} | NIST, version 1.1 (December 2026) | Privacy risk management outcomes | 16 |
 | [LINDDUN]{source=linddun} | DistriNet, KU Leuven, current version | Privacy threat modelling | 16 |
 | [ENISA pseudonymisation guidance]{source=enisa-2019-pseudonymisation-techniques} | ENISA (2019) | Pseudonymization techniques | 14 |
@@ -151,7 +151,7 @@ This appendix brings together, in one place, the security frameworks, standards,
 
 | Reference | Issuer and edition | Use in security architecture | See |
 | :--- | :--- | :--- | :--- |
-| [ISO 22301]{source=iso-22301} | ISO, 2019 edition | Business continuity management | 21 |
+| [ISO 22301]{source=iso-22301} | ISO, 2019 edition with Amendment 1 (2024); revision in development | Business continuity management | 21 |
 | [NIST SP 800-184]{source=nist-sp-800-184} | NIST (2016) | Cybersecurity event recovery | 21 |
 | [NIST SP 800-160 Volume 2]{source=nist-sp-800-160v2r1} | NIST, Revision 1 (2021) | Cyber-resilient systems engineering | 21 |
 | [NIST SP 800-55]{source=nist-sp-800-55v2} | NIST, Volumes 1 and 2 | Selecting measures and building a measurement programme | 23 |

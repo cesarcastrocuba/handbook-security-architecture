@@ -700,7 +700,8 @@ customer data product with escrowed keys (Chapter 14) became part of every exerc
   Revision 1, 2021.
 - Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184,
   2016.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - Atchison, L. *Architecting for Scale: How to Maintain High Availability and Manage Risk in the
   Cloud*. 2nd edition. O'Reilly, 2020.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
