@@ -159,8 +159,6 @@ labelled examples. [CIS Benchmarks]{source=cis-benchmarks} for cloud platforms (
 The large providers publish their own security reference architectures and benchmarks. They play
 the role that well-architected frameworks play for the whole workload.
 
-**Market examples (as of December 2026).**
-
 | Provider or body | Reference architecture | Benchmark or control set |
 | :--- | :--- | :--- |
 | Amazon Web Services | [AWS Security Reference Architecture]{source=amazon-web-services-aws-security-reference} | AWS Foundational Security Best Practices |

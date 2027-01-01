@@ -1,5 +1,5 @@
 {
-  "commit": "dea195a8b2bb5d92f5d9730bea50a713fe1ef398",
+  "commit": "a84a31f4cffa7ae324988fa38ac3ac8eaf010dbb",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -931,7 +931,6 @@
       "edition": "2016",
       "kind": "standard",
       "label": "ISO/IEC 27004",
-      "notes": "A third edition (ISO/IEC DIS 27004) is in development and will replace the 2016 edition.",
       "reviewed": "2026-12-31",
       "title": "Information technology — Security techniques — Information security management — Monitoring, measurement, analysis and evaluation",
       "year": 2016
@@ -1555,7 +1554,6 @@
       "citation": "PCI Security Standards Council. *PIN Transaction Security (PTS) Point of Interaction (POI) Modular Security Requirements*. PCI SSC, current version.",
       "kind": "standard",
       "label": "PCI PTS POI",
-      "notes": "Version 7.0 (May 2025) current in January 2027.",
       "reviewed": "2027-01-01",
       "title": "PIN Transaction Security (PTS) Point of Interaction (POI) Modular Security Requirements"
     },
@@ -1590,7 +1588,6 @@
       "citation": "Hunt, P., Grizzle, K., Wahlstroem, E. and Mortimore, C. *System for Cross-domain Identity Management: Core Schema*. IETF RFC 7643, 2015.",
       "kind": "standard",
       "label": "RFC 7643",
-      "notes": "Updated by RFC 9865 and RFC 9967.",
       "reviewed": "2027-01-01",
       "title": "System for Cross-domain Identity Management: Core Schema",
       "year": 2015

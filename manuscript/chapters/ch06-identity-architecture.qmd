@@ -85,8 +85,6 @@ several providers — for example a partner's provider or a social login — and
 applications in one format. Synchronization between directories, with a declared direction and
 authority for each attribute.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples |
 | :--- | :--- |
 | Workforce identity provider | [Google Cloud Identity]{product=google-cloud-identity}, [JumpCloud]{product=jumpcloud}, [Microsoft Entra ID]{product=microsoft-entra-id}, [Okta Workforce Identity]{product=okta-workforce-identity}, [Ping Identity]{product=ping-identity}; [Keycloak]{product=keycloak} (open source) |

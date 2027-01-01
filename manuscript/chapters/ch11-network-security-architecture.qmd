@@ -79,8 +79,6 @@ reference for new rules.
 Allowed flows are enforced by firewalls of different kinds, often several on one path. The table
 groups them by where they stand.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it inspects |
 | :--- | :--- | :--- |
 | Next-generation firewall, appliance or virtual | [Check Point Network Security]{product=check-point-quantum}, [Cisco Secure Firewall]{product=cisco-secure-firewall}, [Fortinet FortiGate]{product=fortinet-fortigate}, [Juniper SRX]{product=juniper-srx}, [Palo Alto Networks]{product=palo-alto-networks-ngfw} | Applications, users and threats at zone boundaries |
@@ -362,8 +360,6 @@ detection.
 
 WAFs are offered in four forms. The form decides where the WAF sees traffic and who operates it,
 more than the rule set does.
-
-**Market examples (as of December 2026).**
 
 | Form | Examples | Fits when |
 | :--- | :--- | :--- |
@@ -700,7 +696,7 @@ for users, on premises or delivered from the cloud as part of security service e
 categorization and threat intelligence. Malware scanning of downloads. Logging of requests with user or
 workload identity. Authentication of users and workloads to the proxy.
 
-**Market examples (as of December 2026).** Security service edge, which delivers the gateway, private
+Security service edge, which delivers the gateway, private
 access and cloud access controls as one service:
 
 | Kind | Examples | Note |
