@@ -1,5 +1,5 @@
 {
-  "commit": "a15e3fb229a7c9b9202ee92b8b7b37333ca44ecc",
+  "commit": "76965b15a666e49d4c8d014fd3fdbccd66a2f173",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "akamai-app-api-protector": {
@@ -679,6 +679,7 @@
     "enisa-2019-pseudonymisation-techniques": {
       "citation": "European Union Agency for Cybersecurity. *Pseudonymisation Techniques and Best Practices*. ENISA, 2019.",
       "kind": "guideline",
+      "reviewed": "2026-11-01",
       "title": "Pseudonymisation Techniques and Best Practices",
       "year": 2019
     },
@@ -1462,6 +1463,7 @@
       "citation": "National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes Hardening Guide*, version 1.2. 2022.",
       "kind": "guideline",
       "label": "Kubernetes Hardening Guide",
+      "reviewed": "2027-01-01",
       "title": "Kubernetes Hardening Guide",
       "year": 2022
     },
@@ -1472,6 +1474,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
       "kind": "guideline",
       "label": "OWASP Top 10 for Agentic Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for Agentic Applications for 2026",
       "year": 2025
     },
