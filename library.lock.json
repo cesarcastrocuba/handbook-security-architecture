@@ -518,7 +518,8 @@
       ],
       "citation": "Agent Payments Protocol (AP2). Specification, FIDO Alliance (from Google).",
       "kind": "specification",
-      "label": "Agent Payments Protocol (AP2)"
+      "label": "Agent Payments Protocol (AP2)",
+      "reviewed": "2027-01-01"
     },
     "ahlemann-2012-strategic-enterprise-architecture": {
       "citation": "Ahlemann, F., Stettiner, E., Messerschmidt, M. and Legner, C. (eds.). *Strategic Enterprise Architecture Management*. Springer, 2012.",
@@ -530,7 +531,9 @@
     "aicpa-2022-trust-services-criteria": {
       "citation": "AICPA. *Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy*. 2017, revised points of focus 2022.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality, and Privacy",
+      "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
       "year": 2022
     },
     "amazon-web-services-aws-security-reference": {
@@ -727,6 +730,7 @@
       "citation": "Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of Directive (EU) 2022/2555, 2024.",
       "kind": "law",
       "label": "Implementing Regulation (EU) 2024/2690",
+      "reviewed": "2027-01-01",
       "year": 2024
     },
     "eu-regulation-2016-679": {
@@ -1096,7 +1100,9 @@
       "citation": "Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: Privacy Threat Modeling Framework*. DistriNet, KU Leuven, current version.",
       "kind": "framework",
       "label": "LINDDUN",
-      "title": "LINDDUN: Privacy Threat Modeling Framework"
+      "reviewed": "2027-01-01",
+      "title": "LINDDUN: Privacy Threat Modeling Framework",
+      "url": "https://www.nist.gov/privacy-framework/linddun-privacy-threat-modeling-framework"
     },
     "luksa-2026-kubernetes-action-second": {
       "citation": "Lukša, M. and Conner, K. *Kubernetes in Action*, 2nd edition. Manning, 2026.",
@@ -1160,6 +1166,7 @@
       "citation": "MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.",
       "kind": "framework",
       "label": "MITRE ATLAS",
+      "reviewed": "2027-01-01",
       "title": "ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems"
     },
     "mitre-attack": {
@@ -1521,6 +1528,7 @@
       "citation": "OWASP Foundation. *OWASP Agentic Skills Top 10*, version 1.0 (draft under review). OWASP, 2026.",
       "kind": "guideline",
       "label": "OWASP Agentic Skills Top 10",
+      "reviewed": "2027-01-01",
       "title": "OWASP Agentic Skills Top 10",
       "year": 2026
     },
