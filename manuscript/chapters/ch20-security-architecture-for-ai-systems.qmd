@@ -849,7 +849,7 @@ conversations.
 - Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National
   Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand
   and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026,
-  updated December 2026.
+  updated since.
 - OWASP Foundation. *OWASP Agentic Skills Top 10*, version 1.0 (draft under review). OWASP, 2026.
 - Zhang, H., Zhong, Z., Dai, S.-C., Sun, X. and Tao, G. "Benchmarking Web Agent Defenses Against
   Adaptive Visual Prompt Injection". arXiv:2611.29268, 2026.

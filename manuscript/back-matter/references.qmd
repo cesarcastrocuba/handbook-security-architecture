@@ -210,7 +210,7 @@ Sources are grouped by topic, in the order of the parts of the handbook. They ar
 - Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National
   Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand
   and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026,
-  updated December 2026.
+  updated since.
 - Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press, 2022.
 - Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
   Organizations*. NIST SP 800-161 Revision 1, 2022.
