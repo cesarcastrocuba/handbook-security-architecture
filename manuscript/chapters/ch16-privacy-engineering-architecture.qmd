@@ -155,7 +155,7 @@ location would do, sets the privacy outcome for millions of people with one desi
 
 **Example.** The reference retailer added [LINDDUN]{source=linddun} categories to its threat modelling template, applying them in the same session as the security
 categories. Screening questions were added to tier 1 and tier 2 architecture briefs, so that the design authority reviewed privacy and security
-together. In the first year, 34 designs went through screening, 9 required a full DPIA, and 3 changed significantly as a result: a store footfall
+together. In the first year, 34 of the roughly 50 tier 1 and tier 2 designs raised privacy questions at screening, 9 required a full DPIA, and 3 changed significantly as a result: a store footfall
 analysis moved from device identifiers to aggregated counts, a workforce scheduling tool dropped performance profiling, and a personalization
 feature changed to opt-in.
 

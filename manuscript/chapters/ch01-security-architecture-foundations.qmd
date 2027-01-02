@@ -233,7 +233,7 @@ must be implemented or respected at another.
 **What it includes.** Typical seams: enterprise standards that solutions must apply; shared services
 that solutions consume and software integrates; solution trust boundaries that software must
 enforce; software-level findings that change enterprise risk. A RACI for each seam, consistent with
-the roles in the Security Architect Role chapter.
+the roles in The Security Architect Role, the part before Chapter 1.
 
 **Why it is needed.** "Somebody else's control" is a common root cause. The enterprise assumes the
 solution enforces tenant isolation; the solution assumes the platform does; the platform assumes the

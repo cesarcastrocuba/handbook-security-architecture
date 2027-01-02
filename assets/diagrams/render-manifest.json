@@ -386,9 +386,9 @@
       "styled_source_sha256": "b3ceee4b9450a2260c30fd0fc38686019d75da3b5ece6fe5c3f5711dec17063d"
     },
     "ch15-key-hierarchy": {
-      "png_sha256": "3501a277ea27c83d0854658475f34c3a95002ac4068cefd4b01f08f0fa05de27",
-      "source_sha256": "8b7aaec8c1320d10543fd8e4c20e8ba68bd4a496b2f78fa7459c064ab445247d",
-      "styled_source_sha256": "3f4da506b4e426cb12fc534bb24268d9c12a85f744eb9f069e79dc278388af97"
+      "png_sha256": "12cedb84ace579fd840a6526ef30de8341eee199ae51ff362c2ad273cfbf63de",
+      "source_sha256": "1ae035e97b7d516584ae17f252fdb5e3cd3469e53691e97168c35f218ee1e55f",
+      "styled_source_sha256": "b62c90f167aa8c0e16aba69b5a518358229b0c6cd9f0eab514f88d372e4bf162"
     },
     "ch15-pki": {
       "png_sha256": "e3df9f12fc5f9c29553e90882300ef391f502df75a084c596c40489e10f60aae",
@@ -406,9 +406,9 @@
       "styled_source_sha256": "5ec43dfb8f68e3214cc2e5d531fd615272f282751d5f480aebe9ac388608b036"
     },
     "ch16-linddun": {
-      "png_sha256": "5927bab5c9a2dfabcf6a97ec83a2c78385dbabf7ae82aefd9b44e3dad977b61c",
-      "source_sha256": "4e876a10609f02cdc8e8b918a3a8df37ad96d9de306e38ed5f91c87e888a0d1d",
-      "styled_source_sha256": "c2b4664dbf4045f8b4989833bd6eeeec86ff12ff78c278903a171c4a12a747ea"
+      "png_sha256": "0f7f6512626eb266977e3373206527e4784324d5946394777d768de5cc38efa8",
+      "source_sha256": "98f147caa7aebe31b0d3d0f8de2affc558ea5d0996ca1c92738ec88a99d9774b",
+      "styled_source_sha256": "3de88abcc634be9211899db98b85b00744b716a29ac84fdc8647b58e90cd751c"
     },
     "ch16-pets": {
       "png_sha256": "a3f2a842605015555d61c39c4312da15af00ceeaa3c1b9b1a9a1d7096fb072de",

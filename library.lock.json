@@ -165,6 +165,8 @@
       "category": "privileged-access",
       "licence": "proprietary",
       "name": "CyberArk",
+      "notes": "Part of Palo Alto Networks since 11 February 2026; still offered as a standalone identity security platform.",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.cyberark.com/"
     },
@@ -188,6 +190,8 @@
       "category": "identity-governance",
       "licence": "EUPL-1.2",
       "name": "Evolveum midPoint",
+      "notes": "EUPL only from release 4.10; releases 4.8 and 4.9 were dual-licensed EUPL and Apache-2.0.",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://evolveum.com/midpoint/"
     },
@@ -302,6 +306,8 @@
       "category": "network-firewalls",
       "licence": "proprietary",
       "name": "Juniper SRX",
+      "notes": "Sold by HPE as HPE Networking SRX Firewalls since HPE acquired Juniper Networks.",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.juniper.net/us/en/products/security/srx-series.html"
     },
@@ -368,6 +374,7 @@
       "category": "workforce-identity-providers",
       "licence": "proprietary service",
       "name": "Okta Workforce Identity",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.okta.com/workforce-identity/"
     },
@@ -539,7 +546,9 @@
     "amazon-web-services-aws-security-reference": {
       "citation": "Amazon Web Services. *AWS Security Reference Architecture*; *AWS Foundational Security Best Practices*; documentation of AWS WAF and AWS Network Firewall.",
       "kind": "documentation",
-      "title": "AWS Security Reference Architecture"
+      "reviewed": "2027-01-02",
+      "title": "AWS Security Reference Architecture",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/welcome.html"
     },
     "anthropic-2026-detecting-preventing-distillation": {
       "citation": "Anthropic. \"Detecting and Preventing Distillation Attacks\". 23 February 2026.",
@@ -556,9 +565,11 @@
       "year": 2020
     },
     "australian-signals-directorate-2026-careful-adoption-agentic": {
-      "citation": "Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.",
+      "citation": "Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated since.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Careful Adoption of Agentic AI Services",
+      "url": "https://www.cyber.gov.au/sites/default/files/2026-11/Careful%20adoption%20of%20agentic%20AI%20services.pdf",
       "year": 2026
     },
     "ball-2022-hacking-apis-breaking": {
@@ -588,6 +599,7 @@
       ],
       "citation": "Briggs, B. and Kassner, E. *Enterprise Cloud Strategy*, 2nd edition. Microsoft Press, 2017.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Enterprise Cloud Strategy",
       "year": 2017
     },
@@ -819,6 +831,8 @@
     "fbi-2025-north-korean-it-workers": {
       "citation": "Federal Bureau of Investigation and partners. Public service announcements on North Korean IT workers posing as remote employees. 2022–2025.",
       "kind": "web",
+      "reviewed": "2027-01-02",
+      "url": "https://www.ic3.gov/PSA/2025/PSA250123",
       "year": 2025
     },
     "fernandez-2013-security-patterns-practice": {
@@ -842,7 +856,9 @@
       "citation": "FIDO Alliance. *Passkeys and FIDO2 specifications*. FIDO Alliance, current versions.",
       "kind": "specification",
       "label": "FIDO2",
-      "title": "Passkeys and FIDO2 specifications"
+      "reviewed": "2027-01-02",
+      "title": "Passkeys and FIDO2 specifications",
+      "url": "https://fidoalliance.org/specifications/"
     },
     "fips-140-3": {
       "citation": "National Institute of Standards and Technology. *Security Requirements for Cryptographic Modules*. FIPS 140-3, 2019.",
@@ -904,7 +920,9 @@
     "google-cloud-enterprise-foundations-blueprint": {
       "citation": "Google Cloud. *Enterprise foundations blueprint*; documentation of Google Cloud Armor, Cloud Next Generation Firewall and Security Command Center.",
       "kind": "documentation",
-      "title": "Enterprise foundations blueprint"
+      "reviewed": "2027-01-02",
+      "title": "Enterprise foundations blueprint",
+      "url": "https://docs.cloud.google.com/architecture/security-foundations"
     },
     "haigh-2026-major-step-change": {
       "citation": "Haigh, P. \"A Major Step Change in AI's Offensive Cyber Capability Demands a Response\". National Cyber Security Centre UK, 1 December 2026.",
@@ -938,6 +956,7 @@
       "citation": "International Electrotechnical Commission. *IEC 62443, Security for industrial automation and control systems* (series). IEC, current parts.",
       "kind": "standard",
       "label": "IEC 62443",
+      "reviewed": "2027-01-02",
       "title": "IEC 62443, Security for industrial automation and control systems"
     },
     "iso-22301": {
@@ -1122,15 +1141,18 @@
     },
     "market-security-open-source-projects": {
       "citation": "Open-source projects, from their repositories: Calico, Cilium, Cloud Hypervisor, containerd, Docker, Evolveum midPoint, Firecracker, gVisor, Kata Containers, Keycloak, nftables, OpenBao, OPNsense, Ory, pfSense Community Edition, Podman, Squid, WasmEdge, Wasmtime.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-02"
     },
     "market-security-vendors": {
       "citation": "Vendors, from their product documentation: Akamai, Amazon Cognito, Auth0, BeyondTrust, Cato Networks, Check Point, Cisco, Cloudflare, CyberArk, Delinea, F5, Fastly, Fortinet, HashiCorp Vault, Imperva, JumpCloud, Juniper Networks, Netskope, Okta, Omada, Palo Alto Networks, Ping Identity, SailPoint, Saviynt, Teleport, Zscaler.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-02"
     },
     "market-waf-rule-engines": {
       "citation": "OWASP Foundation. *OWASP Core Rule Set*; Coraza and ModSecurity projects.",
       "kind": "documentation",
+      "reviewed": "2027-01-02",
       "title": "OWASP Core Rule Set"
     },
     "meunier-2026-http-message-signatures": {
@@ -1157,7 +1179,9 @@
     "microsoft-microsoft-cybersecurity-reference": {
       "citation": "Microsoft. *Microsoft Cybersecurity Reference Architectures*; *Microsoft cloud security benchmark*; documentation of Azure Web Application Firewall, Azure Firewall, Microsoft Entra ID and Microsoft Entra External ID.",
       "kind": "documentation",
-      "title": "Microsoft Cybersecurity Reference Architectures"
+      "reviewed": "2027-01-02",
+      "title": "Microsoft Cybersecurity Reference Architectures",
+      "url": "https://learn.microsoft.com/en-us/security/adoption/mcra"
     },
     "mitre-atlas-adversarial-threat": {
       "aliases": [
@@ -1611,6 +1635,7 @@
       "citation": "PCI Security Standards Council. *Information Supplement: PCI DSS Tokenization Guidelines*. PCI SSC, 2011.",
       "kind": "guideline",
       "label": "PCI DSS Tokenization Guidelines",
+      "reviewed": "2027-01-02",
       "title": "Information Supplement: PCI DSS Tokenization Guidelines",
       "year": 2011
     },
@@ -1621,7 +1646,9 @@
       "citation": "PCI Security Standards Council. *Mobile Payments on COTS (MPoC) Standard*. PCI SSC, current version.",
       "kind": "standard",
       "label": "MPoC",
-      "title": "Mobile Payments on COTS (MPoC) Standard"
+      "reviewed": "2027-01-02",
+      "title": "Mobile Payments on COTS (MPoC) Standard",
+      "url": "https://www.pcisecuritystandards.org/standards/mobile-payments-on-cots-mpoc/"
     },
     "pci-p2pe": {
       "aliases": [
@@ -1646,7 +1673,9 @@
     "php-group-2026-security-advisory-critical": {
       "citation": "PHP Group. \"Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now\". php.net, 21 October 2026.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now",
+      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
       "year": 2026
     },
     "rais-2024-zero-trust-networks": {
@@ -1763,6 +1792,7 @@
       "citation": "OASIS. *Security Assertion Markup Language (SAML) 2.0*. 2005.",
       "kind": "standard",
       "label": "SAML 2.0",
+      "reviewed": "2027-01-01",
       "title": "Security Assertion Markup Language (SAML) 2.0",
       "year": 2005
     },
