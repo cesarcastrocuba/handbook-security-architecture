@@ -5,7 +5,7 @@
 | Title | Security Architecture Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.16.0 |
+| Version | 1.16.1 |
 | Status | Released |
 | Date | January 2027 |
 | Language | English |
@@ -20,6 +20,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.16.1 | January 2027 | Cross-book references no longer repeat the other book's title when a sentence already names it (32 references; toolkit 0.54.2). |
 | 1.16.0 | January 2027 | Figure review edition: each of the 122 figures was read against its section, and 37 are corrected or redrawn so they carry the section's facts instead of repeating its paragraph, among them the four questions of control design (5.2), the non-human identity inventory as bars (9.1), site, cloud and partner connectivity (11.2), the landing zone and the second-wave guardrails (12.2, 12.5), pool, bridge and silo tenancy (13.3) and separate reporting clocks per regime (22.2); Chapter 3 gains a figure on the internal reference architectures (123 figures in all), and the framework roles figure moves to the worked example. Text: the NIS2 obligations are those of an important entity (Chapter 1), the later migration waves are described as in the *Enterprise Cloud Strategy Handbook* (Section 12.6), Chapter 22 cites Implementing Regulation (EU) 2024/2690 and adds the CRA duties of importers and distributors to the reporting table. Every figure is now introduced in the text ("Figure N.n shows…"). Consistency: the first roadmap is three years in Section 1.6, the payment-related key hierarchy sits in dedicated hardware in the Chapter 15 example, the reporting decision tree covers the CRA, and Appendix D counts 51 requirements. Toolkit 0.54.1: cross-book references name their book, and the chapter cards are checked for the videos. |
 | 1.15.0 | January 2027 | Figures and study edition: the 122 figures share one book look (grey boxes, one blue key box, bold titles over grey detail, about 9 pt text, boxes fitted to their text); 35 are drawn as DiagramForge types such as pyramids, cycles, steps, timelines, bands, before-after and decision trees; 26 figures that only repeated headings now carry the facts of their sections, and wide figures are laid out again so no text prints below 8 pt. The reference cards, missing from editions 1.14.1 and 1.14.2, return as one full page per chapter. The 82 chapter tables are numbered and listed. Appendices E and F are generated from the chapters and Appendix G links to the library; sources are updated (DMARC is RFC 9989, WebAuthn Level 3, FAPI 2.0, NIST Privacy Framework 1.1, Check Point's new name, the PHP2Shell report credited to TechTarget). Section 12.6 names the second migration wave's applications as in the *Enterprise Cloud Strategy Handbook*. Origin seal on every release file (toolkit 0.54.0). |
 | 1.14.2 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. |
