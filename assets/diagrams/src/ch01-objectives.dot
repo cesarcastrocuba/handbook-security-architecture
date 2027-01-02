@@ -1,7 +1,7 @@
 digraph G {
  rankdir=LR; compound=true;
- cia [class="titled", label="Confidentiality, integrity,\navailability\nrated high, high, high"];
- ext [class="titled", label="Authenticity, accountability,\nprivacy, resilience"];
+ cia [class="titled", label="Confidentiality, integrity,\navailability\n\nrated high, high, high"];
+ ext [class="titled", label="Authenticity, accountability,\nprivacy, resilience\n"];
  subgraph cluster_prof { label="Online ordering: six business attributes";
   av [class="titled", label="Available\nimpact tolerance 4 hours"];
   acc [class="focal titled", label="Accurate\nno order accepted\nat a wrong price"];

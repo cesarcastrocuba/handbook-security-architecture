@@ -1,7 +1,7 @@
 digraph G {
  rankdir=TB;
  {rank=same; user; agent;}
- user [class="titled", label="Contact centre\nstaff member\nsubject"];
+ user [class="titled", label="Contact centre\nstaff member\n\nsubject"];
  agent [class="titled", label="Order assistant\nown workload identity;\nregistered with owner, model\nversion, tools and limits"];
  tg [class="focal titled", label="Token exchange and policy\nagent as actor, staff member\nas subject; refund policy\nchecks every call"];
  read [class="titled", label="Read orders"];
