@@ -119,7 +119,7 @@ The frameworks the chapters use answer different questions: SABSA how to derive 
 
 : Crosswalk between frameworks by architecture topic
 
-SABSA does not appear as a column because it is a method rather than a control set: its contextual and conceptual layers produce the business attribute profiles, its logical layer the security services of Table C.2, and its physical and component layers the mechanisms recorded in the control framework (Section 3.1). The *Enterprise Architecture Handbook*'s Appendix C crosswalks the enterprise architecture frameworks; this table complements it for security.
+SABSA does not appear as a column because it is a method rather than a control set: its contextual and conceptual layers produce the business attribute profiles, its logical layer the shared security services catalogued earlier in this appendix, and its physical and component layers the mechanisms recorded in the control framework (Section 3.1). The *Enterprise Architecture Handbook*'s Appendix C crosswalks the enterprise architecture frameworks; this table complements it for security.
 
 ## C.6 Reference Security Architectures
 

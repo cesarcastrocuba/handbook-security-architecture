@@ -4,7 +4,7 @@ digraph G {
  {rank=same; stride; lind;}
  stride [class="titled", label="STRIDE\nsecurity threats"];
  lind [class="focal titled", label="LINDDUN\nlinking, identifying, non-repudiation,\ndetecting, data disclosure,\nunawareness, non-compliance"];
- scr [class="titled", label="Screening in tier 1 and 2 briefs\n34 designs in the first year"];
+ scr [class="titled", label="Screening in tier 1 and 2 briefs\n34 of about 50 designs raised\nprivacy questions in year one"];
  dpia [class="titled", label="Full DPIA\n9 designs"];
  chg [class="titled", label="3 designs changed\nfootfall to aggregated counts,\nno performance profiling,\npersonalization opt-in"];
  dfd -> stride; dfd -> lind; stride -> scr; lind -> scr; scr -> dpia -> chg;
